@@ -47,9 +47,10 @@ function athletesRegistry(): Record<string, AthleteRecord> {
 
 function personsMap(): Record<string, Record<string, Record<string, string>>> {
   if (!personsCache) {
-    personsCache = JSON.parse(
-      fs.readFileSync(path.join(DATA_DIR, "persons.json"), "utf-8"),
-    ) as Record<string, Record<string, Record<string, string>>>;
+    const file = path.join(DATA_DIR, "persons.json");
+    personsCache = fs.existsSync(file)
+      ? (JSON.parse(fs.readFileSync(file, "utf-8")) as Record<string, Record<string, Record<string, string>>>)
+      : {};
   }
   return personsCache;
 }
