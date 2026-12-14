@@ -1077,5 +1077,18 @@
     "league": "Primera Nacional"
   },
   "athlete_id": "ath-001119",
-  "person_key": "ss:2725384"
+  "person_key": "ss:2725384",
+  "discipline": {
+    "fouls_per90": 2.0,
+    "fouls_total": 3,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.54,
+      "yellow_per90": 0.27,
+      "red_per90": 0.01
+    }
+  }
 }

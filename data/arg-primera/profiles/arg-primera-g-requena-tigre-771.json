@@ -1279,5 +1279,18 @@
     "id": "971630",
     "profile_url": "https://www.transfermarkt.com.br/rafael-guerrero/profil/spieler/971630",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/971630-1657826563.jpg"
+  },
+  "discipline": {
+    "fouls_per90": 0.66,
+    "fouls_total": 2,
+    "yellow_per90": 0.33,
+    "yellow_total": 1,
+    "red_per90": 0.33,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 0.81,
+      "yellow_per90": 0.22,
+      "red_per90": 0.01
+    }
   }
 }

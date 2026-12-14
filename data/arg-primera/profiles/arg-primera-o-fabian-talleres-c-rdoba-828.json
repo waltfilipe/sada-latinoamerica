@@ -475,5 +475,18 @@
   },
   "transfermarkt": null,
   "athlete_id": "ath-000020",
-  "person_key": "row:arg-primera/2026/arg-primera-o-fabian-talleres-c-rdoba-828"
+  "person_key": "row:arg-primera/2026/arg-primera-o-fabian-talleres-c-rdoba-828",
+  "discipline": {
+    "fouls_per90": 1.98,
+    "fouls_total": 4,
+    "yellow_per90": 0.49,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.45,
+      "yellow_per90": 0.28,
+      "red_per90": 0.01
+    }
+  }
 }

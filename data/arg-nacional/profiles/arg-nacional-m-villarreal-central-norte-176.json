@@ -489,5 +489,18 @@
     "match_score": 111.0
   },
   "athlete_id": "ath-001798",
-  "person_key": "tm:441076"
+  "person_key": "tm:441076",
+  "discipline": {
+    "fouls_per90": 1.28,
+    "fouls_total": 34,
+    "yellow_per90": 0.26,
+    "yellow_total": 7,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.54,
+      "yellow_per90": 0.27,
+      "red_per90": 0.01
+    }
+  }
 }

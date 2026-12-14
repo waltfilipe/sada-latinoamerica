@@ -5061,5 +5061,18 @@
     "league": "Liga Profesional"
   },
   "athlete_id": "ath-001235",
-  "person_key": "ss:609736"
+  "person_key": "ss:609736",
+  "discipline": {
+    "fouls_per90": 0.66,
+    "fouls_total": 16,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.45,
+      "yellow_per90": 0.28,
+      "red_per90": 0.01
+    }
+  }
 }

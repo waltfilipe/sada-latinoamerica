@@ -487,5 +487,18 @@
     "height": 179
   },
   "athlete_id": "ath-001801",
-  "person_key": "tm:541862"
+  "person_key": "tm:541862",
+  "discipline": {
+    "fouls_per90": 1.12,
+    "fouls_total": 39,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.54,
+      "yellow_per90": 0.27,
+      "red_per90": 0.01
+    }
+  }
 }

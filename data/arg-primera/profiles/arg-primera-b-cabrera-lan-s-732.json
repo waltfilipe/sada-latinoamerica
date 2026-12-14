@@ -1458,5 +1458,18 @@
   "person_key": "ss:1651228",
   "transfermarkt": {
     "photo": "/photos/1651228.png"
+  },
+  "discipline": {
+    "fouls_per90": 2.93,
+    "fouls_total": 11,
+    "yellow_per90": 0.27,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.24,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
   }
 }

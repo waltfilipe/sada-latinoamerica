@@ -1489,5 +1489,18 @@
     "image_url": null
   },
   "athlete_id": "ath-000009",
-  "person_key": "row:arg-nacional/2026/arg-nacional-j-sanchez-de-leon-estudiantes-caseros-811"
+  "person_key": "row:arg-nacional/2026/arg-nacional-j-sanchez-de-leon-estudiantes-caseros-811",
+  "discipline": {
+    "fouls_per90": 2.48,
+    "fouls_total": 11,
+    "yellow_per90": 0.9,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.54,
+      "yellow_per90": 0.27,
+      "red_per90": 0.01
+    }
+  }
 }

@@ -406,5 +406,18 @@
   },
   "transfermarkt": null,
   "athlete_id": "ath-000006",
-  "person_key": "row:arg-nacional/2026/arg-nacional-i-valsangi-como-racing-c-rdoba-824"
+  "person_key": "row:arg-nacional/2026/arg-nacional-i-valsangi-como-racing-c-rdoba-824",
+  "discipline": {
+    "fouls_per90": 1.68,
+    "fouls_total": 7,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.26,
+      "yellow_per90": 0.23,
+      "red_per90": 0.01
+    }
+  }
 }

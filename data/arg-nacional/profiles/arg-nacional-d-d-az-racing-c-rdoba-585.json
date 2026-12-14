@@ -496,5 +496,18 @@
   },
   "transfermarkt": null,
   "athlete_id": "ath-000004",
-  "person_key": "row:arg-nacional/2026/arg-nacional-d-d-az-racing-c-rdoba-585"
+  "person_key": "row:arg-nacional/2026/arg-nacional-d-d-az-racing-c-rdoba-585",
+  "discipline": {
+    "fouls_per90": 0.64,
+    "fouls_total": 7,
+    "yellow_per90": 0.27,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.07,
+      "yellow_per90": 0.21,
+      "red_per90": 0.01
+    }
+  }
 }

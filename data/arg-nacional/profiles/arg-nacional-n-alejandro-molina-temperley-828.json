@@ -410,5 +410,18 @@
   },
   "transfermarkt": null,
   "athlete_id": "ath-000012",
-  "person_key": "row:arg-nacional/2026/arg-nacional-n-alejandro-molina-temperley-828"
+  "person_key": "row:arg-nacional/2026/arg-nacional-n-alejandro-molina-temperley-828",
+  "discipline": {
+    "fouls_per90": 1.23,
+    "fouls_total": 5,
+    "yellow_per90": 0.25,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.59,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  }
 }

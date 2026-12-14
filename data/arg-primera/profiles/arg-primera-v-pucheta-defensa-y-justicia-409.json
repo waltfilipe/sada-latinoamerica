@@ -3094,5 +3094,18 @@
     "image_url": null
   },
   "athlete_id": "ath-000023",
-  "person_key": "row:arg-primera/2026/arg-primera-v-pucheta-defensa-y-justicia-409"
+  "person_key": "row:arg-primera/2026/arg-primera-v-pucheta-defensa-y-justicia-409",
+  "discipline": {
+    "fouls_per90": 1.1,
+    "fouls_total": 14,
+    "yellow_per90": 0.08,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.1,
+      "yellow_per90": 0.22,
+      "red_per90": 0.01
+    }
+  }
 }

@@ -410,5 +410,18 @@
   },
   "transfermarkt": null,
   "athlete_id": "ath-000015",
-  "person_key": "row:arg-primera/2026/arg-primera-e-vila-independiente-625"
+  "person_key": "row:arg-primera/2026/arg-primera-e-vila-independiente-625",
+  "discipline": {
+    "fouls_per90": 0.96,
+    "fouls_total": 6,
+    "yellow_per90": 0.16,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.45,
+      "yellow_per90": 0.19,
+      "red_per90": 0.01
+    }
+  }
 }

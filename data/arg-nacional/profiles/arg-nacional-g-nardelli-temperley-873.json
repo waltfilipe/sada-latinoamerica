@@ -1411,5 +1411,18 @@
   "person_key": "ss:1084966",
   "transfermarkt": {
     "photo": "/photos/1084966.jpg"
+  },
+  "discipline": {
+    "fouls_per90": 0.31,
+    "fouls_total": 1,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.92,
+      "yellow_per90": 0.23,
+      "red_per90": 0.02
+    }
   }
 }

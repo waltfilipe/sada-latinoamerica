@@ -17,6 +17,7 @@ Etapas (cada uma pode ser pulada com --skip-<etapa>; todas são retomáveis):
   stamp      scripts/stamp_sofascore_ids.py --only <liga> (id SofaScore nas linhas)
   photos     scripts/sync_sofascore_photos.py (fotos SofaScore em photos/)
              + scripts/latam/apply_heatmaps_by_ss.py (mapa de calor pelo id carimbado)
+             + scripts/apply_discipline_to_site.py (Disciplina: faltas/cartões)
   identity   scripts/latam/build_latam_people.py → build_athlete_registry.py →
              apply_athlete_ids.py (athlete_id + cartão canônico: nome + foto)
 
@@ -159,6 +160,9 @@ def main() -> int:
     if not args.skip_stamp:
         # o import do build casa mapa por nome; com o id carimbado, refaz pelo id
         run([py, SCRIPTS / "latam" / "apply_heatmaps_by_ss.py"])
+
+    # disciplina (faltas/cartões do Wyscout): o build não gera o bloco
+    run([py, SCRIPTS / "apply_discipline_to_site.py"])
 
     if not args.skip_identity:
         run([py, SCRIPTS / "latam" / "build_latam_people.py"])

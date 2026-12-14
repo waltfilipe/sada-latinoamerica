@@ -311,5 +311,18 @@
   "hybrid_lean": null,
   "transfermarkt": null,
   "athlete_id": "ath-000007",
-  "person_key": "row:arg-nacional/2026/arg-nacional-j-ostachuk-atlanta-486"
+  "person_key": "row:arg-nacional/2026/arg-nacional-j-ostachuk-atlanta-486",
+  "discipline": {
+    "fouls_per90": 1.12,
+    "fouls_total": 16,
+    "yellow_per90": 0.21,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.92,
+      "yellow_per90": 0.23,
+      "red_per90": 0.02
+    }
+  }
 }

@@ -4167,5 +4167,18 @@
     "image_url": null
   },
   "athlete_id": "ath-001812",
-  "person_key": "tm:993645"
+  "person_key": "tm:993645",
+  "discipline": {
+    "fouls_per90": 1.3,
+    "fouls_total": 21,
+    "yellow_per90": 0.25,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.81,
+      "yellow_per90": 0.22,
+      "red_per90": 0.01
+    }
+  }
 }

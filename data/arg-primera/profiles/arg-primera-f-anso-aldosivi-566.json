@@ -2020,5 +2020,18 @@
     "league": "Liga Profesional"
   },
   "athlete_id": "ath-001065",
-  "person_key": "ss:2503074"
+  "person_key": "ss:2503074",
+  "discipline": {
+    "fouls_per90": 2.11,
+    "fouls_total": 16,
+    "yellow_per90": 0.26,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.24,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  }
 }

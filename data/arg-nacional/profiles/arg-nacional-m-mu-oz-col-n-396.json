@@ -4063,5 +4063,18 @@
     ],
     "point_count": 784,
     "image_url": null
+  },
+  "discipline": {
+    "fouls_per90": 1.89,
+    "fouls_total": 34,
+    "yellow_per90": 0.39,
+    "yellow_total": 7,
+    "red_per90": 0.06,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.54,
+      "yellow_per90": 0.27,
+      "red_per90": 0.01
+    }
   }
 }

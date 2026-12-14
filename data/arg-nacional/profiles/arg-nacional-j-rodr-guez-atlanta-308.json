@@ -2884,5 +2884,18 @@
     "image_url": null
   },
   "athlete_id": "ath-000008",
-  "person_key": "row:arg-nacional/2026/arg-nacional-j-rodr-guez-atlanta-308"
+  "person_key": "row:arg-nacional/2026/arg-nacional-j-rodr-guez-atlanta-308",
+  "discipline": {
+    "fouls_per90": 2.15,
+    "fouls_total": 45,
+    "yellow_per90": 0.29,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.26,
+      "yellow_per90": 0.23,
+      "red_per90": 0.01
+    }
+  }
 }

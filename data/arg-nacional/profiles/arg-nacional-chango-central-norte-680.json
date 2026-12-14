@@ -410,5 +410,18 @@
   },
   "transfermarkt": null,
   "athlete_id": "ath-000003",
-  "person_key": "row:arg-nacional/2026/arg-nacional-chango-central-norte-680"
+  "person_key": "row:arg-nacional/2026/arg-nacional-chango-central-norte-680",
+  "discipline": {
+    "fouls_per90": 1.35,
+    "fouls_total": 11,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.12,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.59,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  }
 }
