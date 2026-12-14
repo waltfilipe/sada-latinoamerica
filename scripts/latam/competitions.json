@@ -1,0 +1,18 @@
+{
+  "_doc": "Catálogo de coleta do SADA LatAm. Uma entrada por liga do site (id = LeagueId em lib/latamHub.ts). sofascore.season_id null = resolvido pelo ano na API (unique-tournament/{id}/seasons); várias temporadas SofaScore no mesmo ano (Apertura + Clausura) são coletadas e somadas. transfermarkt.codes alimenta o match log e o diretório de clubes (SCOUT_TM_DIRECTORY).",
+  "arg-primera": {
+    "label": "Liga Profesional",
+    "country": "Argentina",
+    "season": "2026",
+    "wyscout_prefix": "arg-primera",
+    "sofascore": {
+      "tournament_url": "https://www.sofascore.com/football/tournament/argentina/liga-profesional-de-futbol/155",
+      "unique_tournament_id": 155,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": ["AR1N"],
+      "season_id": 2025
+    }
+  }
+}

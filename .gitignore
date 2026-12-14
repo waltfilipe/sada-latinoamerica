@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+.env*
+.DS_Store
+*.pyc
+__pycache__/
+.venv/
+venv/
+reference/zag_custo_def_ratios.csv
+.vercel
+*_run.done.json
+data/match-logs/raw/
+# coleta SofaScore: estado/partes intermediárias
+sofascore/**/defensive-*.csv
+sofascore_cache/
+.onlyheatmaps_state.json
