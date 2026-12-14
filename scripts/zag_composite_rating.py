@@ -85,15 +85,35 @@ def _score_impact_5050_frame(scored: pd.DataFrame, spec, coef: dict[str, float])
     return out[["player_id", "Jogador", "Equipe", "score"]].rename(columns={"score": spec.key})
 
 
+IMPACT_COEF_PATH = ROOT / "reference" / "impact-coefs.json"
+
+
 def _impact_coef(spec) -> dict[str, float]:
+    """Curva impacto × volume por métrica.
+
+    Coeficientes congelados em reference/impact-coefs.json (ajustados no
+    histórico Wyscout do SADA Brasil, base_dados/). Com planilhas em base_dados/
+    o ajuste é refeito e gravado — é assim que se recalibra com histórico LatAm.
+    """
+    import json
+
+    frozen = json.loads(IMPACT_COEF_PATH.read_text(encoding="utf-8")) if IMPACT_COEF_PATH.is_file() else {}
     if spec.key in LAT_HISTORICAL_METRICS:
-        loader = load_laterais
+        loader, group = load_laterais, "laterais"
     elif spec.key in MC_HISTORICAL_METRICS:
-        loader = load_meio_campistas
+        loader, group = load_meio_campistas, "meio-campistas"
     else:
-        loader = load_zagueiros
+        loader, group = load_zagueiros, "zagueiros"
+    cache_key = f"{group}:{spec.key}"
+    if not HISTORICAL_FILES:
+        if cache_key not in frozen:
+            raise KeyError(f"Sem coeficiente {cache_key} em {IMPACT_COEF_PATH} e sem planilhas em base_dados/")
+        return frozen[cache_key]
     hist = pd.concat([enrich_base(loader(p)) for p in HISTORICAL_FILES], ignore_index=True)
-    return fit_impact_regression(prepare_metric_df(hist, spec))
+    coef = fit_impact_regression(prepare_metric_df(hist, spec))
+    frozen[cache_key] = coef
+    IMPACT_COEF_PATH.write_text(json.dumps(frozen, indent=1, sort_keys=True), encoding="utf-8")
+    return coef
 
 
 def score_impact_5050(target: pd.DataFrame, spec) -> pd.DataFrame:
