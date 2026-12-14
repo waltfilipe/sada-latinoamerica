@@ -18,15 +18,15 @@
     "geral": 7.3,
     "construcao": 8.9,
     "defesa": 8.7,
-    "perfil": 1.9
+    "perfil": 7.8
   },
   "ranks": {
     "geral": 4,
     "construcao": 1,
     "defesa": 1,
-    "perfil": 1
+    "perfil": 2
   },
-  "profile": null,
+  "profile": "Construtor",
   "profile_shares": {
     "construcao": 50.0,
     "defesa": 50.0
@@ -309,6 +309,23 @@
     "passes_prog": 10.97
   },
   "hybrid_lean": "+ Defensivo",
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Construtor",
+    "archetype_label": "Construtor",
+    "construtor_badge": "Construtor Nato",
+    "construtor_badge_short": "Nato",
+    "shares": {
+      "defensor_area": 15.6,
+      "construtor": 72.5,
+      "combativo": 11.9
+    },
+    "ratings": {
+      "defensor_area": 7.5,
+      "construtor": 7.8,
+      "combativo": 7.8
+    }
+  },
   "transfermarkt": {
     "id": "565766",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/565766-1720122151.png",

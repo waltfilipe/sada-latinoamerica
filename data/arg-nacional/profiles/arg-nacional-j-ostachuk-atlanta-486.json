@@ -13,20 +13,20 @@
   "minutes_pct": 33.2,
   "goals": 1,
   "assists": 0,
-  "rating": 7.2,
+  "rating": 6.0,
   "ratings": {
-    "geral": 7.2,
+    "geral": 6.0,
     "construcao": 7.4,
     "defesa": 5.4,
-    "perfil": 1.5
+    "perfil": 5.9
   },
   "ranks": {
-    "geral": 8,
+    "geral": 162,
     "construcao": 53,
     "defesa": 158,
-    "perfil": 141
+    "perfil": 161
   },
-  "profile": null,
+  "profile": "Combativo",
   "profile_shares": {
     "construcao": 77.0,
     "defesa": 23.0
@@ -309,6 +309,23 @@
     "passes_prog": 12.22
   },
   "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 3.5,
+      "construtor": 41.4,
+      "combativo": 55.1
+    },
+    "ratings": {
+      "defensor_area": 5.7,
+      "construtor": 6.6,
+      "combativo": 5.9
+    }
+  },
   "transfermarkt": null,
   "athlete_id": "ath-000007",
   "person_key": "row:arg-nacional/2026/arg-nacional-j-ostachuk-atlanta-486",

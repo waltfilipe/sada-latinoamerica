@@ -1,0 +1,39 @@
+   ▲ Next.js 15.5.23
+   - Local:        http://localhost:3310
+   - Network:      http://192.0.2.2:3310
+
+ ✓ Starting...
+ ✓ Ready in 1805ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5s (903 modules)
+ GET / 200 in 5601ms
+ ○ Compiling /[league]/posicao/[slug] ...
+ ✓ Compiled /[league]/posicao/[slug] in 2.4s (831 modules)
+ GET /arg-primera/posicao/zagueiros 200 in 4046ms
+Failed to proxy https://sada-elencos.vercel.app/api/shadow/arg-primera [Error: getaddrinfo ENOTFOUND sada-elencos.vercel.app] {
+  errno: -3008,
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  hostname: 'sada-elencos.vercel.app'
+}
+[Error: getaddrinfo ENOTFOUND sada-elencos.vercel.app] {
+  errno: -3008,
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  hostname: 'sada-elencos.vercel.app'
+}
+Failed to proxy https://sada-elencos.vercel.app/api/shadow/arg-primera [Error: getaddrinfo ENOTFOUND sada-elencos.vercel.app] {
+  errno: -3008,
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  hostname: 'sada-elencos.vercel.app'
+}
+[Error: getaddrinfo ENOTFOUND sada-elencos.vercel.app] {
+  errno: -3008,
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  hostname: 'sada-elencos.vercel.app'
+}
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.5s (1215 modules)
+[?25h

@@ -18,15 +18,15 @@
     "geral": 6.0,
     "construcao": 6.8,
     "defesa": 5.9,
-    "perfil": 1.4
+    "perfil": 5.7
   },
   "ranks": {
-    "geral": 140,
+    "geral": 159,
     "construcao": 71,
     "defesa": 141,
-    "perfil": 156
+    "perfil": 159
   },
-  "profile": null,
+  "profile": "Defensor de Área",
   "profile_shares": {
     "construcao": 44.0,
     "defesa": 56.0
@@ -309,6 +309,23 @@
     "passes_prog": 5.99
   },
   "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Defensor de Área",
+    "archetype_label": "Defensor de Área",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 55.3,
+      "construtor": 28.6,
+      "combativo": 16.1
+    },
+    "ratings": {
+      "defensor_area": 5.7,
+      "construtor": 6.3,
+      "combativo": 5.3
+    }
+  },
   "transfermarkt": {
     "id": "800720",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/800720-1781277593.jpg",

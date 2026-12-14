@@ -197,7 +197,13 @@ def apply_zag_hierarchical_clusters(pool: pd.DataFrame) -> pd.DataFrame:
         "cluster_share_construtor": None,
         "cluster_share_combativo": None,
     }
-    if not SS_PATH.exists():
+    # métricas SofaScore já anexadas às linhas (attach_sofascore_metrics, CSV
+    # da liga) bastam; o CSV fixo do Brasil (BR26) é só a reserva
+    has_attached = any(
+        col in out.columns and pd.to_numeric(out[col], errors="coerce").fillna(0).gt(0).any()
+        for col in ("interception_won_p90", "total_clearance_p90")
+    )
+    if not has_attached and not SS_PATH.exists():
         for col, default in empty_cols.items():
             out[col] = default
         return out
@@ -212,10 +218,12 @@ def apply_zag_hierarchical_clusters(pool: pd.DataFrame) -> pd.DataFrame:
                 "ball_recovery_p90": row.get("ball_recovery_p90", 0),
             }
             feature_rows.append(_build_feature_row(row, pd.Series(ss_hit)))
-        else:
+        elif SS_PATH.exists():
             ss = aggregate_sofascore(SS_PATH)
             ss_hit = match_ss_row(row, ss)
             feature_rows.append(_build_feature_row(row, ss_hit))
+        else:
+            feature_rows.append(_build_feature_row(row, None))
 
     feat_df = pd.DataFrame(feature_rows, index=out.index)
     classified = _classify_archetypes(feat_df)

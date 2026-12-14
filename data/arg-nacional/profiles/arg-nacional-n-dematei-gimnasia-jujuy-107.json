@@ -18,15 +18,15 @@
     "geral": 7.5,
     "construcao": 9.0,
     "defesa": 6.1,
-    "perfil": 1.8
+    "perfil": 8.0
   },
   "ranks": {
     "geral": 1,
     "construcao": 1,
     "defesa": 143,
-    "perfil": 2
+    "perfil": 1
   },
-  "profile": null,
+  "profile": "Construtor",
   "profile_shares": {
     "construcao": 79.0,
     "defesa": 21.0
@@ -309,6 +309,23 @@
     "passes_prog": 14.89
   },
   "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Construtor",
+    "archetype_label": "Construtor",
+    "construtor_badge": "Construtor Âncora",
+    "construtor_badge_short": "Âncora",
+    "shares": {
+      "defensor_area": 1.6,
+      "construtor": 96.3,
+      "combativo": 2.1
+    },
+    "ratings": {
+      "defensor_area": 6.2,
+      "construtor": 8.0,
+      "combativo": 6.8
+    }
+  },
   "transfermarkt": {
     "id": "176278",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/176278-1747752721.JPG",

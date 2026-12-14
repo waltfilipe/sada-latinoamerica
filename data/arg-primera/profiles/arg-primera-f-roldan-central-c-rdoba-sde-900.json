@@ -13,20 +13,20 @@
   "minutes_pct": 2.4,
   "goals": 0,
   "assists": 0,
-  "rating": 6.3,
+  "rating": 6.4,
   "ratings": {
-    "geral": 6.3,
+    "geral": 6.4,
     "construcao": 5.7,
     "defesa": 5.0,
-    "perfil": 1.6
+    "perfil": 6.3
   },
   "ranks": {
-    "geral": 84,
+    "geral": 125,
     "construcao": 148,
     "defesa": 158,
-    "perfil": 43
+    "perfil": 130
   },
-  "profile": null,
+  "profile": "Combativo",
   "profile_shares": {
     "construcao": 21.0,
     "defesa": 79.0
@@ -309,6 +309,23 @@
     "passes_prog": 3.75
   },
   "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 1.2,
+      "construtor": 1.7,
+      "combativo": 97.0
+    },
+    "ratings": {
+      "defensor_area": 6.3,
+      "construtor": 6.4,
+      "combativo": 6.3
+    }
+  },
   "transfermarkt": null,
   "heatmap": {
     "tournament_id": 155,

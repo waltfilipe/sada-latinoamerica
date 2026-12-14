@@ -13,20 +13,20 @@
   "minutes_pct": 27.6,
   "goals": 1,
   "assists": 0,
-  "rating": 6.8,
+  "rating": 6.5,
   "ratings": {
-    "geral": 6.8,
+    "geral": 6.5,
     "construcao": 7.5,
     "defesa": 7.1,
-    "perfil": 1.7
+    "perfil": 7.0
   },
   "ranks": {
-    "geral": 34,
+    "geral": 115,
     "construcao": 41,
     "defesa": 66,
-    "perfil": 13
+    "perfil": 47
   },
-  "profile": null,
+  "profile": "Combativo",
   "profile_shares": {
     "construcao": 44.0,
     "defesa": 56.0
@@ -309,6 +309,23 @@
     "passes_prog": 8.6
   },
   "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 11.8,
+      "construtor": 23.4,
+      "combativo": 64.9
+    },
+    "ratings": {
+      "defensor_area": 6.1,
+      "construtor": 7.1,
+      "combativo": 7.0
+    }
+  },
   "transfermarkt": {
     "photo": "/photos/1101716.png"
   },

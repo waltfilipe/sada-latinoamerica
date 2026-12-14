@@ -13,20 +13,20 @@
   "minutes_pct": 25.3,
   "goals": 0,
   "assists": 0,
-  "rating": 6.0,
+  "rating": 6.5,
   "ratings": {
-    "geral": 6.0,
+    "geral": 6.5,
     "construcao": 6.3,
     "defesa": 6.0,
-    "perfil": 1.5
+    "perfil": 6.2
   },
   "ranks": {
-    "geral": 140,
+    "geral": 109,
     "construcao": 116,
     "defesa": 139,
-    "perfil": 134
+    "perfil": 140
   },
-  "profile": null,
+  "profile": "Defensor de Área",
   "profile_shares": {
     "construcao": 31.0,
     "defesa": 69.0
@@ -309,6 +309,23 @@
     "passes_prog": 7.06
   },
   "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Defensor de Área",
+    "archetype_label": "Defensor de Área",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 67.8,
+      "construtor": 9.2,
+      "combativo": 23.0
+    },
+    "ratings": {
+      "defensor_area": 6.2,
+      "construtor": 5.6,
+      "combativo": 6.4
+    }
+  },
   "transfermarkt": {
     "id": "776303",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/776303-1695024223.jpg",

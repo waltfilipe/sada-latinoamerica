@@ -18,15 +18,15 @@
     "geral": 6.6,
     "construcao": 7.4,
     "defesa": 7.0,
-    "perfil": 1.6
+    "perfil": 6.5
   },
   "ranks": {
-    "geral": 50,
+    "geral": 101,
     "construcao": 53,
     "defesa": 79,
-    "perfil": 47
+    "perfil": 116
   },
-  "profile": null,
+  "profile": "Combativo",
   "profile_shares": {
     "construcao": 47.0,
     "defesa": 53.0
@@ -309,6 +309,23 @@
     "passes_prog": 8.56
   },
   "hybrid_lean": "+ Defensivo",
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 19.1,
+      "construtor": 23.1,
+      "combativo": 57.8
+    },
+    "ratings": {
+      "defensor_area": 6.6,
+      "construtor": 6.0,
+      "combativo": 6.5
+    }
+  },
   "transfermarkt": {
     "photo": "/photos/1879573.png"
   },

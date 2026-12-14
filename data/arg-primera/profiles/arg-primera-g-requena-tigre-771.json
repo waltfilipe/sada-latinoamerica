@@ -13,20 +13,20 @@
   "minutes_pct": 6.9,
   "goals": 0,
   "assists": 0,
-  "rating": 6.3,
+  "rating": 6.8,
   "ratings": {
-    "geral": 6.3,
+    "geral": 6.8,
     "construcao": 6.4,
     "defesa": 6.7,
-    "perfil": 1.6
+    "perfil": 6.6
   },
   "ranks": {
-    "geral": 84,
+    "geral": 57,
     "construcao": 105,
     "defesa": 99,
-    "perfil": 43
+    "perfil": 84
   },
-  "profile": null,
+  "profile": "Defensor de Área",
   "profile_shares": {
     "construcao": 24.0,
     "defesa": 76.0
@@ -309,6 +309,23 @@
     "passes_prog": 8.3
   },
   "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Defensor de Área",
+    "archetype_label": "Defensor de Área",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 96.7,
+      "construtor": 1.9,
+      "combativo": 1.4
+    },
+    "ratings": {
+      "defensor_area": 6.6,
+      "construtor": 6.5,
+      "combativo": 6.4
+    }
+  },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
