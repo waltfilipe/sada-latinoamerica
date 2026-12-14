@@ -6,7 +6,7 @@
  * scripts/latam/competitions.json (ids SofaScore/Transfermarkt).
  */
 
-export const LATAM_LEAGUE_IDS = ["arg-primera"] as const;
+export const LATAM_LEAGUE_IDS = ["arg-primera", "arg-nacional"] as const;
 
 export type LatamLeagueId = (typeof LATAM_LEAGUE_IDS)[number];
 
@@ -52,6 +52,15 @@ export const LATAM_COUNTRIES: LatamCountry[] = [
         logo: "/competitions/arg-primera.svg",
         brand: "ARG",
         tier: 1,
+        season: "2026",
+      },
+      {
+        id: "arg-nacional",
+        name: "Primera Nacional",
+        short: "Primera Nacional",
+        logo: "/competitions/arg-nacional.svg",
+        brand: "ARG2",
+        tier: 2,
         season: "2026",
       },
     ],

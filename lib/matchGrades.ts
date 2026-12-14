@@ -55,6 +55,7 @@ export function gradeClass(grade: Grade): string {
  */
 export const LEAGUE_TM_COMPS: Record<string, readonly string[]> = {
   "arg-primera": ["AR1N"],
+  "arg-nacional": ["AR2N"],
 };
 
 export const CONSISTENCY_MIN_MINUTES = 45;

@@ -11,7 +11,26 @@
       "season_ids": null
     },
     "transfermarkt": {
-      "codes": ["AR1N"],
+      "codes": [
+        "AR1N"
+      ],
+      "season_id": 2025
+    }
+  },
+  "arg-nacional": {
+    "label": "Primera Nacional",
+    "country": "Argentina",
+    "season": "2026",
+    "wyscout_prefix": "arg-nacional",
+    "sofascore": {
+      "tournament_url": "https://www.sofascore.com/football/tournament/argentina/primera-nacional/703",
+      "unique_tournament_id": 703,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [
+        "AR2N"
+      ],
       "season_id": 2025
     }
   }
