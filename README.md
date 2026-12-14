@@ -77,13 +77,14 @@ npx tsc --noEmit   # typecheck
 
 ## Publicar no Vercel
 
-O branch de produção é o `main`.
+O Vercel publica o branch padrão do repositório (`claude/vibrant-turing-wre3l1`);
+o `main` é uma cópia sincronizada dele.
 
 1. vercel.com → **Add New… → Project** → importe `waltfilipe/sada-latinoamerica`.
 2. Framework: **Next.js** (detectado; `vercel.json` já fixa). Build: `npm run build`.
    Nenhuma variável de ambiente é obrigatória.
-3. Em **Settings → Git**, confirme **Production Branch = `main`**.
-4. Cada push no `main` publica; outros branches viram preview.
+3. Em **Settings → Git**, a Production Branch é o branch padrão (`claude/vibrant-turing-wre3l1`).
+4. Cada push nele publica; outros branches viram preview.
 
 Os dados vão no próprio repositório (`data/`, `photos/`), sem banco externo.
 
