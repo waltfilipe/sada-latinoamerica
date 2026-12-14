@@ -2197,3 +2197,115 @@ html:not(.sada-intro-seen) .hb:not(.is-live) .hb-hero-letter {
   text-anchor: start;
   fill: rgba(255, 255, 255, 0.4);
 }
+
+/* Ligas catalogadas sem dados ainda (LATAM_UPCOMING): logo visível, sem link. */
+.hb-comp.is-soon {
+  cursor: default;
+}
+.hb-comp.is-soon .hb-comp-panel {
+  background:
+    radial-gradient(90% 60% at 50% 35%, rgba(147, 160, 179, 0.06), transparent 70%),
+    repeating-linear-gradient(135deg, #18202a 0 10px, #151c25 10px 20px);
+  border-color: rgba(147, 160, 179, 0.2);
+  box-shadow: none;
+}
+.hb-comp.is-soon .hb-comp-tilt {
+  opacity: 0.82;
+}
+.hb-comp.is-soon:hover .hb-comp-trophy {
+  transform: none;
+}
+.hb-comp.is-soon .hb-comp-label strong,
+.hb-comp.is-soon.is-accent .hb-comp-label strong {
+  color: #9aa5b3;
+}
+.hb-comp.is-soon .hb-comp-label em,
+.hb-comp.is-soon.is-accent .hb-comp-label em,
+.hb-comp.is-soon .hb-comp-label small.hb-comp-soon,
+.hb-comp.is-soon.is-accent .hb-comp-label small.hb-comp-soon {
+  color: #7b8695;
+}
+.hb-comp.is-soon .hb-comp-letter {
+  -webkit-text-stroke-color: rgba(147, 160, 179, 0.1);
+}
+/* LatAm: o "troféu" do card é o logo oficial da liga — cabe em largura e
+   altura (logos largos como o do Chile) e ganha contorno claro para o texto
+   escuro (AFA, AUF, Liga 1...) aparecer no fundo escuro. */
+.hb-comp-row {
+  column-gap: 2.2rem;
+  row-gap: 3.2rem;
+}
+.hb-comp-tilt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78%;
+}
+/* halo claro atrás do logo: dá contraste ao texto escuro dos logos oficiais */
+.hb-comp-tilt::before {
+  content: "";
+  position: absolute;
+  inset: 8% 4%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(226, 236, 248, 0.5), rgba(226, 236, 248, 0.16) 62%, transparent);
+  filter: blur(6px);
+}
+.hb-comp-trophy {
+  height: auto;
+  width: auto;
+  max-width: 100%;
+  max-height: 74%;
+  filter: drop-shadow(0 0 0.6px rgba(255, 255, 255, 0.85)) drop-shadow(0 14px 30px rgba(0, 0, 0, 0.45));
+}
+.hb-comp:hover .hb-comp-trophy,
+.hb-comp:focus-visible .hb-comp-trophy {
+  filter: drop-shadow(0 0 0.6px rgba(255, 255, 255, 0.9)) drop-shadow(0 18px 34px rgba(0, 0, 0, 0.5))
+    drop-shadow(0 0 24px rgba(var(--hx-accent-rgb), 0.35));
+}
+.hb-comp-shine,
+.hb-comp-logo {
+  display: none;
+}
+.hb-lmap .hb-member-logo {
+  background: radial-gradient(closest-side, rgba(226, 236, 248, 0.78), rgba(226, 236, 248, 0.32) 70%, rgba(255, 255, 255, 0.06));
+}
+.hb-member-logo img {
+  object-fit: contain;
+}
+
+/* Mapa: países catalogados à espera de dados */
+.hb-lmap .hb-rmap-region.is-soon {
+  cursor: pointer;
+}
+.hb-lmap .hb-rmap-region.is-soon path {
+  fill: rgba(147, 160, 179, 0.2);
+  stroke: rgba(147, 160, 179, 0.45);
+  stroke-dasharray: 3 2;
+}
+.hb-lmap .hb-rmap-region.is-soon.is-hover path {
+  fill: rgba(147, 160, 179, 0.3);
+}
+.hb-lmap .hb-rmap-pin.is-soon circle {
+  opacity: 0.45;
+}
+.hb-lmap .hb-rmap-pin.is-soon .hb-rmap-pin-pulse {
+  display: none;
+}
+.hb-lmap .hb-rmap-pin.is-soon .hb-rmap-label {
+  opacity: 0.6;
+}
+.hb-rmap-pill.is-soon {
+  opacity: 0.6;
+}
+.hb-rmap-pill.is-soon em {
+  font-size: 0.62em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.hb-member-soon {
+  cursor: default;
+}
+.hb-member-soon .hb-member-logo img {
+  opacity: 0.7;
+}

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { DEFAULT_LEAGUE, FEATURED_LEAGUES, LEAGUES, getLeague, type LeagueId } from "@/lib/leagues";
+import { LATAM_UPCOMING } from "@/lib/latamHub";
 import { ELENCOS_ORIGIN } from "@/lib/elencosApp";
 import { LATAM_COUNTRIES } from "@/lib/latamHub";
 import { POSITION_FAMILIES } from "@/lib/positions";
@@ -506,6 +507,39 @@ export function HubSeasonPicker({ data }: { data: HubData }) {
                 </Link>
               );
             })}
+            {LATAM_UPCOMING.flatMap((country) =>
+              country.members
+                .filter((member) => member.tier === 1)
+                .map((member) => ({ country, member })),
+            ).map(({ country, member }, offset) => {
+              const index = FEATURED_LEAGUES.length + offset;
+              return (
+                <div
+                  key={member.id}
+                  className={`hb-comp hb-in is-soon ${index % 2 ? "is-accent" : "is-dark"}`}
+                  style={vars({ "--d": `${1250 + index * 130}ms`, "--i": index })}
+                  title={`${member.name} · em breve`}
+                  aria-label={`${member.name} (${country.name}): em breve, aguardando dados`}
+                  aria-disabled
+                >
+                  <span className="hb-comp-panel" aria-hidden />
+                  <span className="hb-comp-letter" aria-hidden>
+                    {member.brand}
+                  </span>
+                  <span className="hb-comp-floor" aria-hidden />
+                  <span className="hb-comp-cup" aria-hidden>
+                    <span className="hb-comp-tilt">
+                      <img src={member.logo} alt="" className="hb-comp-trophy" loading="lazy" />
+                    </span>
+                  </span>
+                  <span className="hb-comp-label">
+                    <strong>{member.name}</strong>
+                    <em>{country.name} · 1ª divisão · em breve</em>
+                    <small className="hb-comp-cta hb-comp-soon">Aguardando dados</small>
+                  </span>
+                </div>
+              );
+            })}
           </div>
 
           <div className="hb-estaduais hb-reveal" aria-label="Competições por país">
@@ -515,7 +549,7 @@ export function HubSeasonPicker({ data }: { data: HubData }) {
               </h2>
               <span>
                 {countries} {countries === 1 ? "país" : "países"} · {LEAGUES.length}{" "}
-                {LEAGUES.length === 1 ? "competição" : "competições"} · temporada {season}
+                {LEAGUES.length === 1 ? "competição" : "competições"} · {LATAM_UPCOMING.length} em breve · temporada {season}
               </span>
             </header>
             <HubLatamMap

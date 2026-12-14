@@ -109,7 +109,12 @@ def main() -> int:
     year = str(entry.get("season") or "2026")
     out_dir = ROOT / "sofascore" / args.league / year
     out_dir.mkdir(parents=True, exist_ok=True)
-    base_url = entry["sofascore"]["tournament_url"]
+    base_url = entry["sofascore"].get("tournament_url")
+    if not base_url and not (args.skip_defensive and args.skip_heatmaps):
+        raise SystemExit(
+            f"{args.league}: torneio SofaScore ainda não cadastrado em scripts/latam/competitions.json "
+            "(tournament_url / unique_tournament_id)."
+        )
     py = sys.executable
 
     season_ids = args.season_id or ([] if args.skip_seasons else resolve_seasons(entry, year, args))

@@ -33,5 +33,117 @@
       ],
       "season_id": 2025
     }
+  },
+  "uru-primera": {
+    "label": "Liga AUF Uruguaya",
+    "country": "Uruguai",
+    "season": "2026",
+    "wyscout_prefix": "uru-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "chi-primera": {
+    "label": "Liga de Primera",
+    "country": "Chile",
+    "season": "2026",
+    "wyscout_prefix": "chi-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "col-primera": {
+    "label": "Liga BetPlay",
+    "country": "Colômbia",
+    "season": "2026",
+    "wyscout_prefix": "col-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "ven-primera": {
+    "label": "Liga FUTVE",
+    "country": "Venezuela",
+    "season": "2026",
+    "wyscout_prefix": "ven-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "ecu-primera": {
+    "label": "LigaPro Serie A",
+    "country": "Equador",
+    "season": "2026",
+    "wyscout_prefix": "ecu-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "per-primera": {
+    "label": "Liga 1",
+    "country": "Peru",
+    "season": "2026",
+    "wyscout_prefix": "per-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "par-primera": {
+    "label": "Primera División",
+    "country": "Paraguai",
+    "season": "2026",
+    "wyscout_prefix": "par-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
   }
 }

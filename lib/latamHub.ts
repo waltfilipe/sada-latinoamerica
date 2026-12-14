@@ -50,7 +50,7 @@ export const LATAM_COUNTRIES: LatamCountry[] = [
         name: "Liga Profesional",
         short: "Primera División",
         logo: "/competitions/arg-primera.svg",
-        brand: "ARG",
+        brand: "LPF",
         tier: 1,
         season: "2026",
       },
@@ -59,7 +59,7 @@ export const LATAM_COUNTRIES: LatamCountry[] = [
         name: "Primera Nacional",
         short: "Primera Nacional",
         logo: "/competitions/arg-nacional.svg",
-        brand: "ARG2",
+        brand: "PNA",
         tier: 2,
         season: "2026",
       },
@@ -72,3 +72,72 @@ export const LATAM_LEAGUES: LatamLeague[] = LATAM_COUNTRIES.flatMap((country) =>
 export function countryOfLeague(id: string): LatamCountry | undefined {
   return LATAM_COUNTRIES.find((country) => country.members.some((member) => member.id === id));
 }
+
+/**
+ * Ligas já catalogadas na capa, mas ainda sem dados: aparecem como "em breve"
+ * (cards e mapa), sem link. Quando os dados chegarem, a liga sai daqui e entra
+ * em LATAM_COUNTRIES/LATAM_LEAGUE_IDS com o id indicado.
+ */
+export type LatamUpcomingLeague = {
+  /** Id que a liga terá ao entrar no catálogo (pasta data/<id>). */
+  id: string;
+  name: string;
+  short: string;
+  logo: string;
+  brand: string;
+  tier: number;
+};
+
+export type LatamUpcomingCountry = Omit<LatamCountry, "members"> & { members: LatamUpcomingLeague[] };
+
+export const LATAM_UPCOMING: LatamUpcomingCountry[] = [
+  {
+    iso: "URY",
+    name: "Uruguai",
+    nationality: "Uruguay",
+    confederation: "CONMEBOL",
+    members: [{ id: "uru-primera", name: "Liga AUF Uruguaya", short: "Primera División", logo: "/competitions/uru-primera.svg", brand: "AUF", tier: 1 }],
+  },
+  {
+    iso: "CHL",
+    name: "Chile",
+    nationality: "Chile",
+    confederation: "CONMEBOL",
+    members: [{ id: "chi-primera", name: "Liga de Primera", short: "Primera División", logo: "/competitions/chi-primera.svg", brand: "CHI", tier: 1 }],
+  },
+  {
+    iso: "COL",
+    name: "Colômbia",
+    nationality: "Colombia",
+    confederation: "CONMEBOL",
+    members: [{ id: "col-primera", name: "Liga BetPlay", short: "Primera A", logo: "/competitions/col-primera.svg", brand: "COL", tier: 1 }],
+  },
+  {
+    iso: "VEN",
+    name: "Venezuela",
+    nationality: "Venezuela",
+    confederation: "CONMEBOL",
+    members: [{ id: "ven-primera", name: "Liga FUTVE", short: "Primera División", logo: "/competitions/ven-primera.svg", brand: "VEN", tier: 1 }],
+  },
+  {
+    iso: "ECU",
+    name: "Equador",
+    nationality: "Ecuador",
+    confederation: "CONMEBOL",
+    members: [{ id: "ecu-primera", name: "LigaPro Serie A", short: "Serie A", logo: "/competitions/ecu-primera.svg", brand: "ECU", tier: 1 }],
+  },
+  {
+    iso: "PER",
+    name: "Peru",
+    nationality: "Peru",
+    confederation: "CONMEBOL",
+    members: [{ id: "per-primera", name: "Liga 1", short: "Liga 1", logo: "/competitions/per-primera.svg", brand: "PER", tier: 1 }],
+  },
+  {
+    iso: "PRY",
+    name: "Paraguai",
+    nationality: "Paraguay",
+    confederation: "CONMEBOL",
+    members: [{ id: "par-primera", name: "Primera División", short: "Copa de Primera", logo: "/competitions/par-primera.svg", brand: "PAR", tier: 1 }],
+  },
+];
