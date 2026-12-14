@@ -1,0 +1,734 @@
+{
+  "league_id": "arg-primera",
+  "league": "Liga Profesional",
+  "season": "2026",
+  "source": "xlsx",
+  "player_count": 908,
+  "families": [
+    {
+      "key": "zagueiros",
+      "label": "Zagueiros",
+      "positions": [
+        "Zagueiro"
+      ],
+      "profiles": [
+        "Construtor",
+        "Defensivo",
+        "Híbrido"
+      ],
+      "count": 159
+    },
+    {
+      "key": "laterais",
+      "label": "Laterais",
+      "positions": [
+        "Lateral Direito",
+        "Lateral Esquerdo"
+      ],
+      "profiles": [
+        "Defensivo",
+        "Construtor",
+        "Ofensivo",
+        "Híbrido"
+      ],
+      "count": 175
+    },
+    {
+      "key": "meio-campistas",
+      "label": "Meio-campistas",
+      "positions": [
+        "Meio-campista"
+      ],
+      "profiles": [
+        "Contenção",
+        "Construtor",
+        "Box-to-box",
+        "Híbrido"
+      ],
+      "count": 196
+    },
+    {
+      "key": "extremos",
+      "label": "Meias Ofensivos",
+      "positions": [
+        "Extremo Direito",
+        "Extremo Esquerdo",
+        "Meia Ofensivo"
+      ],
+      "profiles": [
+        "Driblador",
+        "Meia Ponta",
+        "Ruptura",
+        "Híbrido"
+      ],
+      "count": 212
+    },
+    {
+      "key": "atacantes",
+      "label": "Atacantes",
+      "positions": [
+        "Atacante"
+      ],
+      "profiles": [
+        "Finalizador",
+        "Alvo",
+        "Móvel",
+        "Híbrido"
+      ],
+      "count": 166
+    }
+  ],
+  "clubs": [
+    "Acassuso",
+    "Ajax",
+    "Al Wahda",
+    "Aldosivi",
+    "Aldosivi Res.",
+    "Alianza Atlético",
+    "Almagro",
+    "Almirante Brown",
+    "América Mineiro",
+    "Argentinos Juniors",
+    "Asteras Tripolis",
+    "Atlanta",
+    "Atlanta United",
+    "Atlante",
+    "Atlas",
+    "Atlético Grau",
+    "Atlético Nacional",
+    "Atlético Rafaela",
+    "Atlético Tucumán",
+    "Atlético Tucumán Res.",
+    "Audax Italiano",
+    "Bahia",
+    "Banfield",
+    "Banfield Res.",
+    "Barracas Central",
+    "Belgrano",
+    "Belgrano Res.",
+    "Boca Juniors",
+    "Boca Juniors Res.",
+    "Bologna",
+    "Boston River",
+    "Botafogo",
+    "Burgos",
+    "Caracas",
+    "Central Córdoba SdE",
+    "Central Córdoba SdE Res.",
+    "Cerro",
+    "Cerro Largo",
+    "Chacarita Juniors",
+    "Chaco For Ever",
+    "Club Libertad",
+    "Columbus Crew",
+    "Colón",
+    "Coritiba",
+    "Cruzeiro",
+    "Defensa y Justicia",
+    "Defensa y Justicia Res.",
+    "Deportivo Maipú",
+    "Deportivo Morón",
+    "Deportivo Riestra",
+    "Deportivo Riestra Res.",
+    "Dinamo Moskva",
+    "Elche",
+    "Estudiantes",
+    "Estudiantes Res",
+    "Estudiantes Río Cuarto",
+    "Estudiantes Río Cuarto Reserve",
+    "FC Kharkiv",
+    "Flamengo",
+    "Fluminense",
+    "Fortaleza",
+    "Fortuna Sittard",
+    "Gimnasia La Plata",
+    "Gimnasia La Plata Res.",
+    "Gimnasia Mendoza",
+    "Godoy Cruz",
+    "Grêmio",
+    "Guaraní",
+    "Huracán",
+    "Huracán Res.",
+    "Independiente",
+    "Independiente Res.",
+    "Independiente Rivadavia",
+    "Independiente Rivadavia Res.",
+    "Independiente U18",
+    "Independiente U20",
+    "Instituto",
+    "Instituto Reserve",
+    "Kalamata",
+    "Krasnodar",
+    "LDU Quito",
+    "Lanús",
+    "Lanús Res.",
+    "Levadiakos",
+    "León",
+    "Medellín",
+    "Monza",
+    "Nacional",
+    "Newell's Old Boys",
+    "Newell's Old Boys Res.",
+    "O'Higgins",
+    "Olimpia",
+    "Orenburg",
+    "Parma",
+    "Patronato",
+    "Peñarol",
+    "Platense",
+    "Progreso",
+    "Pumas UNAM",
+    "Querétaro",
+    "Quilmes",
+    "Racing Club",
+    "Racing Club Res.",
+    "Rangers",
+    "Real Zaragoza",
+    "River Plate",
+    "River Plate Res.",
+    "Rosario Central",
+    "Rosario Central Res.",
+    "Rosario Central U17",
+    "Rosario Central U18",
+    "Rubio Ñú",
+    "San Lorenzo",
+    "San Lorenzo Res.",
+    "San Martín San Juan",
+    "San Martín Tucumán",
+    "Santos Laguna",
+    "Sarmiento",
+    "Sarmiento Res.",
+    "Sporting Cristal",
+    "Strasbourg",
+    "Talleres Córdoba",
+    "Talleres Córdoba Res.",
+    "Tenerife",
+    "Tigre",
+    "Tigre Res.",
+    "Tolima",
+    "Union Saint-Gilloise",
+    "Univ. Concepción",
+    "Unión Santa Fe",
+    "Unión Santa Fe Res.",
+    "Vasco da Gama",
+    "Vélez Sarsfield",
+    "Vélez Sarsfield U16",
+    "Vélez Sarsfield U17",
+    "Vélez Sársfield Res."
+  ],
+  "nationalities": [
+    "Argentina",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Ecuador",
+    "Italy",
+    "Japan",
+    "Paraguay",
+    "Spain",
+    "United States",
+    "Uruguay"
+  ],
+  "filters": {
+    "height": [
+      156,
+      195
+    ],
+    "minutes": [
+      0,
+      3380
+    ],
+    "birth_year": [
+      1984,
+      2009
+    ],
+    "rating": [
+      5.6,
+      7.5
+    ]
+  },
+  "scatter_metrics": {
+    "zagueiros": [
+      {
+        "key": "duelos_def",
+        "label": "Duelos Defensivos",
+        "field": "DuelosDef"
+      },
+      {
+        "key": "Ações Defensivas e Recuperações",
+        "label": "Ações Def e Recup. (total)",
+        "field": ""
+      },
+      {
+        "key": "Rebatidas",
+        "label": "Rebatidas",
+        "field": ""
+      },
+      {
+        "key": "Interceptações",
+        "label": "Interceptações",
+        "field": ""
+      },
+      {
+        "key": "Chutes Bloqueados",
+        "label": "Chutes Bloqueados",
+        "field": ""
+      },
+      {
+        "key": "Recuperações",
+        "label": "Recuperações",
+        "field": ""
+      },
+      {
+        "key": "Aéreo",
+        "label": "Duelos Aéreos",
+        "field": ""
+      },
+      {
+        "key": "Passes Progressivos",
+        "label": "Passes Progressivos",
+        "field": ""
+      },
+      {
+        "key": "Passes para Terço Final",
+        "label": "Passes para Terço Final",
+        "field": ""
+      },
+      {
+        "key": "confrontos_of",
+        "label": "Disputas com Bola",
+        "field": "DuelosOf"
+      },
+      {
+        "key": "Conduções Progressivas",
+        "label": "Conduções Progressivas",
+        "field": ""
+      }
+    ],
+    "laterais": [
+      {
+        "key": "duelos_def",
+        "label": "Duelos Defensivos",
+        "field": "DuelosDef"
+      },
+      {
+        "key": "Ações Defensivas e Recuperações",
+        "label": "Ações Def e Recup. (total)",
+        "field": ""
+      },
+      {
+        "key": "Rebatidas",
+        "label": "Rebatidas",
+        "field": ""
+      },
+      {
+        "key": "Interceptações",
+        "label": "Interceptações",
+        "field": ""
+      },
+      {
+        "key": "Chutes Bloqueados",
+        "label": "Chutes Bloqueados",
+        "field": ""
+      },
+      {
+        "key": "Recuperações",
+        "label": "Recuperações",
+        "field": ""
+      },
+      {
+        "key": "Aéreo",
+        "label": "Duelos Aéreos",
+        "field": ""
+      },
+      {
+        "key": "Passes",
+        "label": "Passes",
+        "field": ""
+      },
+      {
+        "key": "Passes Progressivos",
+        "label": "Passes Progressivos",
+        "field": ""
+      },
+      {
+        "key": "Passes para Terço Final",
+        "label": "Passes para Terço Final",
+        "field": ""
+      },
+      {
+        "key": "Conduções Progressivas",
+        "label": "Conduções Progressivas",
+        "field": ""
+      },
+      {
+        "key": "1v1 - Ofensivo",
+        "label": "Dribles (1v1)",
+        "field": ""
+      },
+      {
+        "key": "Cruzamentos",
+        "label": "Cruzamentos",
+        "field": ""
+      },
+      {
+        "key": "Assistências para remate",
+        "label": "Passes Chave",
+        "field": ""
+      },
+      {
+        "key": "Passes para área",
+        "label": "Passes para Área",
+        "field": ""
+      },
+      {
+        "key": "xA",
+        "label": "xA",
+        "field": ""
+      },
+      {
+        "key": "Pré Assistências",
+        "label": "Pré Assistências",
+        "field": ""
+      },
+      {
+        "key": "Ações Ofensivas",
+        "label": "Ações Ofensivas",
+        "field": ""
+      },
+      {
+        "key": "Toques na área",
+        "label": "Toques na Área",
+        "field": ""
+      }
+    ],
+    "meio-campistas": [
+      {
+        "key": "duelos_def",
+        "label": "Duelos Defensivos",
+        "field": "DuelosDef"
+      },
+      {
+        "key": "Ações Defensivas e Recuperações",
+        "label": "Ações Def e Recup. (total)",
+        "field": ""
+      },
+      {
+        "key": "Rebatidas",
+        "label": "Rebatidas",
+        "field": ""
+      },
+      {
+        "key": "Interceptações",
+        "label": "Interceptações",
+        "field": ""
+      },
+      {
+        "key": "Chutes Bloqueados",
+        "label": "Chutes Bloqueados",
+        "field": ""
+      },
+      {
+        "key": "Recuperações",
+        "label": "Recuperações",
+        "field": ""
+      },
+      {
+        "key": "Aéreo",
+        "label": "Duelos Aéreos",
+        "field": ""
+      },
+      {
+        "key": "Passes",
+        "label": "Passes",
+        "field": ""
+      },
+      {
+        "key": "Passes Progressivos",
+        "label": "Passes Progressivos",
+        "field": ""
+      },
+      {
+        "key": "Passes para Terço Final",
+        "label": "Passes para Terço Final",
+        "field": ""
+      },
+      {
+        "key": "Passes Longos",
+        "label": "Passes Longos",
+        "field": ""
+      },
+      {
+        "key": "Passes Criativos",
+        "label": "Passes Criativos",
+        "field": ""
+      },
+      {
+        "key": "Conduções Progressivas",
+        "label": "Conduções Progressivas",
+        "field": ""
+      },
+      {
+        "key": "1v1 - Ofensivo",
+        "label": "Dribles (1v1)",
+        "field": ""
+      },
+      {
+        "key": "Assistências para remate",
+        "label": "Passes Chave",
+        "field": ""
+      },
+      {
+        "key": "Passes para área",
+        "label": "Passes para Área",
+        "field": ""
+      },
+      {
+        "key": "xA",
+        "label": "xA",
+        "field": ""
+      },
+      {
+        "key": "Pré Assistências",
+        "label": "Pré Assistências",
+        "field": ""
+      },
+      {
+        "key": "Finalizações",
+        "label": "Finalizações",
+        "field": ""
+      },
+      {
+        "key": "xG",
+        "label": "xG",
+        "field": ""
+      },
+      {
+        "key": "Ações Ofensivas",
+        "label": "Ações Ofensivas",
+        "field": ""
+      },
+      {
+        "key": "Toques na área",
+        "label": "Toques na Área",
+        "field": ""
+      }
+    ],
+    "extremos": [
+      {
+        "key": "Duelos Vencidos",
+        "label": "Duelos Vencidos",
+        "field": ""
+      },
+      {
+        "key": "Ações Defensivas",
+        "label": "Ações Defensivas",
+        "field": ""
+      },
+      {
+        "key": "Recuperações",
+        "label": "Recuperações",
+        "field": ""
+      },
+      {
+        "key": "Passes",
+        "label": "Passes",
+        "field": ""
+      },
+      {
+        "key": "Passes Progressivos",
+        "label": "Passes Progressivos",
+        "field": ""
+      },
+      {
+        "key": "Passes para Terço Final",
+        "label": "Passes para Terço Final",
+        "field": ""
+      },
+      {
+        "key": "Passes Longos",
+        "label": "Passes Longos",
+        "field": ""
+      },
+      {
+        "key": "Passes Criativos",
+        "label": "Passes Criativos",
+        "field": ""
+      },
+      {
+        "key": "Assistências para remate",
+        "label": "Passes Chave",
+        "field": ""
+      },
+      {
+        "key": "Passes para área",
+        "label": "Passes para Área",
+        "field": ""
+      },
+      {
+        "key": "xA",
+        "label": "xA",
+        "field": ""
+      },
+      {
+        "key": "Pré Assistências",
+        "label": "Pré Assistências",
+        "field": ""
+      },
+      {
+        "key": "Cruzamentos",
+        "label": "Cruzamentos",
+        "field": ""
+      },
+      {
+        "key": "1v1 - Ofensivo",
+        "label": "Dribles (1v1)",
+        "field": ""
+      },
+      {
+        "key": "Conduções Progressivas",
+        "label": "Conduções Progressivas",
+        "field": ""
+      },
+      {
+        "key": "Acelerações",
+        "label": "Acelerações",
+        "field": ""
+      },
+      {
+        "key": "Gols",
+        "label": "Gols",
+        "field": ""
+      },
+      {
+        "key": "xG",
+        "label": "xG",
+        "field": ""
+      },
+      {
+        "key": "Finalizações",
+        "label": "Finalizações",
+        "field": ""
+      },
+      {
+        "key": "Ações Ofensivas",
+        "label": "Ações Ofensivas",
+        "field": ""
+      },
+      {
+        "key": "Toques na área",
+        "label": "Toques na Área",
+        "field": ""
+      },
+      {
+        "key": "Recepção de Passes Longos",
+        "label": "Recepção de Passes Longos",
+        "field": ""
+      }
+    ],
+    "atacantes": [
+      {
+        "key": "Gols",
+        "label": "Gols",
+        "field": ""
+      },
+      {
+        "key": "xG",
+        "label": "xG",
+        "field": ""
+      },
+      {
+        "key": "Finalizações",
+        "label": "Finalizações",
+        "field": ""
+      },
+      {
+        "key": "Ações Ofensivas",
+        "label": "Ações Ofensivas",
+        "field": ""
+      },
+      {
+        "key": "Toques na área",
+        "label": "Toques na Área",
+        "field": ""
+      },
+      {
+        "key": "Aéreo",
+        "label": "Duelos Aéreos",
+        "field": ""
+      },
+      {
+        "key": "Disputas com Bola",
+        "label": "Disputas com Bola",
+        "field": ""
+      },
+      {
+        "key": "1v1 - Ofensivo",
+        "label": "Dribles (1v1)",
+        "field": ""
+      },
+      {
+        "key": "Conduções Progressivas",
+        "label": "Conduções Progressivas",
+        "field": ""
+      },
+      {
+        "key": "Passes",
+        "label": "Passes",
+        "field": ""
+      },
+      {
+        "key": "Passes Progressivos",
+        "label": "Passes Progressivos",
+        "field": ""
+      },
+      {
+        "key": "Passes para Terço Final",
+        "label": "Passes para Terço Final",
+        "field": ""
+      },
+      {
+        "key": "Passes Longos",
+        "label": "Passes Longos",
+        "field": ""
+      },
+      {
+        "key": "Passes Criativos",
+        "label": "Passes Criativos",
+        "field": ""
+      },
+      {
+        "key": "Assistências para remate",
+        "label": "Passes Chave",
+        "field": ""
+      },
+      {
+        "key": "Passes para área",
+        "label": "Passes para Área",
+        "field": ""
+      },
+      {
+        "key": "xA",
+        "label": "xA",
+        "field": ""
+      },
+      {
+        "key": "Pré Assistências",
+        "label": "Pré Assistências",
+        "field": ""
+      },
+      {
+        "key": "Cruzamentos",
+        "label": "Cruzamentos",
+        "field": ""
+      },
+      {
+        "key": "Recepção de Passes Longos",
+        "label": "Recepção de Passes Longos",
+        "field": ""
+      }
+    ]
+  },
+  "heatmaps_enabled": true,
+  "physical_run_enabled": false
+}

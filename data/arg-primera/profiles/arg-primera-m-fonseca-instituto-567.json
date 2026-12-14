@@ -1,0 +1,411 @@
+{
+  "player_id": "arg-primera-m-fonseca-instituto-567",
+  "name": "M. Fonseca",
+  "club": "Instituto",
+  "label": "M. Fonseca (Instituto)",
+  "position": "Atacante",
+  "position_family": "atacantes",
+  "nationality": "Italy",
+  "birth_year": 2001,
+  "height": 181,
+  "foot": "Destro",
+  "minutes": 681,
+  "minutes_pct": 17.3,
+  "goals": 1,
+  "assists": 0,
+  "rating": 6.2,
+  "ratings": {
+    "geral": 6.2,
+    "finalizador": 5.6,
+    "alvo": 5.6,
+    "movel": 6.0
+  },
+  "ranks": {
+    "geral": 149,
+    "finalizador": 154,
+    "alvo": 155,
+    "movel": 142
+  },
+  "profile": "Híbrido",
+  "profile_shares": {
+    "finalizador": 31.0,
+    "alvo": 34.0,
+    "movel": 34.0
+  },
+  "tendencies": {
+    "construcao": 1.0,
+    "ofensividade": 0.0,
+    "def1v1": 88.0,
+    "contencao": 90.0,
+    "duelo_aereo": 24.0
+  },
+  "aspects": {
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "B-",
+        "certos_per90": 1.85,
+        "display_value": "1,9",
+        "percentile": 62.1,
+        "efficiency_pct": 7.0,
+        "efficiency_value": "43%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "B+",
+        "certos_per90": 2.25,
+        "display_value": "2,2",
+        "percentile": 78.0,
+        "efficiency_pct": 3.3,
+        "efficiency_value": "35%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "B-",
+        "certos_per90": 0.93,
+        "display_value": "0,9",
+        "percentile": 56.9,
+        "efficiency_pct": 22.7,
+        "efficiency_value": "43%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 67.1,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 67.1,
+            "display_value": "19,7"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 52.1,
+            "display_value": "12,6"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 30.2,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 30.2,
+            "display_value": "0,5"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 0.0,
+            "display_value": "0%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 0.0,
+        "efficiency_value": "0%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 20.0,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 20.0,
+            "display_value": "0,3"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 0.0,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 0.0,
+            "display_value": "0,00"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 0.0,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 0.0,
+            "display_value": "0,00"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 50.0,
+        "stats": [],
+        "display_value": "0,3",
+        "efficiency_pct": 7.6,
+        "efficiency_value": "31%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 50.0,
+            "display_value": "0,3"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 52.4,
+            "display_value": "0,1"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 32.1,
+            "display_value": "0,1"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 7.7,
+        "stats": [],
+        "display_value": "1"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 14.5,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 7.7,
+            "display_value": "1"
+          },
+          {
+            "label": "xG",
+            "percentile": 14.5,
+            "display_value": "2,48"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 37.5,
+            "display_value": "-1,5"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 61.0,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 61.0,
+            "display_value": "2,1"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 0.0,
+            "display_value": "19%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 0.0,
+        "efficiency_value": "19%"
+      },
+      {
+        "label": "Efetividade",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 24.6,
+        "sub_metrics": [
+          {
+            "label": "Finalizações certas / passe recebido",
+            "percentile": 11.1,
+            "display_value": "0,03"
+          },
+          {
+            "label": "Gols / toques na área",
+            "percentile": 24.6,
+            "display_value": "0,04"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 35.3,
+        "stats": [],
+        "display_value": "6,5",
+        "efficiency_pct": 0.0,
+        "efficiency_value": "16%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 6.2,
+        "stats": [],
+        "display_value": "0,1"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 1.6,
+        "stats": [],
+        "display_value": "0,3",
+        "efficiency_pct": 0.0,
+        "efficiency_value": "0%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 32.3,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 32.3,
+            "display_value": "3,0"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 0.0,
+            "display_value": "0,4"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 62.3,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 36.1,
+            "display_value": "24%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 62.3,
+            "display_value": "2,5"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 36.6,
+        "sub_metrics": [
+          {
+            "label": "Duelos Aéreos",
+            "percentile": 36.6,
+            "display_value": "5,4"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 7.6,
+            "display_value": "22%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 7.6,
+        "efficiency_value": "22%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Finalizador",
+    "Alvo",
+    "Móvel",
+    "Híbrido"
+  ],
+  "scatter": {
+    "gols": 1.0,
+    "finalizacao": 2.11,
+    "toques_area": 3.04,
+    "progressao": 0.13
+  },
+  "cluster": {
+    "family": "atacantes",
+    "archetype": "Híbrido",
+    "archetype_label": "Híbrido",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "finalizador": 31.101975111128244,
+      "alvo": 34.447645050123135,
+      "movel": 34.45037983874861
+    },
+    "ratings": {
+      "finalizador": 5.6,
+      "alvo": 5.6,
+      "movel": 6.0
+    }
+  }
+}
