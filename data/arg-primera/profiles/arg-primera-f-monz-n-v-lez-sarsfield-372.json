@@ -13,24 +13,24 @@
   "minutes_pct": 32.7,
   "goals": 6,
   "assists": 0,
-  "rating": 6.8,
+  "rating": 6.7,
   "ratings": {
-    "geral": 6.8,
-    "finalizador": 6.9,
+    "geral": 6.7,
+    "finalizador": 7.0,
     "alvo": 6.9,
     "movel": 6.7
   },
   "ranks": {
-    "geral": 36,
-    "finalizador": 34,
+    "geral": 43,
+    "finalizador": 18,
     "alvo": 23,
-    "movel": 45
+    "movel": 46
   },
-  "profile": "Híbrido",
+  "profile": "Finalizador",
   "profile_shares": {
-    "finalizador": 36.0,
-    "alvo": 34.0,
-    "movel": 30.0
+    "finalizador": 53.0,
+    "alvo": 28.0,
+    "movel": 18.0
   },
   "tendencies": {
     "construcao": 43.0,
@@ -393,17 +393,17 @@
   },
   "cluster": {
     "family": "atacantes",
-    "archetype": "Híbrido",
-    "archetype_label": "Híbrido",
+    "archetype": "Finalizador",
+    "archetype_label": "Finalizador",
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "finalizador": 35.922292745224766,
-      "alvo": 33.81674931369113,
-      "movel": 30.260957941084104
+      "finalizador": 53.3,
+      "alvo": 28.3,
+      "movel": 18.4
     },
     "ratings": {
-      "finalizador": 6.9,
+      "finalizador": 7.0,
       "alvo": 6.9,
       "movel": 6.7
     }

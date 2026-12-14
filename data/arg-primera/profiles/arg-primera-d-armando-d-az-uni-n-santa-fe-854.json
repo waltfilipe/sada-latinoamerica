@@ -16,21 +16,21 @@
   "rating": 6.6,
   "ratings": {
     "geral": 6.6,
-    "finalizador": 6.3,
+    "finalizador": 6.4,
     "alvo": 6.4,
     "movel": 6.7
   },
   "ranks": {
-    "geral": 69,
-    "finalizador": 78,
-    "alvo": 60,
-    "movel": 45
+    "geral": 62,
+    "finalizador": 59,
+    "alvo": 61,
+    "movel": 46
   },
   "profile": "Híbrido",
   "profile_shares": {
-    "finalizador": 37.0,
-    "alvo": 24.0,
-    "movel": 39.0
+    "finalizador": 10.0,
+    "alvo": 0.0,
+    "movel": 90.0
   },
   "tendencies": {
     "construcao": 17.0,
@@ -395,15 +395,15 @@
     "family": "atacantes",
     "archetype": "Híbrido",
     "archetype_label": "Híbrido",
-    "hybrid_badge": null,
-    "hybrid_badge_short": null,
+    "hybrid_badge": "Finalizador Móvel",
+    "hybrid_badge_short": "Fin. Móvel",
     "shares": {
-      "finalizador": 37.06958914827097,
-      "alvo": 24.036431413660935,
-      "movel": 38.89397943806809
+      "finalizador": 9.5,
+      "alvo": 0.3,
+      "movel": 90.3
     },
     "ratings": {
-      "finalizador": 6.3,
+      "finalizador": 6.4,
       "alvo": 6.4,
       "movel": 6.7
     }

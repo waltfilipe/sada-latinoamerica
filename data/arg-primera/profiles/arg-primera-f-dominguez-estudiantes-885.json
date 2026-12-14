@@ -21,16 +21,16 @@
     "movel": 6.3
   },
   "ranks": {
-    "geral": 139,
-    "finalizador": 91,
-    "alvo": 75,
-    "movel": 114
+    "geral": 137,
+    "finalizador": 87,
+    "alvo": 78,
+    "movel": 113
   },
-  "profile": "Híbrido",
+  "profile": "Alvo",
   "profile_shares": {
-    "finalizador": 10.0,
-    "alvo": 46.0,
-    "movel": 44.0
+    "finalizador": 4.0,
+    "alvo": 83.0,
+    "movel": 13.0
   },
   "tendencies": {
     "construcao": 26.0,
@@ -393,14 +393,14 @@
   },
   "cluster": {
     "family": "atacantes",
-    "archetype": "Híbrido",
-    "archetype_label": "Híbrido",
+    "archetype": "Alvo",
+    "archetype_label": "Alvo",
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "finalizador": 10.026783200957016,
-      "alvo": 46.30126025959467,
-      "movel": 43.67195653944831
+      "finalizador": 3.5,
+      "alvo": 83.4,
+      "movel": 13.1
     },
     "ratings": {
       "finalizador": 6.2,

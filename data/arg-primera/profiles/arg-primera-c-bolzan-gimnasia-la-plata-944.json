@@ -13,24 +13,24 @@
   "minutes_pct": 1.3,
   "goals": 0,
   "assists": 0,
-  "rating": 6.6,
+  "rating": 6.4,
   "ratings": {
-    "geral": 6.6,
-    "finalizador": 6.3,
+    "geral": 6.4,
+    "finalizador": 6.4,
     "alvo": 6.2,
     "movel": 6.6
   },
   "ranks": {
-    "geral": 69,
-    "finalizador": 78,
-    "alvo": 91,
+    "geral": 108,
+    "finalizador": 59,
+    "alvo": 90,
     "movel": 57
   },
-  "profile": "Móvel",
+  "profile": "Finalizador",
   "profile_shares": {
-    "finalizador": 19.0,
-    "alvo": 22.0,
-    "movel": 59.0
+    "finalizador": 66.0,
+    "alvo": 5.0,
+    "movel": 29.0
   },
   "tendencies": {
     "construcao": 51.0,
@@ -393,14 +393,14 @@
   },
   "cluster": {
     "family": "atacantes",
-    "archetype": "Móvel",
-    "archetype_label": "Móvel",
+    "archetype": "Finalizador",
+    "archetype_label": "Finalizador",
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "finalizador": 19.13597859694378,
-      "alvo": 21.54015516720357,
-      "movel": 59.32386623585264
+      "finalizador": 65.5,
+      "alvo": 5.4,
+      "movel": 29.1
     },
     "ratings": {
       "finalizador": 6.3,

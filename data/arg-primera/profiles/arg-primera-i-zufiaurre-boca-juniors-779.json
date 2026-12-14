@@ -13,24 +13,24 @@
   "minutes_pct": 6.5,
   "goals": 1,
   "assists": 0,
-  "rating": 6.6,
+  "rating": 6.5,
   "ratings": {
-    "geral": 6.6,
-    "finalizador": 5.9,
+    "geral": 6.5,
+    "finalizador": 6.1,
     "alvo": 6.4,
     "movel": 6.7
   },
   "ranks": {
-    "geral": 69,
-    "finalizador": 137,
-    "alvo": 60,
-    "movel": 45
+    "geral": 86,
+    "finalizador": 104,
+    "alvo": 61,
+    "movel": 46
   },
-  "profile": "Alvo",
+  "profile": "Móvel",
   "profile_shares": {
-    "finalizador": 32.0,
-    "alvo": 37.0,
-    "movel": 31.0
+    "finalizador": 4.0,
+    "alvo": 25.0,
+    "movel": 71.0
   },
   "tendencies": {
     "construcao": 0.0,
@@ -393,17 +393,17 @@
   },
   "cluster": {
     "family": "atacantes",
-    "archetype": "Alvo",
-    "archetype_label": "Alvo",
+    "archetype": "Móvel",
+    "archetype_label": "Móvel",
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "finalizador": 32.07286118490847,
-      "alvo": 36.65382279254858,
-      "movel": 31.273316022542947
+      "finalizador": 3.7,
+      "alvo": 25.4,
+      "movel": 70.8
     },
     "ratings": {
-      "finalizador": 5.9,
+      "finalizador": 6.1,
       "alvo": 6.4,
       "movel": 6.7
     }
