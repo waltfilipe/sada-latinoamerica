@@ -282,6 +282,9 @@ def main() -> None:
             print(f"  (sem {league['defensive_csv'].relative_to(ROOT)} — rode scripts/latam/collect_league.py)")
         build_league(
             league_id,
+            # Clube na competição (Wyscout "Equipa dentro de um período"), não o clube
+            # na data da exportação: quem saiu depois segue listado pelo clube da liga.
+            prefer_period_club=True,
             skip_transfermarkt=args.skip_transfermarkt,
             skip_sofascore=skip_ss,
             skip_heatmaps=args.skip_heatmaps or not (league["heatmaps_dir"] and league["heatmaps_dir"].is_dir()),
