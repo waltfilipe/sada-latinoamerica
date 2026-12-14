@@ -61,6 +61,13 @@ export function getLeague(id: string): LeagueInfo | undefined {
   return LEAGUES.find((league) => league.id === id);
 }
 
+/** Divisão imediatamente abaixo no mesmo país (similares "mais baratos" no PDF). */
+export function lowerLeagueOf(id: string): LeagueId | null {
+  const league = getLeague(id);
+  if (!league) return null;
+  return LEAGUES.find((other) => other.country === league.country && other.tier === league.tier + 1)?.id ?? null;
+}
+
 /** Atleta da casa: nacionalidade igual à do país da liga (sem liga, a da liga padrão). */
 export function isHomeNationality(nationality: string | null | undefined, league?: string | null): boolean {
   const home = (league ? getLeague(league) : undefined) ?? getLeague(DEFAULT_LEAGUE);
