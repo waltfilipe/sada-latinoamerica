@@ -13,29 +13,29 @@
   "minutes_pct": 2.3,
   "goals": 0,
   "assists": 0,
-  "rating": 6.6,
+  "rating": 6.4,
   "ratings": {
-    "geral": 6.6,
+    "geral": 6.4,
     "contencao": 6.6,
     "construtor": 6.4,
-    "boxtobox": 6.5
+    "boxtobox": 6.4
   },
   "ranks": {
-    "geral": 82,
-    "contencao": 61,
-    "construtor": 88,
-    "boxtobox": 80
+    "geral": 149,
+    "contencao": 67,
+    "construtor": 89,
+    "boxtobox": 94
   },
-  "profile": "Híbrido",
+  "profile": "Box-to-box",
   "profile_shares": {
-    "contencao": 44.0,
-    "construtor": 11.0,
-    "boxtobox": 45.0
+    "contencao": 19.0,
+    "construtor": 12.0,
+    "boxtobox": 68.0
   },
   "tendencies": {
     "construcao": 41.0,
-    "ofensividade": 96.0,
-    "def1v1": 98.0,
+    "ofensividade": 78.0,
+    "def1v1": 59.0,
     "contencao": 0.0,
     "duelo_aereo": 40.0
   },
@@ -62,20 +62,30 @@
         "efficiency_value": "20%"
       },
       {
-        "label": "Ações Defensivas",
+        "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
-        "grade": "A",
-        "percentile": 99.0,
+        "grade": "C-",
+        "percentile": 27.6,
         "sub_metrics": [
           {
+            "label": "Rebatidas",
+            "percentile": 89.7,
+            "display_value": "2,4"
+          },
+          {
             "label": "Interceptações",
-            "percentile": 98.0,
-            "display_value": "5,9"
+            "percentile": 0.0,
+            "display_value": "0,0"
           },
           {
             "label": "Chutes Bloqueados",
-            "percentile": 100.0,
+            "percentile": 0.0,
             "display_value": "1,0"
+          },
+          {
+            "label": "Recuperações",
+            "percentile": 20.9,
+            "display_value": "4,7"
           }
         ],
         "stats": []
@@ -83,11 +93,12 @@
       {
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
-        "grade": "B+",
-        "percentile": 75.0,
+        "grade": "B",
+        "percentile": 68.1,
         "pair_badge": [
           100.0,
-          75.0
+          56.0,
+          68.1
         ],
         "sub_metrics": [
           {
@@ -96,9 +107,14 @@
             "display_value": "0"
           },
           {
+            "label": "Ações sem Bola/90",
+            "percentile": 56.0,
+            "display_value": "13,0"
+          },
+          {
             "label": "Índice de Eficiência",
-            "percentile": 75.0,
-            "display_value": "+0,7"
+            "percentile": 68.1,
+            "display_value": "+0,4"
           }
         ],
         "stats": []
@@ -201,10 +217,10 @@
         "label": "Estilo de defesa",
         "kind": "construction_share",
         "grade": "D",
-        "percentile": 19.8,
-        "display_value": "2,60",
-        "share_pct": 19.8,
-        "pool_avg_pct": 3.8,
+        "percentile": 3.4,
+        "display_value": "0,95",
+        "share_pct": 3.4,
+        "pool_avg_pct": 2.0,
         "scale_max_pct": 100.0,
         "stats": [],
         "bar_key": "def_contact_style",
@@ -214,8 +230,8 @@
       {
         "label": "Disciplina defensiva",
         "kind": "construction_share",
-        "grade": "B+",
-        "percentile": 75.0,
+        "grade": "B",
+        "percentile": 68.1,
         "display_value": "0%",
         "share_pct": 0.0,
         "pool_avg_pct": 1.3,
@@ -442,19 +458,501 @@
   },
   "cluster": {
     "family": "meio-campistas",
-    "archetype": "Híbrido",
-    "archetype_label": "Híbrido",
-    "hybrid_badge": "MC Combativo",
-    "hybrid_badge_short": "Combativo",
+    "archetype": "Box-to-box",
+    "archetype_label": "Box-to-box",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
     "shares": {
-      "contencao": 43.9,
-      "construtor": 11.4,
-      "boxtobox": 44.8
+      "contencao": 19.4,
+      "construtor": 12.2,
+      "boxtobox": 68.4
     },
     "ratings": {
       "contencao": 6.6,
       "construtor": 6.4,
-      "boxtobox": 6.5
+      "boxtobox": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "618986",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/618986-1771011906.JPG",
+    "market_value": "€ 1.2 mi",
+    "market_value_eur": 1200000,
+    "contract_until": "2028-12-31",
+    "contract_remaining": "2 anos",
+    "on_loan_from": null,
+    "club": "Club Deportivo Riestra",
+    "profile_url": "https://www.transfermarkt.com.br/alexander-diaz/profil/spieler/618986",
+    "foot": "Canhoto",
+    "height": 172,
+    "matched_name": "Alexander Díaz",
+    "match_score": 78.5
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 56.0,
+        "y": 46.0
+      },
+      {
+        "x": 56.0,
+        "y": 77.0
+      },
+      {
+        "x": 61.0,
+        "y": 63.0
+      },
+      {
+        "x": 61.0,
+        "y": 13.0
+      },
+      {
+        "x": 46.0,
+        "y": 92.0
+      },
+      {
+        "x": 81.0,
+        "y": 45.0
+      },
+      {
+        "x": 89.0,
+        "y": 16.0
+      },
+      {
+        "x": 89.0,
+        "y": 71.0
+      },
+      {
+        "x": 25.0,
+        "y": 74.0
+      },
+      {
+        "x": 25.0,
+        "y": 20.0
+      },
+      {
+        "x": 28.0,
+        "y": 80.0
+      },
+      {
+        "x": 66.0,
+        "y": 47.0
+      },
+      {
+        "x": 8.0,
+        "y": 46.0
+      },
+      {
+        "x": 50.0,
+        "y": 69.0
+      },
+      {
+        "x": 64.0,
+        "y": 54.0
+      },
+      {
+        "x": 74.0,
+        "y": 29.0
+      },
+      {
+        "x": 74.0,
+        "y": 38.0
+      },
+      {
+        "x": 69.0,
+        "y": 47.0
+      },
+      {
+        "x": 60.0,
+        "y": 21.0
+      },
+      {
+        "x": 60.0,
+        "y": 55.0
+      },
+      {
+        "x": 39.0,
+        "y": 27.0
+      },
+      {
+        "x": 38.0,
+        "y": 14.0
+      },
+      {
+        "x": 47.0,
+        "y": 40.0
+      },
+      {
+        "x": 47.0,
+        "y": 67.0
+      },
+      {
+        "x": 63.0,
+        "y": 58.0
+      },
+      {
+        "x": 63.0,
+        "y": 93.0
+      },
+      {
+        "x": 63.0,
+        "y": 51.0
+      },
+      {
+        "x": 63.0,
+        "y": 36.0
+      },
+      {
+        "x": 65.0,
+        "y": 77.0
+      },
+      {
+        "x": 58.0,
+        "y": 71.0
+      },
+      {
+        "x": 45.0,
+        "y": 87.0
+      },
+      {
+        "x": 96.0,
+        "y": 15.0
+      },
+      {
+        "x": 33.0,
+        "y": 21.0
+      },
+      {
+        "x": 26.0,
+        "y": 21.0
+      },
+      {
+        "x": 40.0,
+        "y": 17.0
+      },
+      {
+        "x": 90.0,
+        "y": 15.0
+      },
+      {
+        "x": 94.0,
+        "y": 14.0
+      },
+      {
+        "x": 94.0,
+        "y": 6.0
+      },
+      {
+        "x": 29.0,
+        "y": 53.0
+      },
+      {
+        "x": 68.0,
+        "y": 3.0
+      },
+      {
+        "x": 68.0,
+        "y": 59.0
+      },
+      {
+        "x": 36.0,
+        "y": 45.0
+      },
+      {
+        "x": 36.0,
+        "y": 47.0
+      },
+      {
+        "x": 24.0,
+        "y": 27.0
+      },
+      {
+        "x": 24.0,
+        "y": 24.0
+      },
+      {
+        "x": 76.0,
+        "y": 26.0
+      },
+      {
+        "x": 71.0,
+        "y": 17.0
+      },
+      {
+        "x": 71.0,
+        "y": 43.0
+      },
+      {
+        "x": 71.0,
+        "y": 62.0
+      },
+      {
+        "x": 84.0,
+        "y": 45.0
+      },
+      {
+        "x": 99.0,
+        "y": 0.0
+      },
+      {
+        "x": 80.0,
+        "y": 26.0
+      },
+      {
+        "x": 67.0,
+        "y": 23.0
+      },
+      {
+        "x": 87.0,
+        "y": 15.0
+      },
+      {
+        "x": 88.0,
+        "y": 69.0
+      },
+      {
+        "x": 86.0,
+        "y": 61.0
+      },
+      {
+        "x": 85.0,
+        "y": 62.0
+      },
+      {
+        "x": 3.0,
+        "y": 54.0
+      }
+    ],
+    "point_count": 58,
+    "image_url": null
+  },
+  "sofascore_id": "1092324",
+  "birth_date": "2000-04-19",
+  "sofascore_rating": {
+    "avg": 6.62,
+    "games": 4
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 4,
+    "starts": 0,
+    "minutes": 76,
+    "rating": 6.62,
+    "rating_games": 4,
+    "roles": [
+      {
+        "code": "CM",
+        "label": "Meio-campista",
+        "games": 4,
+        "starts": 0,
+        "minutes": 76,
+        "share": 100.0,
+        "x": 58.9,
+        "y": 43.8,
+        "rating": 6.62,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "3-4-1-2",
+        "slot": 5,
+        "code": "CM",
+        "side": "R",
+        "label": "Meio-campista pela direita",
+        "games": 2,
+        "starts": 0,
+        "minutes": 37,
+        "share": 48.7,
+        "rating": 6.8,
+        "pts": [
+          [
+            13.5,
+            44.0
+          ],
+          [
+            38.1,
+            26.3
+          ],
+          [
+            28.1,
+            45.7
+          ],
+          [
+            36.3,
+            66.8
+          ],
+          [
+            45.1,
+            34.0
+          ],
+          [
+            51.9,
+            41.7
+          ],
+          [
+            54.3,
+            49.2
+          ],
+          [
+            52.4,
+            75.2
+          ],
+          [
+            67.0,
+            47.5
+          ],
+          [
+            60.9,
+            48.0
+          ],
+          [
+            76.0,
+            62.4
+          ]
+        ]
+      },
+      {
+        "formation": "5-3-2",
+        "slot": 6,
+        "code": "CM",
+        "side": "R",
+        "label": "Meio-campista pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 27,
+        "share": 35.5,
+        "rating": 6.5,
+        "pts": [
+          [
+            15.8,
+            48.7
+          ],
+          [
+            58.7,
+            32.3
+          ],
+          [
+            42.2,
+            29.9
+          ],
+          [
+            33.9,
+            45.0
+          ],
+          [
+            46.3,
+            51.9
+          ],
+          [
+            47.4,
+            72.2
+          ],
+          [
+            65.6,
+            20.7
+          ],
+          [
+            53.9,
+            48.1
+          ],
+          [
+            58.4,
+            58.3
+          ],
+          [
+            69.5,
+            48.3
+          ],
+          [
+            75.2,
+            51.0
+          ]
+        ]
+      },
+      {
+        "formation": "5-3-2",
+        "slot": 8,
+        "code": "CM",
+        "side": "L",
+        "label": "Meio-campista pela esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 12,
+        "share": 15.8,
+        "rating": 6.4,
+        "pts": [
+          [
+            11.8,
+            47.7
+          ],
+          [
+            49.6,
+            22.7
+          ],
+          [
+            38.6,
+            31.0
+          ],
+          [
+            27.5,
+            41.6
+          ],
+          [
+            28.6,
+            69.4
+          ],
+          [
+            34.1,
+            78.8
+          ],
+          [
+            56.4,
+            44.3
+          ],
+          [
+            48.8,
+            46.1
+          ],
+          [
+            55.4,
+            56.8
+          ],
+          [
+            61.3,
+            44.1
+          ],
+          [
+            56.7,
+            62.6
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        52.5,
+        57.4,
+        0,
+        18
+      ],
+      [
+        55.0,
+        44.3,
+        0,
+        19
+      ],
+      [
+        65.9,
+        34.3,
+        0,
+        27
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

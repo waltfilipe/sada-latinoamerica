@@ -3,7 +3,7 @@
   "name": "T. Parmo",
   "club": "Independiente",
   "label": "T. Parmo (Independiente)",
-  "position": "Meia Ofensivo",
+  "position": "Extremo Direito",
   "position_family": "extremos",
   "nationality": "Argentina",
   "birth_year": 2008,
@@ -58,6 +58,14 @@
         "percentile": 0.0,
         "stats": [],
         "display_value": "0,0"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 2.1,
+        "stats": [],
+        "display_value": "2,8"
       }
     ],
     "construcao": [
@@ -385,5 +393,382 @@
       "meia_ponta": 6.4,
       "ruptura": 6.3
     }
+  },
+  "transfermarkt": {
+    "photo": "/photos/1650086.png"
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 45.0,
+        "y": 37.0
+      },
+      {
+        "x": 48.0,
+        "y": 43.0
+      },
+      {
+        "x": 67.0,
+        "y": 78.0
+      },
+      {
+        "x": 66.0,
+        "y": 70.0
+      },
+      {
+        "x": 66.0,
+        "y": 76.0
+      },
+      {
+        "x": 86.0,
+        "y": 29.0
+      },
+      {
+        "x": 71.0,
+        "y": 75.0
+      },
+      {
+        "x": 75.0,
+        "y": 90.0
+      },
+      {
+        "x": 75.0,
+        "y": 35.0
+      },
+      {
+        "x": 82.0,
+        "y": 81.0
+      },
+      {
+        "x": 76.0,
+        "y": 32.0
+      },
+      {
+        "x": 76.0,
+        "y": 96.0
+      },
+      {
+        "x": 58.0,
+        "y": 95.0
+      },
+      {
+        "x": 64.0,
+        "y": 93.0
+      },
+      {
+        "x": 74.0,
+        "y": 68.0
+      },
+      {
+        "x": 97.0,
+        "y": 74.0
+      },
+      {
+        "x": 77.0,
+        "y": 78.0
+      },
+      {
+        "x": 89.0,
+        "y": 94.0
+      },
+      {
+        "x": 78.0,
+        "y": 98.0
+      },
+      {
+        "x": 28.0,
+        "y": 86.0
+      },
+      {
+        "x": 28.0,
+        "y": 87.0
+      },
+      {
+        "x": 29.0,
+        "y": 82.0
+      },
+      {
+        "x": 54.0,
+        "y": 21.0
+      },
+      {
+        "x": 63.0,
+        "y": 29.0
+      },
+      {
+        "x": 55.0,
+        "y": 50.0
+      },
+      {
+        "x": 36.0,
+        "y": 94.0
+      },
+      {
+        "x": 53.0,
+        "y": 79.0
+      },
+      {
+        "x": 51.0,
+        "y": 91.0
+      },
+      {
+        "x": 56.0,
+        "y": 93.0
+      }
+    ],
+    "point_count": 29,
+    "image_url": null
+  },
+  "sofascore_id": "1650086",
+  "sofascore_rating": {
+    "avg": 6.53,
+    "games": 3
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 3,
+    "starts": 0,
+    "minutes": 32,
+    "rating": 6.53,
+    "rating_games": 3,
+    "roles": [
+      {
+        "code": "RM",
+        "label": "Meia pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 12,
+        "share": 37.5,
+        "x": 45.6,
+        "y": 71.7,
+        "rating": 6.3,
+        "formation": null
+      },
+      {
+        "code": "CM",
+        "label": "Meio-campista",
+        "games": 1,
+        "starts": 0,
+        "minutes": 11,
+        "share": 34.4,
+        "x": 76.1,
+        "y": 77.9,
+        "rating": 6.8,
+        "formation": null
+      },
+      {
+        "code": "ST",
+        "label": "Centroavante",
+        "games": 1,
+        "starts": 0,
+        "minutes": 9,
+        "share": 28.1,
+        "x": 59.9,
+        "y": 49.5,
+        "rating": 6.5,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-1-4-1",
+        "slot": 6,
+        "code": "RM",
+        "side": null,
+        "label": "Meia pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 12,
+        "share": 37.5,
+        "rating": 6.3,
+        "pts": [
+          [
+            11.3,
+            45.1
+          ],
+          [
+            45.5,
+            19.4
+          ],
+          [
+            30.3,
+            41.3
+          ],
+          [
+            31.7,
+            68.9
+          ],
+          [
+            54.2,
+            88.9
+          ],
+          [
+            49.3,
+            59.3
+          ],
+          [
+            57.0,
+            28.1
+          ],
+          [
+            51.7,
+            46.7
+          ],
+          [
+            55.0,
+            67.4
+          ],
+          [
+            58.3,
+            82.1
+          ],
+          [
+            60.6,
+            54.9
+          ]
+        ]
+      },
+      {
+        "formation": "4-3-3",
+        "slot": 7,
+        "code": "CM",
+        "side": "L",
+        "label": "Meio-campista pela esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 11,
+        "share": 34.4,
+        "rating": 6.8,
+        "pts": [
+          [
+            10.7,
+            50.1
+          ],
+          [
+            48.8,
+            19.4
+          ],
+          [
+            31.2,
+            47.3
+          ],
+          [
+            30.5,
+            69.0
+          ],
+          [
+            46.3,
+            84.6
+          ],
+          [
+            61.8,
+            41.5
+          ],
+          [
+            41.8,
+            60.2
+          ],
+          [
+            46.8,
+            70.7
+          ],
+          [
+            63.4,
+            53.2
+          ],
+          [
+            66.2,
+            47.0
+          ],
+          [
+            73.2,
+            53.0
+          ]
+        ]
+      },
+      {
+        "formation": "4-4-2",
+        "slot": 9,
+        "code": "ST",
+        "side": "R",
+        "label": "Atacante pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 9,
+        "share": 28.1,
+        "rating": 6.5,
+        "pts": [
+          [
+            10.5,
+            46.4
+          ],
+          [
+            40.5,
+            18.4
+          ],
+          [
+            32.5,
+            33.1
+          ],
+          [
+            32.7,
+            63.2
+          ],
+          [
+            48.7,
+            79.6
+          ],
+          [
+            64.0,
+            26.0
+          ],
+          [
+            51.5,
+            34.8
+          ],
+          [
+            45.2,
+            54.4
+          ],
+          [
+            74.4,
+            72.9
+          ],
+          [
+            59.1,
+            51.5
+          ],
+          [
+            56.9,
+            64.7
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        59.9,
+        49.5,
+        2,
+        9
+      ],
+      [
+        76.1,
+        77.9,
+        1,
+        11
+      ],
+      [
+        45.6,
+        71.7,
+        0,
+        12
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

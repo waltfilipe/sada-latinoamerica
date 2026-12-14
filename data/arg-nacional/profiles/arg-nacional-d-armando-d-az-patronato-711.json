@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 43.0,
     "ofensividade": 82.0,
-    "def1v1": 27.0,
+    "def1v1": 5.0,
     "contencao": 1.0,
     "duelo_aereo": 59.0
   },
@@ -407,5 +407,298 @@
       "alvo": 6.8,
       "movel": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "1371326",
+    "photo": "/photos/2058971.png",
+    "market_value": "€ 150 mil",
+    "market_value_eur": 150000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "17 dia(s)",
+    "on_loan_from": "CA Unión (Santa Fé)",
+    "club": "CA Patronato",
+    "profile_url": "https://www.transfermarkt.com.br/diego-diaz/profil/spieler/1371326",
+    "foot": "Destro",
+    "height": 176,
+    "matched_name": "Diego Díaz",
+    "match_score": 97.0
+  },
+  "sofascore_id": "2058971",
+  "sofascore_rating": {
+    "avg": 6.9,
+    "games": 11
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 11,
+    "starts": 8,
+    "minutes": 625,
+    "rating": 6.9,
+    "rating_games": 11,
+    "roles": [
+      {
+        "code": "ST",
+        "label": "Centroavante",
+        "games": 10,
+        "starts": 8,
+        "minutes": 616,
+        "share": 98.6,
+        "x": 64.3,
+        "y": 54.7,
+        "rating": 6.93,
+        "formation": "4-4-2"
+      },
+      {
+        "code": "CM",
+        "label": "Meio-campista",
+        "games": 1,
+        "starts": 0,
+        "minutes": 9,
+        "share": 1.4,
+        "x": null,
+        "y": null,
+        "rating": 6.6,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-4-2",
+        "slot": 9,
+        "code": "ST",
+        "side": "R",
+        "label": "Atacante pela direita",
+        "games": 5,
+        "starts": 4,
+        "minutes": 307,
+        "share": 49.1,
+        "rating": 6.7,
+        "pts": [
+          [
+            9.7,
+            46.3
+          ],
+          [
+            48.4,
+            13.7
+          ],
+          [
+            33.6,
+            26.4
+          ],
+          [
+            33.2,
+            60.7
+          ],
+          [
+            44.7,
+            84.5
+          ],
+          [
+            57.2,
+            33.3
+          ],
+          [
+            43.8,
+            47.0
+          ],
+          [
+            51.4,
+            48.8
+          ],
+          [
+            60.4,
+            65.5
+          ],
+          [
+            60.6,
+            50.6
+          ],
+          [
+            66.0,
+            42.4
+          ]
+        ]
+      },
+      {
+        "formation": "4-4-2",
+        "slot": 10,
+        "code": "ST",
+        "side": "L",
+        "label": "Atacante pela esquerda",
+        "games": 2,
+        "starts": 2,
+        "minutes": 135,
+        "share": 21.6,
+        "rating": 6.85,
+        "pts": [
+          [
+            9.9,
+            47.7
+          ],
+          [
+            49.2,
+            13.6
+          ],
+          [
+            32.2,
+            30.4
+          ],
+          [
+            27.6,
+            57.9
+          ],
+          [
+            47.6,
+            86.4
+          ],
+          [
+            58.2,
+            20.4
+          ],
+          [
+            48.0,
+            38.8
+          ],
+          [
+            47.5,
+            48.4
+          ],
+          [
+            60.0,
+            73.9
+          ],
+          [
+            64.9,
+            43.0
+          ],
+          [
+            70.8,
+            57.5
+          ]
+        ]
+      },
+      {
+        "formation": "4-3-1-2",
+        "slot": 9,
+        "code": "ST",
+        "side": "R",
+        "label": "Atacante pela direita",
+        "games": 1,
+        "starts": 1,
+        "minutes": 90,
+        "share": 14.4,
+        "rating": 9.3,
+        "pts": [
+          [
+            9.0,
+            45.7
+          ],
+          [
+            54.7,
+            13.9
+          ],
+          [
+            42.6,
+            32.2
+          ],
+          [
+            35.5,
+            51.9
+          ],
+          [
+            44.3,
+            81.0
+          ],
+          [
+            62.0,
+            47.3
+          ],
+          [
+            48.8,
+            54.7
+          ],
+          [
+            63.6,
+            42.1
+          ],
+          [
+            53.7,
+            50.2
+          ],
+          [
+            70.5,
+            54.7
+          ],
+          [
+            70.0,
+            37.4
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        63.1,
+        33.9,
+        0,
+        28
+      ],
+      [
+        65.5,
+        57.6,
+        0,
+        25
+      ],
+      [
+        60.8,
+        50.8,
+        0,
+        90
+      ],
+      [
+        52.0,
+        47.5,
+        0,
+        64
+      ],
+      [
+        68.4,
+        56.6,
+        0,
+        79
+      ],
+      [
+        69.8,
+        54.9,
+        0,
+        64
+      ],
+      [
+        70.5,
+        54.7,
+        0,
+        90
+      ],
+      [
+        71.7,
+        60.2,
+        0,
+        71
+      ],
+      [
+        51.8,
+        69.3,
+        0,
+        46
+      ],
+      [
+        63.2,
+        55.9,
+        0,
+        59
+      ]
+    ],
+    "league": "Primera Nacional"
   }
 }

@@ -3,7 +3,7 @@
   "name": "M. Carrizo",
   "club": "Vélez Sarsfield",
   "label": "M. Carrizo (Vélez Sarsfield)",
-  "position": "Meia Ofensivo",
+  "position": "Extremo Esquerdo",
   "position_family": "extremos",
   "nationality": "Argentina",
   "birth_year": 2006,
@@ -58,6 +58,14 @@
         "percentile": 0.0,
         "stats": [],
         "display_value": "0,0"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "2,0"
       }
     ],
     "construcao": [
@@ -395,5 +403,230 @@
       "meia_ponta": 6.4,
       "ruptura": 6.5
     }
+  },
+  "transfermarkt": {
+    "photo": "/photos/1597274.webp"
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 64.0,
+        "y": 14.0
+      },
+      {
+        "x": 70.0,
+        "y": 6.0
+      },
+      {
+        "x": 76.0,
+        "y": 8.0
+      },
+      {
+        "x": 45.0,
+        "y": 13.0
+      },
+      {
+        "x": 83.0,
+        "y": 27.0
+      },
+      {
+        "x": 86.0,
+        "y": 23.0
+      },
+      {
+        "x": 94.0,
+        "y": 15.0
+      },
+      {
+        "x": 69.0,
+        "y": 17.0
+      },
+      {
+        "x": 69.0,
+        "y": 15.0
+      },
+      {
+        "x": 69.0,
+        "y": 43.0
+      },
+      {
+        "x": 65.0,
+        "y": 18.0
+      },
+      {
+        "x": 75.0,
+        "y": 12.0
+      },
+      {
+        "x": 75.0,
+        "y": 19.0
+      },
+      {
+        "x": 43.0,
+        "y": 10.0
+      },
+      {
+        "x": 78.0,
+        "y": 5.0
+      },
+      {
+        "x": 80.0,
+        "y": 11.0
+      },
+      {
+        "x": 89.0,
+        "y": 5.0
+      },
+      {
+        "x": 87.0,
+        "y": 76.0
+      },
+      {
+        "x": 60.0,
+        "y": 12.0
+      },
+      {
+        "x": 60.0,
+        "y": 32.0
+      },
+      {
+        "x": 53.0,
+        "y": 4.0
+      },
+      {
+        "x": 72.0,
+        "y": 25.0
+      },
+      {
+        "x": 61.0,
+        "y": 33.0
+      },
+      {
+        "x": 63.0,
+        "y": 16.0
+      },
+      {
+        "x": 54.0,
+        "y": 8.0
+      },
+      {
+        "x": 58.0,
+        "y": 10.0
+      },
+      {
+        "x": 79.0,
+        "y": 21.0
+      },
+      {
+        "x": 79.0,
+        "y": 37.0
+      },
+      {
+        "x": 74.0,
+        "y": 10.0
+      }
+    ],
+    "point_count": 29,
+    "image_url": null
+  },
+  "sofascore_id": "1597274",
+  "sofascore_rating": {
+    "avg": 6.7,
+    "games": 1
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 1,
+    "starts": 0,
+    "minutes": 45,
+    "rating": 6.7,
+    "rating_games": 1,
+    "roles": [
+      {
+        "code": "DM",
+        "label": "Volante",
+        "games": 1,
+        "starts": 0,
+        "minutes": 45,
+        "share": 100.0,
+        "x": 70.4,
+        "y": 19.3,
+        "rating": 6.7,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-2-3-1",
+        "slot": 5,
+        "code": "DM",
+        "side": "R",
+        "label": "Volante pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 45,
+        "share": 100.0,
+        "rating": 6.7,
+        "pts": [
+          [
+            8.7,
+            47.4
+          ],
+          [
+            50.0,
+            16.5
+          ],
+          [
+            32.3,
+            38.5
+          ],
+          [
+            34.1,
+            68.4
+          ],
+          [
+            43.0,
+            82.2
+          ],
+          [
+            52.0,
+            37.9
+          ],
+          [
+            40.1,
+            59.6
+          ],
+          [
+            52.7,
+            27.2
+          ],
+          [
+            63.6,
+            67.2
+          ],
+          [
+            69.7,
+            68.5
+          ],
+          [
+            62.5,
+            44.3
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        70.4,
+        19.3,
+        0,
+        45
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

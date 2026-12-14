@@ -54,10 +54,18 @@
       {
         "label": "Ações Defensivas",
         "kind": "metric",
-        "grade": "A",
-        "percentile": 96.4,
+        "grade": "C+",
+        "percentile": 49.2,
         "stats": [],
-        "display_value": "4,8"
+        "display_value": "1,6"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 62.9,
+        "stats": [],
+        "display_value": "6,0"
       }
     ],
     "construcao": [
@@ -395,5 +403,6 @@
       "meia_ponta": 6.5,
       "ruptura": 6.3
     }
-  }
+  },
+  "transfermarkt": null
 }

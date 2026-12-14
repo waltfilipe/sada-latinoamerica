@@ -3,7 +3,7 @@
   "name": "F. Minerva",
   "club": "Platense",
   "label": "F. Minerva (Platense)",
-  "position": "Extremo Esquerdo",
+  "position": "Extremo Direito",
   "position_family": "extremos",
   "nationality": "Argentina",
   "birth_year": 2006,
@@ -54,10 +54,18 @@
       {
         "label": "Ações Defensivas",
         "kind": "metric",
-        "grade": "A",
-        "percentile": 90.8,
+        "grade": "D",
+        "percentile": 0.0,
         "stats": [],
-        "display_value": "4,0"
+        "display_value": "0,0"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0"
       }
     ],
     "construcao": [
@@ -395,5 +403,334 @@
       "meia_ponta": 6.4,
       "ruptura": 6.3
     }
+  },
+  "transfermarkt": {
+    "id": "1268653",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1268653-1771032244.jpg",
+    "market_value": "€ 300 mil",
+    "market_value_eur": 300000,
+    "contract_until": "2028-12-31",
+    "contract_remaining": "2 anos",
+    "on_loan_from": null,
+    "club": "Club Atlético Platense",
+    "profile_url": "https://www.transfermarkt.com.br/franco-minerva/profil/spieler/1268653",
+    "foot": "Canhoto",
+    "height": 177,
+    "matched_name": "Franco Minerva",
+    "match_score": 107.0
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 88.0,
+        "y": 95.0
+      },
+      {
+        "x": 64.0,
+        "y": 67.0
+      },
+      {
+        "x": 64.0,
+        "y": 9.0
+      },
+      {
+        "x": 99.0,
+        "y": 99.0
+      },
+      {
+        "x": 38.0,
+        "y": 94.0
+      },
+      {
+        "x": 30.0,
+        "y": 94.0
+      },
+      {
+        "x": 77.0,
+        "y": 91.0
+      },
+      {
+        "x": 70.0,
+        "y": 85.0
+      },
+      {
+        "x": 58.0,
+        "y": 78.0
+      },
+      {
+        "x": 39.0,
+        "y": 93.0
+      },
+      {
+        "x": 82.0,
+        "y": 94.0
+      },
+      {
+        "x": 84.0,
+        "y": 80.0
+      },
+      {
+        "x": 11.0,
+        "y": 75.0
+      },
+      {
+        "x": 9.0,
+        "y": 96.0
+      },
+      {
+        "x": 32.0,
+        "y": 89.0
+      },
+      {
+        "x": 32.0,
+        "y": 93.0
+      },
+      {
+        "x": 33.0,
+        "y": 95.0
+      },
+      {
+        "x": 63.0,
+        "y": 55.0
+      },
+      {
+        "x": 63.0,
+        "y": 96.0
+      },
+      {
+        "x": 4.0,
+        "y": 87.0
+      },
+      {
+        "x": 4.0,
+        "y": 60.0
+      },
+      {
+        "x": 79.0,
+        "y": 96.0
+      },
+      {
+        "x": 78.0,
+        "y": 81.0
+      },
+      {
+        "x": 66.0,
+        "y": 94.0
+      },
+      {
+        "x": 83.0,
+        "y": 97.0
+      },
+      {
+        "x": 34.0,
+        "y": 97.0
+      },
+      {
+        "x": 31.0,
+        "y": 93.0
+      },
+      {
+        "x": 56.0,
+        "y": 55.0
+      },
+      {
+        "x": 56.0,
+        "y": 92.0
+      },
+      {
+        "x": 92.0,
+        "y": 89.0
+      },
+      {
+        "x": 97.0,
+        "y": 79.0
+      },
+      {
+        "x": 76.0,
+        "y": 96.0
+      },
+      {
+        "x": 91.0,
+        "y": 83.0
+      }
+    ],
+    "point_count": 33,
+    "image_url": null
+  },
+  "sofascore_id": "1650800",
+  "sofascore_rating": {
+    "avg": 6.5,
+    "games": 2
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 2,
+    "starts": 0,
+    "minutes": 39,
+    "rating": 6.5,
+    "rating_games": 2,
+    "roles": [
+      {
+        "code": "LW",
+        "label": "Ponta-esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 25,
+        "share": 64.1,
+        "x": 51.1,
+        "y": 84.1,
+        "rating": 6.4,
+        "formation": null
+      },
+      {
+        "code": "RM",
+        "label": "Meia pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 14,
+        "share": 35.9,
+        "x": 66.7,
+        "y": 86.2,
+        "rating": 6.6,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-2-3-1",
+        "slot": 9,
+        "code": "LW",
+        "side": null,
+        "label": "Ponta-esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 25,
+        "share": 64.1,
+        "rating": 6.4,
+        "pts": [
+          [
+            10.2,
+            47.8
+          ],
+          [
+            38.6,
+            16.4
+          ],
+          [
+            29.1,
+            36.7
+          ],
+          [
+            28.4,
+            65.1
+          ],
+          [
+            40.4,
+            85.3
+          ],
+          [
+            48.2,
+            49.4
+          ],
+          [
+            48.2,
+            60.6
+          ],
+          [
+            55.3,
+            25.3
+          ],
+          [
+            53.9,
+            46.4
+          ],
+          [
+            51.7,
+            77.7
+          ],
+          [
+            61.4,
+            53.0
+          ]
+        ]
+      },
+      {
+        "formation": "4-4-2",
+        "slot": 5,
+        "code": "RM",
+        "side": null,
+        "label": "Meia pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 14,
+        "share": 35.9,
+        "rating": 6.6,
+        "pts": [
+          [
+            14.3,
+            49.5
+          ],
+          [
+            41.7,
+            21.5
+          ],
+          [
+            41.8,
+            38.3
+          ],
+          [
+            42.0,
+            64.4
+          ],
+          [
+            51.8,
+            82.0
+          ],
+          [
+            59.3,
+            26.4
+          ],
+          [
+            51.8,
+            52.6
+          ],
+          [
+            52.1,
+            61.5
+          ],
+          [
+            67.6,
+            73.6
+          ],
+          [
+            65.5,
+            50.6
+          ],
+          [
+            63.8,
+            58.7
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        51.1,
+        84.1,
+        0,
+        25
+      ],
+      [
+        66.7,
+        86.2,
+        1,
+        14
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

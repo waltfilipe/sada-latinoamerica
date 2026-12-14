@@ -55,9 +55,17 @@
         "label": "Ações Defensivas",
         "kind": "metric",
         "grade": "A",
-        "percentile": 100.0,
+        "percentile": 94.7,
         "stats": [],
-        "display_value": "7,8"
+        "display_value": "2,4"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 48.4,
+        "stats": [],
+        "display_value": "4,7"
       }
     ],
     "construcao": [
@@ -395,5 +403,18 @@
       "meia_ponta": 6.5,
       "ruptura": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "1332966",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1332966-1771012847.JPEG",
+    "market_value": "€ 25 mil",
+    "market_value_eur": 25000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "17 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Deportivo Riestra II",
+    "profile_url": "https://www.transfermarkt.com.br/alejo-duarte/profil/spieler/1332966",
+    "foot": null,
+    "height": null
   }
 }

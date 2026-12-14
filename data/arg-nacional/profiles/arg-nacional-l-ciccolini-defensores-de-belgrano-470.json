@@ -54,10 +54,18 @@
       {
         "label": "Ações Defensivas",
         "kind": "metric",
-        "grade": "C",
-        "percentile": 37.5,
+        "grade": "A",
+        "percentile": 100.0,
         "stats": [],
-        "display_value": "2,5"
+        "display_value": "6,9"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 100.0,
+        "stats": [],
+        "display_value": "16,7"
       }
     ],
     "construcao": [
@@ -395,5 +403,20 @@
       "meia_ponta": 7.1,
       "ruptura": 6.2
     }
+  },
+  "transfermarkt": {
+    "id": "653692",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/653692-1745587591.jpg",
+    "market_value": "€ 150 mil",
+    "market_value_eur": 150000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "17 dia(s)",
+    "on_loan_from": "CA Gimnasia y Esgrima (Mendoza)",
+    "club": "CA Defensores de Belgrano",
+    "profile_url": "https://www.transfermarkt.com.br/leandro-ciccolini/profil/spieler/653692",
+    "foot": "Destro",
+    "height": 171,
+    "matched_name": "Leandro Ciccolini",
+    "match_score": 107.0
   }
 }

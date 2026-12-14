@@ -22,20 +22,20 @@
   },
   "ranks": {
     "geral": 74,
-    "construcao": 96,
-    "defesa": 141,
-    "perfil": 53
+    "construcao": 95,
+    "defesa": 143,
+    "perfil": 47
   },
   "profile": null,
   "profile_shares": {
-    "construcao": 48.0,
-    "defesa": 52.0
+    "construcao": 41.0,
+    "defesa": 59.0
   },
   "tendencies": {
     "construcao": 23.0,
     "ofensividade": 53.0,
     "def1v1": 27.0,
-    "contencao": 5.0,
+    "contencao": 13.0,
     "duelo_aereo": 33.0
   },
   "aspects": {
@@ -51,20 +51,30 @@
         "efficiency_value": "68%"
       },
       {
-        "label": "Ações Defensivas",
+        "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
-        "grade": "C+",
-        "percentile": 46.8,
+        "grade": "C",
+        "percentile": 36.8,
         "sub_metrics": [
           {
+            "label": "Rebatidas",
+            "percentile": 14.8,
+            "display_value": "3,6"
+          },
+          {
             "label": "Interceptações",
-            "percentile": 4.5,
-            "display_value": "3,7"
+            "percentile": 12.8,
+            "display_value": "1,5"
           },
           {
             "label": "Chutes Bloqueados",
-            "percentile": 89.1,
-            "display_value": "0,9"
+            "percentile": 96.7,
+            "display_value": "1,1"
+          },
+          {
+            "label": "Recuperações",
+            "percentile": 22.8,
+            "display_value": "11,0"
           }
         ],
         "stats": []
@@ -73,21 +83,27 @@
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
         "grade": "C+",
-        "percentile": 53.1,
+        "percentile": 52.3,
         "pair_badge": [
-          100.0,
-          53.1
+          93.3,
+          11.7,
+          52.3
         ],
         "sub_metrics": [
           {
             "label": "Erros Totais",
-            "percentile": 100.0,
-            "display_value": "0"
+            "percentile": 93.3,
+            "display_value": "1"
+          },
+          {
+            "label": "Ações sem Bola/90",
+            "percentile": 11.7,
+            "display_value": "19,7"
           },
           {
             "label": "Índice de Eficiência",
-            "percentile": 53.1,
-            "display_value": "-0,0"
+            "percentile": 52.3,
+            "display_value": "+0,1"
           }
         ],
         "stats": []
@@ -189,11 +205,11 @@
       {
         "label": "Estilo de defesa",
         "kind": "construction_share",
-        "grade": "D",
-        "percentile": 14.1,
-        "display_value": "1,72",
-        "share_pct": 14.1,
-        "pool_avg_pct": 2.3,
+        "grade": "C",
+        "percentile": 44.5,
+        "display_value": "0,72",
+        "share_pct": 44.5,
+        "pool_avg_pct": 0.8,
         "scale_max_pct": 100.0,
         "stats": [],
         "bar_key": "def_contact_style",
@@ -204,7 +220,7 @@
         "label": "Disciplina defensiva",
         "kind": "construction_share",
         "grade": "C+",
-        "percentile": 53.1,
+        "percentile": 52.3,
         "display_value": "36%",
         "share_pct": 36.2,
         "pool_avg_pct": 0.9,
@@ -285,12 +301,329 @@
   "scatter": {
     "duelos_def": 3.91,
     "confrontos_of": 0.8900000000000001,
-    "intervencoes": 0.0,
+    "intervencoes": 1.4754098360655739,
     "construcao": 23.4375,
     "duelo_ar": 32.78688524590164,
-    "contencao": 4.62962962962963,
+    "contencao": 13.223140495867769,
     "ofensividade": 52.75590551181102,
     "passes_prog": 7.99
   },
-  "hybrid_lean": "+ Defensivo"
+  "hybrid_lean": "+ Defensivo",
+  "transfermarkt": {
+    "id": "457542",
+    "photo": "/photos/897147.webp",
+    "market_value": "€ 50 mil",
+    "market_value_eur": 50000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "17 dia(s)",
+    "on_loan_from": null,
+    "club": "CA Agropecuario",
+    "profile_url": "https://www.transfermarkt.com.br/matias-molina/profil/spieler/457542",
+    "foot": "Destro",
+    "height": 181,
+    "matched_name": "Matías Molina",
+    "match_score": 111.0
+  },
+  "sofascore_id": "897147",
+  "sofascore_rating": {
+    "avg": 6.76,
+    "games": 8
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 9,
+    "starts": 6,
+    "minutes": 473,
+    "rating": 6.76,
+    "rating_games": 8,
+    "roles": [
+      {
+        "code": "CB_C",
+        "label": "Zagueiro central",
+        "games": 3,
+        "starts": 3,
+        "minutes": 239,
+        "share": 50.5,
+        "x": 24.5,
+        "y": 49.0,
+        "rating": 6.97,
+        "formation": "5-4-1"
+      },
+      {
+        "code": "CB_R",
+        "label": "Zagueiro pela direita",
+        "games": 3,
+        "starts": 2,
+        "minutes": 137,
+        "share": 29.0,
+        "x": 35.2,
+        "y": 23.5,
+        "rating": 6.57,
+        "formation": "5-3-2"
+      },
+      {
+        "code": "RB",
+        "label": "Lateral-direito",
+        "games": 1,
+        "starts": 1,
+        "minutes": 67,
+        "share": 14.2,
+        "x": 53.8,
+        "y": 14.4,
+        "rating": 6.8,
+        "formation": "4-1-3-2"
+      },
+      {
+        "code": "CB_L",
+        "label": "Zagueiro pela esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 29,
+        "share": 6.1,
+        "x": 47.6,
+        "y": 65.5,
+        "rating": 6.7,
+        "formation": null
+      },
+      {
+        "code": "ST",
+        "label": "Centroavante",
+        "games": 1,
+        "starts": 0,
+        "minutes": 1,
+        "share": 0.2,
+        "x": null,
+        "y": null,
+        "rating": null,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "5-4-1",
+        "slot": 3,
+        "code": "CB_C",
+        "side": null,
+        "label": "Zagueiro central",
+        "games": 3,
+        "starts": 3,
+        "minutes": 239,
+        "share": 50.5,
+        "rating": 6.97,
+        "pts": [
+          [
+            8.7,
+            46.8
+          ],
+          [
+            43.0,
+            16.2
+          ],
+          [
+            29.4,
+            30.1
+          ],
+          [
+            24.6,
+            49.1
+          ],
+          [
+            33.3,
+            72.2
+          ],
+          [
+            52.3,
+            88.5
+          ],
+          [
+            58.8,
+            31.6
+          ],
+          [
+            45.7,
+            53.2
+          ],
+          [
+            47.8,
+            57.4
+          ],
+          [
+            60.9,
+            76.2
+          ],
+          [
+            66.4,
+            48.9
+          ]
+        ]
+      },
+      {
+        "formation": "4-1-3-2",
+        "slot": 1,
+        "code": "RB",
+        "side": null,
+        "label": "Lateral-direito",
+        "games": 1,
+        "starts": 1,
+        "minutes": 67,
+        "share": 14.2,
+        "rating": 6.8,
+        "pts": [
+          [
+            8.0,
+            47.7
+          ],
+          [
+            53.8,
+            14.4
+          ],
+          [
+            37.8,
+            34.9
+          ],
+          [
+            35.9,
+            64.9
+          ],
+          [
+            46.6,
+            80.1
+          ],
+          [
+            47.1,
+            47.4
+          ],
+          [
+            67.3,
+            23.6
+          ],
+          [
+            56.3,
+            55.5
+          ],
+          [
+            70.9,
+            71.7
+          ],
+          [
+            56.1,
+            43.1
+          ],
+          [
+            63.5,
+            53.3
+          ]
+        ]
+      },
+      {
+        "formation": "4-1-3-2",
+        "slot": 2,
+        "code": "CB_R",
+        "side": null,
+        "label": "Zagueiro pela direita",
+        "games": 1,
+        "starts": 1,
+        "minutes": 66,
+        "share": 14.0,
+        "rating": 7.0,
+        "pts": [
+          [
+            11.9,
+            47.3
+          ],
+          [
+            47.2,
+            20.7
+          ],
+          [
+            27.7,
+            27.6
+          ],
+          [
+            29.8,
+            68.4
+          ],
+          [
+            44.5,
+            79.0
+          ],
+          [
+            36.1,
+            49.4
+          ],
+          [
+            58.5,
+            26.1
+          ],
+          [
+            51.2,
+            40.6
+          ],
+          [
+            54.0,
+            66.9
+          ],
+          [
+            59.8,
+            50.2
+          ],
+          [
+            61.6,
+            49.6
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        38.1,
+        19.3,
+        1,
+        46
+      ],
+      [
+        53.8,
+        14.4,
+        2,
+        67
+      ],
+      [
+        49.8,
+        20.6,
+        1,
+        25
+      ],
+      [
+        24.8,
+        42.2,
+        0,
+        90
+      ],
+      [
+        25.3,
+        50.5,
+        0,
+        59
+      ],
+      [
+        23.6,
+        54.7,
+        0,
+        90
+      ],
+      [
+        47.6,
+        65.5,
+        3,
+        29
+      ],
+      [
+        27.7,
+        27.6,
+        1,
+        66
+      ]
+    ],
+    "league": "Primera Nacional"
+  }
 }

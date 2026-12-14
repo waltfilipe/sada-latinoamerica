@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 39.0,
     "ofensividade": 39.0,
-    "def1v1": 40.0,
+    "def1v1": 7.0,
     "contencao": 57.0,
     "duelo_aereo": 18.0
   },
@@ -407,5 +407,20 @@
       "alvo": 6.2,
       "movel": 6.5
     }
+  },
+  "transfermarkt": {
+    "id": "1375947",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1375947-1775064239.jpg",
+    "market_value": "€ 75 mil",
+    "market_value_eur": 75000,
+    "contract_until": null,
+    "contract_remaining": null,
+    "on_loan_from": null,
+    "club": "CA Ferrocarril Midland",
+    "profile_url": "https://www.transfermarkt.com.br/ezequiel-bulacio/profil/spieler/1375947",
+    "foot": "Destro",
+    "height": 192,
+    "matched_name": "Ezequiel Bulacio",
+    "match_score": 78.5
   }
 }

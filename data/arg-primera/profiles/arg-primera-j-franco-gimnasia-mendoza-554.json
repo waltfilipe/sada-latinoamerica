@@ -13,29 +13,29 @@
   "minutes_pct": 17.8,
   "goals": 0,
   "assists": 0,
-  "rating": 6.2,
+  "rating": 6.3,
   "ratings": {
-    "geral": 6.2,
-    "defensivo": 5.8,
+    "geral": 6.3,
+    "defensivo": 5.6,
     "construtor": 6.1,
-    "ofensivo": 5.6
+    "ofensivo": 5.7
   },
   "ranks": {
-    "geral": 168,
-    "defensivo": 158,
+    "geral": 166,
+    "defensivo": 165,
     "construtor": 133,
-    "ofensivo": 162
+    "ofensivo": 159
   },
-  "profile": "Defensivo",
+  "profile": "Ofensivo",
   "profile_shares": {
-    "defensivo": 67.0,
-    "construtor": 11.0,
-    "ofensivo": 22.0
+    "defensivo": 10.0,
+    "construtor": 14.0,
+    "ofensivo": 76.0
   },
   "tendencies": {
     "construcao": 8.0,
     "ofensividade": 30.0,
-    "def1v1": 18.0,
+    "def1v1": 1.0,
     "contencao": 100.0,
     "duelo_aereo": 5.0
   },
@@ -62,20 +62,30 @@
         "efficiency_value": "57%"
       },
       {
-        "label": "Ações Defensivas",
+        "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
         "grade": "D",
-        "percentile": 14.8,
+        "percentile": 2.2,
         "sub_metrics": [
           {
+            "label": "Rebatidas",
+            "percentile": 1.1,
+            "display_value": "0,5"
+          },
+          {
             "label": "Interceptações",
-            "percentile": 6.5,
-            "display_value": "3,2"
+            "percentile": 1.1,
+            "display_value": "0,4"
           },
           {
             "label": "Chutes Bloqueados",
-            "percentile": 23.1,
+            "percentile": 0.0,
             "display_value": "0,1"
+          },
+          {
+            "label": "Recuperações",
+            "percentile": 6.5,
+            "display_value": "3,0"
           }
         ],
         "stats": []
@@ -87,6 +97,7 @@
         "percentile": 0.0,
         "pair_badge": [
           100.0,
+          0.0,
           0.0
         ],
         "sub_metrics": [
@@ -96,9 +107,14 @@
             "display_value": "0"
           },
           {
+            "label": "Ações sem Bola/90",
+            "percentile": 0.0,
+            "display_value": "7,1"
+          },
+          {
             "label": "Índice de Eficiência",
             "percentile": 0.0,
-            "display_value": "-2,7"
+            "display_value": "-3,2"
           }
         ],
         "stats": []
@@ -202,9 +218,9 @@
         "kind": "construction_share",
         "grade": "A",
         "percentile": 100.0,
-        "display_value": "9,20",
+        "display_value": "5,58",
         "share_pct": 100.0,
-        "pool_avg_pct": 4.1,
+        "pool_avg_pct": 1.5,
         "scale_max_pct": 100.0,
         "stats": [],
         "bar_key": "def_contact_style",
@@ -463,19 +479,342 @@
   },
   "cluster": {
     "family": "laterais",
-    "archetype": "Defensivo",
-    "archetype_label": "Defensivo",
+    "archetype": "Ofensivo",
+    "archetype_label": "Ofensivo",
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "defensivo": 67.0,
-      "construtor": 10.7,
-      "ofensivo": 22.2
+      "defensivo": 10.4,
+      "construtor": 13.5,
+      "ofensivo": 76.1
     },
     "ratings": {
-      "defensivo": 5.8,
+      "defensivo": 5.6,
       "construtor": 6.1,
-      "ofensivo": 5.6
+      "ofensivo": 5.7
     }
+  },
+  "transfermarkt": {
+    "id": "331245",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/331245-1717079603.jpeg",
+    "market_value": "€ 100 mil",
+    "market_value_eur": 100000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "17 dia(s)",
+    "on_loan_from": null,
+    "club": "CA Gimnasia y Esgrima (Mendoza)",
+    "profile_url": "https://www.transfermarkt.com.br/juan-franco/profil/spieler/331245",
+    "foot": "Destro",
+    "height": 176,
+    "matched_name": "Juan Franco",
+    "match_score": 111.0
+  },
+  "sofascore_id": "926812",
+  "sofascore_rating": {
+    "avg": 6.51,
+    "games": 11
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 12,
+    "starts": 9,
+    "minutes": 657,
+    "rating": 6.51,
+    "rating_games": 11,
+    "roles": [
+      {
+        "code": "RB",
+        "label": "Lateral-direito",
+        "games": 9,
+        "starts": 8,
+        "minutes": 564,
+        "share": 85.8,
+        "x": 46.4,
+        "y": 12.7,
+        "rating": 6.42,
+        "formation": "4-4-2"
+      },
+      {
+        "code": "RWB",
+        "label": "Ala direito",
+        "games": 1,
+        "starts": 1,
+        "minutes": 79,
+        "share": 12.0,
+        "x": 44.5,
+        "y": 15.1,
+        "rating": 7.0,
+        "formation": "5-3-2"
+      },
+      {
+        "code": "LM",
+        "label": "Meia pela esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 13,
+        "share": 2.0,
+        "x": 11.6,
+        "y": 10.6,
+        "rating": 6.8,
+        "formation": null
+      },
+      {
+        "code": "CM",
+        "label": "Meio-campista",
+        "games": 1,
+        "starts": 0,
+        "minutes": 1,
+        "share": 0.2,
+        "x": null,
+        "y": null,
+        "rating": null,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-4-2",
+        "slot": 1,
+        "code": "RB",
+        "side": null,
+        "label": "Lateral-direito",
+        "games": 3,
+        "starts": 3,
+        "minutes": 180,
+        "share": 27.4,
+        "rating": 6.73,
+        "pts": [
+          [
+            9.7,
+            48.5
+          ],
+          [
+            43.2,
+            12.5
+          ],
+          [
+            26.7,
+            38.2
+          ],
+          [
+            26.3,
+            65.6
+          ],
+          [
+            44.4,
+            84.4
+          ],
+          [
+            49.8,
+            27.2
+          ],
+          [
+            47.0,
+            43.7
+          ],
+          [
+            39.5,
+            55.1
+          ],
+          [
+            52.3,
+            61.3
+          ],
+          [
+            63.5,
+            47.2
+          ],
+          [
+            59.6,
+            51.2
+          ]
+        ]
+      },
+      {
+        "formation": "4-1-4-1",
+        "slot": 1,
+        "code": "RB",
+        "side": null,
+        "label": "Lateral-direito",
+        "games": 2,
+        "starts": 2,
+        "minutes": 151,
+        "share": 23.0,
+        "rating": 5.85,
+        "pts": [
+          [
+            10.9,
+            49.4
+          ],
+          [
+            46.5,
+            14.1
+          ],
+          [
+            28.9,
+            35.0
+          ],
+          [
+            30.1,
+            68.0
+          ],
+          [
+            41.6,
+            83.9
+          ],
+          [
+            40.2,
+            50.0
+          ],
+          [
+            53.8,
+            30.8
+          ],
+          [
+            54.1,
+            36.7
+          ],
+          [
+            51.7,
+            73.6
+          ],
+          [
+            60.3,
+            76.3
+          ],
+          [
+            61.7,
+            50.3
+          ]
+        ]
+      },
+      {
+        "formation": "4-3-3",
+        "slot": 1,
+        "code": "RB",
+        "side": null,
+        "label": "Lateral-direito",
+        "games": 1,
+        "starts": 1,
+        "minutes": 90,
+        "share": 13.7,
+        "rating": 6.5,
+        "pts": [
+          [
+            10.6,
+            50.2
+          ],
+          [
+            43.7,
+            10.9
+          ],
+          [
+            27.7,
+            29.7
+          ],
+          [
+            26.9,
+            66.5
+          ],
+          [
+            38.1,
+            84.8
+          ],
+          [
+            56.9,
+            38.9
+          ],
+          [
+            42.9,
+            48.7
+          ],
+          [
+            56.2,
+            60.9
+          ],
+          [
+            55.7,
+            20.6
+          ],
+          [
+            61.6,
+            53.0
+          ],
+          [
+            47.3,
+            67.6
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        11.6,
+        10.6,
+        2,
+        13
+      ],
+      [
+        51.9,
+        10.2,
+        0,
+        61
+      ],
+      [
+        48.7,
+        12.6,
+        0,
+        74
+      ],
+      [
+        28.9,
+        14.6,
+        0,
+        45
+      ],
+      [
+        44.2,
+        15.1,
+        0,
+        84
+      ],
+      [
+        40.8,
+        19.0,
+        0,
+        45
+      ],
+      [
+        43.7,
+        10.9,
+        0,
+        90
+      ],
+      [
+        53.5,
+        9.4,
+        0,
+        88
+      ],
+      [
+        44.5,
+        15.1,
+        1,
+        79
+      ],
+      [
+        48.8,
+        13.0,
+        0,
+        67
+      ],
+      [
+        62.7,
+        17.4,
+        0,
+        10
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

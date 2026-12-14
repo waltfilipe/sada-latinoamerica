@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 4.0,
     "ofensividade": 57.0,
-    "def1v1": 38.0,
+    "def1v1": 0.0,
     "contencao": 7.0,
     "duelo_aereo": 61.0
   },
@@ -407,5 +407,20 @@
       "alvo": 6.0,
       "movel": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "1447326",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1447326-1771517843.jpeg",
+    "market_value": null,
+    "market_value_eur": null,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "17 dia(s)",
+    "on_loan_from": "Deportivo Capiatá",
+    "club": "CA All Boys",
+    "profile_url": "https://www.transfermarkt.com.br/ulices-delgado/profil/spieler/1447326",
+    "foot": "Destro",
+    "height": 186,
+    "matched_name": "Ulices Delgado",
+    "match_score": 78.5
   }
 }

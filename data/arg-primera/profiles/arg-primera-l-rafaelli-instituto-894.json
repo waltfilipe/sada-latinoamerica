@@ -54,10 +54,18 @@
       {
         "label": "Ações Defensivas",
         "kind": "metric",
-        "grade": "C",
-        "percentile": 44.8,
+        "grade": "C+",
+        "percentile": 45.3,
         "stats": [],
-        "display_value": "2,8"
+        "display_value": "1,1"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "2,3"
       }
     ],
     "construcao": [
@@ -395,5 +403,20 @@
       "meia_ponta": 6.4,
       "ruptura": 6.3
     }
+  },
+  "transfermarkt": {
+    "id": "1402952",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1402952-1771008192.png",
+    "market_value": "€ 400 mil",
+    "market_value_eur": 400000,
+    "contract_until": "2028-12-31",
+    "contract_remaining": "2 anos",
+    "on_loan_from": null,
+    "club": "Instituto ACC",
+    "profile_url": "https://www.transfermarkt.com.br/luca-rafaelli/profil/spieler/1402952",
+    "foot": null,
+    "height": null,
+    "matched_name": "Luca Rafaelli",
+    "match_score": 107.0
   }
 }

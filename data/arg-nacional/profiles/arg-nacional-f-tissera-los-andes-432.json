@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 25.0,
     "ofensividade": 36.0,
-    "def1v1": 50.0,
+    "def1v1": 1.0,
     "contencao": 41.0,
     "duelo_aereo": 73.0
   },
@@ -407,5 +407,20 @@
       "alvo": 6.7,
       "movel": 6.5
     }
+  },
+  "transfermarkt": {
+    "id": "864739",
+    "photo": null,
+    "market_value": "€ 10 mil",
+    "market_value_eur": 10000,
+    "contract_until": null,
+    "contract_remaining": null,
+    "on_loan_from": null,
+    "club": "CA Los Andes",
+    "profile_url": "https://www.transfermarkt.com.br/franco-tisera/profil/spieler/864739",
+    "foot": "Destro",
+    "height": 188,
+    "matched_name": "Franco Tisera",
+    "match_score": 78.5
   }
 }

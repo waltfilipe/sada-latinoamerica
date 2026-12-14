@@ -55,9 +55,17 @@
         "label": "Ações Defensivas",
         "kind": "metric",
         "grade": "A",
-        "percentile": 85.7,
+        "percentile": 99.2,
         "stats": [],
-        "display_value": "3,8"
+        "display_value": "4,2"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 100.0,
+        "stats": [],
+        "display_value": "11,3"
       }
     ],
     "construcao": [
@@ -395,5 +403,20 @@
       "meia_ponta": 6.2,
       "ruptura": 6.2
     }
+  },
+  "transfermarkt": {
+    "id": "1131421",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1131421-1739373893.JPG",
+    "market_value": "€ 75 mil",
+    "market_value_eur": 75000,
+    "contract_until": "2028-12-31",
+    "contract_remaining": "2 anos",
+    "on_loan_from": null,
+    "club": "CD Godoy Cruz Antonio Tomba",
+    "profile_url": "https://www.transfermarkt.com.br/agustin-valverde/profil/spieler/1131421",
+    "foot": "Destro",
+    "height": 175,
+    "matched_name": "Agustín Valverde",
+    "match_score": 78.5
   }
 }

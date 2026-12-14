@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 0.0,
     "ofensividade": 64.0,
-    "def1v1": 90.0,
+    "def1v1": 88.0,
     "contencao": 100.0,
     "duelo_aereo": 35.0
   },
@@ -407,5 +407,366 @@
       "alvo": 6.3,
       "movel": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "1124285",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1124285-1770654069.png",
+    "market_value": "€ 275 mil",
+    "market_value_eur": 275000,
+    "contract_until": null,
+    "contract_remaining": null,
+    "on_loan_from": null,
+    "club": "CD O'Higgins",
+    "profile_url": "https://www.transfermarkt.com.br/david-fernandez/profil/spieler/1124285",
+    "foot": "Destro",
+    "height": 185,
+    "matched_name": "David Fernández",
+    "match_score": 111.0
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 63.0,
+        "y": 8.0
+      },
+      {
+        "x": 63.0,
+        "y": 66.0
+      },
+      {
+        "x": 78.0,
+        "y": 10.0
+      },
+      {
+        "x": 8.0,
+        "y": 52.0
+      },
+      {
+        "x": 5.0,
+        "y": 50.0
+      },
+      {
+        "x": 49.0,
+        "y": 50.0
+      },
+      {
+        "x": 61.0,
+        "y": 57.0
+      },
+      {
+        "x": 65.0,
+        "y": 81.0
+      },
+      {
+        "x": 54.0,
+        "y": 47.0
+      },
+      {
+        "x": 75.0,
+        "y": 50.0
+      },
+      {
+        "x": 75.0,
+        "y": 6.0
+      },
+      {
+        "x": 3.0,
+        "y": 56.0
+      },
+      {
+        "x": 50.0,
+        "y": 41.0
+      },
+      {
+        "x": 50.0,
+        "y": 49.0
+      },
+      {
+        "x": 53.0,
+        "y": 42.0
+      },
+      {
+        "x": 90.0,
+        "y": 54.0
+      },
+      {
+        "x": 31.0,
+        "y": 93.0
+      },
+      {
+        "x": 55.0,
+        "y": 23.0
+      },
+      {
+        "x": 73.0,
+        "y": 19.0
+      },
+      {
+        "x": 68.0,
+        "y": 14.0
+      },
+      {
+        "x": 68.0,
+        "y": 52.0
+      },
+      {
+        "x": 93.0,
+        "y": 27.0
+      }
+    ],
+    "point_count": 22,
+    "image_url": null
+  },
+  "sofascore_id": "1516627",
+  "sofascore_rating": {
+    "avg": 6.4,
+    "games": 3
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 3,
+    "starts": 0,
+    "minutes": 47,
+    "rating": 6.4,
+    "rating_games": 3,
+    "roles": [
+      {
+        "code": "LWB",
+        "label": "Ala esquerdo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 29,
+        "share": 61.7,
+        "x": 58.7,
+        "y": 59.4,
+        "rating": 6.4,
+        "formation": null
+      },
+      {
+        "code": "RWB",
+        "label": "Ala direito",
+        "games": 1,
+        "starts": 0,
+        "minutes": 10,
+        "share": 21.3,
+        "x": 69.3,
+        "y": 27.8,
+        "rating": 6.3,
+        "formation": null
+      },
+      {
+        "code": "LW",
+        "label": "Ponta-esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 8,
+        "share": 17.0,
+        "x": 41.3,
+        "y": 34.4,
+        "rating": 6.5,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "3-4-2-1",
+        "slot": 7,
+        "code": "LWB",
+        "side": null,
+        "label": "Ala esquerdo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 29,
+        "share": 61.7,
+        "rating": 6.4,
+        "pts": [
+          [
+            9.1,
+            47.7
+          ],
+          [
+            42.7,
+            20.7
+          ],
+          [
+            33.4,
+            47.8
+          ],
+          [
+            45.0,
+            76.5
+          ],
+          [
+            56.4,
+            11.5
+          ],
+          [
+            43.8,
+            37.5
+          ],
+          [
+            51.1,
+            60.3
+          ],
+          [
+            61.3,
+            89.5
+          ],
+          [
+            60.2,
+            32.6
+          ],
+          [
+            72.2,
+            52.8
+          ],
+          [
+            67.4,
+            52.2
+          ]
+        ]
+      },
+      {
+        "formation": "3-4-2-1",
+        "slot": 4,
+        "code": "RWB",
+        "side": null,
+        "label": "Ala direito",
+        "games": 1,
+        "starts": 0,
+        "minutes": 10,
+        "share": 21.3,
+        "rating": 6.3,
+        "pts": [
+          [
+            10.5,
+            50.6
+          ],
+          [
+            34.9,
+            22.1
+          ],
+          [
+            31.0,
+            43.7
+          ],
+          [
+            30.7,
+            72.0
+          ],
+          [
+            49.4,
+            15.2
+          ],
+          [
+            40.2,
+            48.7
+          ],
+          [
+            47.2,
+            54.4
+          ],
+          [
+            47.8,
+            83.7
+          ],
+          [
+            48.3,
+            29.0
+          ],
+          [
+            67.0,
+            65.3
+          ],
+          [
+            52.8,
+            48.1
+          ]
+        ]
+      },
+      {
+        "formation": "3-4-3",
+        "slot": 10,
+        "code": "LW",
+        "side": null,
+        "label": "Ponta-esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 8,
+        "share": 17.0,
+        "rating": 6.5,
+        "pts": [
+          [
+            7.1,
+            44.9
+          ],
+          [
+            30.2,
+            22.2
+          ],
+          [
+            28.6,
+            43.2
+          ],
+          [
+            26.0,
+            70.4
+          ],
+          [
+            52.9,
+            15.1
+          ],
+          [
+            45.9,
+            39.3
+          ],
+          [
+            40.4,
+            63.0
+          ],
+          [
+            33.8,
+            84.9
+          ],
+          [
+            46.1,
+            30.6
+          ],
+          [
+            58.9,
+            52.6
+          ],
+          [
+            51.6,
+            67.8
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        41.3,
+        34.4,
+        2,
+        8
+      ],
+      [
+        58.7,
+        59.4,
+        0,
+        29
+      ],
+      [
+        69.3,
+        27.8,
+        1,
+        10
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

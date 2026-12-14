@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 0.0,
     "ofensividade": 86.0,
-    "def1v1": 96.0,
+    "def1v1": 88.0,
     "contencao": 94.0,
     "duelo_aereo": 49.0
   },
@@ -407,5 +407,384 @@
       "alvo": 6.3,
       "movel": 6.6
     }
+  },
+  "transfermarkt": {
+    "id": "1022385",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1022385-1776251360.png",
+    "market_value": "€ 225 mil",
+    "market_value_eur": 225000,
+    "contract_until": "2027-06-30",
+    "contract_remaining": "6 meses",
+    "on_loan_from": "CA Rosario Central",
+    "club": "CD Godoy Cruz Antonio Tomba",
+    "profile_url": "https://www.transfermarkt.com.br/fabricio-oviedo/profil/spieler/1022385",
+    "foot": "Destro",
+    "height": 175,
+    "matched_name": "Fabricio Oviedo",
+    "match_score": 107.0
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 61.0,
+        "y": 73.0
+      },
+      {
+        "x": 61.0,
+        "y": 79.0
+      },
+      {
+        "x": 8.0,
+        "y": 41.0
+      },
+      {
+        "x": 66.0,
+        "y": 90.0
+      },
+      {
+        "x": 90.0,
+        "y": 8.0
+      },
+      {
+        "x": 64.0,
+        "y": 11.0
+      },
+      {
+        "x": 37.0,
+        "y": 17.0
+      },
+      {
+        "x": 76.0,
+        "y": 65.0
+      },
+      {
+        "x": 86.0,
+        "y": 13.0
+      },
+      {
+        "x": 23.0,
+        "y": 30.0
+      },
+      {
+        "x": 91.0,
+        "y": 20.0
+      },
+      {
+        "x": 60.0,
+        "y": 65.0
+      },
+      {
+        "x": 43.0,
+        "y": 18.0
+      },
+      {
+        "x": 58.0,
+        "y": 88.0
+      },
+      {
+        "x": 54.0,
+        "y": 26.0
+      },
+      {
+        "x": 44.0,
+        "y": 47.0
+      },
+      {
+        "x": 44.0,
+        "y": 87.0
+      },
+      {
+        "x": 55.0,
+        "y": 20.0
+      },
+      {
+        "x": 51.0,
+        "y": 15.0
+      },
+      {
+        "x": 50.0,
+        "y": 49.0
+      },
+      {
+        "x": 50.0,
+        "y": 25.0
+      },
+      {
+        "x": 34.0,
+        "y": 76.0
+      },
+      {
+        "x": 59.0,
+        "y": 31.0
+      },
+      {
+        "x": 9.0,
+        "y": 35.0
+      },
+      {
+        "x": 57.0,
+        "y": 35.0
+      },
+      {
+        "x": 57.0,
+        "y": 64.0
+      },
+      {
+        "x": 56.0,
+        "y": 6.0
+      },
+      {
+        "x": 56.0,
+        "y": 34.0
+      },
+      {
+        "x": 31.0,
+        "y": 65.0
+      },
+      {
+        "x": 47.0,
+        "y": 39.0
+      },
+      {
+        "x": 62.0,
+        "y": 58.0
+      },
+      {
+        "x": 88.0,
+        "y": 51.0
+      },
+      {
+        "x": 82.0,
+        "y": 84.0
+      },
+      {
+        "x": 75.0,
+        "y": 71.0
+      }
+    ],
+    "point_count": 34,
+    "image_url": null
+  },
+  "sofascore_id": "1382064",
+  "sofascore_rating": {
+    "avg": 6.6,
+    "games": 1
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 3,
+    "starts": 1,
+    "minutes": 73,
+    "rating": 6.6,
+    "rating_games": 1,
+    "roles": [
+      {
+        "code": "ST",
+        "label": "Centroavante",
+        "games": 3,
+        "starts": 1,
+        "minutes": 73,
+        "share": 100.0,
+        "x": 53.5,
+        "y": 40.1,
+        "rating": 6.6,
+        "formation": "4-2-3-1"
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-2-3-1",
+        "slot": 10,
+        "code": "ST",
+        "side": null,
+        "label": "Centroavante",
+        "games": 1,
+        "starts": 1,
+        "minutes": 67,
+        "share": 91.8,
+        "rating": 6.6,
+        "pts": [
+          [
+            11.2,
+            44.9
+          ],
+          [
+            47.2,
+            13.1
+          ],
+          [
+            26.8,
+            33.5
+          ],
+          [
+            25.7,
+            54.4
+          ],
+          [
+            31.7,
+            79.5
+          ],
+          [
+            47.7,
+            33.4
+          ],
+          [
+            32.7,
+            59.5
+          ],
+          [
+            60.7,
+            22.6
+          ],
+          [
+            61.2,
+            57.9
+          ],
+          [
+            60.1,
+            73.7
+          ],
+          [
+            51.8,
+            38.4
+          ]
+        ]
+      },
+      {
+        "formation": "4-2-2-2",
+        "slot": 9,
+        "code": "ST",
+        "side": "R",
+        "label": "Atacante pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 5,
+        "share": 6.8,
+        "rating": null,
+        "pts": [
+          [
+            10.4,
+            42.6
+          ],
+          [
+            44.1,
+            21.8
+          ],
+          [
+            34.5,
+            35.5
+          ],
+          [
+            41.0,
+            73.3
+          ],
+          [
+            50.9,
+            82.6
+          ],
+          [
+            47.6,
+            37.3
+          ],
+          [
+            50.1,
+            62.0
+          ],
+          [
+            45.4,
+            19.1
+          ],
+          [
+            62.7,
+            34.5
+          ],
+          [
+            63.7,
+            41.1
+          ],
+          [
+            61.2,
+            57.9
+          ]
+        ]
+      },
+      {
+        "formation": "4-1-3-2",
+        "slot": 9,
+        "code": "ST",
+        "side": "R",
+        "label": "Atacante pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 1,
+        "share": 1.4,
+        "rating": null,
+        "pts": [
+          [
+            10.5,
+            54.4
+          ],
+          [
+            50.9,
+            18.7
+          ],
+          [
+            35.8,
+            31.9
+          ],
+          [
+            37.6,
+            65.5
+          ],
+          [
+            46.9,
+            84.8
+          ],
+          [
+            45.7,
+            38.0
+          ],
+          [
+            67.2,
+            26.1
+          ],
+          [
+            51.0,
+            66.4
+          ],
+          [
+            64.3,
+            60.8
+          ],
+          [
+            67.2,
+            43.2
+          ],
+          [
+            79.5,
+            55.4
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        51.8,
+        38.4,
+        0,
+        67
+      ],
+      [
+        75.9,
+        63.6,
+        0,
+        5
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

@@ -3,7 +3,7 @@
   "name": "N. Romano",
   "club": "Gimnasia Mendoza",
   "label": "N. Romano (Gimnasia Mendoza)",
-  "position": "Extremo Direito",
+  "position": "Extremo Esquerdo",
   "position_family": "extremos",
   "nationality": "Argentina",
   "birth_year": 1999,
@@ -58,6 +58,14 @@
         "percentile": 0.0,
         "stats": [],
         "display_value": "0,0"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 100.0,
+        "stats": [],
+        "display_value": "12,3"
       }
     ],
     "construcao": [
@@ -385,5 +393,208 @@
       "meia_ponta": 6.4,
       "ruptura": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "624095",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/624095-1745525551.jpeg",
+    "market_value": "€ 50 mil",
+    "market_value_eur": 50000,
+    "contract_until": "2027-12-31",
+    "contract_remaining": "1 ano",
+    "on_loan_from": null,
+    "club": "CA Gimnasia y Esgrima (Mendoza)",
+    "profile_url": "https://www.transfermarkt.com.br/nicolas-romano/profil/spieler/624095",
+    "foot": "Destro",
+    "height": 170,
+    "matched_name": "Nicolás Romano",
+    "match_score": 111.0
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 76.0,
+        "y": 3.0
+      },
+      {
+        "x": 90.0,
+        "y": 3.0
+      },
+      {
+        "x": 78.0,
+        "y": 4.0
+      },
+      {
+        "x": 96.0,
+        "y": 90.0
+      },
+      {
+        "x": 96.0,
+        "y": 91.0
+      },
+      {
+        "x": 71.0,
+        "y": 5.0
+      },
+      {
+        "x": 68.0,
+        "y": 4.0
+      },
+      {
+        "x": 75.0,
+        "y": 3.0
+      },
+      {
+        "x": 75.0,
+        "y": 32.0
+      },
+      {
+        "x": 63.0,
+        "y": 11.0
+      },
+      {
+        "x": 4.0,
+        "y": 3.0
+      },
+      {
+        "x": 5.0,
+        "y": 4.0
+      },
+      {
+        "x": 72.0,
+        "y": 5.0
+      },
+      {
+        "x": 69.0,
+        "y": 11.0
+      },
+      {
+        "x": 69.0,
+        "y": 10.0
+      },
+      {
+        "x": 62.0,
+        "y": 40.0
+      },
+      {
+        "x": 47.0,
+        "y": 42.0
+      },
+      {
+        "x": 70.0,
+        "y": 31.0
+      },
+      {
+        "x": 49.0,
+        "y": 50.0
+      }
+    ],
+    "point_count": 19,
+    "image_url": null
+  },
+  "sofascore_id": "974673",
+  "sofascore_rating": {
+    "avg": 6.4,
+    "games": 1
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 2,
+    "starts": 0,
+    "minutes": 22,
+    "rating": 6.4,
+    "rating_games": 1,
+    "roles": [
+      {
+        "code": "ST",
+        "label": "Centroavante",
+        "games": 2,
+        "starts": 0,
+        "minutes": 22,
+        "share": 100.0,
+        "x": 66.7,
+        "y": 19.0,
+        "rating": 6.4,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "5-3-2",
+        "slot": 10,
+        "code": "ST",
+        "side": "L",
+        "label": "Atacante pela esquerda",
+        "games": 2,
+        "starts": 0,
+        "minutes": 22,
+        "share": 100.0,
+        "rating": 6.4,
+        "pts": [
+          [
+            10.4,
+            49.5
+          ],
+          [
+            46.0,
+            12.6
+          ],
+          [
+            31.1,
+            26.1
+          ],
+          [
+            27.4,
+            52.5
+          ],
+          [
+            36.5,
+            80.3
+          ],
+          [
+            47.0,
+            88.8
+          ],
+          [
+            53.9,
+            34.9
+          ],
+          [
+            43.1,
+            47.5
+          ],
+          [
+            51.6,
+            64.5
+          ],
+          [
+            62.4,
+            42.9
+          ],
+          [
+            60.7,
+            64.7
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        67.0,
+        18.0,
+        0,
+        21
+      ],
+      [
+        61.0,
+        39.4,
+        0,
+        1
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

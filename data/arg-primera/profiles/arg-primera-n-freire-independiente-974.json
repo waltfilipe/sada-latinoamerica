@@ -17,25 +17,25 @@
   "ratings": {
     "geral": 6.2,
     "construcao": 4.8,
-    "defesa": 4.4,
+    "defesa": 5.1,
     "perfil": 1.6
   },
   "ranks": {
     "geral": 106,
     "construcao": 158,
-    "defesa": 158,
-    "perfil": 46
+    "defesa": 156,
+    "perfil": 43
   },
   "profile": null,
   "profile_shares": {
-    "construcao": 35.0,
-    "defesa": 65.0
+    "construcao": -928.0,
+    "defesa": 1028.0
   },
   "tendencies": {
     "construcao": 0.0,
     "ofensividade": 0.0,
     "def1v1": 0.0,
-    "contencao": 0.0,
+    "contencao": 100.0,
     "duelo_aereo": 0.0
   },
   "aspects": {
@@ -51,18 +51,28 @@
         "efficiency_value": "0%"
       },
       {
-        "label": "Ações Defensivas",
+        "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
-        "grade": "D",
-        "percentile": 0.0,
+        "grade": "C-",
+        "percentile": 25.0,
         "sub_metrics": [
           {
-            "label": "Interceptações",
+            "label": "Rebatidas",
             "percentile": 0.0,
             "display_value": "0,0"
           },
           {
+            "label": "Interceptações",
+            "percentile": 100.0,
+            "display_value": "3,8"
+          },
+          {
             "label": "Chutes Bloqueados",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Recuperações",
             "percentile": 0.0,
             "display_value": "0,0"
           }
@@ -73,10 +83,11 @@
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
         "grade": "C+",
-        "percentile": 51.4,
+        "percentile": 50.5,
         "pair_badge": [
           100.0,
-          51.4
+          0.0,
+          50.5
         ],
         "sub_metrics": [
           {
@@ -85,9 +96,14 @@
             "display_value": "0"
           },
           {
+            "label": "Ações sem Bola/90",
+            "percentile": 0.0,
+            "display_value": "3,8"
+          },
+          {
             "label": "Índice de Eficiência",
-            "percentile": 51.4,
-            "display_value": "-0,1"
+            "percentile": 50.5,
+            "display_value": "-0,0"
           }
         ],
         "stats": []
@@ -185,7 +201,7 @@
         "percentile": 0.0,
         "display_value": "0,00",
         "share_pct": 0.0,
-        "pool_avg_pct": 2.4,
+        "pool_avg_pct": 0.6,
         "scale_max_pct": 100.0,
         "stats": [],
         "bar_key": "def_contact_style",
@@ -196,7 +212,7 @@
         "label": "Disciplina defensiva",
         "kind": "construction_share",
         "grade": "C+",
-        "percentile": 51.4,
+        "percentile": 50.5,
         "display_value": "0%",
         "share_pct": 0.0,
         "pool_avg_pct": 0.8,
@@ -277,12 +293,181 @@
   "scatter": {
     "duelos_def": 0.0,
     "confrontos_of": 0.0,
-    "intervencoes": 0.0,
+    "intervencoes": 3.75,
     "construcao": 0.0,
     "duelo_ar": 0.0,
-    "contencao": 0.0,
+    "contencao": 100.0,
     "ofensividade": 0.0,
     "passes_prog": 0.0
   },
-  "hybrid_lean": null
+  "hybrid_lean": null,
+  "transfermarkt": {
+    "photo": "/photos/316414.webp"
+  },
+  "sofascore_id": "316414",
+  "sofascore_rating": {
+    "avg": 6.6,
+    "games": 2
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 2,
+    "starts": 0,
+    "minutes": 24,
+    "rating": 6.6,
+    "rating_games": 2,
+    "roles": [
+      {
+        "code": "AM",
+        "label": "Meia ofensivo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 14,
+        "share": 58.3,
+        "x": null,
+        "y": null,
+        "rating": 6.6,
+        "formation": null
+      },
+      {
+        "code": "CB_R",
+        "label": "Zagueiro pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 10,
+        "share": 41.7,
+        "x": 72.8,
+        "y": 58.9,
+        "rating": 6.6,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-2-3-1",
+        "slot": 8,
+        "code": "AM",
+        "side": null,
+        "label": "Meia ofensivo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 14,
+        "share": 58.3,
+        "rating": 6.6,
+        "pts": [
+          [
+            9.0,
+            50.5
+          ],
+          [
+            47.1,
+            15.3
+          ],
+          [
+            32.3,
+            48.3
+          ],
+          [
+            28.1,
+            63.6
+          ],
+          [
+            47.7,
+            84.2
+          ],
+          [
+            43.8,
+            50.0
+          ],
+          [
+            48.6,
+            59.3
+          ],
+          [
+            64.5,
+            22.9
+          ],
+          [
+            60.8,
+            74.3
+          ],
+          [
+            58.1,
+            77.6
+          ],
+          [
+            61.0,
+            52.8
+          ]
+        ]
+      },
+      {
+        "formation": "4-2-3-1",
+        "slot": 2,
+        "code": "CB_R",
+        "side": null,
+        "label": "Zagueiro pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 10,
+        "share": 41.7,
+        "rating": 6.6,
+        "pts": [
+          [
+            8.4,
+            50.0
+          ],
+          [
+            40.8,
+            13.5
+          ],
+          [
+            30.7,
+            28.6
+          ],
+          [
+            29.1,
+            63.5
+          ],
+          [
+            42.1,
+            82.8
+          ],
+          [
+            48.1,
+            33.9
+          ],
+          [
+            46.8,
+            56.0
+          ],
+          [
+            57.3,
+            21.5
+          ],
+          [
+            60.4,
+            55.0
+          ],
+          [
+            61.6,
+            73.3
+          ],
+          [
+            60.2,
+            54.5
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        72.8,
+        58.9,
+        1,
+        10
+      ]
+    ],
+    "league": "Liga Profesional"
+  }
 }

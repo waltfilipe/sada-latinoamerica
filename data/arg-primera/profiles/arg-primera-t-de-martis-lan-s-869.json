@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 0.0,
     "ofensividade": 43.0,
-    "def1v1": 67.0,
+    "def1v1": 88.0,
     "contencao": 26.0,
     "duelo_aereo": 32.0
   },
@@ -407,5 +407,478 @@
       "alvo": 6.3,
       "movel": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "1231230",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1231230-1762504512.jpg",
+    "market_value": "€ 125 mil",
+    "market_value_eur": 125000,
+    "contract_until": "2027-06-30",
+    "contract_remaining": "6 meses",
+    "on_loan_from": "CA Lanús",
+    "club": "Parma Calcio 1913",
+    "profile_url": "https://www.transfermarkt.com.br/thomas-de-martis/profil/spieler/1231230",
+    "foot": "Destro",
+    "height": 185,
+    "matched_name": "Thomás De Martis",
+    "match_score": 107.0
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 51.0,
+        "y": 91.0
+      },
+      {
+        "x": 64.0,
+        "y": 12.0
+      },
+      {
+        "x": 73.0,
+        "y": 11.0
+      },
+      {
+        "x": 72.0,
+        "y": 32.0
+      },
+      {
+        "x": 72.0,
+        "y": 85.0
+      },
+      {
+        "x": 92.0,
+        "y": 56.0
+      },
+      {
+        "x": 82.0,
+        "y": 90.0
+      },
+      {
+        "x": 82.0,
+        "y": 50.0
+      },
+      {
+        "x": 48.0,
+        "y": 40.0
+      },
+      {
+        "x": 48.0,
+        "y": 4.0
+      },
+      {
+        "x": 48.0,
+        "y": 86.0
+      },
+      {
+        "x": 75.0,
+        "y": 93.0
+      },
+      {
+        "x": 75.0,
+        "y": 17.0
+      },
+      {
+        "x": 81.0,
+        "y": 81.0
+      },
+      {
+        "x": 85.0,
+        "y": 59.0
+      },
+      {
+        "x": 71.0,
+        "y": 77.0
+      },
+      {
+        "x": 66.0,
+        "y": 72.0
+      },
+      {
+        "x": 66.0,
+        "y": 87.0
+      },
+      {
+        "x": 63.0,
+        "y": 79.0
+      },
+      {
+        "x": 34.0,
+        "y": 64.0
+      },
+      {
+        "x": 60.0,
+        "y": 51.0
+      },
+      {
+        "x": 60.0,
+        "y": 90.0
+      },
+      {
+        "x": 60.0,
+        "y": 55.0
+      },
+      {
+        "x": 62.0,
+        "y": 44.0
+      },
+      {
+        "x": 62.0,
+        "y": 79.0
+      },
+      {
+        "x": 67.0,
+        "y": 93.0
+      },
+      {
+        "x": 69.0,
+        "y": 92.0
+      },
+      {
+        "x": 69.0,
+        "y": 82.0
+      },
+      {
+        "x": 90.0,
+        "y": 10.0
+      },
+      {
+        "x": 78.0,
+        "y": 26.0
+      },
+      {
+        "x": 78.0,
+        "y": 94.0
+      },
+      {
+        "x": 68.0,
+        "y": 73.0
+      },
+      {
+        "x": 79.0,
+        "y": 38.0
+      },
+      {
+        "x": 91.0,
+        "y": 65.0
+      },
+      {
+        "x": 45.0,
+        "y": 7.0
+      },
+      {
+        "x": 58.0,
+        "y": 69.0
+      },
+      {
+        "x": 58.0,
+        "y": 11.0
+      },
+      {
+        "x": 30.0,
+        "y": 61.0
+      },
+      {
+        "x": 59.0,
+        "y": 77.0
+      },
+      {
+        "x": 59.0,
+        "y": 13.0
+      },
+      {
+        "x": 46.0,
+        "y": 37.0
+      },
+      {
+        "x": 93.0,
+        "y": 3.0
+      },
+      {
+        "x": 93.0,
+        "y": 10.0
+      },
+      {
+        "x": 56.0,
+        "y": 74.0
+      }
+    ],
+    "point_count": 44,
+    "image_url": null
+  },
+  "sofascore_id": "2082104",
+  "sofascore_rating": {
+    "avg": 6.34,
+    "games": 5
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 5,
+    "starts": 0,
+    "minutes": 92,
+    "rating": 6.34,
+    "rating_games": 5,
+    "roles": [
+      {
+        "code": "AM",
+        "label": "Meia ofensivo",
+        "games": 2,
+        "starts": 0,
+        "minutes": 57,
+        "share": 62.0,
+        "x": 69.6,
+        "y": 55.0,
+        "rating": 6.35,
+        "formation": null
+      },
+      {
+        "code": "LB",
+        "label": "Lateral-esquerdo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 14,
+        "share": 15.2,
+        "x": 73.5,
+        "y": 59.4,
+        "rating": 6.4,
+        "formation": null
+      },
+      {
+        "code": "LW",
+        "label": "Ponta-esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 13,
+        "share": 14.1,
+        "x": 65.3,
+        "y": 59.8,
+        "rating": 6.2,
+        "formation": null
+      },
+      {
+        "code": "ST",
+        "label": "Centroavante",
+        "games": 1,
+        "starts": 0,
+        "minutes": 8,
+        "share": 8.7,
+        "x": 67.7,
+        "y": 49.0,
+        "rating": 6.4,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-2-3-1",
+        "slot": 8,
+        "code": "AM",
+        "side": null,
+        "label": "Meia ofensivo",
+        "games": 2,
+        "starts": 0,
+        "minutes": 57,
+        "share": 62.0,
+        "rating": 6.35,
+        "pts": [
+          [
+            9.6,
+            47.4
+          ],
+          [
+            39.7,
+            16.6
+          ],
+          [
+            33.9,
+            38.5
+          ],
+          [
+            32.5,
+            71.5
+          ],
+          [
+            51.8,
+            87.3
+          ],
+          [
+            48.0,
+            44.2
+          ],
+          [
+            48.1,
+            58.4
+          ],
+          [
+            55.8,
+            26.3
+          ],
+          [
+            54.8,
+            48.6
+          ],
+          [
+            54.2,
+            72.2
+          ],
+          [
+            56.8,
+            53.7
+          ]
+        ]
+      },
+      {
+        "formation": "4-2-3-1",
+        "slot": 4,
+        "code": "LB",
+        "side": null,
+        "label": "Lateral-esquerdo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 14,
+        "share": 15.2,
+        "rating": 6.4,
+        "pts": [
+          [
+            10.1,
+            51.5
+          ],
+          [
+            41.3,
+            15.8
+          ],
+          [
+            30.9,
+            31.3
+          ],
+          [
+            25.4,
+            63.9
+          ],
+          [
+            43.0,
+            84.2
+          ],
+          [
+            39.8,
+            35.4
+          ],
+          [
+            43.1,
+            60.5
+          ],
+          [
+            46.1,
+            27.7
+          ],
+          [
+            49.9,
+            51.2
+          ],
+          [
+            48.6,
+            75.7
+          ],
+          [
+            55.0,
+            44.5
+          ]
+        ]
+      },
+      {
+        "formation": "4-2-3-1",
+        "slot": 9,
+        "code": "LW",
+        "side": null,
+        "label": "Ponta-esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 13,
+        "share": 14.1,
+        "rating": 6.2,
+        "pts": [
+          [
+            14.0,
+            48.5
+          ],
+          [
+            49.5,
+            14.0
+          ],
+          [
+            39.4,
+            31.0
+          ],
+          [
+            41.4,
+            70.6
+          ],
+          [
+            54.6,
+            87.9
+          ],
+          [
+            49.4,
+            45.6
+          ],
+          [
+            51.0,
+            57.2
+          ],
+          [
+            57.6,
+            27.7
+          ],
+          [
+            64.3,
+            36.4
+          ],
+          [
+            55.1,
+            66.5
+          ],
+          [
+            69.6,
+            62.7
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        73.5,
+        59.4,
+        1,
+        14
+      ],
+      [
+        73.8,
+        53.5,
+        0,
+        45
+      ],
+      [
+        53.7,
+        60.4,
+        0,
+        12
+      ],
+      [
+        65.3,
+        59.8,
+        2,
+        13
+      ],
+      [
+        67.7,
+        49.0,
+        3,
+        8
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

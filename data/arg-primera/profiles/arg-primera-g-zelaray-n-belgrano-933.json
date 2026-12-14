@@ -3,7 +3,7 @@
   "name": "G. Zelarayán",
   "club": "Belgrano",
   "label": "G. Zelarayán (Belgrano)",
-  "position": "Extremo Esquerdo",
+  "position": "Extremo Direito",
   "position_family": "extremos",
   "nationality": "Argentina",
   "birth_year": 2004,
@@ -54,10 +54,18 @@
       {
         "label": "Ações Defensivas",
         "kind": "metric",
-        "grade": "A",
-        "percentile": 95.4,
+        "grade": "D",
+        "percentile": 0.0,
         "stats": [],
-        "display_value": "4,2"
+        "display_value": "0,0"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 55.8,
+        "stats": [],
+        "display_value": "5,0"
       }
     ],
     "construcao": [
@@ -395,5 +403,378 @@
       "meia_ponta": 6.5,
       "ruptura": 6.4
     }
+  },
+  "transfermarkt": {
+    "id": "1292347",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1292347-1758832521.png",
+    "market_value": "€ 25 mil",
+    "market_value_eur": 25000,
+    "contract_until": "2027-12-31",
+    "contract_remaining": "1 ano",
+    "on_loan_from": null,
+    "club": "CA Belgrano",
+    "profile_url": "https://www.transfermarkt.com.br/gonzalo-zelarayan/profil/spieler/1292347",
+    "foot": "Canhoto",
+    "height": 179,
+    "matched_name": "Gonzalo Zelarayán",
+    "match_score": 111.0
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 30.0,
+        "y": 79.0
+      },
+      {
+        "x": 84.0,
+        "y": 24.0
+      },
+      {
+        "x": 84.0,
+        "y": 7.0
+      },
+      {
+        "x": 75.0,
+        "y": 14.0
+      },
+      {
+        "x": 75.0,
+        "y": 93.0
+      },
+      {
+        "x": 46.0,
+        "y": 16.0
+      },
+      {
+        "x": 46.0,
+        "y": 93.0
+      },
+      {
+        "x": 91.0,
+        "y": 99.0
+      },
+      {
+        "x": 95.0,
+        "y": 98.0
+      },
+      {
+        "x": 97.0,
+        "y": 95.0
+      },
+      {
+        "x": 97.0,
+        "y": 82.0
+      },
+      {
+        "x": 99.0,
+        "y": 0.0
+      },
+      {
+        "x": 93.0,
+        "y": 90.0
+      },
+      {
+        "x": 49.0,
+        "y": 89.0
+      },
+      {
+        "x": 92.0,
+        "y": 94.0
+      },
+      {
+        "x": 90.0,
+        "y": 93.0
+      },
+      {
+        "x": 90.0,
+        "y": 74.0
+      },
+      {
+        "x": 40.0,
+        "y": 79.0
+      },
+      {
+        "x": 74.0,
+        "y": 78.0
+      },
+      {
+        "x": 74.0,
+        "y": 92.0
+      },
+      {
+        "x": 88.0,
+        "y": 80.0
+      },
+      {
+        "x": 94.0,
+        "y": 100.0
+      },
+      {
+        "x": 28.0,
+        "y": 95.0
+      },
+      {
+        "x": 31.0,
+        "y": 69.0
+      },
+      {
+        "x": 31.0,
+        "y": 72.0
+      },
+      {
+        "x": 12.0,
+        "y": 95.0
+      },
+      {
+        "x": 70.0,
+        "y": 93.0
+      },
+      {
+        "x": 45.0,
+        "y": 93.0
+      },
+      {
+        "x": 56.0,
+        "y": 62.0
+      },
+      {
+        "x": 7.0,
+        "y": 57.0
+      },
+      {
+        "x": 1.0,
+        "y": 55.0
+      },
+      {
+        "x": 66.0,
+        "y": 47.0
+      },
+      {
+        "x": 66.0,
+        "y": 19.0
+      },
+      {
+        "x": 36.0,
+        "y": 49.0
+      },
+      {
+        "x": 22.0,
+        "y": 13.0
+      },
+      {
+        "x": 78.0,
+        "y": 27.0
+      },
+      {
+        "x": 62.0,
+        "y": 4.0
+      },
+      {
+        "x": 65.0,
+        "y": 0.0
+      },
+      {
+        "x": 69.0,
+        "y": 9.0
+      },
+      {
+        "x": 96.0,
+        "y": 28.0
+      },
+      {
+        "x": 80.0,
+        "y": 24.0
+      }
+    ],
+    "point_count": 41,
+    "image_url": null
+  },
+  "sofascore_id": "1835761",
+  "sofascore_rating": {
+    "avg": 6.43,
+    "games": 3
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 4,
+    "starts": 0,
+    "minutes": 36,
+    "rating": 6.43,
+    "rating_games": 3,
+    "roles": [
+      {
+        "code": "LW",
+        "label": "Ponta-esquerda",
+        "games": 3,
+        "starts": 0,
+        "minutes": 33,
+        "share": 91.7,
+        "x": 59.6,
+        "y": 62.7,
+        "rating": 6.43,
+        "formation": null
+      },
+      {
+        "code": "DM",
+        "label": "Volante",
+        "games": 1,
+        "starts": 0,
+        "minutes": 3,
+        "share": 8.3,
+        "x": 82.2,
+        "y": 55.3,
+        "rating": null,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-2-3-1",
+        "slot": 9,
+        "code": "LW",
+        "side": null,
+        "label": "Ponta-esquerda",
+        "games": 3,
+        "starts": 0,
+        "minutes": 33,
+        "share": 91.7,
+        "rating": 6.43,
+        "pts": [
+          [
+            10.3,
+            50.0
+          ],
+          [
+            40.6,
+            13.8
+          ],
+          [
+            29.5,
+            31.9
+          ],
+          [
+            32.5,
+            65.6
+          ],
+          [
+            41.9,
+            85.4
+          ],
+          [
+            43.0,
+            45.9
+          ],
+          [
+            48.9,
+            52.1
+          ],
+          [
+            51.6,
+            29.8
+          ],
+          [
+            59.9,
+            54.4
+          ],
+          [
+            54.1,
+            83.5
+          ],
+          [
+            60.0,
+            49.3
+          ]
+        ]
+      },
+      {
+        "formation": "4-2-3-1",
+        "slot": 6,
+        "code": "DM",
+        "side": "L",
+        "label": "Volante pela esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 3,
+        "share": 8.3,
+        "rating": null,
+        "pts": [
+          [
+            11.9,
+            50.0
+          ],
+          [
+            48.3,
+            15.2
+          ],
+          [
+            35.2,
+            33.4
+          ],
+          [
+            43.4,
+            68.3
+          ],
+          [
+            49.4,
+            85.8
+          ],
+          [
+            48.6,
+            44.8
+          ],
+          [
+            54.0,
+            52.1
+          ],
+          [
+            57.8,
+            19.9
+          ],
+          [
+            64.9,
+            58.0
+          ],
+          [
+            65.2,
+            58.6
+          ],
+          [
+            69.1,
+            40.4
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        82.2,
+        55.3,
+        1,
+        3
+      ],
+      [
+        75.5,
+        89.1,
+        0,
+        11
+      ],
+      [
+        40.9,
+        76.0,
+        0,
+        12
+      ],
+      [
+        64.5,
+        17.6,
+        0,
+        10
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

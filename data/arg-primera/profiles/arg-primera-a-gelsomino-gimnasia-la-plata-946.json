@@ -21,21 +21,21 @@
     "ofensivo": 6.3
   },
   "ranks": {
-    "geral": 68,
-    "defensivo": 52,
+    "geral": 69,
+    "defensivo": 50,
     "construtor": 74,
     "ofensivo": 104
   },
   "profile": "Defensivo",
   "profile_shares": {
-    "defensivo": 86.0,
-    "construtor": 8.0,
-    "ofensivo": 6.0
+    "defensivo": 98.0,
+    "construtor": 1.0,
+    "ofensivo": 1.0
   },
   "tendencies": {
     "construcao": 8.0,
     "ofensividade": 3.0,
-    "def1v1": 80.0,
+    "def1v1": 100.0,
     "contencao": 0.0,
     "duelo_aereo": 0.0
   },
@@ -62,20 +62,30 @@
         "efficiency_value": "0%"
       },
       {
-        "label": "Ações Defensivas",
+        "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
-        "grade": "D",
-        "percentile": 9.1,
+        "grade": "B-",
+        "percentile": 58.4,
         "sub_metrics": [
           {
+            "label": "Rebatidas",
+            "percentile": 100.0,
+            "display_value": "10,0"
+          },
+          {
             "label": "Interceptações",
-            "percentile": 18.2,
-            "display_value": "3,6"
+            "percentile": 97.8,
+            "display_value": "2,0"
           },
           {
             "label": "Chutes Bloqueados",
             "percentile": 0.0,
             "display_value": "0,0"
+          },
+          {
+            "label": "Recuperações",
+            "percentile": 35.9,
+            "display_value": "4,0"
           }
         ],
         "stats": []
@@ -84,10 +94,11 @@
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
         "grade": "B+",
-        "percentile": 84.9,
+        "percentile": 76.3,
         "pair_badge": [
           100.0,
-          84.9
+          100.0,
+          76.3
         ],
         "sub_metrics": [
           {
@@ -96,9 +107,14 @@
             "display_value": "0"
           },
           {
+            "label": "Ações sem Bola/90",
+            "percentile": 100.0,
+            "display_value": "23,2"
+          },
+          {
             "label": "Índice de Eficiência",
-            "percentile": 84.9,
-            "display_value": "+1,0"
+            "percentile": 76.3,
+            "display_value": "+0,6"
           }
         ],
         "stats": []
@@ -201,10 +217,10 @@
         "label": "Estilo de defesa",
         "kind": "construction_share",
         "grade": "D",
-        "percentile": 3.2,
-        "display_value": "2,33",
-        "share_pct": 3.2,
-        "pool_avg_pct": 4.1,
+        "percentile": 4.3,
+        "display_value": "0,93",
+        "share_pct": 4.3,
+        "pool_avg_pct": 1.5,
         "scale_max_pct": 100.0,
         "stats": [],
         "bar_key": "def_contact_style",
@@ -215,7 +231,7 @@
         "label": "Disciplina defensiva",
         "kind": "construction_share",
         "grade": "B+",
-        "percentile": 84.9,
+        "percentile": 76.3,
         "display_value": "98%",
         "share_pct": 98.5,
         "pool_avg_pct": 1.0,
@@ -468,14 +484,231 @@
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "defensivo": 86.5,
-      "construtor": 7.5,
-      "ofensivo": 5.9
+      "defensivo": 98.5,
+      "construtor": 0.9,
+      "ofensivo": 0.7
     },
     "ratings": {
-      "defensivo": 6.5,
+      "defensivo": 6.6,
       "construtor": 6.4,
       "ofensivo": 6.3
     }
+  },
+  "transfermarkt": {
+    "photo": "/photos/2359012.png"
+  },
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "tournament 155",
+    "points": [
+      {
+        "x": 26.0,
+        "y": 91.0
+      },
+      {
+        "x": 26.0,
+        "y": 64.0
+      },
+      {
+        "x": 66.0,
+        "y": 93.0
+      },
+      {
+        "x": 66.0,
+        "y": 79.0
+      },
+      {
+        "x": 28.0,
+        "y": 90.0
+      },
+      {
+        "x": 36.0,
+        "y": 61.0
+      },
+      {
+        "x": 36.0,
+        "y": 87.0
+      },
+      {
+        "x": 75.0,
+        "y": 100.0
+      },
+      {
+        "x": 94.0,
+        "y": 88.0
+      },
+      {
+        "x": 24.0,
+        "y": 85.0
+      },
+      {
+        "x": 42.0,
+        "y": 92.0
+      },
+      {
+        "x": 35.0,
+        "y": 89.0
+      },
+      {
+        "x": 35.0,
+        "y": 94.0
+      },
+      {
+        "x": 54.0,
+        "y": 93.0
+      },
+      {
+        "x": 13.0,
+        "y": 100.0
+      },
+      {
+        "x": 18.0,
+        "y": 93.0
+      },
+      {
+        "x": 65.0,
+        "y": 91.0
+      },
+      {
+        "x": 21.0,
+        "y": 93.0
+      },
+      {
+        "x": 23.0,
+        "y": 93.0
+      },
+      {
+        "x": 39.0,
+        "y": 93.0
+      },
+      {
+        "x": 31.0,
+        "y": 91.0
+      },
+      {
+        "x": 41.0,
+        "y": 69.0
+      },
+      {
+        "x": 12.0,
+        "y": 55.0
+      },
+      {
+        "x": 44.0,
+        "y": 96.0
+      },
+      {
+        "x": 30.0,
+        "y": 100.0
+      },
+      {
+        "x": 10.0,
+        "y": 91.0
+      },
+      {
+        "x": 17.0,
+        "y": 93.0
+      }
+    ],
+    "point_count": 27,
+    "image_url": null
+  },
+  "sofascore_id": "2359012",
+  "sofascore_rating": {
+    "avg": 6.3,
+    "games": 1
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 1,
+    "starts": 0,
+    "minutes": 45,
+    "rating": 6.3,
+    "rating_games": 1,
+    "roles": [
+      {
+        "code": "LB",
+        "label": "Lateral-esquerdo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 45,
+        "share": 100.0,
+        "x": 37.9,
+        "y": 87.4,
+        "rating": 6.3,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-2-3-1",
+        "slot": 4,
+        "code": "LB",
+        "side": null,
+        "label": "Lateral-esquerdo",
+        "games": 1,
+        "starts": 0,
+        "minutes": 45,
+        "share": 100.0,
+        "rating": 6.3,
+        "pts": [
+          [
+            9.1,
+            47.9
+          ],
+          [
+            35.0,
+            16.3
+          ],
+          [
+            29.4,
+            34.2
+          ],
+          [
+            24.6,
+            66.2
+          ],
+          [
+            30.2,
+            83.7
+          ],
+          [
+            34.9,
+            44.5
+          ],
+          [
+            48.8,
+            55.5
+          ],
+          [
+            51.0,
+            25.3
+          ],
+          [
+            52.7,
+            52.6
+          ],
+          [
+            51.0,
+            77.4
+          ],
+          [
+            63.9,
+            49.3
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        37.9,
+        87.4,
+        0,
+        45
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }

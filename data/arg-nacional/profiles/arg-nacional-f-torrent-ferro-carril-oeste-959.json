@@ -13,29 +13,29 @@
   "minutes_pct": 4.0,
   "goals": 0,
   "assists": 0,
-  "rating": 6.3,
+  "rating": 6.5,
   "ratings": {
-    "geral": 6.3,
-    "defensivo": 6.3,
+    "geral": 6.5,
+    "defensivo": 6.5,
     "construtor": 6.3,
     "ofensivo": 6.3
   },
   "ranks": {
-    "geral": 157,
-    "defensivo": 98,
-    "construtor": 98,
-    "ofensivo": 104
+    "geral": 132,
+    "defensivo": 75,
+    "construtor": 97,
+    "ofensivo": 106
   },
   "profile": "Defensivo",
   "profile_shares": {
-    "defensivo": 68.0,
-    "construtor": 16.0,
-    "ofensivo": 16.0
+    "defensivo": 76.0,
+    "construtor": 12.0,
+    "ofensivo": 12.0
   },
   "tendencies": {
     "construcao": 7.0,
     "ofensividade": 3.0,
-    "def1v1": 1.0,
+    "def1v1": 32.0,
     "contencao": 69.0,
     "duelo_aereo": 31.0
   },
@@ -62,20 +62,30 @@
         "efficiency_value": "67%"
       },
       {
-        "label": "Ações Defensivas",
+        "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
-        "grade": "C+",
-        "percentile": 53.8,
+        "grade": "B-",
+        "percentile": 57.4,
         "sub_metrics": [
           {
+            "label": "Rebatidas",
+            "percentile": 27.5,
+            "display_value": "2,6"
+          },
+          {
             "label": "Interceptações",
-            "percentile": 9.8,
-            "display_value": "3,5"
+            "percentile": 98.5,
+            "display_value": "2,6"
           },
           {
             "label": "Chutes Bloqueados",
-            "percentile": 97.8,
+            "percentile": 98.4,
             "display_value": "0,6"
+          },
+          {
+            "label": "Recuperações",
+            "percentile": 5.3,
+            "display_value": "7,1"
           }
         ],
         "stats": []
@@ -83,11 +93,12 @@
       {
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
-        "grade": "C",
-        "percentile": 35.1,
+        "grade": "B-",
+        "percentile": 60.3,
         "pair_badge": [
           100.0,
-          35.1
+          9.2,
+          60.3
         ],
         "sub_metrics": [
           {
@@ -96,9 +107,14 @@
             "display_value": "0"
           },
           {
+            "label": "Ações sem Bola/90",
+            "percentile": 9.2,
+            "display_value": "15,2"
+          },
+          {
             "label": "Índice de Eficiência",
-            "percentile": 35.1,
-            "display_value": "-0,3"
+            "percentile": 60.3,
+            "display_value": "+0,2"
           }
         ],
         "stats": []
@@ -200,11 +216,11 @@
       {
         "label": "Estilo de defesa",
         "kind": "construction_share",
-        "grade": "B+",
-        "percentile": 83.2,
-        "display_value": "4,33",
-        "share_pct": 83.2,
-        "pool_avg_pct": 3.5,
+        "grade": "B",
+        "percentile": 71.0,
+        "display_value": "1,54",
+        "share_pct": 71.0,
+        "pool_avg_pct": 1.4,
         "scale_max_pct": 100.0,
         "stats": [],
         "bar_key": "def_contact_style",
@@ -214,8 +230,8 @@
       {
         "label": "Disciplina defensiva",
         "kind": "construction_share",
-        "grade": "C",
-        "percentile": 35.1,
+        "grade": "B-",
+        "percentile": 60.3,
         "display_value": "63%",
         "share_pct": 63.1,
         "pool_avg_pct": 1.1,
@@ -468,14 +484,531 @@
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "defensivo": 68.1,
-      "construtor": 15.7,
-      "ofensivo": 16.2
+      "defensivo": 76.2,
+      "construtor": 11.7,
+      "ofensivo": 12.1
     },
     "ratings": {
-      "defensivo": 6.3,
+      "defensivo": 6.5,
       "construtor": 6.3,
       "ofensivo": 6.3
     }
+  },
+  "transfermarkt": {
+    "id": "433772",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/433772-1635706223.JPG",
+    "market_value": "€ 10 mil",
+    "market_value_eur": 10000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "17 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Ferro Carril Oeste",
+    "profile_url": "https://www.transfermarkt.com.br/fernando-torrent/profil/spieler/433772",
+    "foot": "Destro",
+    "height": 173,
+    "matched_name": "Fernando Torrent",
+    "match_score": 111.0
+  },
+  "heatmap": {
+    "tournament_id": 703,
+    "season_id": 87940,
+    "scope": "overall",
+    "competition": "tournament 703",
+    "points": [
+      {
+        "x": 43.0,
+        "y": 0.0
+      },
+      {
+        "x": 43.0,
+        "y": 9.0
+      },
+      {
+        "x": 69.0,
+        "y": 0.0
+      },
+      {
+        "x": 30.0,
+        "y": 37.0
+      },
+      {
+        "x": 30.0,
+        "y": 30.0
+      },
+      {
+        "x": 30.0,
+        "y": 5.0
+      },
+      {
+        "x": 30.0,
+        "y": 22.0
+      },
+      {
+        "x": 36.0,
+        "y": 14.0
+      },
+      {
+        "x": 36.0,
+        "y": 13.0
+      },
+      {
+        "x": 36.0,
+        "y": 32.0
+      },
+      {
+        "x": 64.0,
+        "y": 0.0
+      },
+      {
+        "x": 64.0,
+        "y": 39.0
+      },
+      {
+        "x": 58.0,
+        "y": 5.0
+      },
+      {
+        "x": 59.0,
+        "y": 10.0
+      },
+      {
+        "x": 62.0,
+        "y": 0.0
+      },
+      {
+        "x": 24.0,
+        "y": 27.0
+      },
+      {
+        "x": 24.0,
+        "y": 23.0
+      },
+      {
+        "x": 24.0,
+        "y": 39.0
+      },
+      {
+        "x": 55.0,
+        "y": 15.0
+      },
+      {
+        "x": 31.0,
+        "y": 0.0
+      },
+      {
+        "x": 31.0,
+        "y": 26.0
+      },
+      {
+        "x": 31.0,
+        "y": 38.0
+      },
+      {
+        "x": 25.0,
+        "y": 29.0
+      },
+      {
+        "x": 25.0,
+        "y": 26.0
+      },
+      {
+        "x": 25.0,
+        "y": 8.0
+      },
+      {
+        "x": 12.0,
+        "y": 14.0
+      },
+      {
+        "x": 12.0,
+        "y": 18.0
+      },
+      {
+        "x": 1.0,
+        "y": 5.0
+      },
+      {
+        "x": 60.0,
+        "y": 38.0
+      },
+      {
+        "x": 60.0,
+        "y": 0.0
+      },
+      {
+        "x": 28.0,
+        "y": 18.0
+      },
+      {
+        "x": 28.0,
+        "y": 65.0
+      },
+      {
+        "x": 28.0,
+        "y": 9.0
+      },
+      {
+        "x": 28.0,
+        "y": 14.0
+      },
+      {
+        "x": 42.0,
+        "y": 13.0
+      },
+      {
+        "x": 42.0,
+        "y": 0.0
+      },
+      {
+        "x": 20.0,
+        "y": 13.0
+      },
+      {
+        "x": 8.0,
+        "y": 35.0
+      },
+      {
+        "x": 8.0,
+        "y": 15.0
+      },
+      {
+        "x": 11.0,
+        "y": 14.0
+      },
+      {
+        "x": 11.0,
+        "y": 25.0
+      },
+      {
+        "x": 14.0,
+        "y": 25.0
+      },
+      {
+        "x": 5.0,
+        "y": 50.0
+      },
+      {
+        "x": 68.0,
+        "y": 13.0
+      },
+      {
+        "x": 7.0,
+        "y": 13.0
+      },
+      {
+        "x": 37.0,
+        "y": 12.0
+      },
+      {
+        "x": 37.0,
+        "y": 5.0
+      },
+      {
+        "x": 82.0,
+        "y": 14.0
+      },
+      {
+        "x": 47.0,
+        "y": 17.0
+      },
+      {
+        "x": 17.0,
+        "y": 12.0
+      },
+      {
+        "x": 18.0,
+        "y": 13.0
+      },
+      {
+        "x": 13.0,
+        "y": 15.0
+      },
+      {
+        "x": 13.0,
+        "y": 8.0
+      },
+      {
+        "x": 35.0,
+        "y": 13.0
+      },
+      {
+        "x": 35.0,
+        "y": 0.0
+      },
+      {
+        "x": 35.0,
+        "y": 12.0
+      },
+      {
+        "x": 38.0,
+        "y": 23.0
+      },
+      {
+        "x": 38.0,
+        "y": 0.0
+      },
+      {
+        "x": 29.0,
+        "y": 14.0
+      },
+      {
+        "x": 83.0,
+        "y": 43.0
+      },
+      {
+        "x": 86.0,
+        "y": 44.0
+      },
+      {
+        "x": 16.0,
+        "y": 12.0
+      },
+      {
+        "x": 26.0,
+        "y": 20.0
+      },
+      {
+        "x": 26.0,
+        "y": 6.0
+      },
+      {
+        "x": 81.0,
+        "y": 12.0
+      },
+      {
+        "x": 39.0,
+        "y": 0.0
+      },
+      {
+        "x": 44.0,
+        "y": 8.0
+      },
+      {
+        "x": 77.0,
+        "y": 18.0
+      },
+      {
+        "x": 72.0,
+        "y": 13.0
+      },
+      {
+        "x": 70.0,
+        "y": 6.0
+      },
+      {
+        "x": 90.0,
+        "y": 0.0
+      },
+      {
+        "x": 90.0,
+        "y": 28.0
+      },
+      {
+        "x": 88.0,
+        "y": 10.0
+      },
+      {
+        "x": 80.0,
+        "y": 23.0
+      },
+      {
+        "x": 67.0,
+        "y": 4.0
+      },
+      {
+        "x": 84.0,
+        "y": 21.0
+      },
+      {
+        "x": 54.0,
+        "y": 19.0
+      },
+      {
+        "x": 34.0,
+        "y": 10.0
+      },
+      {
+        "x": 9.0,
+        "y": 32.0
+      },
+      {
+        "x": 6.0,
+        "y": 33.0
+      }
+    ],
+    "point_count": 80,
+    "image_url": null
+  },
+  "sofascore_id": "943996",
+  "sofascore_rating": {
+    "avg": 6.55,
+    "games": 2
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 2,
+    "starts": 1,
+    "minutes": 140,
+    "rating": 6.55,
+    "rating_games": 2,
+    "roles": [
+      {
+        "code": "RB",
+        "label": "Lateral-direito",
+        "games": 1,
+        "starts": 1,
+        "minutes": 90,
+        "share": 64.3,
+        "x": 43.8,
+        "y": 16.6,
+        "rating": 6.5,
+        "formation": "4-1-4-1"
+      },
+      {
+        "code": "CB_R",
+        "label": "Zagueiro pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 50,
+        "share": 35.7,
+        "x": 34.7,
+        "y": 17.2,
+        "rating": 6.6,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-1-4-1",
+        "slot": 1,
+        "code": "RB",
+        "side": null,
+        "label": "Lateral-direito",
+        "games": 1,
+        "starts": 1,
+        "minutes": 90,
+        "share": 64.3,
+        "rating": 6.5,
+        "pts": [
+          [
+            12.1,
+            54.4
+          ],
+          [
+            43.8,
+            16.6
+          ],
+          [
+            26.5,
+            35.5
+          ],
+          [
+            25.3,
+            64.2
+          ],
+          [
+            41.2,
+            88.4
+          ],
+          [
+            39.8,
+            52.2
+          ],
+          [
+            62.4,
+            30.6
+          ],
+          [
+            47.4,
+            42.3
+          ],
+          [
+            52.7,
+            63.8
+          ],
+          [
+            61.8,
+            75.7
+          ],
+          [
+            69.3,
+            38.7
+          ]
+        ]
+      },
+      {
+        "formation": "4-4-2",
+        "slot": 2,
+        "code": "CB_R",
+        "side": null,
+        "label": "Zagueiro pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 50,
+        "share": 35.7,
+        "rating": 6.6,
+        "pts": [
+          [
+            10.4,
+            50.0
+          ],
+          [
+            34.7,
+            21.2
+          ],
+          [
+            29.0,
+            27.3
+          ],
+          [
+            24.8,
+            66.1
+          ],
+          [
+            47.0,
+            83.3
+          ],
+          [
+            57.6,
+            19.5
+          ],
+          [
+            54.2,
+            55.4
+          ],
+          [
+            47.3,
+            54.6
+          ],
+          [
+            57.9,
+            62.5
+          ],
+          [
+            66.1,
+            74.5
+          ],
+          [
+            60.8,
+            46.4
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        34.7,
+        17.2,
+        1,
+        50
+      ],
+      [
+        43.8,
+        16.6,
+        0,
+        90
+      ]
+    ],
+    "league": "Primera Nacional"
   }
 }

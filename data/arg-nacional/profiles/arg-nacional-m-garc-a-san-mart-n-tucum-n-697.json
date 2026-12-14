@@ -55,9 +55,17 @@
         "label": "Ações Defensivas",
         "kind": "metric",
         "grade": "A",
-        "percentile": 98.2,
+        "percentile": 100.0,
         "stats": [],
-        "display_value": "5,1"
+        "display_value": "5,7"
+      },
+      {
+        "label": "Recuperações",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 98.4,
+        "stats": [],
+        "display_value": "9,9"
       }
     ],
     "construcao": [
@@ -395,5 +403,388 @@
       "meia_ponta": 7.2,
       "ruptura": 5.9
     }
+  },
+  "transfermarkt": {
+    "photo": "/photos/340863.png"
+  },
+  "sofascore_id": "340863",
+  "sofascore_rating": {
+    "avg": 6.96,
+    "games": 18
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 19,
+    "starts": 4,
+    "minutes": 592,
+    "rating": 6.96,
+    "rating_games": 18,
+    "roles": [
+      {
+        "code": "LM",
+        "label": "Meia pela esquerda",
+        "games": 7,
+        "starts": 3,
+        "minutes": 256,
+        "share": 43.2,
+        "x": 53.9,
+        "y": 69.5,
+        "rating": 6.92,
+        "formation": "4-4-2"
+      },
+      {
+        "code": "AM",
+        "label": "Meia ofensivo",
+        "games": 2,
+        "starts": 1,
+        "minutes": 86,
+        "share": 14.5,
+        "x": 53.4,
+        "y": 56.6,
+        "rating": 6.75,
+        "formation": "4-2-3-1"
+      },
+      {
+        "code": "ST",
+        "label": "Centroavante",
+        "games": 4,
+        "starts": 0,
+        "minutes": 74,
+        "share": 12.5,
+        "x": 62.8,
+        "y": 59.2,
+        "rating": 6.8,
+        "formation": null
+      },
+      {
+        "code": "CM",
+        "label": "Meio-campista",
+        "games": 2,
+        "starts": 0,
+        "minutes": 71,
+        "share": 12.0,
+        "x": 51.4,
+        "y": 65.3,
+        "rating": 6.5,
+        "formation": null
+      },
+      {
+        "code": "DM",
+        "label": "Volante",
+        "games": 2,
+        "starts": 0,
+        "minutes": 49,
+        "share": 8.3,
+        "x": 52.1,
+        "y": 65.8,
+        "rating": 7.65,
+        "formation": null
+      },
+      {
+        "code": "LW",
+        "label": "Ponta-esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 30,
+        "share": 5.1,
+        "x": 54.3,
+        "y": 55.2,
+        "rating": 6.9,
+        "formation": null
+      },
+      {
+        "code": "RM",
+        "label": "Meia pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 26,
+        "share": 4.4,
+        "x": 63.0,
+        "y": 63.4,
+        "rating": 7.9,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-4-2",
+        "slot": 8,
+        "code": "LM",
+        "side": null,
+        "label": "Meia pela esquerda",
+        "games": 6,
+        "starts": 3,
+        "minutes": 231,
+        "share": 39.0,
+        "rating": 6.94,
+        "pts": [
+          [
+            9.4,
+            47.9
+          ],
+          [
+            44.7,
+            15.6
+          ],
+          [
+            33.4,
+            31.1
+          ],
+          [
+            33.5,
+            65.1
+          ],
+          [
+            42.6,
+            86.7
+          ],
+          [
+            53.1,
+            33.5
+          ],
+          [
+            45.2,
+            44.6
+          ],
+          [
+            52.6,
+            59.0
+          ],
+          [
+            59.5,
+            79.2
+          ],
+          [
+            63.1,
+            40.0
+          ],
+          [
+            66.2,
+            51.2
+          ]
+        ]
+      },
+      {
+        "formation": "4-2-3-1",
+        "slot": 8,
+        "code": "AM",
+        "side": null,
+        "label": "Meia ofensivo",
+        "games": 2,
+        "starts": 1,
+        "minutes": 86,
+        "share": 14.5,
+        "rating": 6.75,
+        "pts": [
+          [
+            8.2,
+            49.8
+          ],
+          [
+            42.2,
+            15.2
+          ],
+          [
+            29.5,
+            30.9
+          ],
+          [
+            33.8,
+            63.1
+          ],
+          [
+            47.6,
+            82.4
+          ],
+          [
+            48.3,
+            42.2
+          ],
+          [
+            46.8,
+            51.6
+          ],
+          [
+            66.4,
+            35.4
+          ],
+          [
+            56.5,
+            47.8
+          ],
+          [
+            61.6,
+            66.8
+          ],
+          [
+            63.6,
+            50.7
+          ]
+        ]
+      },
+      {
+        "formation": "5-3-2",
+        "slot": 6,
+        "code": "CM",
+        "side": "R",
+        "label": "Meio-campista pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 44,
+        "share": 7.4,
+        "rating": 6.1,
+        "pts": [
+          [
+            9.7,
+            49.3
+          ],
+          [
+            47.3,
+            13.1
+          ],
+          [
+            32.6,
+            50.0
+          ],
+          [
+            33.1,
+            43.2
+          ],
+          [
+            33.9,
+            50.0
+          ],
+          [
+            53.5,
+            90.5
+          ],
+          [
+            49.8,
+            39.5
+          ],
+          [
+            54.6,
+            43.8
+          ],
+          [
+            57.1,
+            57.1
+          ],
+          [
+            69.9,
+            51.8
+          ],
+          [
+            62.6,
+            36.6
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        50.8,
+        67.1,
+        0,
+        68
+      ],
+      [
+        50.6,
+        68.2,
+        0,
+        44
+      ],
+      [
+        61.6,
+        79.5,
+        0,
+        71
+      ],
+      [
+        51.2,
+        65.9,
+        3,
+        27
+      ],
+      [
+        51.6,
+        65.0,
+        3,
+        44
+      ],
+      [
+        63.0,
+        63.4,
+        6,
+        26
+      ],
+      [
+        47.7,
+        83.4,
+        0,
+        20
+      ],
+      [
+        54.3,
+        55.2,
+        5,
+        30
+      ],
+      [
+        46.2,
+        47.0,
+        0,
+        25
+      ],
+      [
+        64.6,
+        53.4,
+        0,
+        12
+      ],
+      [
+        45.3,
+        74.4,
+        4,
+        20
+      ],
+      [
+        53.8,
+        66.6,
+        1,
+        23
+      ],
+      [
+        53.1,
+        54.5,
+        2,
+        14
+      ],
+      [
+        59.5,
+        64.8,
+        2,
+        21
+      ],
+      [
+        69.5,
+        57.6,
+        2,
+        31
+      ],
+      [
+        56.8,
+        59.8,
+        4,
+        29
+      ],
+      [
+        53.2,
+        53.0,
+        1,
+        63
+      ]
+    ],
+    "league": "Primera Nacional"
   }
 }

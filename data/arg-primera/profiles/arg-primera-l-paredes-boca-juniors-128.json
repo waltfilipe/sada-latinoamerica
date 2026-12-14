@@ -16,15 +16,15 @@
   "rating": 7.5,
   "ratings": {
     "geral": 7.5,
-    "contencao": 7.1,
+    "contencao": 7.3,
     "construtor": 7.7,
-    "boxtobox": 6.7
+    "boxtobox": 7.1
   },
   "ranks": {
     "geral": 1,
-    "contencao": 24,
+    "contencao": 13,
     "construtor": 2,
-    "boxtobox": 43
+    "boxtobox": 19
   },
   "profile": "Construtor",
   "profile_shares": {
@@ -34,8 +34,8 @@
   },
   "tendencies": {
     "construcao": 100.0,
-    "ofensividade": 59.0,
-    "def1v1": 5.0,
+    "ofensividade": 62.0,
+    "def1v1": 19.0,
     "contencao": 10.0,
     "duelo_aereo": 24.0
   },
@@ -62,20 +62,30 @@
         "efficiency_value": "77%"
       },
       {
-        "label": "Ações Defensivas",
+        "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
-        "grade": "C",
-        "percentile": 36.2,
+        "grade": "B",
+        "percentile": 72.8,
         "sub_metrics": [
           {
+            "label": "Rebatidas",
+            "percentile": 75.9,
+            "display_value": "1,9"
+          },
+          {
             "label": "Interceptações",
-            "percentile": 21.2,
-            "display_value": "3,2"
+            "percentile": 54.3,
+            "display_value": "1,1"
           },
           {
             "label": "Chutes Bloqueados",
-            "percentile": 51.2,
-            "display_value": "0,3"
+            "percentile": 77.3,
+            "display_value": "0,4"
+          },
+          {
+            "label": "Recuperações",
+            "percentile": 83.5,
+            "display_value": "6,8"
           }
         ],
         "stats": []
@@ -84,20 +94,26 @@
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
         "grade": "A",
-        "percentile": 92.2,
+        "percentile": 91.4,
         "pair_badge": [
-          100.0,
-          92.2
+          75.0,
+          50.9,
+          91.4
         ],
         "sub_metrics": [
           {
             "label": "Erros Totais",
-            "percentile": 100.0,
-            "display_value": "0"
+            "percentile": 75.0,
+            "display_value": "1"
+          },
+          {
+            "label": "Ações sem Bola/90",
+            "percentile": 50.9,
+            "display_value": "12,9"
           },
           {
             "label": "Índice de Eficiência",
-            "percentile": 92.2,
+            "percentile": 91.4,
             "display_value": "+1,4"
           }
         ],
@@ -200,11 +216,11 @@
       {
         "label": "Estilo de defesa",
         "kind": "construction_share",
-        "grade": "B-",
-        "percentile": 56.0,
-        "display_value": "3,70",
-        "share_pct": 56.0,
-        "pool_avg_pct": 3.8,
+        "grade": "C+",
+        "percentile": 45.7,
+        "display_value": "1,84",
+        "share_pct": 45.7,
+        "pool_avg_pct": 2.0,
         "scale_max_pct": 100.0,
         "stats": [],
         "bar_key": "def_contact_style",
@@ -215,7 +231,7 @@
         "label": "Disciplina defensiva",
         "kind": "construction_share",
         "grade": "A",
-        "percentile": 92.2,
+        "percentile": 91.4,
         "display_value": "31%",
         "share_pct": 30.8,
         "pool_avg_pct": 1.3,
@@ -447,14 +463,445 @@
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "contencao": 0.3,
-      "construtor": 99.0,
-      "boxtobox": 0.7
+      "contencao": 0.4,
+      "construtor": 98.8,
+      "boxtobox": 0.8
     },
     "ratings": {
-      "contencao": 7.1,
+      "contencao": 7.3,
       "construtor": 7.7,
-      "boxtobox": 6.7
+      "boxtobox": 7.1
     }
+  },
+  "transfermarkt": {
+    "id": "166237",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/166237-1692881087.jpg",
+    "market_value": "€ 5 mi",
+    "market_value_eur": 5000000,
+    "contract_until": "2028-12-31",
+    "contract_remaining": "2 anos",
+    "on_loan_from": null,
+    "club": "CA Boca Juniors",
+    "profile_url": "https://www.transfermarkt.com.br/leandro-paredes/profil/spieler/166237",
+    "foot": "Destro",
+    "height": 182,
+    "matched_name": "Leandro Paredes",
+    "match_score": 111.0
+  },
+  "sofascore_id": "255389",
+  "sofascore_rating": {
+    "avg": 7.79,
+    "games": 29
+  },
+  "match_positions": {
+    "source": "SofaScore",
+    "games": 29,
+    "starts": 23,
+    "minutes": 2182,
+    "rating": 7.79,
+    "rating_games": 29,
+    "roles": [
+      {
+        "code": "DM",
+        "label": "Volante",
+        "games": 22,
+        "starts": 18,
+        "minutes": 1657,
+        "share": 75.9,
+        "x": 47.0,
+        "y": 53.2,
+        "rating": 7.77,
+        "formation": "4-3-3"
+      },
+      {
+        "code": "CM",
+        "label": "Meio-campista",
+        "games": 5,
+        "starts": 5,
+        "minutes": 459,
+        "share": 21.0,
+        "x": 48.7,
+        "y": 53.8,
+        "rating": 7.9,
+        "formation": "4-4-2"
+      },
+      {
+        "code": "LM",
+        "label": "Meia pela esquerda",
+        "games": 1,
+        "starts": 0,
+        "minutes": 37,
+        "share": 1.7,
+        "x": 48.9,
+        "y": 60.6,
+        "rating": 8.2,
+        "formation": null
+      },
+      {
+        "code": "RM",
+        "label": "Meia pela direita",
+        "games": 1,
+        "starts": 0,
+        "minutes": 29,
+        "share": 1.3,
+        "x": 49.7,
+        "y": 57.1,
+        "rating": 7.1,
+        "formation": null
+      }
+    ],
+    "shapes": [
+      {
+        "formation": "4-3-3",
+        "slot": 6,
+        "code": "DM",
+        "side": null,
+        "label": "Volante",
+        "games": 10,
+        "starts": 9,
+        "minutes": 813,
+        "share": 37.3,
+        "rating": 7.93,
+        "pts": [
+          [
+            10.2,
+            48.3
+          ],
+          [
+            48.5,
+            15.4
+          ],
+          [
+            35.0,
+            31.3
+          ],
+          [
+            33.7,
+            66.7
+          ],
+          [
+            51.3,
+            85.5
+          ],
+          [
+            52.2,
+            40.6
+          ],
+          [
+            47.0,
+            51.3
+          ],
+          [
+            50.5,
+            57.7
+          ],
+          [
+            61.7,
+            33.0
+          ],
+          [
+            66.7,
+            46.9
+          ],
+          [
+            64.0,
+            66.7
+          ]
+        ]
+      },
+      {
+        "formation": "4-4-2",
+        "slot": 6,
+        "code": "CM",
+        "side": "R",
+        "label": "Meio-campista pela direita",
+        "games": 4,
+        "starts": 4,
+        "minutes": 369,
+        "share": 16.9,
+        "rating": 7.95,
+        "pts": [
+          [
+            10.8,
+            50.0
+          ],
+          [
+            46.1,
+            15.8
+          ],
+          [
+            33.5,
+            33.9
+          ],
+          [
+            30.9,
+            68.0
+          ],
+          [
+            47.8,
+            86.2
+          ],
+          [
+            52.3,
+            30.0
+          ],
+          [
+            47.7,
+            53.7
+          ],
+          [
+            45.9,
+            54.0
+          ],
+          [
+            53.4,
+            65.5
+          ],
+          [
+            58.8,
+            47.2
+          ],
+          [
+            67.2,
+            54.0
+          ]
+        ]
+      },
+      {
+        "formation": "4-2-3-1",
+        "slot": 5,
+        "code": "DM",
+        "side": "R",
+        "label": "Volante pela direita",
+        "games": 5,
+        "starts": 3,
+        "minutes": 298,
+        "share": 13.7,
+        "rating": 7.38,
+        "pts": [
+          [
+            9.9,
+            49.8
+          ],
+          [
+            45.2,
+            15.4
+          ],
+          [
+            34.2,
+            32.5
+          ],
+          [
+            31.3,
+            66.9
+          ],
+          [
+            47.5,
+            84.7
+          ],
+          [
+            44.7,
+            50.5
+          ],
+          [
+            46.8,
+            55.6
+          ],
+          [
+            58.8,
+            31.0
+          ],
+          [
+            58.6,
+            53.4
+          ],
+          [
+            61.7,
+            72.5
+          ],
+          [
+            66.9,
+            51.6
+          ]
+        ]
+      }
+    ],
+    "points": [
+      [
+        54.0,
+        58.8,
+        0,
+        90
+      ],
+      [
+        49.3,
+        53.8,
+        0,
+        90
+      ],
+      [
+        39.9,
+        53.1,
+        0,
+        87
+      ],
+      [
+        49.4,
+        51.3,
+        1,
+        90
+      ],
+      [
+        42.4,
+        51.3,
+        0,
+        84
+      ],
+      [
+        48.9,
+        60.6,
+        2,
+        37
+      ],
+      [
+        44.0,
+        54.1,
+        1,
+        87
+      ],
+      [
+        46.1,
+        56.3,
+        1,
+        90
+      ],
+      [
+        45.1,
+        58.0,
+        0,
+        90
+      ],
+      [
+        48.3,
+        54.1,
+        0,
+        89
+      ],
+      [
+        49.7,
+        57.1,
+        3,
+        29
+      ],
+      [
+        45.4,
+        46.4,
+        1,
+        72
+      ],
+      [
+        37.2,
+        47.4,
+        0,
+        28
+      ],
+      [
+        42.9,
+        47.3,
+        0,
+        14
+      ],
+      [
+        55.4,
+        57.9,
+        1,
+        120
+      ],
+      [
+        45.1,
+        54.0,
+        0,
+        90
+      ],
+      [
+        49.1,
+        53.8,
+        0,
+        85
+      ],
+      [
+        48.5,
+        51.0,
+        0,
+        90
+      ],
+      [
+        50.3,
+        47.4,
+        0,
+        45
+      ],
+      [
+        47.3,
+        57.2,
+        0,
+        29
+      ],
+      [
+        48.9,
+        52.1,
+        0,
+        90
+      ],
+      [
+        44.1,
+        55.4,
+        0,
+        86
+      ],
+      [
+        34.8,
+        50.4,
+        0,
+        16
+      ],
+      [
+        45.9,
+        51.8,
+        0,
+        90
+      ],
+      [
+        51.6,
+        55.1,
+        0,
+        88
+      ],
+      [
+        43.2,
+        53.7,
+        0,
+        76
+      ],
+      [
+        44.9,
+        50.6,
+        0,
+        90
+      ],
+      [
+        47.0,
+        49.9,
+        0,
+        120
+      ],
+      [
+        55.4,
+        54.1,
+        0,
+        90
+      ]
+    ],
+    "league": "Liga Profesional"
   }
 }
