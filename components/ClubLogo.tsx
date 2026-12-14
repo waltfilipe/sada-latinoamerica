@@ -2,17 +2,21 @@
 
 import { useState } from "react";
 
+import { useLeagueOptional } from "@/components/LeagueProvider";
 import { clubInitials, clubLogoSrc } from "@/lib/clubLogos";
 
 type Props = {
   club: string;
+  /** Liga da linha (clubes homônimos entre ligas); padrão = liga da página. */
+  league?: string | null;
   size?: number;
   className?: string;
 };
 
-export function ClubLogo({ club, size = 18, className = "" }: Props) {
+export function ClubLogo({ club, league, size = 18, className = "" }: Props) {
   const [failed, setFailed] = useState(false);
-  const src = clubLogoSrc(club);
+  const pageLeague = useLeagueOptional()?.leagueId;
+  const src = clubLogoSrc(club, league ?? pageLeague);
 
   return (
     <span

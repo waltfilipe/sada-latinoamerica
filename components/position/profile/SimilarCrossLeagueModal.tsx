@@ -207,7 +207,7 @@ function HitDetail({
         <div className="sim2-detail-id">
           <strong>{hit.name}</strong>
           <span>
-            <ClubLogo club={hit.club} size={14} /> {hit.club} · {leagueName(hit.league)} {hit.season}
+            <ClubLogo club={hit.club} league={hit.league} size={14} /> {hit.club} · {leagueName(hit.league)} {hit.season}
           </span>
           {careerSpan(hit) ? <span>Carreira no filtro: {careerSpan(hit)}</span> : null}
           <span>

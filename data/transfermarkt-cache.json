@@ -119,7 +119,9 @@
     "matched_name": "Lisandro López",
     "match_score": 111.0
   },
-  "a barrionuevo::tigre": null,
+  "a barrionuevo::tigre": {
+    "photo": "/photos/1110289.webp"
+  },
   "c paz::deportivo riestra": {
     "id": "357338",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/357338-1771009739.JPG",
@@ -210,7 +212,9 @@
     "matched_name": "Danilo Arboleda",
     "match_score": 111.0
   },
-  "a maciel::central cordoba sde": null,
+  "a maciel::central cordoba sde": {
+    "photo": "/photos/895336.jpg"
+  },
   "f alarcon::instituto": {
     "id": "376853",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/376853-1771006860.png",
@@ -316,7 +320,9 @@
     "matched_name": "David Martínez",
     "match_score": 111.0
   },
-  "l carrizo::newell s old boys": null,
+  "l carrizo::newell s old boys": {
+    "photo": "/photos/871798.webp"
+  },
   "j galvan::instituto": {
     "id": "216730",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/216730-1771007813.png",
@@ -332,7 +338,9 @@
     "matched_name": "Jonatan Galván",
     "match_score": 111.0
   },
-  "r riquelme::talleres cordoba": null,
+  "r riquelme::talleres cordoba": {
+    "photo": "/photos/1117101.webp"
+  },
   "l costa::independiente rivadavia": {
     "id": "800720",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/800720-1781277593.jpg",
@@ -378,7 +386,9 @@
     "matched_name": "Fabio Pereyra",
     "match_score": 111.0
   },
-  "g maffini::estudiantes rio cuarto": null,
+  "g maffini::estudiantes rio cuarto": {
+    "photo": "/photos/992968.webp"
+  },
   "n meriano::banfield": {
     "id": "941511",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/941511-1771515778.jpg",
@@ -394,7 +404,9 @@
     "matched_name": "Nicolás Meriano",
     "match_score": 111.0
   },
-  "m catalan::talleres cordoba": null,
+  "m catalan::talleres cordoba": {
+    "photo": "/photos/249643.webp"
+  },
   "s studer::independiente rivadavia": {
     "id": "1190390",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1190390-1781278682.jpg",
@@ -590,7 +602,9 @@
     "matched_name": "José Canale",
     "match_score": 111.0
   },
-  "j laso::tigre": null,
+  "j laso::tigre": {
+    "photo": "/photos/789853.webp"
+  },
   "n otamendi::river plate": {
     "id": "54781",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/54781-1669835534.jpg",
@@ -709,8 +723,12 @@
     "matched_name": "Emanuel Mammana",
     "match_score": 111.0
   },
-  "s ojeda::estudiantes rio cuarto": null,
-  "m valenti::estudiantes rio cuarto": null,
+  "s ojeda::estudiantes rio cuarto": {
+    "photo": "/photos/313250.jpg"
+  },
+  "m valenti::estudiantes rio cuarto": {
+    "photo": "/photos/1634827.webp"
+  },
   "t silvero::velez sarsfield": {
     "id": "1285238",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1285238-1771509951.jpg",
@@ -754,9 +772,15 @@
     "matched_name": "Ayrton Costa",
     "match_score": 111.0
   },
-  "j antonini::estudiantes rio cuarto": null,
-  "m rojo::estudiantes": null,
-  "s fernandez::talleres cordoba": null,
+  "j antonini::estudiantes rio cuarto": {
+    "photo": "/photos/974740.webp"
+  },
+  "m rojo::estudiantes": {
+    "photo": "/photos/46998.webp"
+  },
+  "s fernandez::talleres cordoba": {
+    "photo": "/photos/1462241.webp"
+  },
   "l souto::defensa y justicia": {
     "id": "699689",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/699689-1770654339.jpg",
@@ -937,7 +961,9 @@
     "matched_name": "Juan Fedorco",
     "match_score": 111.0
   },
-  "j romana::san lorenzo": null,
+  "j romana::san lorenzo": {
+    "photo": "/photos/839734.webp"
+  },
   "j randazzo::deportivo riestra": {
     "id": "283398",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/283398-1771009796.JPG",
@@ -968,7 +994,9 @@
     "matched_name": "Santiago Daniele",
     "match_score": 107.0
   },
-  "j arrayago::independiente": null,
+  "j arrayago::independiente": {
+    "photo": "/photos/2671506.webp"
+  },
   "j pombo::aldosivi": {
     "id": "849258",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/849258-1755785631.jpg",
@@ -1089,8 +1117,14 @@
     "matched_name": "Lautaro Carrera",
     "match_score": 107.0
   },
-  "s vittor::banfield": null,
-  "v fascendini::talleres cordoba": null,
+  "s vittor::banfield": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/91597-1771516149.jpg",
+    "id": "91597",
+    "profile_url": "https://www.transfermarkt.com.br/sergio-vittor/profil/spieler/91597"
+  },
+  "v fascendini::talleres cordoba": {
+    "photo": "/photos/1537838.png"
+  },
   "f mallo::rosario central": {
     "id": "347193",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/347193-1742570384.png",
@@ -1224,7 +1258,9 @@
     "matched_name": "Gonzalo Escudero",
     "match_score": 95.0
   },
-  "f herrera::boca juniors": null,
+  "f herrera::boca juniors": {
+    "photo": "/photos/2050768.webp"
+  },
   "g hernandez::san lorenzo": {
     "id": "665277",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/665277-1749582495.jpg",
@@ -1255,7 +1291,9 @@
     "matched_name": "Brandon Oviedo",
     "match_score": 107.0
   },
-  "f pardo::racing club": null,
+  "f pardo::racing club": {
+    "photo": "/photos/879962.webp"
+  },
   "g corujo::san lorenzo": {
     "id": "486210",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/486210-1770562186.jpg",
@@ -1271,7 +1309,9 @@
     "matched_name": "Guzmán Corujo",
     "match_score": 111.0
   },
-  "m ezequiel martinez::racing club": null,
+  "m ezequiel martinez::racing club": {
+    "photo": "/photos/2082109.webp"
+  },
   "g campi::barracas central": {
     "id": "292174",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/292174-1739571119.JPG",
@@ -1287,7 +1327,9 @@
     "matched_name": "Gastón Campi",
     "match_score": 111.0
   },
-  "j villalba::tigre": null,
+  "j villalba::tigre": {
+    "photo": "/photos/1482409.webp"
+  },
   "n colombo::racing club": {
     "id": "688207",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/688207-1724348316.png",
@@ -1376,7 +1418,11 @@
     "matched_name": "Gastón Arturia",
     "match_score": 111.0
   },
-  "j novillo::aldosivi": null,
+  "j novillo::aldosivi": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/426523-1771937165.jpg",
+    "id": "426523",
+    "profile_url": "https://www.transfermarkt.com.br/joaquin-novillo/profil/spieler/426523"
+  },
   "n figal::boca juniors": {
     "id": "334055",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/334055-1739889062.jpg",
@@ -1452,7 +1498,9 @@
     "matched_name": "Ramiro Funes Mori",
     "match_score": 111.0
   },
-  "m barbieri::deportivo riestra": null,
+  "m barbieri::deportivo riestra": {
+    "photo": "/photos/834177.webp"
+  },
   "a cordoba::san lorenzo": {
     "id": "1296391",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1296391-1749583007.jpg",
@@ -1468,7 +1516,9 @@
     "matched_name": "Alejo Córdoba",
     "match_score": 107.0
   },
-  "j palomino::talleres cordoba": null,
+  "j palomino::talleres cordoba": {
+    "photo": "/photos/79680.webp"
+  },
   "l sigali::aldosivi": {
     "id": "54570",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/54570-1724349074.png",
@@ -1514,7 +1564,9 @@
     "matched_name": "Matías Rocha",
     "match_score": 111.0
   },
-  "a quiros::velez sarsfield": null,
+  "a quiros::velez sarsfield": {
+    "photo": "/photos/1113232.webp"
+  },
   "i gariglio::deportivo riestra": {
     "id": "830848",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/830848-1757625524.jpg",
@@ -1530,7 +1582,9 @@
     "matched_name": "Ignacio Gariglio",
     "match_score": 111.0
   },
-  "n paz::banfield": null,
+  "n paz::banfield": {
+    "photo": "/photos/340525.webp"
+  },
   "a ocampo::belgrano": {
     "id": "1322673",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1322673-1758835644.png",
@@ -1561,7 +1615,9 @@
     "matched_name": "Juan Giménez",
     "match_score": 111.0
   },
-  "t fagioli::union santa fe": null,
+  "t fagioli::union santa fe": {
+    "photo": "/photos/2548355.png"
+  },
   "f lorenzon::san lorenzo": {
     "id": "987198",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/987198-1770562196.jpg",
@@ -1577,10 +1633,20 @@
     "matched_name": "Franco Lorenzon",
     "match_score": 111.0
   },
-  "m perez::racing club": null,
-  "m mendoza::argentinos juniors": null,
-  "r arias::tigre": null,
-  "n garrido::central cordoba sde": null,
+  "m perez::racing club": {
+    "photo": "/photos/989208.png"
+  },
+  "m mendoza::argentinos juniors": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1103933-1739373252.JPG",
+    "id": "1103933",
+    "profile_url": "https://www.transfermarkt.com.br/mateo-mendoza/profil/spieler/1103933"
+  },
+  "r arias::tigre": {
+    "photo": "/photos/158625.png"
+  },
+  "n garrido::central cordoba sde": {
+    "photo": "/photos/2309848.webp"
+  },
   "g requena::tigre": {
     "id": "971630",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/971630-1657826563.jpg",
@@ -1596,7 +1662,11 @@
     "matched_name": "Rafael Guerrero",
     "match_score": 78.5
   },
-  "m morello::aldosivi": null,
+  "m morello::aldosivi": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/907004-1771937617.jpg",
+    "id": "907004",
+    "profile_url": "https://www.transfermarkt.com.br/matias-morello/profil/spieler/907004"
+  },
   "g guiffrey::gimnasia mendoza": {
     "id": "610616",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/610616-1738422688.png",
@@ -1640,8 +1710,12 @@
     "foot": "Destro",
     "height": 185
   },
-  "i isla::union santa fe": null,
-  "p diaz::river plate": null,
+  "i isla::union santa fe": {
+    "photo": "/photos/2445395.png"
+  },
+  "p diaz::river plate": {
+    "photo": "/photos/790004.webp"
+  },
   "a bravo::instituto": {
     "id": "868503",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/868503-1771006600.png",
@@ -1717,7 +1791,9 @@
     "matched_name": "Leo Cristaldo",
     "match_score": 107.0
   },
-  "f aguilar::central cordoba sde": null,
+  "f aguilar::central cordoba sde": {
+    "photo": "/photos/329577.webp"
+  },
   "sebastian zaracho::rosario central": {
     "id": "750754",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/750754-1773351711.jpg",
@@ -1761,9 +1837,15 @@
     "matched_name": "Tobías Ramírez",
     "match_score": 97.0
   },
-  "f noguera::newell s old boys": null,
-  "f calderon::independiente": null,
-  "rodrigo guth::talleres cordoba": null,
+  "f noguera::newell s old boys": {
+    "photo": "/photos/581620.webp"
+  },
+  "f calderon::independiente": {
+    "photo": "/photos/981341.png"
+  },
+  "rodrigo guth::talleres cordoba": {
+    "photo": "/photos/905458.webp"
+  },
   "f roldan::central cordoba sde": null,
   "j rodriguez::atletico tucuman": {
     "id": "189448",
@@ -1795,9 +1877,15 @@
     "matched_name": "Santino Gianini",
     "match_score": 107.0
   },
-  "e burdin::defensa y justicia": null,
-  "a guich::rosario central": null,
-  "n freire::independiente": null,
+  "e burdin::defensa y justicia": {
+    "photo": "/photos/1980705.webp"
+  },
+  "a guich::rosario central": {
+    "photo": "/photos/2456594.webp"
+  },
+  "n freire::independiente": {
+    "photo": "/photos/316414.webp"
+  },
   "e gomez::velez sarsfield": {
     "id": "302139",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/302139-1720645277.jpg",
@@ -1903,7 +1991,9 @@
     "matched_name": "Nicolás Tripichio",
     "match_score": 111.0
   },
-  "a schott::talleres cordoba": null,
+  "a schott::talleres cordoba": {
+    "photo": "/photos/940689.webp"
+  },
   "s prieto::argentinos juniors": {
     "id": "613708",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/613708-1720122570.png",
@@ -2264,8 +2354,12 @@
     "matched_name": "Matías Recalde",
     "match_score": 111.0
   },
-  "f alvarez::tigre": null,
-  "fernando martinez::central cordoba sde": null,
+  "f alvarez::tigre": {
+    "photo": "/photos/330857.webp"
+  },
+  "fernando martinez::central cordoba sde": {
+    "photo": "/photos/1112782.jpg"
+  },
   "s salle::sarmiento": {
     "id": "1108153",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1108153-1677163287.JPG",
@@ -2444,7 +2538,9 @@
     "matched_name": "Leonel Di Plácido",
     "match_score": 111.0
   },
-  "v moreno::tigre": null,
+  "v moreno::tigre": {
+    "photo": "/photos/1485717.webp"
+  },
   "e meza::estudiantes": {
     "id": "830857",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/830857-1739826759.jpg",
@@ -2490,9 +2586,15 @@
     "matched_name": "Mariano Bracamonte",
     "match_score": 111.0
   },
-  "n banegas::independiente": null,
-  "m garay::tigre": null,
-  "m del blanco::union santa fe": null,
+  "n banegas::independiente": {
+    "photo": "/photos/992112.webp"
+  },
+  "m garay::tigre": {
+    "photo": "/photos/992080.webp"
+  },
+  "m del blanco::union santa fe": {
+    "photo": "/photos/1183059.webp"
+  },
   "agustin quiroga::estudiantes rio cuarto": {
     "id": "1126191",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1126191-1724876824.jpg",
@@ -2566,7 +2668,9 @@
     "matched_name": "Leonardo Godoy",
     "match_score": 111.0
   },
-  "g baez::talleres cordoba": null,
+  "g baez::talleres cordoba": {
+    "photo": "/photos/797030.webp"
+  },
   "a soto::rosario central": {
     "id": "409272",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/409272-1776251412.png",
@@ -2582,7 +2686,9 @@
     "matched_name": "Alexis Soto",
     "match_score": 111.0
   },
-  "e gimenez::rosario central": null,
+  "e gimenez::rosario central": {
+    "photo": "/photos/927326.png"
+  },
   "m ortega::newell s old boys": {
     "id": "663118",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/663118-1727449122.jpg",
@@ -2658,8 +2764,12 @@
     "matched_name": "Elías Pereyra",
     "match_score": 107.0
   },
-  "d caceres::central cordoba sde": null,
-  "g rojas::racing club": null,
+  "d caceres::central cordoba sde": {
+    "photo": "/photos/922462.webp"
+  },
+  "g rojas::racing club": {
+    "photo": "/photos/1387300.webp"
+  },
   "i rodriguez::racing club": {
     "id": "881014",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/881014-1752787989.jpg",
@@ -2675,7 +2785,9 @@
     "matched_name": "Ignacio Rodríguez",
     "match_score": 95.0
   },
-  "a maidana::talleres cordoba": null,
+  "a maidana::talleres cordoba": {
+    "photo": "/photos/1546739.webp"
+  },
   "s moya::aldosivi": {
     "id": "885621",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/885621-1771937198.jpg",
@@ -2838,8 +2950,12 @@
     "foot": "Destro",
     "height": 181
   },
-  "a vigo::independiente rivadavia": null,
-  "f cobos::estudiantes rio cuarto": null,
+  "a vigo::independiente rivadavia": {
+    "photo": "/photos/941093.webp"
+  },
+  "f cobos::estudiantes rio cuarto": {
+    "photo": "/photos/830743.webp"
+  },
   "i campo::huracan": {
     "id": "1225538",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1225538-1755534669.jpg",
@@ -2855,8 +2971,12 @@
     "matched_name": "Ignacio Campo",
     "match_score": 107.0
   },
-  "f rodriguez::estudiantes rio cuarto": null,
-  "j barinaga::racing club": null,
+  "f rodriguez::estudiantes rio cuarto": {
+    "photo": "/photos/1086981.webp"
+  },
+  "j barinaga::racing club": {
+    "photo": "/photos/974729.webp"
+  },
   "g perez::lanus": {
     "id": "799594",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/799594-1721933872.png",
@@ -2872,7 +2992,9 @@
     "matched_name": "Gonzalo Pérez",
     "match_score": 111.0
   },
-  "t ostchega::estudiantes rio cuarto": null,
+  "t ostchega::estudiantes rio cuarto": {
+    "photo": "/photos/992131.jpg"
+  },
   "m weigandt::boca juniors": {
     "id": "491690",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/491690-1740775551.jpg",
@@ -2976,8 +3098,12 @@
     "matched_name": "Juan Pintado",
     "match_score": 111.0
   },
-  "f ortega::river plate": null,
-  "b cufre::aldosivi": null,
+  "f ortega::river plate": {
+    "photo": "/photos/913647.webp"
+  },
+  "b cufre::aldosivi": {
+    "photo": "/photos/818441.webp"
+  },
   "e lucero::defensa y justicia": {
     "id": "1068089",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1068089-1770650512.jpg",
@@ -3128,8 +3254,12 @@
     "matched_name": "Yair Arismendi",
     "match_score": 107.0
   },
-  "g rodriguez::san lorenzo": null,
-  "t chamorro::talleres cordoba": null,
+  "g rodriguez::san lorenzo": {
+    "photo": "/photos/1018414.webp"
+  },
+  "t chamorro::talleres cordoba": {
+    "photo": "/photos/2076942.webp"
+  },
   "matias vina::river plate": {
     "id": "439072",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/439072-1663581362.jpg",
@@ -3175,7 +3305,9 @@
     "matched_name": "Federico Vera",
     "match_score": 111.0
   },
-  "r lozano::estudiantes rio cuarto": null,
+  "r lozano::estudiantes rio cuarto": {
+    "photo": "/photos/884971.jpg"
+  },
   "l lescano::huracan": {
     "id": "1174823",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1174823-1755534992.jpg",
@@ -3236,7 +3368,9 @@
     "matched_name": "Agustín García Basso",
     "match_score": 111.0
   },
-  "d tomas gorosito::boca juniors": null,
+  "d tomas gorosito::boca juniors": {
+    "photo": "/photos/1482422.webp"
+  },
   "m luciano::newell s old boys": {
     "id": "883670",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/883670-1739448962.JPG",
@@ -3252,8 +3386,12 @@
     "matched_name": "Martín Luciano",
     "match_score": 111.0
   },
-  "u gimenez::sarmiento": null,
-  "e veron::rosario central": null,
+  "u gimenez::sarmiento": {
+    "photo": "/photos/1482388.webp"
+  },
+  "e veron::rosario central": {
+    "photo": "/photos/2353018.webp"
+  },
   "r gallo::deportivo riestra": {
     "id": "852747",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/852747-1771010512.JPG",
@@ -3314,8 +3452,12 @@
     "matched_name": "Claudio Bravo",
     "match_score": 111.0
   },
-  "t rubio::union santa fe": null,
-  "g soto::tigre": null,
+  "t rubio::union santa fe": {
+    "photo": "/photos/1201527.png"
+  },
+  "g soto::tigre": {
+    "photo": "/photos/924526.webp"
+  },
   "h de la fuente::instituto": {
     "id": "552628",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/552628-1771007362.png",
@@ -3331,7 +3473,9 @@
     "matched_name": "Hernán de la Fuente",
     "match_score": 111.0
   },
-  "m valenzuela::independiente": null,
+  "m valenzuela::independiente": {
+    "photo": "/photos/830889.png"
+  },
   "f bustos::river plate": {
     "id": "275381",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/275381-1762438015.png",
@@ -3390,7 +3534,9 @@
     "matched_name": "Celías Ingenthron",
     "match_score": 100.0
   },
-  "i peluffo::tigre": null,
+  "i peluffo::tigre": {
+    "photo": "/photos/2322664.webp"
+  },
   "j cabrera::sarmiento": {
     "id": "1029002",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1029002-1756918283.jpg",
@@ -3421,7 +3567,9 @@
     "matched_name": "Jano Gordon",
     "match_score": 107.0
   },
-  "f lopez::san lorenzo": null,
+  "f lopez::san lorenzo": {
+    "photo": "/photos/1478394.webp"
+  },
   "g enrique::aldosivi": {
     "id": "953990",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/953990-1771937296.jpg",
@@ -3452,8 +3600,12 @@
     "matched_name": "Ismael Cortéz",
     "match_score": 111.0
   },
-  "j pereyra::estudiantes": null,
-  "g risso::newell s old boys": null,
+  "j pereyra::estudiantes": {
+    "photo": "/photos/1818780.png"
+  },
+  "g risso::newell s old boys": {
+    "photo": "/photos/869620.webp"
+  },
   "m vales::aldosivi": null,
   "f laurelli::aldosivi": {
     "id": "1059224",
@@ -3470,7 +3622,9 @@
     "matched_name": "Federico Laurelli",
     "match_score": 107.0
   },
-  "m ruiz diaz::estudiantes rio cuarto": null,
+  "m ruiz diaz::estudiantes rio cuarto": {
+    "photo": "/photos/887689.jpg"
+  },
   "n morgantini::lanus": {
     "id": "615253",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/615253-1721935501.png",
@@ -3501,7 +3655,9 @@
     "matched_name": "Alessandro Riep",
     "match_score": 107.0
   },
-  "l cano::banfield": null,
+  "l cano::banfield": {
+    "photo": "/photos/1003023.webp"
+  },
   "m rodriguez::defensa y justicia": {
     "id": "1307242",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1307242-1746047889.png",
@@ -3517,7 +3673,9 @@
     "matched_name": "Máximo Rodríguez",
     "match_score": 107.0
   },
-  "n blanco::san lorenzo": null,
+  "n blanco::san lorenzo": {
+    "photo": "/photos/2443476.png"
+  },
   "pacha::racing club": {
     "id": "1127243",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1127243-1695585995.png",
@@ -3531,8 +3689,12 @@
     "foot": "Ambidestro",
     "height": 175
   },
-  "r sayavedra::deportivo riestra": null,
-  "t olmos::estudiantes rio cuarto": null,
+  "r sayavedra::deportivo riestra": {
+    "photo": "/photos/992979.webp"
+  },
+  "t olmos::estudiantes rio cuarto": {
+    "photo": "/photos/1485101.webp"
+  },
   "j meli::instituto": {
     "id": "935331",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/935331-1692106135.JPG",
@@ -3548,8 +3710,12 @@
     "matched_name": "Andrés Meli",
     "match_score": 82.5
   },
-  "f gonzalez::river plate": null,
-  "r martino::independiente": null,
+  "f gonzalez::river plate": {
+    "photo": "/photos/2276330.png"
+  },
+  "r martino::independiente": {
+    "photo": "/photos/2691667.png"
+  },
   "s quiros::platense": {
     "id": "961786",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/961786-1771032657.jpg",
@@ -3610,10 +3776,18 @@
     "matched_name": "Nahuel Arias",
     "match_score": 111.0
   },
-  "j mosquera::newell s old boys": null,
-  "m satas::boca juniors": null,
-  "e alvarez::union santa fe": null,
-  "jose gomez::central cordoba sde": null,
+  "j mosquera::newell s old boys": {
+    "photo": "/photos/1015662.png"
+  },
+  "m satas::boca juniors": {
+    "photo": "/photos/2082482.jpg"
+  },
+  "e alvarez::union santa fe": {
+    "photo": "/photos/1177403.png"
+  },
+  "jose gomez::central cordoba sde": {
+    "photo": "/photos/1526534.webp"
+  },
   "l romero::lanus": {
     "id": "1005803",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1005803-1778273670.jpeg",
@@ -3644,7 +3818,9 @@
     "matched_name": "Ramiro Paunero",
     "match_score": 101.0
   },
-  "n paz::union santa fe": null,
+  "n paz::union santa fe": {
+    "photo": "/photos/1189173.webp"
+  },
   "i erquiaga::instituto": {
     "id": "579977",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/579977-1771007611.png",
@@ -3660,8 +3836,14 @@
     "matched_name": "Iván Erquiaga",
     "match_score": 111.0
   },
-  "e iniguez::aldosivi": null,
-  "m lopez::banfield": null,
+  "e iniguez::aldosivi": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/542138-1739480387.jpg",
+    "id": "542138",
+    "profile_url": "https://www.transfermarkt.com.br/emanuel-iniguez/profil/spieler/542138"
+  },
+  "m lopez::banfield": {
+    "photo": "/photos/2455156.png"
+  },
   "m puig::barracas central": {
     "id": "888453",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/888453-1677162756.JPG",
@@ -3692,8 +3874,12 @@
     "matched_name": "Santiago Arzamendia",
     "match_score": 111.0
   },
-  "a gelsomino::gimnasia la plata": null,
-  "l rios::rosario central": null,
+  "a gelsomino::gimnasia la plata": {
+    "photo": "/photos/2359012.png"
+  },
+  "l rios::rosario central": {
+    "photo": "/photos/2363529.webp"
+  },
   "g bosch::platense": null,
   "v pizarro::rosario central": {
     "id": "662740",
@@ -3860,7 +4046,9 @@
     "matched_name": "Gustavo Abregú",
     "match_score": 95.0
   },
-  "m galarza::talleres cordoba": null,
+  "m galarza::talleres cordoba": {
+    "photo": "/photos/1086924.webp"
+  },
   "matias vera::central cordoba sde": {
     "id": "368801",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/368801-1715629196.jpg",
@@ -3889,7 +4077,9 @@
     "matched_name": "Cristian Zabala",
     "match_score": 111.0
   },
-  "f fattori::talleres cordoba": null,
+  "f fattori::talleres cordoba": {
+    "photo": "/photos/789640.webp"
+  },
   "i miramon::gimnasia la plata": {
     "id": "836518",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/836518-1739897521.jpg",
@@ -3980,7 +4170,9 @@
     "matched_name": "Rodrigo Aliendro",
     "match_score": 111.0
   },
-  "t gonzalez::estudiantes rio cuarto": null,
+  "t gonzalez::estudiantes rio cuarto": {
+    "photo": "/photos/1650474.webp"
+  },
   "m delgado::boca juniors": {
     "id": "1236677",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1236677-1739899248.jpg",
@@ -4144,7 +4336,9 @@
     "matched_name": "Ezequiel Piovi",
     "match_score": 111.0
   },
-  "g alanis::estudiantes rio cuarto": null,
+  "g alanis::estudiantes rio cuarto": {
+    "photo": "/photos/609736.webp"
+  },
   "l robertone::velez sarsfield": {
     "id": "457221",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/457221-1732735211.jpg",
@@ -4190,7 +4384,9 @@
     "matched_name": "Tomás Bottari",
     "match_score": 111.0
   },
-  "g lodico::racing club": null,
+  "g lodico::racing club": {
+    "photo": "/photos/922460.webp"
+  },
   "f nicola::atletico tucuman": {
     "id": "1015626",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1015626-1724866067.jpg",
@@ -4281,7 +4477,9 @@
     "matched_name": "Santiago Sosa",
     "match_score": 111.0
   },
-  "l gonzalez::central cordoba sde": null,
+  "l gonzalez::central cordoba sde": {
+    "photo": "/photos/985019.webp"
+  },
   "r herrera::newell s old boys": {
     "id": "842141",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/842141-1621169719.jpg",
@@ -4297,8 +4495,12 @@
     "matched_name": "Rodrigo Herrera",
     "match_score": 111.0
   },
-  "b leyes::tigre": null,
-  "a cabrera::estudiantes rio cuarto": null,
+  "b leyes::tigre": {
+    "photo": "/photos/1130268.webp"
+  },
+  "a cabrera::estudiantes rio cuarto": {
+    "photo": "/photos/981449.jpg"
+  },
   "f pena biafore::lanus": {
     "id": "894194",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/894194-1644878091.png",
@@ -4520,7 +4722,9 @@
     "matched_name": "Facundo Gulli",
     "match_score": 107.0
   },
-  "e rolon::barracas central": null,
+  "e rolon::barracas central": {
+    "photo": "/photos/816808.jpg"
+  },
   "m adolfo garcia::aldosivi": {
     "id": "1282681",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1282681-1771937660.jpg",
@@ -4594,8 +4798,12 @@
     "matched_name": "Mateo Seoane",
     "match_score": 111.0
   },
-  "r profini::union santa fe": null,
-  "j sforza::talleres cordoba": null,
+  "r profini::union santa fe": {
+    "photo": "/photos/1515401.webp"
+  },
+  "j sforza::talleres cordoba": {
+    "photo": "/photos/1003013.png"
+  },
   "a castro::estudiantes": {
     "id": "364602",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/364602-1739827158.jpg",
@@ -4894,7 +5102,9 @@
     "matched_name": "Lautaro Millán",
     "match_score": 107.0
   },
-  "f romero::estudiantes rio cuarto": null,
+  "f romero::estudiantes rio cuarto": {
+    "photo": "/photos/871849.png"
+  },
   "a sosa::aldosivi": {
     "id": "1103941",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1103941-1739197697.jpg",
@@ -4910,7 +5120,9 @@
     "matched_name": "Alan Sosa",
     "match_score": 111.0
   },
-  "n talpone::estudiantes rio cuarto": null,
+  "n talpone::estudiantes rio cuarto": {
+    "photo": "/photos/838402.png"
+  },
   "f gino::aldosivi": {
     "id": "273130",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/273130-1771937512.jpg",
@@ -4926,7 +5138,9 @@
     "matched_name": "Federico Gino",
     "match_score": 111.0
   },
-  "s rosane::estudiantes rio cuarto": null,
+  "s rosane::estudiantes rio cuarto": {
+    "photo": "/photos/1086976.png"
+  },
   "l villegas::banfield": {
     "id": "883411",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/883411-1771517187.jpg",
@@ -5015,7 +5229,9 @@
     "foot": "Destro",
     "height": 171
   },
-  "s gonzalez::tigre": null,
+  "s gonzalez::tigre": {
+    "photo": "/photos/1485735.webp"
+  },
   "n linares::aldosivi": {
     "id": "534616",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/534616-1715822202.jpg",
@@ -5089,7 +5305,9 @@
     "foot": "Destro",
     "height": 173
   },
-  "i mendez::instituto": null,
+  "i mendez::instituto": {
+    "photo": "/photos/881170.webp"
+  },
   "m insaurralde::san lorenzo": {
     "id": "627237",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/627237-1749583555.jpg",
@@ -5118,7 +5336,9 @@
     "foot": "Destro",
     "height": 176
   },
-  "m caceres::talleres cordoba": null,
+  "m caceres::talleres cordoba": {
+    "photo": "/photos/1066573.png"
+  },
   "p ferreira::platense": {
     "id": "1006239",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1006239-1771031871.jpg",
@@ -5149,7 +5369,9 @@
     "matched_name": "Leonel Bucca",
     "match_score": 111.0
   },
-  "b zuculini::racing club": null,
+  "b zuculini::racing club": {
+    "photo": "/photos/249409.png"
+  },
   "f navarro::rosario central": {
     "id": "632131",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/632131-1742570765.png",
@@ -5180,8 +5402,12 @@
     "matched_name": "Julián Ceballos",
     "match_score": 95.0
   },
-  "l perez::racing club": null,
-  "j dominguez::atletico tucuman": null,
+  "l perez::racing club": {
+    "photo": "/photos/1471214.webp"
+  },
+  "j dominguez::atletico tucuman": {
+    "photo": "/photos/975220.jpg"
+  },
   "r bochi::aldosivi": {
     "id": "267387",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/267387-1771937498.jpg",
@@ -5257,8 +5483,12 @@
     "matched_name": "Matías Kranevitter",
     "match_score": 111.0
   },
-  "j cardozo::central cordoba sde": null,
-  "a tello::racing club": null,
+  "j cardozo::central cordoba sde": {
+    "photo": "/photos/1179172.webp"
+  },
+  "a tello::racing club": {
+    "photo": "/photos/2082120.webp"
+  },
   "f carrizo::argentinos juniors": {
     "id": "1401625",
     "photo": null,
@@ -5424,7 +5654,9 @@
     "matched_name": "David Sotelo",
     "match_score": 111.0
   },
-  "s espindola::river plate": null,
+  "s espindola::river plate": {
+    "photo": "/photos/2082111.webp"
+  },
   "m rio::san lorenzo": {
     "id": "816843",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/816843-1726676029.jpg",
@@ -5560,7 +5792,9 @@
     "matched_name": "Camilo Rey Domenech",
     "match_score": 107.0
   },
-  "g pineiro::tigre": null,
+  "g pineiro::tigre": {
+    "photo": "/photos/1086999.webp"
+  },
   "l feler::velez sarsfield": {
     "id": "1516245",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1516245-1771510655.jpg",
@@ -5679,8 +5913,12 @@
     "matched_name": "Bautista Kociubinski",
     "match_score": 111.0
   },
-  "p aguiar::gimnasia la plata": null,
-  "t ramirez::central cordoba sde": null,
+  "p aguiar::gimnasia la plata": {
+    "photo": "/photos/2308497.webp"
+  },
+  "t ramirez::central cordoba sde": {
+    "photo": "/photos/2808409.webp"
+  },
   "m esponda::newell s old boys": {
     "id": "978973",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/978973-1732812550.JPG",
@@ -5709,8 +5947,14 @@
     "foot": "Destro",
     "height": 181
   },
-  "e perez::argentinos juniors": null,
-  "f perruzzi::aldosivi": null,
+  "e perez::argentinos juniors": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/56066-1625771376.png",
+    "id": "56066",
+    "profile_url": "https://www.transfermarkt.com.br/enzo-perez/profil/spieler/56066"
+  },
+  "f perruzzi::aldosivi": {
+    "photo": "/photos/1116658.webp"
+  },
   "s moreyra::independiente rivadavia": {
     "id": "830855",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/830855-1781278779.jpg",
@@ -5771,8 +6015,12 @@
     "matched_name": "Juan Pérez",
     "match_score": 111.0
   },
-  "g alassia::san lorenzo": null,
-  "m peresutti::union santa fe": null,
+  "g alassia::san lorenzo": {
+    "photo": "/photos/1096231.jpg"
+  },
+  "m peresutti::union santa fe": {
+    "photo": "/photos/2445397.png"
+  },
   "o fabian::talleres cordoba": null,
   "s dalmasso::platense": {
     "id": "1236679",
@@ -5834,7 +6082,9 @@
     "matched_name": "Franco Moyano",
     "match_score": 111.0
   },
-  "j nardoni::racing club": null,
+  "j nardoni::racing club": {
+    "photo": "/photos/989862.png"
+  },
   "f pimienta::atletico tucuman": {
     "id": "1162321",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1162321-1771530538.png",
@@ -5938,7 +6188,9 @@
     "matched_name": "Gonzalo Sosa",
     "match_score": 107.0
   },
-  "l ramos::rosario central": null,
+  "l ramos::rosario central": {
+    "photo": "/photos/2502931.webp"
+  },
   "l palavecino::banfield": {
     "id": "1073555",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1073555-1755787097.jpg",
@@ -5955,7 +6207,9 @@
     "match_score": 111.0
   },
   "l cepeha::estudiantes rio cuarto": null,
-  "m gomez::talleres cordoba": null,
+  "m gomez::talleres cordoba": {
+    "photo": "/photos/1507306.png"
+  },
   "a dramisino::deportivo riestra": {
     "id": "618986",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/618986-1771011906.JPG",
@@ -6015,7 +6269,11 @@
     "matched_name": "Tomás Ortiz",
     "match_score": 111.0
   },
-  "m tevez::estudiantes rio cuarto": null,
+  "m tevez::estudiantes rio cuarto": {
+    "photo": "/photos/584064.webp",
+    "id": "334097",
+    "profile_url": "https://www.transfermarkt.com.br/mauricio-tevez/profil/spieler/334097"
+  },
   "g infantino::argentinos juniors": {
     "id": "831162",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/831162-1695027339.jpg",
@@ -6031,9 +6289,15 @@
     "matched_name": "Gino Infantino",
     "match_score": 95.0
   },
-  "f lo celso::estudiantes rio cuarto": null,
-  "s vera::union santa fe": null,
-  "b trey::talleres cordoba": null,
+  "f lo celso::estudiantes rio cuarto": {
+    "photo": "/photos/989850.jpg"
+  },
+  "s vera::union santa fe": {
+    "photo": "/photos/1485505.webp"
+  },
+  "b trey::talleres cordoba": {
+    "photo": "/photos/2670359.webp"
+  },
   "thiago martinez::defensa y justicia": {
     "id": "1295852",
     "photo": null,
@@ -6270,7 +6534,9 @@
     "matched_name": "Walter Mazzantti",
     "match_score": 111.0
   },
-  "s solari::newell s old boys": null,
+  "s solari::newell s old boys": {
+    "photo": "/photos/1104323.webp"
+  },
   "j campaz::rosario central": {
     "id": "491553",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/491553-1742571062.png",
@@ -6346,7 +6612,9 @@
     "matched_name": "Facundo Guch",
     "match_score": 111.0
   },
-  "rick::talleres cordoba": null,
+  "rick::talleres cordoba": {
+    "photo": "/photos/984900.webp"
+  },
   "n lamendola::atletico tucuman": {
     "id": "756809",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/756809-1732813491.JPG",
@@ -6362,7 +6630,9 @@
     "matched_name": "Nicolás Laméndola",
     "match_score": 106.0
   },
-  "s lopez::tigre": null,
+  "s lopez::tigre": {
+    "photo": "/photos/1482391.webp"
+  },
   "g mainero::platense": {
     "id": "441270",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/441270-1771030053.jpg",
@@ -6468,7 +6738,9 @@
     "matched_name": "Nicolás Retamar",
     "match_score": 107.0
   },
-  "j saralegui::tigre": null,
+  "j saralegui::tigre": {
+    "photo": "/photos/1415737.webp"
+  },
   "h lopez::argentinos juniors": {
     "id": "665309",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/665309-1740595309.jpg",
@@ -6678,7 +6950,9 @@
     "matched_name": "Julián Fernández",
     "match_score": 111.0
   },
-  "v depietri::talleres cordoba": null,
+  "v depietri::talleres cordoba": {
+    "photo": "/photos/1092322.webp"
+  },
   "j mavilla::sarmiento": {
     "id": "1144681",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1144681-1758833992.png",
@@ -6709,7 +6983,9 @@
     "matched_name": "Fabricio Pérez",
     "match_score": 111.0
   },
-  "t almada::river plate": null,
+  "t almada::river plate": {
+    "photo": "/photos/944660.webp"
+  },
   "d porcel::argentinos juniors": {
     "id": "1269429",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1269429-1722266602.png",
@@ -6740,7 +7016,9 @@
     "matched_name": "Diego Valdés",
     "match_score": 111.0
   },
-  "f farias::san lorenzo": null,
+  "f farias::san lorenzo": {
+    "photo": "/photos/1003907.webp"
+  },
   "l besozzi::lanus": {
     "id": "829381",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/829381-1721935796.png",
@@ -6814,7 +7092,9 @@
     "matched_name": "Joaquín Tobio Burgos",
     "match_score": 102.0
   },
-  "l benjamin flores::boca juniors": null,
+  "l benjamin flores::boca juniors": {
+    "photo": "/photos/2050769.webp"
+  },
   "m sepulveda::lanus": {
     "id": "511436",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/511436-1776351175.png",
@@ -6830,7 +7110,9 @@
     "matched_name": "Matías Sepúlveda",
     "match_score": 111.0
   },
-  "m amondarain::estudiantes": null,
+  "m amondarain::estudiantes": {
+    "photo": "/photos/1510920.webp"
+  },
   "b merlini::platense": {
     "id": "431737",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/431737-1771031217.jpg",
@@ -6876,7 +7158,9 @@
     "matched_name": "Luciano Cingolani",
     "match_score": 107.0
   },
-  "g baroni::talleres cordoba": null,
+  "g baroni::talleres cordoba": {
+    "photo": "/photos/2110313.webp"
+  },
   "l janson::gimnasia la plata": {
     "id": "238448",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/238448-1739899503.jpg",
@@ -6892,7 +7176,9 @@
     "matched_name": "Lucas Janson",
     "match_score": 111.0
   },
-  "t serrago::tigre": null,
+  "t serrago::tigre": {
+    "photo": "/photos/1655111.webp"
+  },
   "j velazquez::belgrano": {
     "id": "1264273",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1264273-1758834868.png",
@@ -6908,7 +7194,9 @@
     "matched_name": "Juan Velázquez",
     "match_score": 107.0
   },
-  "m reali::independiente rivadavia": null,
+  "m reali::independiente rivadavia": {
+    "photo": "/photos/1182457.webp"
+  },
   "a hausch::defensa y justicia": {
     "id": "668514",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/668514-1770651802.jpg",
@@ -6984,7 +7272,9 @@
     "matched_name": "Emiliano Viveros",
     "match_score": 111.0
   },
-  "l sequeira::central cordoba sde": null,
+  "l sequeira::central cordoba sde": {
+    "photo": "/photos/893934.webp"
+  },
   "r atencio::independiente rivadavia": {
     "id": "1013922",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1013922-1781278520.jpg",
@@ -7030,7 +7320,9 @@
     "matched_name": "Lisandro Piñero",
     "match_score": 107.0
   },
-  "i subiabre::tigre": null,
+  "i subiabre::tigre": {
+    "photo": "/photos/1482381.webp"
+  },
   "j lucco::defensa y justicia": {
     "id": "1173444",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1173444-1758834431.png",
@@ -7076,7 +7368,9 @@
     "matched_name": "Marcelino Moreno",
     "match_score": 111.0
   },
-  "a rodriguez::rosario central": null,
+  "a rodriguez::rosario central": {
+    "photo": "/photos/874576.webp"
+  },
   "d aquino::lanus": {
     "id": "1150206",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1150206-1791381899.jpg",
@@ -7152,7 +7446,9 @@
     "matched_name": "Franco Torres",
     "match_score": 111.0
   },
-  "l herrera::newell s old boys": null,
+  "l herrera::newell s old boys": {
+    "photo": "/photos/1114494.webp"
+  },
   "f watson::lanus": {
     "id": "654733",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/654733-1778273355.jpeg",
@@ -7241,7 +7537,9 @@
     "foot": "Canhoto",
     "height": 172
   },
-  "j palais::independiente": null,
+  "j palais::independiente": {
+    "photo": "/photos/2338435.webp"
+  },
   "m luna diale::union santa fe": {
     "id": "653266",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/653266-1771030976.jpg",
@@ -7272,7 +7570,9 @@
     "matched_name": "Thaiel Peralta",
     "match_score": 93.0
   },
-  "e cabrera::tigre": null,
+  "e cabrera::tigre": {
+    "photo": "/photos/1201391.webp"
+  },
   "pol fernandez::rosario central": {
     "id": "220647",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/220647-1776251390.png",
@@ -7346,9 +7646,15 @@
     "matched_name": "Maximiliano Zalazar",
     "match_score": 111.0
   },
-  "s escobar::velez sarsfield": null,
-  "j quintero::river plate": null,
-  "f anso::aldosivi": null,
+  "s escobar::velez sarsfield": {
+    "photo": "/photos/2199217.webp"
+  },
+  "j quintero::river plate": {
+    "photo": "/photos/221162.webp"
+  },
+  "f anso::aldosivi": {
+    "photo": "/photos/2503074.webp"
+  },
   "a romero::boca juniors": {
     "id": "262262",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/262262-1718340912.jpg",
@@ -7409,7 +7715,9 @@
     "matched_name": "Gabriel Compagnucci",
     "match_score": 111.0
   },
-  "d valoyes::talleres cordoba": null,
+  "d valoyes::talleres cordoba": {
+    "photo": "/photos/822088.webp"
+  },
   "e zeballos::boca juniors": {
     "id": "661132",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/661132-1739899419.jpg",
@@ -7440,7 +7748,9 @@
     "matched_name": "Jonatan Gómez",
     "match_score": 106.0
   },
-  "j policella::velez sarsfield": null,
+  "j policella::velez sarsfield": {
+    "photo": "/photos/2411295.webp"
+  },
   "g gonzalez::sarmiento": {
     "id": "689052",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/689052-1719947690.png",
@@ -7486,7 +7796,9 @@
     "matched_name": "Matías Godoy",
     "match_score": 111.0
   },
-  "l vietto::san lorenzo": null,
+  "l vietto::san lorenzo": {
+    "photo": "/photos/249407.webp"
+  },
   "j acevedo::instituto": {
     "id": "538530",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/538530-1771007797.png",
@@ -7502,7 +7814,9 @@
     "matched_name": "Jonás Acevedo",
     "match_score": 111.0
   },
-  "m vargas::gimnasia mendoza": null,
+  "m vargas::gimnasia mendoza": {
+    "photo": "/photos/796723.webp"
+  },
   "j sosa::estudiantes": {
     "id": "20137",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/20137-1739827277.jpg",
@@ -7518,7 +7832,9 @@
     "matched_name": "José Sosa",
     "match_score": 111.0
   },
-  "ander herrera::boca juniors": null,
+  "ander herrera::boca juniors": {
+    "photo": "/photos/82474.webp"
+  },
   "n guzman::aldosivi": {
     "id": "741105",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/741105-1771937877.jpg",
@@ -7534,7 +7850,9 @@
     "matched_name": "Natanael Guzmán",
     "match_score": 111.0
   },
-  "l giaccone::argentinos juniors": null,
+  "l giaccone::argentinos juniors": {
+    "photo": "/photos/1087087.webp"
+  },
   "g duarte::rosario central": {
     "id": "1297988",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1297988-1742571177.png",
@@ -7550,8 +7868,12 @@
     "matched_name": "Gaspar Duarte",
     "match_score": 107.0
   },
-  "j correa::estudiantes": null,
-  "c medina::estudiantes": null,
+  "j correa::estudiantes": {
+    "photo": "/photos/249929.webp"
+  },
+  "c medina::estudiantes": {
+    "photo": "/photos/1003010.webp"
+  },
   "a veron::velez sarsfield": {
     "id": "1231224",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1231224-1771510235.jpg",
@@ -7567,7 +7889,9 @@
     "matched_name": "Álex Verón",
     "match_score": 107.0
   },
-  "a laprida::central cordoba sde": null,
+  "a laprida::central cordoba sde": {
+    "photo": "/photos/2192258.webp"
+  },
   "l cabral::independiente": {
     "id": "322610",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/322610-1731336665.jpg",
@@ -7626,7 +7950,9 @@
     "matched_name": "Ezequiel Cerutti",
     "match_score": 111.0
   },
-  "s medina::tigre": null,
+  "s medina::tigre": {
+    "photo": "/photos/986736.png"
+  },
   "n barrios::san lorenzo": {
     "id": "503377",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/503377-1770562582.jpg",
@@ -7807,7 +8133,9 @@
     "matched_name": "Luca Rafaelli",
     "match_score": 107.0
   },
-  "g lobos::lanus": null,
+  "g lobos::lanus": {
+    "photo": "/photos/2470986.webp"
+  },
   "m arias::velez sarsfield": {
     "id": "1379347",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1379347-1771510098.jpg",
@@ -7823,7 +8151,9 @@
     "matched_name": "Matías Arias",
     "match_score": 107.0
   },
-  "g togni::platense": null,
+  "g togni::platense": {
+    "photo": "/photos/868361.webp"
+  },
   "n moreno::banfield": {
     "id": "571908",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/571908-1771516517.jpg",
@@ -7840,8 +8170,12 @@
     "match_score": 111.0
   },
   "a villarreal::aldosivi": null,
-  "e chiavassa::talleres cordoba": null,
-  "f garcia::newell s old boys": null,
+  "e chiavassa::talleres cordoba": {
+    "photo": "/photos/2110311.webp"
+  },
+  "f garcia::newell s old boys": {
+    "photo": "/photos/941485.webp"
+  },
   "a solari::union santa fe": {
     "id": "282694",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/282694-1742570892.png",
@@ -7888,7 +8222,9 @@
     "matched_name": "Imanol Machuca",
     "match_score": 111.0
   },
-  "n palavecino::union santa fe": null,
+  "n palavecino::union santa fe": {
+    "photo": "/photos/1131305.png"
+  },
   "f fragapane::union santa fe": {
     "id": "226005",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/226005-1710095781.jpg",
@@ -7934,7 +8270,9 @@
     "matched_name": "Facundo Valdez",
     "match_score": 107.0
   },
-  "m monsalve::estudiantes": null,
+  "m monsalve::estudiantes": {
+    "photo": "/photos/1066620.webp"
+  },
   "f cervi::rosario central": {
     "id": "341110",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/341110-1603798993.jpg",
@@ -7995,7 +8333,9 @@
     "matched_name": "Facundo Altamira",
     "match_score": 111.0
   },
-  "m fernandez::tigre": null,
+  "m fernandez::tigre": {
+    "photo": "/photos/2036719.webp"
+  },
   "g flores::deportivo riestra": {
     "id": "900895",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/900895-1713562256.JPG",
@@ -8041,12 +8381,24 @@
     "matched_name": "Mateo García",
     "match_score": 111.0
   },
-  "r marquez::aldosivi": null,
-  "a coria::defensa y justicia": null,
-  "a segovia::atletico tucuman": null,
+  "r marquez::aldosivi": {
+    "photo": "/photos/1086993.jpg"
+  },
+  "a coria::defensa y justicia": {
+    "photo": "/photos/2187032.png"
+  },
+  "a segovia::atletico tucuman": {
+    "photo": "/photos/1199084.jpg"
+  },
   "r tullian::belgrano": null,
-  "b acosta::lanus": null,
-  "n colazo::banfield": null,
+  "b acosta::lanus": {
+    "photo": "/photos/1482428.png"
+  },
+  "n colazo::banfield": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/116277-1755786043.jpg",
+    "id": "116277",
+    "profile_url": "https://www.transfermarkt.com.br/nicolas-colazo/profil/spieler/116277"
+  },
   "a almada::deportivo riestra": {
     "id": "996005",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/996005-1777561756.JPG",
@@ -8078,7 +8430,9 @@
     "match_score": 111.0
   },
   "t uribe::huracan": null,
-  "r granillo::atletico tucuman": null,
+  "r granillo::atletico tucuman": {
+    "photo": "/photos/2525691.png"
+  },
   "t lavezzi::barracas central": {
     "id": "1322309",
     "photo": null,
@@ -8125,9 +8479,15 @@
     "matched_name": "Ángel Stringa",
     "match_score": 111.0
   },
-  "m da luz::aldosivi": null,
-  "t leiva::estudiantes rio cuarto": null,
-  "f orozco::newell s old boys": null,
+  "m da luz::aldosivi": {
+    "photo": "/photos/924736.webp"
+  },
+  "t leiva::estudiantes rio cuarto": {
+    "photo": "/photos/1607058.png"
+  },
+  "f orozco::newell s old boys": {
+    "photo": "/photos/1003025.webp"
+  },
   "s segovia::rosario central": {
     "id": "1197922",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1197922-1742570992.png",
@@ -8188,7 +8548,9 @@
     "matched_name": "Manuel Tucker",
     "match_score": 107.0
   },
-  "l duarte::rosario central": null,
+  "l duarte::rosario central": {
+    "photo": "/photos/2543314.png"
+  },
   "t rodriguez::banfield": {
     "id": "402581",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/402581-1771517766.jpg",
@@ -8205,7 +8567,9 @@
     "match_score": 111.0
   },
   "j rivero::estudiantes rio cuarto": null,
-  "f alaggia::sarmiento": null,
+  "f alaggia::sarmiento": {
+    "photo": "/photos/2455157.webp"
+  },
   "g zelarayan::belgrano": {
     "id": "1292347",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1292347-1758832521.png",
@@ -8236,7 +8600,9 @@
     "matched_name": "Santiago Villarreal",
     "match_score": 107.0
   },
-  "m carrizo::velez sarsfield": null,
+  "m carrizo::velez sarsfield": {
+    "photo": "/photos/1597274.webp"
+  },
   "s toloza::defensa y justicia": {
     "id": "995585",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/995585-1720465445.png",
@@ -8253,7 +8619,9 @@
     "match_score": 106.0
   },
   "b pieroni::estudiantes rio cuarto": null,
-  "m cabrera::rosario central": null,
+  "m cabrera::rosario central": {
+    "photo": "/photos/2549160.png"
+  },
   "alejo duarte::deportivo riestra": {
     "id": "1332966",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1332966-1771012847.JPEG",
@@ -8297,7 +8665,9 @@
     "matched_name": "Lucas Sanseviero",
     "match_score": 111.0
   },
-  "t parmo::independiente": null,
+  "t parmo::independiente": {
+    "photo": "/photos/1650086.png"
+  },
   "i zaballa::san lorenzo": {
     "id": "1382463",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1382463-1744728643.png",
@@ -8328,8 +8698,14 @@
     "matched_name": "Nicolás Romano",
     "match_score": 111.0
   },
-  "m monaco::sarmiento": null,
-  "r alejandro bacidalupe::boca juniors": null,
+  "m monaco::sarmiento": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/906961-1742329147.jpg",
+    "id": "906961",
+    "profile_url": "https://www.transfermarkt.com.br/manuel-monaco/profil/spieler/906961"
+  },
+  "r alejandro bacidalupe::boca juniors": {
+    "photo": "/photos/2549794.png"
+  },
   "c tarragona::union santa fe": {
     "id": "422698",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/422698-1699915095.jpg",
@@ -8360,7 +8736,9 @@
     "matched_name": "Jordy Caicedo",
     "match_score": 111.0
   },
-  "i russo::tigre": null,
+  "i russo::tigre": {
+    "photo": "/photos/1087005.webp"
+  },
   "a cuello::san lorenzo": {
     "id": "636783",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/636783-1749584315.jpg",
@@ -8376,7 +8754,9 @@
     "matched_name": "Alexis Cuello",
     "match_score": 95.0
   },
-  "r martinez::velez sarsfield": null,
+  "r martinez::velez sarsfield": {
+    "photo": "/photos/874452.webp"
+  },
   "j marabel::sarmiento": {
     "id": "567737",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/567737-1715821683.jpg",
@@ -8527,7 +8907,9 @@
     "matched_name": "Miguel Merentiel",
     "match_score": 111.0
   },
-  "m santos::central cordoba sde": null,
+  "m santos::central cordoba sde": {
+    "photo": "/photos/339115.webp"
+  },
   "r auzmendi::san lorenzo": {
     "id": "690727",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/690727-1755788528.jpg",
@@ -8558,7 +8940,9 @@
     "matched_name": "Marcelo Torres",
     "match_score": 111.0
   },
-  "m mendez::tigre": null,
+  "m mendez::tigre": {
+    "photo": "/photos/979827.webp"
+  },
   "l passerini::belgrano": {
     "id": "334586",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/334586-1758831368.png",
@@ -8694,7 +9078,9 @@
     "matched_name": "Juan Bisanz",
     "match_score": 111.0
   },
-  "t perrotta::defensa y justicia": null,
+  "t perrotta::defensa y justicia": {
+    "photo": "/photos/2183256.webp"
+  },
   "f bruera::barracas central": {
     "id": "538880",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/538880-1715627909.JPG",
@@ -8800,8 +9186,12 @@
     "matched_name": "Facundo Colidio",
     "match_score": 107.0
   },
-  "m garnerone::estudiantes rio cuarto": null,
-  "i morales::independiente": null,
+  "m garnerone::estudiantes rio cuarto": {
+    "photo": "/photos/981355.jpg"
+  },
+  "i morales::independiente": {
+    "photo": "/photos/848075.webp"
+  },
   "j candia::barracas central": {
     "id": "259917",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/259917-1633621368.JPG",
@@ -8832,7 +9222,9 @@
     "matched_name": "Florián Monzón",
     "match_score": 111.0
   },
-  "m valiente::estudiantes rio cuarto": null,
+  "m valiente::estudiantes rio cuarto": {
+    "photo": "/photos/951719.webp"
+  },
   "m tissera::instituto": {
     "id": "503001",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/503001-1720984447.png",
@@ -8863,7 +9255,9 @@
     "matched_name": "Gastón Verón",
     "match_score": 111.0
   },
-  "a veliz::rosario central": null,
+  "a veliz::rosario central": {
+    "photo": "/photos/1116987.webp"
+  },
   "i sabatini::gimnasia mendoza": {
     "id": "847934",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/847934-1771950722.jpeg",
@@ -8952,7 +9346,9 @@
     "foot": "Destro",
     "height": 191
   },
-  "m bajamich::estudiantes rio cuarto": null,
+  "m bajamich::estudiantes rio cuarto": {
+    "photo": "/photos/994451.webp"
+  },
   "g lencina::platense": {
     "id": "660338",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/660338-1771033257.jpg",
@@ -9056,7 +9452,9 @@
     "matched_name": "Ignacio Ramírez",
     "match_score": 111.0
   },
-  "v davila::talleres cordoba": null,
+  "v davila::talleres cordoba": {
+    "photo": "/photos/1885940.webp"
+  },
   "l beltran::river plate": {
     "id": "628366",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/628366-1692881138.jpg",
@@ -9072,8 +9470,12 @@
     "matched_name": "Lucas Beltrán",
     "match_score": 111.0
   },
-  "m salas::independiente rivadavia": null,
-  "b sepulveda::platense": null,
+  "m salas::independiente rivadavia": {
+    "photo": "/photos/883933.webp"
+  },
+  "b sepulveda::platense": {
+    "photo": "/photos/981451.webp"
+  },
   "i pussetto::huracan": {
     "id": "283528",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/283528-1630653500.jpg",
@@ -9192,7 +9594,9 @@
     "matched_name": "Leonardo Heredia",
     "match_score": 111.0
   },
-  "d romero::tigre": null,
+  "d romero::tigre": {
+    "photo": "/photos/1118606.webp"
+  },
   "a bareiro::boca juniors": {
     "id": "514120",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/514120-1740664400.png",
@@ -9208,8 +9612,12 @@
     "matched_name": "Adam Bareiro",
     "match_score": 107.0
   },
-  "f jara::instituto": null,
-  "j arias::aldosivi": null,
+  "f jara::instituto": {
+    "photo": "/photos/40776.webp"
+  },
+  "j arias::aldosivi": {
+    "photo": "/photos/846158.webp"
+  },
   "n guerra::instituto": {
     "id": "534037",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/534037-1771008368.png",
@@ -9300,7 +9708,9 @@
     "matched_name": "Agustín Colazo",
     "match_score": 107.0
   },
-  "a alvarez::talleres cordoba": null,
+  "a alvarez::talleres cordoba": {
+    "photo": "/photos/1065937.webp"
+  },
   "jhon renteria::sarmiento": {
     "id": "1289854",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1289854-1758729492.jpg",
@@ -9374,7 +9784,9 @@
     "matched_name": "Lautaro Gutiérrez",
     "match_score": 107.0
   },
-  "j domina::tigre": null,
+  "j domina::tigre": {
+    "photo": "/photos/1200744.webp"
+  },
   "w bou::lanus": {
     "id": "334233",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/334233-1721936038.png",
@@ -9418,7 +9830,9 @@
     "matched_name": "Gabriel Abeldaño",
     "match_score": 82.5
   },
-  "a machado::banfield": null,
+  "a machado::banfield": {
+    "photo": "/photos/982647.webp"
+  },
   "f suarez::instituto": {
     "id": "702259",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/702259-1771006868.png",
@@ -9521,9 +9935,15 @@
     "foot": "Destro",
     "height": 177
   },
-  "a oviedo::tigre": null,
-  "t aguirre::velez sarsfield": null,
-  "m hoyos::newell s old boys": null,
+  "a oviedo::tigre": {
+    "photo": "/photos/887430.png"
+  },
+  "t aguirre::velez sarsfield": {
+    "photo": "/photos/2415997.webp"
+  },
+  "m hoyos::newell s old boys": {
+    "photo": "/photos/105717.webp"
+  },
   "b dadin::aldosivi": {
     "id": "1000691",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1000691-1781277530.jpg",
@@ -9584,7 +10004,9 @@
     "matched_name": "Pablo Magnin",
     "match_score": 107.0
   },
-  "b barticciotto::huracan": null,
+  "b barticciotto::huracan": {
+    "photo": "/photos/1014804.webp"
+  },
   "m gimenez::boca juniors": {
     "id": "730779",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/730779-1739899590.jpg",
@@ -9615,8 +10037,12 @@
     "matched_name": "Manuel Brondo",
     "match_score": 111.0
   },
-  "j miritello::defensa y justicia": null,
-  "y moreno::estudiantes rio cuarto": null,
+  "j miritello::defensa y justicia": {
+    "photo": "/photos/1003721.webp"
+  },
+  "y moreno::estudiantes rio cuarto": {
+    "photo": "/photos/2036024.webp"
+  },
   "rafael borre::river plate": {
     "id": "323831",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/323831-1663064975.jpg",
@@ -9645,7 +10071,9 @@
     "matched_name": "Francisco Scarpeccio",
     "match_score": 111.0
   },
-  "r castillo::lanus": null,
+  "r castillo::lanus": {
+    "photo": "/photos/1182504.webp"
+  },
   "a chavez::aldosivi": {
     "id": "193768",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/193768-1747859973.png",
@@ -9706,7 +10134,9 @@
     "matched_name": "Agustín Graneros",
     "match_score": 111.0
   },
-  "b romero::velez sarsfield": null,
+  "b romero::velez sarsfield": {
+    "photo": "/photos/789435.webp"
+  },
   "t badaloni::rosario central": {
     "id": "568546",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/568546-1739448801.JPG",
@@ -9737,7 +10167,9 @@
     "matched_name": "Gustavo del Prete",
     "match_score": 111.0
   },
-  "m hernandez::banfield": null,
+  "m hernandez::banfield": {
+    "photo": "/photos/1381756.webp"
+  },
   "e torres::racing club": {
     "id": "1014363",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1014363-1752788658.jpg",
@@ -9798,7 +10230,9 @@
     "matched_name": "Augusto Lotti",
     "match_score": 111.0
   },
-  "j garro::estudiantes rio cuarto": null,
+  "j garro::estudiantes rio cuarto": {
+    "photo": "/photos/250339.jpg"
+  },
   "i zufiaurre::boca juniors": {
     "id": "1236684",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1236684-1739900223.jpg",
@@ -9829,7 +10263,9 @@
     "matched_name": "Marco Ruben",
     "match_score": 111.0
   },
-  "r abila::estudiantes rio cuarto": null,
+  "r abila::estudiantes rio cuarto": {
+    "photo": "/photos/788935.webp"
+  },
   "d herazo::san lorenzo": {
     "id": "384580",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/384580-1770562734.jpg",
@@ -9860,8 +10296,12 @@
     "matched_name": "Nicolás López",
     "match_score": 111.0
   },
-  "a osorio::defensa y justicia": null,
-  "m cuitino::central cordoba sde": null,
+  "a osorio::defensa y justicia": {
+    "photo": "/photos/1190083.webp"
+  },
+  "m cuitino::central cordoba sde": {
+    "photo": "/photos/2669120.webp"
+  },
   "f anselmo::banfield": {
     "id": "343163",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/343163-1771518014.jpg",
@@ -9905,7 +10345,9 @@
     "foot": "Canhoto",
     "height": 168
   },
-  "f de la vega::aldosivi": null,
+  "f de la vega::aldosivi": {
+    "photo": "/photos/1184847.webp"
+  },
   "l gamba::barracas central": {
     "id": "125906",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/125906-1721144476.png",
@@ -9921,7 +10363,9 @@
     "matched_name": "Lucas Gamba",
     "match_score": 107.0
   },
-  "f fraga::racing club": null,
+  "f fraga::racing club": {
+    "photo": "/photos/1837254.webp"
+  },
   "t perez::defensa y justicia": {
     "id": "1142432",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1142432-1760365212.jpeg",
@@ -9952,10 +10396,20 @@
     "matched_name": "Luciano González",
     "match_score": 111.0
   },
-  "d armando diaz::union santa fe": null,
-  "e forclaz::estudiantes rio cuarto": null,
-  "l gonzalez::estudiantes rio cuarto": null,
-  "d pizarro::racing club": null,
+  "d armando diaz::union santa fe": {
+    "photo": "/photos/2058971.png",
+    "id": "1371326",
+    "profile_url": "https://www.transfermarkt.com.br/diego-diaz/profil/spieler/1371326"
+  },
+  "e forclaz::estudiantes rio cuarto": {
+    "photo": "/photos/1179213.webp"
+  },
+  "l gonzalez::estudiantes rio cuarto": {
+    "photo": "/photos/941078.png"
+  },
+  "d pizarro::racing club": {
+    "photo": "/photos/1177565.webp"
+  },
   "t de martis::lanus": {
     "id": "1231230",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1231230-1762504512.jpg",
@@ -9971,7 +10425,9 @@
     "matched_name": "Thomás De Martis",
     "match_score": 107.0
   },
-  "e cavani::boca juniors": null,
+  "e cavani::boca juniors": {
+    "photo": "/photos/21521.webp"
+  },
   "v ramis::independiente rivadavia": {
     "id": "381065",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/381065-1781278852.jpg",
@@ -10002,9 +10458,15 @@
     "matched_name": "Franco Domínguez",
     "match_score": 107.0
   },
-  "e salas::san lorenzo": null,
-  "l sabato::independiente rivadavia": null,
-  "l diaz::independiente rivadavia": null,
+  "e salas::san lorenzo": {
+    "photo": "/photos/2725887.webp"
+  },
+  "l sabato::independiente rivadavia": {
+    "photo": "/photos/2446012.png"
+  },
+  "l diaz::independiente rivadavia": {
+    "photo": "/photos/1219046.webp"
+  },
   "f oviedo::rosario central": {
     "id": "1022385",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1022385-1776251360.png",
@@ -10051,8 +10513,12 @@
     "matched_name": "David Fernández",
     "match_score": 111.0
   },
-  "c bolzan::gimnasia la plata": null,
-  "j ingratti::deportivo riestra": null,
+  "c bolzan::gimnasia la plata": {
+    "photo": "/photos/2451284.png"
+  },
+  "j ingratti::deportivo riestra": {
+    "photo": "/photos/989330.webp"
+  },
   "j barbieri::barracas central": {
     "id": "984675",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/984675-1743799649.jpeg",
@@ -10113,9 +10579,15 @@
     "matched_name": "Alexis González",
     "match_score": 107.0
   },
-  "b sagues barreiro::estudiantes": null,
-  "m soto::huracan": null,
-  "f rasmussen::colon": null,
+  "b sagues barreiro::estudiantes": {
+    "photo": "/photos/1838978.png"
+  },
+  "m soto::huracan": {
+    "photo": "/photos/2110728.png"
+  },
+  "f rasmussen::colon": {
+    "photo": "/photos/932903.webp"
+  },
   "a baldi::tristan suarez": {
     "id": "697644",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/697644-1758834524.png",
@@ -10340,7 +10812,9 @@
     "matched_name": "Juan De Tomaso",
     "match_score": 85.5
   },
-  "j benitez::estudiantes caseros": null,
+  "j benitez::estudiantes caseros": {
+    "photo": "/photos/1469369.webp"
+  },
   "e navarro::ciudad de bolivar": {
     "id": "745877",
     "photo": null,
@@ -10444,8 +10918,12 @@
     "matched_name": "Tomás Lecanda",
     "match_score": 111.0
   },
-  "t rojas::atlanta": null,
-  "k ceceri::san miguel": null,
+  "t rojas::atlanta": {
+    "photo": "/photos/1891466.webp"
+  },
+  "k ceceri::san miguel": {
+    "photo": "/photos/838306.webp"
+  },
   "f rivero::colegiales": {
     "id": "997377",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/997377-1680548664.jpg",
@@ -10521,7 +10999,9 @@
     "matched_name": "Nicolás Dematei",
     "match_score": 111.0
   },
-  "r moreira::atlanta": null,
+  "r moreira::atlanta": {
+    "photo": "/photos/358966.jpg"
+  },
   "e cardozo::almirante brown": {
     "id": "1269038",
     "photo": null,
@@ -10537,9 +11017,15 @@
     "matched_name": "Enzo Cardozo",
     "match_score": 107.0
   },
-  "o pacheco::temperley": null,
-  "n alegre rojas::almirante brown": null,
-  "e lazza::deportivo moron": null,
+  "o pacheco::temperley": {
+    "photo": "/photos/2550050.png"
+  },
+  "n alegre rojas::almirante brown": {
+    "photo": "/photos/2189070.webp"
+  },
+  "e lazza::deportivo moron": {
+    "photo": "/photos/1879573.png"
+  },
   "s bellatti::acassuso": {
     "id": "1151376",
     "photo": null,
@@ -10555,7 +11041,9 @@
     "matched_name": "Santiago Bellatti",
     "match_score": 111.0
   },
-  "m cortave::almagro": null,
+  "m cortave::almagro": {
+    "photo": "/photos/933181.png"
+  },
   "g canto::ferro carril oeste": {
     "id": "359970",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/359970-1637344054.JPG",
@@ -10571,8 +11059,12 @@
     "matched_name": "Gustavo Canto",
     "match_score": 107.0
   },
-  "p minissale::club atletico mitre": null,
-  "m cocca::san martin san juan": null,
+  "p minissale::club atletico mitre": {
+    "photo": "/photos/1017448.jpg"
+  },
+  "m cocca::san martin san juan": {
+    "photo": "/photos/1431953.webp"
+  },
   "m guzman::tristan suarez": {
     "id": "756813",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/756813-1777562060.JPG",
@@ -10588,7 +11080,9 @@
     "matched_name": "Mauricio Guzmán",
     "match_score": 111.0
   },
-  "m albarracin::estudiantes caseros": null,
+  "m albarracin::estudiantes caseros": {
+    "photo": "/photos/1210387.png"
+  },
   "l recalde::midland": {
     "id": "442677",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/442677-1724426632.png",
@@ -10604,7 +11098,9 @@
     "matched_name": "Luciano Recalde",
     "match_score": 111.0
   },
-  "p barrios::colon": null,
+  "p barrios::colon": {
+    "photo": "/photos/140103.jpg"
+  },
   "d gissi::nueva chicago": {
     "id": "81056",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/81056-1656882870.JPG",
@@ -10695,7 +11191,9 @@
     "matched_name": "Gonzalo Soto",
     "match_score": 111.0
   },
-  "m osores::san martin san juan": null,
+  "m osores::san martin san juan": {
+    "photo": "/photos/887428.png"
+  },
   "g diaz::patronato": {
     "id": "1138427",
     "photo": null,
@@ -10741,7 +11239,9 @@
     "matched_name": "Facundo Roncaglia",
     "match_score": 111.0
   },
-  "n caro torres::estudiantes caseros": null,
+  "n caro torres::estudiantes caseros": {
+    "photo": "/photos/860000.png"
+  },
   "m levi::almirante brown": {
     "id": "560727",
     "photo": null,
@@ -10757,7 +11257,9 @@
     "matched_name": "Máximo Levi",
     "match_score": 111.0
   },
-  "n ferreyra::san martin tucuman": null,
+  "n ferreyra::san martin tucuman": {
+    "photo": "/photos/340839.webp"
+  },
   "j ghirardello::acassuso": {
     "id": "972373",
     "photo": null,
@@ -10803,7 +11305,9 @@
     "matched_name": "Gonzalo Paz",
     "match_score": 107.0
   },
-  "m gomez pereyra::racing cordoba": null,
+  "m gomez pereyra::racing cordoba": {
+    "photo": "/photos/1210385.webp"
+  },
   "r zalazar::nueva chicago": {
     "id": "1346126",
     "photo": null,
@@ -10834,7 +11338,9 @@
     "matched_name": "Gabriel Díaz",
     "match_score": 111.0
   },
-  "f melillan::club atletico guemes": null,
+  "f melillan::club atletico guemes": {
+    "photo": "/photos/974662.png"
+  },
   "c corvalan::deportivo madryn": {
     "id": "125108",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/125108-1721143328.png",
@@ -10880,7 +11386,9 @@
     "matched_name": "Felipe Coronel",
     "match_score": 107.0
   },
-  "g rodriguez::san martin tucuman": null,
+  "g rodriguez::san martin tucuman": {
+    "photo": "/photos/1465711.webp"
+  },
   "d viera::godoy cruz": {
     "id": "178660",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/178660-1772049541.jpg",
@@ -10896,9 +11404,17 @@
     "matched_name": "Diego Viera",
     "match_score": 111.0
   },
-  "f vazquez::deportivo moron": null,
-  "d renteria::san miguel": null,
-  "d abello::club atletico mitre": null,
+  "f vazquez::deportivo moron": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1240379-1722266778.png",
+    "id": "1240379",
+    "profile_url": "https://www.transfermarkt.com.br/franco-vazquez/profil/spieler/1240379"
+  },
+  "d renteria::san miguel": {
+    "photo": "/photos/974033.png"
+  },
+  "d abello::club atletico mitre": {
+    "photo": "/photos/941528.png"
+  },
   "f gonzalez::agropecuario": {
     "id": "124947",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/124947-1640615756.JPG",
@@ -11002,7 +11518,9 @@
     "matched_name": "Fernando Ponce",
     "match_score": 107.0
   },
-  "j vitale::almagro": null,
+  "j vitale::almagro": {
+    "photo": "/photos/796601.webp"
+  },
   "m olguin::tristan suarez": {
     "id": "911993",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/911993-1777563990.JPG",
@@ -11018,7 +11536,9 @@
     "matched_name": "Matías Olguín",
     "match_score": 111.0
   },
-  "g aranda::racing cordoba": null,
+  "g aranda::racing cordoba": {
+    "photo": "/photos/1131027.webp"
+  },
   "g gamarra::defensores de belgrano": {
     "id": "1090126",
     "photo": null,
@@ -11049,9 +11569,15 @@
     "matched_name": "Nicolás Ramos",
     "match_score": 111.0
   },
-  "w juarez::club atletico guemes": null,
-  "e aguilera::san martin san juan": null,
-  "m sanchez::racing cordoba": null,
+  "w juarez::club atletico guemes": {
+    "photo": "/photos/1891530.png"
+  },
+  "e aguilera::san martin san juan": {
+    "photo": "/photos/147576.webp"
+  },
+  "m sanchez::racing cordoba": {
+    "photo": "/photos/1411386.jpg"
+  },
   "u yegros::atletico rafaela": {
     "id": "1046814",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1046814-1748530042.jpg",
@@ -11112,8 +11638,12 @@
     "matched_name": "Lucas Romeo",
     "match_score": 107.0
   },
-  "j velazquez::chacarita juniors": null,
-  "l gigli::defensores de belgrano": null,
+  "j velazquez::chacarita juniors": {
+    "photo": "/photos/122667.webp"
+  },
+  "l gigli::defensores de belgrano": {
+    "photo": "/photos/1469748.png"
+  },
   "l pioli::acassuso": {
     "id": "1461075",
     "photo": null,
@@ -11188,8 +11718,12 @@
     "match_score": 111.0
   },
   "j ostachuk::atlanta": null,
-  "g mottes::chacarita juniors": null,
-  "s olmedo::colon": null,
+  "g mottes::chacarita juniors": {
+    "photo": "/photos/1018416.webp"
+  },
+  "s olmedo::colon": {
+    "photo": "/photos/1390104.webp"
+  },
   "l arnijas::deportivo maipu": {
     "id": "1034446",
     "photo": null,
@@ -11220,7 +11754,9 @@
     "matched_name": "Misael Tarón",
     "match_score": 107.0
   },
-  "n thaller::colon": null,
+  "n thaller::colon": {
+    "photo": "/photos/875305.webp"
+  },
   "j orellana::ferro carril oeste": {
     "id": "660194",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/660194-1747070834.png",
@@ -11251,8 +11787,12 @@
     "matched_name": "Tiago Ferreyra",
     "match_score": 111.0
   },
-  "l avila::racing cordoba": null,
-  "i rasso::quilmes": null,
+  "l avila::racing cordoba": {
+    "photo": "/photos/2287557.png"
+  },
+  "i rasso::quilmes": {
+    "photo": "/photos/1101716.png"
+  },
   "s vittor::chacarita juniors": {
     "id": "91597",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/91597-1771516149.jpg",
@@ -11268,8 +11808,12 @@
     "matched_name": "Sergio Vittor",
     "match_score": 111.0
   },
-  "y cabral::club atletico mitre": null,
-  "b negro::almagro": null,
+  "y cabral::club atletico mitre": {
+    "photo": "/photos/385318.jpg"
+  },
+  "b negro::almagro": {
+    "photo": "/photos/989991.jpg"
+  },
   "a gutierrez::deportivo madryn": {
     "id": "732425",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/732425-1749135432.JPG",
@@ -11285,9 +11829,15 @@
     "matched_name": "Alejandro Gutiérrez",
     "match_score": 111.0
   },
-  "s chamorro::almagro": null,
-  "o vanegas::club atletico guemes": null,
-  "l galeano::atlanta": null,
+  "s chamorro::almagro": {
+    "photo": "/photos/2125422.png"
+  },
+  "o vanegas::club atletico guemes": {
+    "photo": "/photos/1015630.jpg"
+  },
+  "l galeano::atlanta": {
+    "photo": "/photos/122618.webp"
+  },
   "p castorani::midland": {
     "id": "1248393",
     "photo": null,
@@ -11363,7 +11913,9 @@
     "matched_name": "Brian Leizza",
     "match_score": 111.0
   },
-  "l busto::almagro": null,
+  "l busto::almagro": {
+    "photo": "/photos/1925365.webp"
+  },
   "n vaquer::defensores de belgrano": {
     "id": "900477",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/900477-1754429671.jpeg",
@@ -11379,7 +11931,9 @@
     "matched_name": "Nicolás Vaquer",
     "match_score": 111.0
   },
-  "t oneto::club atletico guemes": null,
+  "t oneto::club atletico guemes": {
+    "photo": "/photos/871814.jpg"
+  },
   "s acosta::chacarita juniors": {
     "id": "1331625",
     "photo": null,
@@ -11425,7 +11979,9 @@
     "matched_name": "Áxel Carrión",
     "match_score": 111.0
   },
-  "j marchio::san martin san juan": null,
+  "j marchio::san martin san juan": {
+    "photo": "/photos/1182427.jpg"
+  },
   "f flores::deportivo moron": {
     "id": "661129",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/661129-1724863624.jpg",
@@ -11441,7 +11997,9 @@
     "matched_name": "Francisco Flores",
     "match_score": 111.0
   },
-  "f aguirre::san miguel": null,
+  "f aguirre::san miguel": {
+    "photo": "/photos/2466102.webp"
+  },
   "y de vito::all boys": {
     "id": "689468",
     "photo": null,
@@ -11457,7 +12015,9 @@
     "matched_name": "Yago De Vito",
     "match_score": 111.0
   },
-  "f marco::almagro": null,
+  "f marco::almagro": {
+    "photo": "/photos/1385659.webp"
+  },
   "l pena::ferro carril oeste": {
     "id": "668507",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/668507-1625657653.jpeg",
@@ -11489,8 +12049,12 @@
     "match_score": 111.0
   },
   "s flores::temperley": null,
-  "a gonzalez::club atletico guemes": null,
-  "a galvan::san martin tucuman": null,
+  "a gonzalez::club atletico guemes": {
+    "photo": "/photos/2699574.png"
+  },
+  "a galvan::san martin tucuman": {
+    "photo": "/photos/2509688.png"
+  },
   "f moreno::chaco for ever": {
     "id": "1139701",
     "photo": null,
@@ -11521,7 +12085,9 @@
     "matched_name": "Ezequiel Aguirre",
     "match_score": 93.0
   },
-  "m martinez::club atletico guemes": null,
+  "m martinez::club atletico guemes": {
+    "photo": "/photos/1114508.png"
+  },
   "f henriquez::san telmo": {
     "id": "400611",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/400611-1633621237.JPG",
@@ -11552,7 +12118,9 @@
     "matched_name": "Matías Molina",
     "match_score": 111.0
   },
-  "a rebola::racing cordoba": null,
+  "a rebola::racing cordoba": {
+    "photo": "/photos/830672.webp"
+  },
   "c alessandria::godoy cruz": {
     "id": "1125691",
     "photo": null,
@@ -11583,7 +12151,9 @@
     "matched_name": "Gerónimo Tomasetti",
     "match_score": 78.5
   },
-  "s rodriguez::quilmes": null,
+  "s rodriguez::quilmes": {
+    "photo": "/photos/2295790.png"
+  },
   "d actis::agropecuario": {
     "id": "906942",
     "photo": null,
@@ -11644,7 +12214,9 @@
     "matched_name": "Arián Pucheta",
     "match_score": 111.0
   },
-  "g lillo::club atletico mitre": null,
+  "g lillo::club atletico mitre": {
+    "photo": "/photos/1653787.jpg"
+  },
   "a dattola::almirante brown": {
     "id": "865490",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/865490-1677584107.JPG",
@@ -11660,8 +12232,12 @@
     "matched_name": "Agustín Dattola",
     "match_score": 111.0
   },
-  "z ibarra::colon": null,
-  "t penalba::san martin tucuman": null,
+  "z ibarra::colon": {
+    "photo": "/photos/2048638.webp"
+  },
+  "t penalba::san martin tucuman": {
+    "photo": "/photos/1654129.webp"
+  },
   "f diaz::patronato": {
     "id": "993291",
     "photo": null,
@@ -11707,7 +12283,9 @@
     "matched_name": "Tomás Migliore",
     "match_score": 107.0
   },
-  "j chacon::ciudad de bolivar": null,
+  "j chacon::ciudad de bolivar": {
+    "photo": "/photos/941091.jpg"
+  },
   "t muia::midland": {
     "id": "1240068",
     "photo": null,
@@ -11723,7 +12301,9 @@
     "matched_name": "Tomás Muia",
     "match_score": 107.0
   },
-  "b lopez::all boys": null,
+  "b lopez::all boys": {
+    "photo": "/photos/1802532.webp"
+  },
   "g villarreal umpierrez::gimnasia jujuy": {
     "id": "1166508",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1166508-1738249571.jpeg",
@@ -11754,7 +12334,9 @@
     "matched_name": "Nicolás Morro",
     "match_score": 111.0
   },
-  "m garcia::atlanta": null,
+  "m garcia::atlanta": {
+    "photo": "/photos/974709.webp"
+  },
   "m peinipil::colon": {
     "id": "335103",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/335103-1721139567.jpg",
@@ -11920,7 +12502,9 @@
     "matched_name": "Lucas Angelini",
     "match_score": 111.0
   },
-  "f ardiles::estudiantes caseros": null,
+  "f ardiles::estudiantes caseros": {
+    "photo": "/photos/1093100.jpg"
+  },
   "m guillen::tristan suarez": {
     "id": "985682",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/985682-1739449030.JPG",
@@ -12024,7 +12608,9 @@
     "matched_name": "Álex Ruiz",
     "match_score": 107.0
   },
-  "f ferrari::club atletico mitre": null,
+  "f ferrari::club atletico mitre": {
+    "photo": "/photos/933171.webp"
+  },
   "n fernandez::tristan suarez": {
     "id": "538617",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/538617-1777564034.JPG",
@@ -12070,7 +12656,9 @@
     "matched_name": "Juan Pablo De la Reta",
     "match_score": 105.8
   },
-  "h zuliani::san martin san juan": null,
+  "h zuliani::san martin san juan": {
+    "photo": "/photos/1179170.webp"
+  },
   "g asis::almagro": {
     "id": "671951",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/671951-1691698097.jpg",
@@ -12086,7 +12674,9 @@
     "matched_name": "Gustavo del Prete",
     "match_score": 78.5
   },
-  "m benitez::club atletico guemes": null,
+  "m benitez::club atletico guemes": {
+    "photo": "/photos/583660.jpg"
+  },
   "j aguirre::gimnasia y tiro": {
     "id": "149436",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/149436-1639162357.JPG",
@@ -12177,7 +12767,9 @@
     "matched_name": "Tomás Villoldo",
     "match_score": 111.0
   },
-  "f cardozo::san miguel": null,
+  "f cardozo::san miguel": {
+    "photo": "/photos/155701.webp"
+  },
   "f hanashiro::colegiales": {
     "id": "1133599",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1133599-1795471226.jpeg",
@@ -12253,7 +12845,9 @@
     "matched_name": "Mauricio Rosales",
     "match_score": 111.0
   },
-  "a bordon::club atletico guemes": null,
+  "a bordon::club atletico guemes": {
+    "photo": "/photos/872142.webp"
+  },
   "n chaves::chacarita juniors": {
     "id": "661663",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/661663-1713556608.JPG",
@@ -12357,7 +12951,9 @@
     "matched_name": "Agustín Solveyra",
     "match_score": 111.0
   },
-  "f castet::colon": null,
+  "f castet::colon": {
+    "photo": "/photos/974659.webp"
+  },
   "a sosa::deportivo madryn": {
     "id": "569764",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/569764-1749135826.JPG",
@@ -12388,7 +12984,9 @@
     "matched_name": "Milton Leyendeker",
     "match_score": 111.0
   },
-  "f quinteros::estudiantes caseros": null,
+  "f quinteros::estudiantes caseros": {
+    "photo": "/photos/926415.png"
+  },
   "j galetto::gimnasia y tiro": {
     "id": "749231",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/749231-1746831831.jpeg",
@@ -12419,7 +13017,9 @@
     "matched_name": "Emiliano Endrizzi",
     "match_score": 82.5
   },
-  "f nadalin::san martin san juan": null,
+  "f nadalin::san martin san juan": {
+    "photo": "/photos/914144.jpg"
+  },
   "m vallejos::quilmes": {
     "id": "1158002",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1158002-1749228900.jpeg",
@@ -12435,7 +13035,9 @@
     "matched_name": "Martín Vallejos",
     "match_score": 102.0
   },
-  "a cruz::san miguel": null,
+  "a cruz::san miguel": {
+    "photo": "/photos/1472408.webp"
+  },
   "agustin ojeda::chaco for ever": {
     "id": "1029309",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1029309-1657632005.JPG",
@@ -12479,9 +13081,13 @@
     "matched_name": "Francisco Gerometta",
     "match_score": 111.0
   },
-  "d adin::san miguel": null,
+  "d adin::san miguel": {
+    "photo": "/photos/929459.webp"
+  },
   "a murillo::san martin san juan": null,
-  "v salazar::san martin tucuman": null,
+  "v salazar::san martin tucuman": {
+    "photo": "/photos/384150.jpg"
+  },
   "n cainelli::atletico rafaela": {
     "id": "696720",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/696720-1747071919.png",
@@ -12497,7 +13103,9 @@
     "matched_name": "Nahuel Cainelli",
     "match_score": 111.0
   },
-  "e silcan::almagro": null,
+  "e silcan::almagro": {
+    "photo": "/photos/1109105.png"
+  },
   "l felissia::central norte": {
     "id": "990189",
     "photo": null,
@@ -12528,7 +13136,9 @@
     "matched_name": "Thomas Ortega",
     "match_score": 111.0
   },
-  "r ayala::san martin tucuman": null,
+  "r ayala::san martin tucuman": {
+    "photo": "/photos/790190.png"
+  },
   "e contreras::deportivo moron": {
     "id": "696963",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/696963-1775063858.jpg",
@@ -12544,7 +13154,9 @@
     "matched_name": "Elías Contreras",
     "match_score": 111.0
   },
-  "d arguello::atlanta": null,
+  "d arguello::atlanta": {
+    "photo": "/photos/2047965.webp"
+  },
   "d minervino::gimnasia jujuy": {
     "id": "970644",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/970644-1720210481.JPG",
@@ -12560,7 +13172,9 @@
     "matched_name": "Delfor Minervino",
     "match_score": 111.0
   },
-  "r sosa::atlanta": null,
+  "r sosa::atlanta": {
+    "photo": "/photos/1875390.png"
+  },
   "i antunes::nueva chicago": {
     "id": "878735",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/878735-1730308286.jpg",
@@ -12591,8 +13205,12 @@
     "matched_name": "Román Gamarra",
     "match_score": 107.0
   },
-  "s rinaudo::racing cordoba": null,
-  "b mieres::club atletico mitre": null,
+  "s rinaudo::racing cordoba": {
+    "photo": "/photos/1210390.jpg"
+  },
+  "b mieres::club atletico mitre": {
+    "photo": "/photos/830656.webp"
+  },
   "f facello::chacarita juniors": {
     "id": "1159862",
     "photo": null,
@@ -12668,7 +13286,9 @@
     "matched_name": "Fernando Moreyra",
     "match_score": 111.0
   },
-  "l viano::racing cordoba": null,
+  "l viano::racing cordoba": {
+    "photo": "/photos/1802479.webp"
+  },
   "i perez::defensores de belgrano": {
     "id": "1123347",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1123347-1732821484.png",
@@ -12714,8 +13334,12 @@
     "matched_name": "Emanuel Iñiguez",
     "match_score": 111.0
   },
-  "t squie::estudiantes caseros": null,
-  "b bernardi::estudiantes caseros": null,
+  "t squie::estudiantes caseros": {
+    "photo": "/photos/2044388.png"
+  },
+  "b bernardi::estudiantes caseros": {
+    "photo": "/photos/1131023.jpg"
+  },
   "g paredes::san telmo": {
     "id": "1072990",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1072990-1732813166.JPG",
@@ -12776,7 +13400,9 @@
     "matched_name": "Juan Morán",
     "match_score": 107.0
   },
-  "j bay::racing cordoba": null,
+  "j bay::racing cordoba": {
+    "photo": "/photos/789358.webp"
+  },
   "d magallanes::defensores de belgrano": {
     "id": "1021811",
     "photo": null,
@@ -12912,7 +13538,9 @@
     "matched_name": "Federico Pérez",
     "match_score": 107.0
   },
-  "n tolosa::almagro": null,
+  "n tolosa::almagro": {
+    "photo": "/photos/1179176.webp"
+  },
   "m rodriguez::defensores de belgrano": {
     "id": "1021888",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1021888-1729684792.png",
@@ -12973,8 +13601,12 @@
     "matched_name": "Nazareno Fernández Colombo",
     "match_score": 101.0
   },
-  "a ortega::quilmes": null,
-  "l perez::san miguel": null,
+  "a ortega::quilmes": {
+    "photo": "/photos/1979971.webp"
+  },
+  "l perez::san miguel": {
+    "photo": "/photos/1653803.webp"
+  },
   "g trindade::nueva chicago": {
     "id": "1203750",
     "photo": null,
@@ -12990,7 +13622,9 @@
     "matched_name": "Gonzalo Trindade",
     "match_score": 111.0
   },
-  "j juarez::san martin tucuman": null,
+  "j juarez::san martin tucuman": {
+    "photo": "/photos/1092314.webp"
+  },
   "lucas pruzzo::chaco for ever": {
     "id": "503067",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/503067-1749135769.JPG",
@@ -13004,7 +13638,9 @@
     "foot": "Canhoto",
     "height": 176
   },
-  "l allende::colon": null,
+  "l allende::colon": {
+    "photo": "/photos/1182432.webp"
+  },
   "r fernandez::almirante brown": {
     "id": "690436",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/690436-1720820935.jpg",
@@ -13111,8 +13747,12 @@
     "matched_name": "Nahuel Genez",
     "match_score": 111.0
   },
-  "f dure::estudiantes caseros": null,
-  "n gallardo::san martin tucuman": null,
+  "f dure::estudiantes caseros": {
+    "photo": "/photos/1627956.png"
+  },
+  "n gallardo::san martin tucuman": {
+    "photo": "/photos/909478.webp"
+  },
   "f sanchez::defensores de belgrano": {
     "id": "216866",
     "photo": null,
@@ -13141,7 +13781,9 @@
     "matched_name": "Diego Arroyo",
     "match_score": 111.0
   },
-  "f rizzi::club atletico guemes": null,
+  "f rizzi::club atletico guemes": {
+    "photo": "/photos/863307.jpg"
+  },
   "g carrasco::los andes": {
     "id": "503005",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/503005-1731951495.jpg",
@@ -13215,7 +13857,9 @@
     "matched_name": "Franco Camargo",
     "match_score": 111.0
   },
-  "i andrada::midland": null,
+  "i andrada::midland": {
+    "photo": "/photos/2710136.webp"
+  },
   "r villarreal::gimnasia y tiro": {
     "id": "997403",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/997403-1746831863.jpeg",
@@ -13246,9 +13890,15 @@
     "matched_name": "Santiago Borges",
     "match_score": 107.0
   },
-  "e de la cruz::san miguel": null,
-  "j oviedo::gimnasia y tiro": null,
-  "e beltran::colon": null,
+  "e de la cruz::san miguel": {
+    "photo": "/photos/2309679.webp"
+  },
+  "j oviedo::gimnasia y tiro": {
+    "photo": "/photos/2238492.png"
+  },
+  "e beltran::colon": {
+    "photo": "/photos/989485.jpg"
+  },
   "a tallura::gimnasia y tiro": {
     "id": "730132",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/730132-1746831573.jpeg",
@@ -13292,9 +13942,15 @@
     "matched_name": "Federico Milo",
     "match_score": 111.0
   },
-  "c ibarra::colon": null,
-  "j flores::almagro": null,
-  "e cuello::ciudad de bolivar": null,
+  "c ibarra::colon": {
+    "photo": "/photos/1086941.png"
+  },
+  "j flores::almagro": {
+    "photo": "/photos/2485104.png"
+  },
+  "e cuello::ciudad de bolivar": {
+    "photo": "/photos/925193.jpg"
+  },
   "t fernandez::ciudad de bolivar": {
     "id": "989581",
     "photo": null,
@@ -13310,7 +13966,9 @@
     "matched_name": "Tobías Fernández",
     "match_score": 107.0
   },
-  "a rodrigo::club atletico guemes": null,
+  "a rodrigo::club atletico guemes": {
+    "photo": "/photos/2583763.png"
+  },
   "d lopez::gimnasia jujuy": {
     "id": "279645",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/279645-1747752870.JPG",
@@ -13341,8 +13999,12 @@
     "matched_name": "Matías Vera",
     "match_score": 111.0
   },
-  "l correa::club atletico mitre": null,
-  "l alvarez::san martin san juan": null,
+  "l correa::club atletico mitre": {
+    "photo": "/photos/2045786.png"
+  },
+  "l alvarez::san martin san juan": {
+    "photo": "/photos/897111.png"
+  },
   "a dionisio::deportivo madryn": {
     "id": "776193",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/776193-1724871086.jpg",
@@ -13403,10 +14065,18 @@
     "matched_name": "Jorge Cabello",
     "match_score": 107.0
   },
-  "g mendoza::atlanta": null,
-  "d mastrangelo::tristan suarez": null,
+  "g mendoza::atlanta": {
+    "photo": "/photos/1468116.webp"
+  },
+  "d mastrangelo::tristan suarez": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1110143-1739197126.jpg",
+    "id": "1110143",
+    "profile_url": "https://www.transfermarkt.com.br/diego-mastrangelo/profil/spieler/1110143"
+  },
   "s rodriguez::club atletico mitre": null,
-  "a maldonado::chacarita juniors": null,
+  "a maldonado::chacarita juniors": {
+    "photo": "/photos/2169729.png"
+  },
   "l moscoloni::atletico rafaela": {
     "id": "1240078",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1240078-1765204942.png",
@@ -13422,9 +14092,15 @@
     "matched_name": "Lorenzo Moscoloni",
     "match_score": 107.0
   },
-  "e lopez::san martin tucuman": null,
+  "e lopez::san martin tucuman": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/491691-1758830791.png",
+    "id": "491691",
+    "profile_url": "https://www.transfermarkt.com.br/elias-lopez/profil/spieler/491691"
+  },
   "m calzon::temperley": null,
-  "n henry::tristan suarez": null,
+  "n henry::tristan suarez": {
+    "photo": "/photos/941498.jpg"
+  },
   "a sandoval::los andes": {
     "id": "1341943",
     "photo": null,
@@ -13498,7 +14174,9 @@
     "matched_name": "Rodrigo Dinocco",
     "match_score": 97.0
   },
-  "g risso::colon": null,
+  "g risso::colon": {
+    "photo": "/photos/869620.webp"
+  },
   "e porro::midland": {
     "id": "540460",
     "photo": null,
@@ -13544,7 +14222,9 @@
     "matched_name": "Mateo Gridel",
     "match_score": 107.0
   },
-  "a berizovsky::estudiantes caseros": null,
+  "a berizovsky::estudiantes caseros": {
+    "photo": "/photos/1516314.jpg"
+  },
   "n ihitz::ciudad de bolivar": {
     "id": "413854",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/413854-1639163296.JPG",
@@ -13608,7 +14288,9 @@
     "matched_name": "Nicolás Del Priore",
     "match_score": 111.0
   },
-  "t castro ponce::atlanta": null,
+  "t castro ponce::atlanta": {
+    "photo": "/photos/1065612.png"
+  },
   "n violini::midland": {
     "id": "1203925",
     "photo": null,
@@ -13772,7 +14454,9 @@
     "matched_name": "Mauro Burruchaga",
     "match_score": 111.0
   },
-  "f sena::estudiantes caseros": null,
+  "f sena::estudiantes caseros": {
+    "photo": "/photos/1627955.png"
+  },
   "a batista::quilmes": {
     "id": "971405",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/971405-1662636244.JPG",
@@ -13788,7 +14472,9 @@
     "matched_name": "Axel Batista",
     "match_score": 95.0
   },
-  "f lertora::colon": null,
+  "f lertora::colon": {
+    "photo": "/photos/221902.jpg"
+  },
   "f recalde::deportivo madryn": {
     "id": "441071",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/441071-1749135849.JPG",
@@ -13819,8 +14505,12 @@
     "matched_name": "Renzo Uriburu",
     "match_score": 107.0
   },
-  "i ramirez::san miguel": null,
-  "j marchioni::almagro": null,
+  "i ramirez::san miguel": {
+    "photo": "/photos/946179.webp"
+  },
+  "j marchioni::almagro": {
+    "photo": "/photos/546342.webp"
+  },
   "f sivetti::gimnasia y tiro": {
     "id": "625204",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/625204-1746831609.jpeg",
@@ -13836,7 +14526,9 @@
     "matched_name": "Franco Sivetti",
     "match_score": 111.0
   },
-  "r melo::estudiantes caseros": null,
+  "r melo::estudiantes caseros": {
+    "photo": "/photos/971199.jpg"
+  },
   "a diaz::ciudad de bolivar": {
     "id": "843237",
     "photo": null,
@@ -13925,8 +14617,12 @@
     "matched_name": "Matías Kabalin",
     "match_score": 111.0
   },
-  "g baier::club atletico guemes": null,
-  "a olinick::racing cordoba": null,
+  "g baier::club atletico guemes": {
+    "photo": "/photos/1464121.webp"
+  },
+  "a olinick::racing cordoba": {
+    "photo": "/photos/1491299.jpg"
+  },
   "r castro::agropecuario": {
     "id": "238661",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/238661-1705856017.jpg",
@@ -13985,7 +14681,9 @@
     "matched_name": "Gustavo Turraca",
     "match_score": 107.0
   },
-  "i antonio::colon": null,
+  "i antonio::colon": {
+    "photo": "/photos/895231.webp"
+  },
   "g gil romero::godoy cruz": {
     "id": "222052",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/222052-1738421860.png",
@@ -14046,7 +14744,9 @@
     "matched_name": "Agustín Bolívar",
     "match_score": 111.0
   },
-  "t macies::almagro": null,
+  "t macies::almagro": {
+    "photo": "/photos/1186583.png"
+  },
   "m enrique::tristan suarez": {
     "id": "742512",
     "photo": null,
@@ -14062,7 +14762,9 @@
     "matched_name": "Marcos Enrique",
     "match_score": 106.0
   },
-  "s brinone::san martin tucuman": null,
+  "s brinone::san martin tucuman": {
+    "photo": "/photos/944659.webp"
+  },
   "juan carrizo::chaco for ever": {
     "id": "995718",
     "photo": null,
@@ -14091,7 +14793,9 @@
     "matched_name": "Mariano Bíttolo",
     "match_score": 111.0
   },
-  "m serra::san miguel": null,
+  "m serra::san miguel": {
+    "photo": "/photos/1819630.png"
+  },
   "g mancuso::central norte": {
     "id": "401581",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/401581-1446023292.jpg",
@@ -14182,7 +14886,9 @@
     "matched_name": "Alexis Melo",
     "match_score": 107.0
   },
-  "n previtali::atlanta": null,
+  "n previtali::atlanta": {
+    "photo": "/photos/906807.webp"
+  },
   "k dubini::acassuso": {
     "id": "629850",
     "photo": null,
@@ -14213,7 +14919,9 @@
     "matched_name": "Enzo Trinidad",
     "match_score": 111.0
   },
-  "m vazquez::club atletico mitre": null,
+  "m vazquez::club atletico mitre": {
+    "photo": "/photos/1803974.png"
+  },
   "f diaz::temperley": {
     "id": "748060",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/748060-1678795415.JPG",
@@ -14319,8 +15027,12 @@
     "matched_name": "Adrián Arregui",
     "match_score": 111.0
   },
-  "f godoy::club atletico guemes": null,
-  "a toledo::colon": null,
+  "f godoy::club atletico guemes": {
+    "photo": "/photos/122614.jpg"
+  },
+  "a toledo::colon": {
+    "photo": "/photos/1115981.webp"
+  },
   "j capurro::atletico rafaela": {
     "id": "274951",
     "photo": null,
@@ -14351,8 +15063,12 @@
     "matched_name": "Emiliano Méndez",
     "match_score": 111.0
   },
-  "t kummer::racing cordoba": null,
-  "b rivero::atlanta": null,
+  "t kummer::racing cordoba": {
+    "photo": "/photos/1403409.webp"
+  },
+  "b rivero::atlanta": {
+    "photo": "/photos/817519.webp"
+  },
   "s ortiz::los andes": {
     "id": "1034081",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1034081-1694006298.JPG",
@@ -14503,7 +15219,9 @@
     "matched_name": "Lucas Richarte",
     "match_score": 107.0
   },
-  "m munoz::colon": null,
+  "m munoz::colon": {
+    "photo": "/photos/897115.jpg"
+  },
   "m santiago::almirante brown": {
     "id": "1040058",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1040058-1739373831.JPG",
@@ -14594,8 +15312,12 @@
     "matched_name": "David De Stéfano",
     "match_score": 79.8
   },
-  "l monje::san martin san juan": null,
-  "n castro::san martin tucuman": null,
+  "l monje::san martin san juan": {
+    "photo": "/photos/1095005.jpg"
+  },
+  "n castro::san martin tucuman": {
+    "photo": "/photos/896985.webp"
+  },
   "f cairus::godoy cruz": {
     "id": "657421",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/657421-1719947376.png",
@@ -14611,7 +15333,9 @@
     "matched_name": "Felipe Cairus",
     "match_score": 107.0
   },
-  "d mercado::san martin san juan": null,
+  "d mercado::san martin san juan": {
+    "photo": "/photos/915163.png"
+  },
   "r birge::gimnasia y tiro": {
     "id": "87812",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/87812-1746831946.jpeg",
@@ -14642,7 +15366,9 @@
     "matched_name": "Juan Yangali",
     "match_score": 111.0
   },
-  "a gonzalez::nueva chicago": null,
+  "a gonzalez::nueva chicago": {
+    "photo": "/photos/2277868.png"
+  },
   "b schamine::godoy cruz": {
     "id": "1141726",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1141726-1773868858.jpg",
@@ -14688,8 +15414,12 @@
     "matched_name": "Gerónimo Tomasetti",
     "match_score": 111.0
   },
-  "a graneros::san martin tucuman": null,
-  "n pelaitay::san martin san juan": null,
+  "a graneros::san martin tucuman": {
+    "photo": "/photos/2168606.png"
+  },
+  "n pelaitay::san martin san juan": {
+    "photo": "/photos/316030.jpg"
+  },
   "j valdez chamorro::agropecuario": {
     "id": "189456",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/189456-1717085156.png",
@@ -14705,7 +15435,9 @@
     "matched_name": "Jorge Valdez Chamorro",
     "match_score": 111.0
   },
-  "j fernandez::almagro": null,
+  "j fernandez::almagro": {
+    "photo": "/photos/1597501.png"
+  },
   "gabriel ramirez::all boys": {
     "id": "459243",
     "photo": null,
@@ -14719,8 +15451,12 @@
     "foot": "Destro",
     "height": 176
   },
-  "l rodriguez::san martin tucuman": null,
-  "l desabato::san miguel": null,
+  "l rodriguez::san martin tucuman": {
+    "photo": "/photos/1654124.webp"
+  },
+  "l desabato::san miguel": {
+    "photo": "/photos/231952.webp"
+  },
   "j velazquez::almirante brown": {
     "id": "1160417",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1160417-1720211568.JPG",
@@ -14736,8 +15472,12 @@
     "matched_name": "Joaquín Velázquez",
     "match_score": 107.0
   },
-  "y calleros::deportivo madryn": null,
-  "b orosco::deportivo maipu": null,
+  "y calleros::deportivo madryn": {
+    "photo": "/photos/978872.webp"
+  },
+  "b orosco::deportivo maipu": {
+    "photo": "/photos/1131273.jpg"
+  },
   "santiago valenzuela::chaco for ever": {
     "id": "989585",
     "photo": null,
@@ -14751,7 +15491,9 @@
     "foot": "Destro",
     "height": 169
   },
-  "g hachen::san martin san juan": null,
+  "g hachen::san martin san juan": {
+    "photo": "/photos/250015.png"
+  },
   "b quintana::ciudad de bolivar": {
     "id": "1117984",
     "photo": null,
@@ -14827,7 +15569,9 @@
     "matched_name": "Tomás Guiacobini",
     "match_score": 107.0
   },
-  "s camacho::estudiantes caseros": null,
+  "s camacho::estudiantes caseros": {
+    "photo": "/photos/875893.jpg"
+  },
   "n petillo mediza::acassuso": {
     "id": "1187402",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1187402-1721228494.jpg",
@@ -14858,7 +15602,9 @@
     "matched_name": "Rodrigo Ramírez",
     "match_score": 111.0
   },
-  "f romero::atlanta": null,
+  "f romero::atlanta": {
+    "photo": "/photos/871849.png"
+  },
   "j postigo::acassuso": {
     "id": "1069809",
     "photo": null,
@@ -14919,7 +15665,9 @@
     "matched_name": "Enzo Roldán",
     "match_score": 111.0
   },
-  "l guinazu::club atletico guemes": null,
+  "l guinazu::club atletico guemes": {
+    "photo": "/photos/1482461.png"
+  },
   "m gonzalez::deportivo moron": {
     "id": "343361",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/343361-1775063542.jpg",
@@ -14963,7 +15711,9 @@
     "foot": null,
     "height": null
   },
-  "b degregorio::estudiantes caseros": null,
+  "b degregorio::estudiantes caseros": {
+    "photo": "/photos/2044347.png"
+  },
   "n gomez::ferro carril oeste": {
     "id": "540304",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/540304-1741113989.png",
@@ -14979,7 +15729,9 @@
     "matched_name": "Nicolás Gómez",
     "match_score": 111.0
   },
-  "a lopez::club atletico mitre": null,
+  "a lopez::club atletico mitre": {
+    "photo": "/photos/2509684.png"
+  },
   "c pombo::gimnasia jujuy": {
     "id": "443832",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/443832-1713557572.JPG",
@@ -14995,7 +15747,9 @@
     "matched_name": "Claudio Pombo",
     "match_score": 111.0
   },
-  "m laba::almagro": null,
+  "m laba::almagro": {
+    "photo": "/photos/146950.jpg"
+  },
   "j vera::deportivo maipu": {
     "id": "1248214",
     "photo": null,
@@ -15011,7 +15765,9 @@
     "matched_name": "Julián Vera",
     "match_score": 107.0
   },
-  "l iglesias::almirante brown": null,
+  "l iglesias::almirante brown": {
+    "photo": "/photos/1819311.jpg"
+  },
   "cristian vega::racing cordoba": {
     "id": "443689",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/443689-1717765271.JPG",
@@ -15025,7 +15781,9 @@
     "foot": "Destro",
     "height": 170
   },
-  "o garrido::club atletico mitre": null,
+  "o garrido::club atletico mitre": {
+    "photo": "/photos/992978.jpg"
+  },
   "j cavallaro::atletico rafaela": {
     "id": "221037",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/221037-1724873578.jpg",
@@ -15056,7 +15814,9 @@
     "matched_name": "Gabriel Altamirano",
     "match_score": 111.0
   },
-  "g vega::racing cordoba": null,
+  "g vega::racing cordoba": {
+    "photo": "/photos/906813.jpg"
+  },
   "j andrada::godoy cruz": {
     "id": "457212",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/457212-1739449257.JPG",
@@ -15117,8 +15877,12 @@
     "matched_name": "Lucas Bustos",
     "match_score": 107.0
   },
-  "s farrera::club atletico guemes": null,
-  "f berges::club atletico guemes": null,
+  "s farrera::club atletico guemes": {
+    "photo": "/photos/1835863.png"
+  },
+  "f berges::club atletico guemes": {
+    "photo": "/photos/1654083.png"
+  },
   "g moreyra::almirante brown": {
     "id": "849631",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/849631-1739448637.JPG",
@@ -15164,7 +15928,9 @@
     "matched_name": "Ayrton Sánchez",
     "match_score": 111.0
   },
-  "d duran::chacarita juniors": null,
+  "d duran::chacarita juniors": {
+    "photo": "/photos/1897541.png"
+  },
   "m ledesma::san telmo": {
     "id": "841187",
     "photo": null,
@@ -15180,7 +15946,9 @@
     "matched_name": "Matías Ledesma",
     "match_score": 111.0
   },
-  "m montenegro::club atletico mitre": null,
+  "m montenegro::club atletico mitre": {
+    "photo": "/photos/1009157.jpg"
+  },
   "g alvez::central norte": {
     "id": "668510",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/668510-1724873511.JPEG",
@@ -15242,9 +16010,15 @@
     "match_score": 107.0
   },
   "j sanchez de leon::estudiantes caseros": null,
-  "a bustos::racing cordoba": null,
-  "e torancio::midland": null,
-  "f yozwiak::quilmes": null,
+  "a bustos::racing cordoba": {
+    "photo": "/photos/1015255.png"
+  },
+  "e torancio::midland": {
+    "photo": "/photos/1186494.jpg"
+  },
+  "f yozwiak::quilmes": {
+    "photo": "/photos/2169731.png"
+  },
   "m abbruzzese::midland": {
     "id": "1402013",
     "photo": null,
@@ -15260,7 +16034,9 @@
     "matched_name": "Matías Abbruzzese",
     "match_score": 111.0
   },
-  "j juarez::club atletico guemes": null,
+  "j juarez::club atletico guemes": {
+    "photo": "/photos/2607407.png"
+  },
   "m frattini::midland": {
     "id": "119654",
     "photo": null,
@@ -15291,7 +16067,9 @@
     "matched_name": "Santiago Cáceres",
     "match_score": 107.0
   },
-  "s ubeda::almagro": null,
+  "s ubeda::almagro": {
+    "photo": "/photos/971217.webp"
+  },
   "n borsotti::defensores de belgrano": {
     "id": "1230938",
     "photo": null,
@@ -15422,12 +16200,22 @@
     "match_score": 111.0
   },
   "n pereyra::agropecuario": null,
-  "g iniguez::racing cordoba": null,
-  "m rios::san martin tucuman": null,
-  "g baglivo::colegiales": null,
-  "l ezequiel silva::estudiantes caseros": null,
+  "g iniguez::racing cordoba": {
+    "photo": "/photos/155700.webp"
+  },
+  "m rios::san martin tucuman": {
+    "photo": "/photos/1471231.png"
+  },
+  "g baglivo::colegiales": {
+    "photo": "/photos/882841.jpg"
+  },
+  "l ezequiel silva::estudiantes caseros": {
+    "photo": "/photos/2461842.png"
+  },
   "m ibarra::atlanta": null,
-  "f caceres::atlanta": null,
+  "f caceres::atlanta": {
+    "photo": "/photos/1131026.png"
+  },
   "e franco::deportivo moron": {
     "id": "422402",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/422402-1756917829.jpg",
@@ -15443,7 +16231,9 @@
     "matched_name": "Emiliano Franco",
     "match_score": 111.0
   },
-  "r rodriguez::estudiantes caseros": null,
+  "r rodriguez::estudiantes caseros": {
+    "photo": "/photos/1485593.jpg"
+  },
   "m ramirez::colegiales": {
     "id": "441277",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/441277-1771011391.JPG",
@@ -15491,12 +16281,24 @@
     "matched_name": "Mauricio Tévez",
     "match_score": 111.0
   },
-  "j trasante::tristan suarez": null,
-  "a chiavetto::colegiales": null,
-  "p perez::acassuso": null,
-  "m ferrari::club atletico mitre": null,
-  "u villalobos::almagro": null,
-  "l trebotic::temperley": null,
+  "j trasante::tristan suarez": {
+    "photo": "/photos/941404.webp"
+  },
+  "a chiavetto::colegiales": {
+    "photo": "/photos/1654500.png"
+  },
+  "p perez::acassuso": {
+    "photo": "/photos/992116.webp"
+  },
+  "m ferrari::club atletico mitre": {
+    "photo": "/photos/1201175.webp"
+  },
+  "u villalobos::almagro": {
+    "photo": "/photos/2484785.png"
+  },
+  "l trebotic::temperley": {
+    "photo": "/photos/2725384.png"
+  },
   "t rojas::atletico rafaela": {
     "id": "1337309",
     "photo": null,
@@ -15512,7 +16314,9 @@
     "matched_name": "Thomas Rojas",
     "match_score": 107.0
   },
-  "l jara::all boys": null,
+  "l jara::all boys": {
+    "photo": "/photos/2022524.webp"
+  },
   "a rodriguez::gimnasia y tiro": null,
   "m lago::colon": null,
   "v poggi::godoy cruz": {
@@ -15590,7 +16394,9 @@
     "matched_name": "Nazareno Solís",
     "match_score": 111.0
   },
-  "j marcioni::colon": null,
+  "j marcioni::colon": {
+    "photo": "/photos/941083.jpg"
+  },
   "a hermoso::acassuso": {
     "id": "1376407",
     "photo": null,
@@ -15681,8 +16487,12 @@
     "matched_name": "Francisco Molina",
     "match_score": 111.0
   },
-  "f bustamante::almagro": null,
-  "i rodriguez::atlanta": null,
+  "f bustamante::almagro": {
+    "photo": "/photos/949680.png"
+  },
+  "i rodriguez::atlanta": {
+    "photo": "/photos/1537843.webp"
+  },
   "leonardo marinucci::deportivo madryn": {
     "id": "339878",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/339878-1662639431.JPG",
@@ -15696,7 +16506,9 @@
     "foot": "Destro",
     "height": 175
   },
-  "j ferrero::san miguel": null,
+  "j ferrero::san miguel": {
+    "photo": "/photos/1627966.webp"
+  },
   "a chamorro::los andes": {
     "id": "1322232",
     "photo": null,
@@ -15817,7 +16629,9 @@
     "matched_name": "Maximiliano Rogoski",
     "match_score": 111.0
   },
-  "m gerez::club atletico guemes": null,
+  "m gerez::club atletico guemes": {
+    "photo": "/photos/1654394.webp"
+  },
   "m cachi::gimnasia jujuy": {
     "id": "844561",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/844561-1720710190.jpg",
@@ -15848,8 +16662,12 @@
     "matched_name": "Lucio Castillo",
     "match_score": 111.0
   },
-  "s gonzalez::san martin san juan": null,
-  "m machado::racing cordoba": null,
+  "s gonzalez::san martin san juan": {
+    "photo": "/photos/79711.jpg"
+  },
+  "m machado::racing cordoba": {
+    "photo": "/photos/2045783.webp"
+  },
   "a benitez::defensores de belgrano": {
     "id": "891667",
     "photo": null,
@@ -15968,8 +16786,12 @@
     "matched_name": "Juan Manuel Olivares",
     "match_score": 109.0
   },
-  "f alvarez::atlanta": null,
-  "e acosta::estudiantes caseros": null,
+  "f alvarez::atlanta": {
+    "photo": "/photos/1486149.webp"
+  },
+  "e acosta::estudiantes caseros": {
+    "photo": "/photos/830685.webp"
+  },
   "a obando::atletico rafaela": {
     "id": "491706",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/491706-1755788022.jpg",
@@ -16136,8 +16958,12 @@
     "matched_name": "Franco Zicarelli",
     "match_score": 111.0
   },
-  "l cordoba::racing cordoba": null,
-  "s jaurena::san martin san juan": null,
+  "l cordoba::racing cordoba": {
+    "photo": "/photos/2469039.webp"
+  },
+  "s jaurena::san martin san juan": {
+    "photo": "/photos/943795.png"
+  },
   "d becker::tristan suarez": {
     "id": "549603",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/549603-1777562128.JPG",
@@ -16198,7 +17024,9 @@
     "matched_name": "Leonardo González",
     "match_score": 107.0
   },
-  "d veliz::club atletico guemes": null,
+  "d veliz::club atletico guemes": {
+    "photo": "/photos/1134870.png"
+  },
   "l ambrogio::nueva chicago": {
     "id": "697584",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/697584-1724864433.jpg",
@@ -16214,8 +17042,12 @@
     "matched_name": "Lucas Ambrogio",
     "match_score": 111.0
   },
-  "m oses::san miguel": null,
-  "m eggel::deportivo maipu": null,
+  "m oses::san miguel": {
+    "photo": "/photos/1835769.webp"
+  },
+  "m eggel::deportivo maipu": {
+    "photo": "/photos/1191418.webp"
+  },
   "p souto::temperley": {
     "id": "924999",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/924999-1639166094.JPG",
@@ -16231,7 +17063,9 @@
     "matched_name": "Pedro Souto",
     "match_score": 111.0
   },
-  "e avaro::club atletico mitre": null,
+  "e avaro::club atletico mitre": {
+    "photo": "/photos/1108120.jpg"
+  },
   "j vega::agropecuario": {
     "id": "1307785",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1307785-1749584083.jpg",
@@ -16247,11 +17081,21 @@
     "matched_name": "Juan Cruz Vega",
     "match_score": 105.0
   },
-  "m maldonado::club atletico mitre": null,
-  "g acosta::san martin san juan": null,
-  "e martinez::almagro": null,
-  "d sarmiento::colon": null,
-  "a veliez::san martin tucuman": null,
+  "m maldonado::club atletico mitre": {
+    "photo": "/photos/2465603.png"
+  },
+  "g acosta::san martin san juan": {
+    "photo": "/photos/830747.jpg"
+  },
+  "e martinez::almagro": {
+    "photo": "/photos/928937.png"
+  },
+  "d sarmiento::colon": {
+    "photo": "/photos/989829.webp"
+  },
+  "a veliez::san martin tucuman": {
+    "photo": "/photos/946165.webp"
+  },
   "j rocca::gimnasia y tiro": {
     "id": "991812",
     "photo": null,
@@ -16297,8 +17141,12 @@
     "matched_name": "Tomás Silva",
     "match_score": 107.0
   },
-  "b cabrera::san martin tucuman": null,
-  "t pozzo::godoy cruz": null,
+  "b cabrera::san martin tucuman": {
+    "photo": "/photos/1651228.png"
+  },
+  "t pozzo::godoy cruz": {
+    "photo": "/photos/1086963.png"
+  },
   "l fernandez::chaco for ever": {
     "id": "355904",
     "photo": null,
@@ -16390,7 +17238,9 @@
     "matched_name": "Cristian Guanca",
     "match_score": 111.0
   },
-  "f taborda::racing cordoba": null,
+  "f taborda::racing cordoba": {
+    "photo": "/photos/1199308.webp"
+  },
   "joaquin mateo::central norte": {
     "id": "544164",
     "photo": null,
@@ -16404,9 +17254,15 @@
     "foot": "Canhoto",
     "height": 170
   },
-  "a campana::midland": null,
-  "f monticelli::racing cordoba": null,
-  "g pugliese::club atletico guemes": null,
+  "a campana::midland": {
+    "photo": "/photos/1111534.webp"
+  },
+  "f monticelli::racing cordoba": {
+    "photo": "/photos/2045803.webp"
+  },
+  "g pugliese::club atletico guemes": {
+    "photo": "/photos/941539.webp"
+  },
   "k colli::tristan suarez": {
     "id": "1094389",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1094389-1676082326.jpg",
@@ -16422,7 +17278,9 @@
     "matched_name": "Kevin Colli",
     "match_score": 107.0
   },
-  "d juarez::san miguel": null,
+  "d juarez::san miguel": {
+    "photo": "/photos/1021875.webp"
+  },
   "andres lioi::chaco for ever": {
     "id": "563336",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/563336-1662639103.JPG",
@@ -16481,7 +17339,9 @@
     "matched_name": "Fernando Brandán",
     "match_score": 111.0
   },
-  "c bernardi::atlanta": null,
+  "c bernardi::atlanta": {
+    "photo": "/photos/842861.webp"
+  },
   "e gaggi::chaco for ever": {
     "id": "538337",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/538337-1745531080.jpg",
@@ -16557,8 +17417,12 @@
     "matched_name": "Carlos Auzqui",
     "match_score": 111.0
   },
-  "g carabajal::san martin tucuman": null,
-  "f almeida::san miguel": null,
+  "g carabajal::san martin tucuman": {
+    "photo": "/photos/830742.png"
+  },
+  "f almeida::san miguel": {
+    "photo": "/photos/2035712.webp"
+  },
   "t castro::central norte": {
     "id": "1144706",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1144706-1794488560.png",
@@ -16589,8 +17453,12 @@
     "matched_name": "Evelio Cardozo",
     "match_score": 107.0
   },
-  "r gonzalez::club atletico mitre": null,
-  "c salto::almagro": null,
+  "r gonzalez::club atletico mitre": {
+    "photo": "/photos/1109292.png"
+  },
+  "c salto::almagro": {
+    "photo": "/photos/824589.png"
+  },
   "l nieto::temperley": {
     "id": "87455",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/87455-1721940528.jpg",
@@ -16606,9 +17474,15 @@
     "matched_name": "Luciano Nieto",
     "match_score": 111.0
   },
-  "j bustos::almagro": null,
-  "t diaz::san miguel": null,
-  "l fedele::atlanta": null,
+  "j bustos::almagro": {
+    "photo": "/photos/2484722.webp"
+  },
+  "t diaz::san miguel": {
+    "photo": "/photos/2465544.webp"
+  },
+  "l fedele::atlanta": {
+    "photo": "/photos/1120461.webp"
+  },
   "m pardo::atletico rafaela": {
     "id": "537093",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/537093-1636335478.JPG",
@@ -16639,8 +17513,12 @@
     "matched_name": "Danilo Ruiz Díaz",
     "match_score": 107.0
   },
-  "p palacio::almagro": null,
-  "r blanco::all boys": null,
+  "p palacio::almagro": {
+    "photo": "/photos/974670.png"
+  },
+  "r blanco::all boys": {
+    "photo": "/photos/842865.webp"
+  },
   "l landriel::defensores de belgrano": {
     "id": "349747",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/349747-1771010997.JPG",
@@ -16686,7 +17564,9 @@
     "matched_name": "Mauro Fernández",
     "match_score": 107.0
   },
-  "i vera::estudiantes caseros": null,
+  "i vera::estudiantes caseros": {
+    "photo": "/photos/1503697.png"
+  },
   "f marin::midland": {
     "id": "1400381",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1400381-1772646449.JPG",
@@ -16702,8 +17582,12 @@
     "matched_name": "Facundo Marín",
     "match_score": 107.0
   },
-  "l brochero::san miguel": null,
-  "l leguizamon::all boys": null,
+  "l brochero::san miguel": {
+    "photo": "/photos/1084971.webp"
+  },
+  "l leguizamon::all boys": {
+    "photo": "/photos/2169738.png"
+  },
   "g vega::nueva chicago": {
     "id": "906749",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/906749-1755787954.jpg",
@@ -16747,7 +17631,9 @@
     "matched_name": "Iñaki Larthirigoyen",
     "match_score": 81.7
   },
-  "g vega::quilmes": null,
+  "g vega::quilmes": {
+    "photo": "/photos/2678866.png"
+  },
   "j raccio::acassuso": {
     "id": "1156142",
     "photo": null,
@@ -16839,7 +17725,9 @@
     "matched_name": "Maximiliano Casa",
     "match_score": 111.0
   },
-  "r centurion::racing cordoba": null,
+  "r centurion::racing cordoba": {
+    "photo": "/photos/249397.webp"
+  },
   "g gonzalez::deportivo moron": {
     "id": "193945",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/193945-1756915957.jpg",
@@ -16870,7 +17758,9 @@
     "matched_name": "Juan Cruz Cerrudo",
     "match_score": 109.0
   },
-  "n iachetti::san martin san juan": null,
+  "n iachetti::san martin san juan": {
+    "photo": "/photos/1187878.png"
+  },
   "gonzalo melgarejo::chaco for ever": {
     "id": "1003872",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1003872-1709673260.JPG",
@@ -16884,7 +17774,9 @@
     "foot": "Canhoto",
     "height": 173
   },
-  "f nouet::atletico rafaela": null,
+  "f nouet::atletico rafaela": {
+    "photo": "/photos/941421.webp"
+  },
   "v serrano::acassuso": {
     "id": "1207330",
     "photo": null,
@@ -16900,8 +17792,14 @@
     "matched_name": "Valentín Serrano",
     "match_score": 107.0
   },
-  "m garcia::san martin tucuman": null,
-  "a almada::tristan suarez": null,
+  "m garcia::san martin tucuman": {
+    "photo": "/photos/340863.png"
+  },
+  "a almada::tristan suarez": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/996005-1777561756.JPG",
+    "id": "996005",
+    "profile_url": "https://www.transfermarkt.com.br/angel-almada/profil/spieler/996005"
+  },
   "l rey::acassuso": {
     "id": "1383895",
     "photo": null,
@@ -16932,7 +17830,9 @@
     "matched_name": "Matías Viguet",
     "match_score": 111.0
   },
-  "a ramirez::club atletico mitre": null,
+  "a ramirez::club atletico mitre": {
+    "photo": "/photos/980926.png"
+  },
   "f baez::san telmo": {
     "id": "1269430",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1269430-1756917309.jpg",
@@ -16948,8 +17848,12 @@
     "matched_name": "Facundo Báez",
     "match_score": 107.0
   },
-  "a guerrero::godoy cruz": null,
-  "f garcia::colon": null,
+  "a guerrero::godoy cruz": {
+    "photo": "/photos/2110335.webp"
+  },
+  "f garcia::colon": {
+    "photo": "/photos/941485.webp"
+  },
   "f jourdan::atletico rafaela": {
     "id": "230100",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/230100-1777057114.png",
@@ -16980,8 +17884,12 @@
     "matched_name": "Lucas Juárez",
     "match_score": 106.0
   },
-  "f bisanz::atlanta": null,
-  "l ferreyra::san martin san juan": null,
+  "f bisanz::atlanta": {
+    "photo": "/photos/1104321.webp"
+  },
+  "l ferreyra::san martin san juan": {
+    "photo": "/photos/1087068.webp"
+  },
   "a ruiz::nueva chicago": {
     "id": "190442",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/190442-1743699897.jpg",
@@ -16997,7 +17905,9 @@
     "matched_name": "Alan Ruiz",
     "match_score": 111.0
   },
-  "c lattanzio::san martin san juan": null,
+  "c lattanzio::san martin san juan": {
+    "photo": "/photos/801254.webp"
+  },
   "a alonso::gimnasia jujuy": {
     "id": "1015522",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1015522-1767632216.jpeg",
@@ -17043,7 +17953,9 @@
     "matched_name": "Ramiro Balbuena",
     "match_score": 111.0
   },
-  "i ortigoza::club atletico guemes": null,
+  "i ortigoza::club atletico guemes": {
+    "photo": "/photos/1092303.png"
+  },
   "t zarate::almirante brown": {
     "id": "742603",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/742603-1728951131.jpg",
@@ -17074,7 +17986,9 @@
     "matched_name": "Juan Cruz Esquivel",
     "match_score": 109.0
   },
-  "m ramirez::godoy cruz": null,
+  "m ramirez::godoy cruz": {
+    "photo": "/photos/897094.png"
+  },
   "b duarte::ciudad de bolivar": {
     "id": "998405",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/998405-1679922944.JPG",
@@ -17106,9 +18020,15 @@
     "matched_name": "Gabriel Esparza",
     "match_score": 111.0
   },
-  "k lopez::san martin tucuman": null,
-  "b borasi::san martin tucuman": null,
-  "a pinto::club atletico guemes": null,
+  "k lopez::san martin tucuman": {
+    "photo": "/photos/1163996.webp"
+  },
+  "b borasi::san martin tucuman": {
+    "photo": "/photos/983526.webp"
+  },
+  "a pinto::club atletico guemes": {
+    "photo": "/photos/981329.jpg"
+  },
   "f bersano::deportivo madryn": {
     "id": "533569",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/533569-1739233320.jpg",
@@ -17124,8 +18044,12 @@
     "matched_name": "Fernando Bersano",
     "match_score": 107.0
   },
-  "b bravo::patronato": null,
-  "a morales::atlanta": null,
+  "b bravo::patronato": {
+    "photo": "/photos/1385931.webp"
+  },
+  "a morales::atlanta": {
+    "photo": "/photos/1126750.jpg"
+  },
   "francisco cristaldo::chacarita juniors": {
     "id": "1515795",
     "photo": null,
@@ -17273,8 +18197,12 @@
     "match_score": 78.5
   },
   "i valsangiacomo::racing cordoba": null,
-  "t jerez::san miguel": null,
-  "a dramisino::atlanta": null,
+  "t jerez::san miguel": {
+    "photo": "/photos/2437593.webp"
+  },
+  "a dramisino::atlanta": {
+    "photo": "/photos/1092324.jpg"
+  },
   "g salega::patronato": {
     "id": "971406",
     "photo": null,
@@ -17320,7 +18248,9 @@
     "matched_name": "Martín Campos",
     "match_score": 107.0
   },
-  "a araujo::patronato": null,
+  "a araujo::patronato": {
+    "photo": "/photos/859971.jpg"
+  },
   "m rodriguez::all boys": {
     "id": "441597",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/441597-1713557598.JPG",
@@ -17381,7 +18311,9 @@
     "matched_name": "Gabriel Gudiño",
     "match_score": 111.0
   },
-  "f ortiz::racing cordoba": null,
+  "f ortiz::racing cordoba": {
+    "photo": "/photos/1831678.webp"
+  },
   "n petrecca::nueva chicago": {
     "id": "1438580",
     "photo": null,
@@ -17397,8 +18329,14 @@
     "matched_name": "Nazareno Petrecca",
     "match_score": 107.0
   },
-  "m godoy::colon": null,
-  "t assennato::all boys": null,
+  "m godoy::colon": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/582168-1662916316.png",
+    "id": "582168",
+    "profile_url": "https://www.transfermarkt.com.br/matias-godoy/profil/spieler/582168"
+  },
+  "t assennato::all boys": {
+    "photo": "/photos/1018466.webp"
+  },
   "l monroy::san martin tucuman": null,
   "d vasquez::agropecuario": {
     "id": "952150",
@@ -17415,7 +18353,9 @@
     "matched_name": "Diego Vásquez",
     "match_score": 111.0
   },
-  "r rumbolo::san martin san juan": null,
+  "r rumbolo::san martin san juan": {
+    "photo": "/photos/1109997.jpg"
+  },
   "m salerno::san telmo": {
     "id": "1230441",
     "photo": null,
@@ -17446,7 +18386,9 @@
     "matched_name": "Manuel Mónaco",
     "match_score": 111.0
   },
-  "m ezequiel nunez::estudiantes caseros": null,
+  "m ezequiel nunez::estudiantes caseros": {
+    "photo": "/photos/2444640.webp"
+  },
   "d roberts::acassuso": {
     "id": "1254827",
     "photo": null,
@@ -17462,8 +18404,12 @@
     "matched_name": "Diego Roberts",
     "match_score": 107.0
   },
-  "l montenegro::chacarita juniors": null,
-  "g esposito::club atletico guemes": null,
+  "l montenegro::chacarita juniors": {
+    "photo": "/photos/1466810.jpg"
+  },
+  "g esposito::club atletico guemes": {
+    "photo": "/photos/992075.jpg"
+  },
   "m bergara::nueva chicago": {
     "id": "1071275",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1071275-1724348236.png",
@@ -17507,8 +18453,12 @@
     "foot": "Destro",
     "height": 178
   },
-  "k fernandez::central norte": null,
-  "g banuera::tristan suarez": null,
+  "k fernandez::central norte": {
+    "photo": "/photos/2467871.png"
+  },
+  "g banuera::tristan suarez": {
+    "photo": "/photos/1598397.png"
+  },
   "v madalon::midland": {
     "id": "1428093",
     "photo": null,
@@ -17524,8 +18474,12 @@
     "matched_name": "Valentino Madalón",
     "match_score": 107.0
   },
-  "f cuzzani::ferro carril oeste": null,
-  "m quiroz::club atletico guemes": null,
+  "f cuzzani::ferro carril oeste": {
+    "photo": "/photos/2288910.png"
+  },
+  "m quiroz::club atletico guemes": {
+    "photo": "/photos/1067810.jpg"
+  },
   "t ramirez::deportivo moron": {
     "id": "1240512",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1240512-1775063756.jpg",
@@ -17557,7 +18511,9 @@
     "matched_name": "Jonathan Menéndez",
     "match_score": 111.0
   },
-  "a gabriel paz::san martin tucuman": null,
+  "a gabriel paz::san martin tucuman": {
+    "photo": "/photos/2047986.webp"
+  },
   "l rodriguez::defensores de belgrano": null,
   "agustin gaitan::deportivo maipu": {
     "id": "1257584",
@@ -17600,7 +18556,9 @@
     "foot": "Destro",
     "height": 172
   },
-  "matias noble::chaco for ever": null,
+  "matias noble::chaco for ever": {
+    "photo": "/photos/815133.jpg"
+  },
   "j diaz::temperley": {
     "id": "1230638",
     "photo": null,
@@ -17616,11 +18574,19 @@
     "matched_name": "Valentín Díaz",
     "match_score": 78.5
   },
-  "m belloso::almirante brown": null,
-  "v burgoa::godoy cruz": null,
+  "m belloso::almirante brown": {
+    "photo": "/photos/1084973.webp"
+  },
+  "v burgoa::godoy cruz": {
+    "photo": "/photos/922466.jpg"
+  },
   "d acosta::defensores de belgrano": null,
-  "a bonansea::colon": null,
-  "a quintana::atlanta": null,
+  "a bonansea::colon": {
+    "photo": "/photos/941534.jpg"
+  },
+  "a quintana::atlanta": {
+    "photo": "/photos/868706.webp"
+  },
   "m pino::godoy cruz": {
     "id": "556906",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/556906-1747072459.png",
@@ -17636,8 +18602,12 @@
     "matched_name": "Martín Pino",
     "match_score": 111.0
   },
-  "m machado::club atletico mitre": null,
-  "p chavarria::racing cordoba": null,
+  "m machado::club atletico mitre": {
+    "photo": "/photos/1117173.png"
+  },
+  "p chavarria::racing cordoba": {
+    "photo": "/photos/121973.webp"
+  },
   "l gordillo::gimnasia y tiro": {
     "id": "577743",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/577743-1776439201.jpeg",
@@ -17683,7 +18653,9 @@
     "matched_name": "Alexis Domínguez",
     "match_score": 111.0
   },
-  "s sala::club atletico guemes": null,
+  "s sala::club atletico guemes": {
+    "photo": "/photos/1092609.jpg"
+  },
   "f borda::central norte": {
     "id": "1059544",
     "photo": null,
@@ -17890,7 +18862,9 @@
     "matched_name": "Emanuel Dening",
     "match_score": 111.0
   },
-  "p german::chaco for ever": null,
+  "p german::chaco for ever": {
+    "photo": "/photos/83700.png"
+  },
   "s apa::all boys": {
     "id": "878335",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/878335-1783025994.jpeg",
@@ -17906,8 +18880,12 @@
     "matched_name": "Santiago Apa",
     "match_score": 103.0
   },
-  "b nasta::san miguel": null,
-  "l delgado::san miguel": null,
+  "b nasta::san miguel": {
+    "photo": "/photos/1597505.png"
+  },
+  "l delgado::san miguel": {
+    "photo": "/photos/913649.webp"
+  },
   "d bulacio::midland": {
     "id": "1375947",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1375947-1775064239.jpg",
@@ -18073,7 +19051,9 @@
     "matched_name": "Jeremías Perales",
     "match_score": 111.0
   },
-  "j sanchez::club atletico guemes": null,
+  "j sanchez::club atletico guemes": {
+    "photo": "/photos/226544.jpg"
+  },
   "l contin::gimnasia y tiro": {
     "id": "340164",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/340164-1727450827.jpg",
@@ -18089,9 +19069,15 @@
     "matched_name": "Nicolás Contin",
     "match_score": 82.5
   },
-  "j orlando::almagro": null,
-  "j correa::estudiantes caseros": null,
-  "s gonzalez::racing cordoba": null,
+  "j orlando::almagro": {
+    "photo": "/photos/1597479.webp"
+  },
+  "j correa::estudiantes caseros": {
+    "photo": "/photos/175097.jpg"
+  },
+  "s gonzalez::racing cordoba": {
+    "photo": "/photos/790806.webp"
+  },
   "m albertengo::colegiales": {
     "id": "431183",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/431183-1729695898.jpg",
@@ -18107,7 +19093,9 @@
     "matched_name": "Mauro Albertengo",
     "match_score": 111.0
   },
-  "m acosta::estudiantes caseros": null,
+  "m acosta::estudiantes caseros": {
+    "photo": "/photos/844534.png"
+  },
   "m alvarez::tristan suarez": {
     "id": "1027020",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1027020-1777563415.JPG",
@@ -18153,7 +19141,9 @@
     "matched_name": "Javier Martínez",
     "match_score": 107.0
   },
-  "d rostagno::estudiantes caseros": null,
+  "d rostagno::estudiantes caseros": {
+    "photo": "/photos/1118276.webp"
+  },
   "f kruger::temperley": {
     "id": "755666",
     "photo": null,
@@ -18302,7 +19292,9 @@
     "foot": "Destro",
     "height": 198
   },
-  "d diellos::san martin tucuman": null,
+  "d diellos::san martin tucuman": {
+    "photo": "/photos/288317.webp"
+  },
   "f tissera::los andes": {
     "id": "864739",
     "photo": null,
@@ -18391,8 +19383,12 @@
     "foot": "Destro",
     "height": 190
   },
-  "c leineker::club atletico guemes": null,
-  "f cabral::club atletico mitre": null,
+  "c leineker::club atletico guemes": {
+    "photo": "/photos/2086030.png"
+  },
+  "f cabral::club atletico mitre": {
+    "photo": "/photos/1017376.webp"
+  },
   "a arganaraz::gimnasia jujuy": {
     "id": "757905",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/757905-1633639658.JPG",
@@ -18408,7 +19404,9 @@
     "matched_name": "Abel Argañaraz",
     "match_score": 111.0
   },
-  "g rossi::san martin san juan": null,
+  "g rossi::san martin san juan": {
+    "photo": "/photos/1117035.webp"
+  },
   "r reynaga::patronato": {
     "id": "552509",
     "photo": null,
@@ -18439,8 +19437,12 @@
     "matched_name": "Lázaro Romero",
     "match_score": 107.0
   },
-  "g fernandez::san miguel": null,
-  "l arfaras::san martin tucuman": null,
+  "g fernandez::san miguel": {
+    "photo": "/photos/47451.jpg"
+  },
+  "l arfaras::san martin tucuman": {
+    "photo": "/photos/2108142.png"
+  },
   "r cao::midland": {
     "id": "924733",
     "photo": null,
@@ -18471,8 +19473,14 @@
     "matched_name": "Franco García",
     "match_score": 111.0
   },
-  "s rosales::club atletico mitre": null,
-  "j barbieri::chacarita juniors": null,
+  "s rosales::club atletico mitre": {
+    "photo": "/photos/789276.png"
+  },
+  "j barbieri::chacarita juniors": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/984675-1743799649.jpeg",
+    "id": "984675",
+    "profile_url": "https://www.transfermarkt.com.br/juan-barbieri/profil/spieler/984675"
+  },
   "l cabrera::deportivo maipu": {
     "id": "617776",
     "photo": null,
@@ -18488,8 +19496,12 @@
     "matched_name": "Lisandro Cabrera",
     "match_score": 111.0
   },
-  "f de la vega::almagro": null,
-  "i enriquez martiarena::chaco for ever": null,
+  "f de la vega::almagro": {
+    "photo": "/photos/1184847.webp"
+  },
+  "i enriquez martiarena::chaco for ever": {
+    "photo": "/photos/1018417.webp"
+  },
   "f toloza::deportivo moron": {
     "id": "726764",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/726764-1775064062.jpg",
@@ -18625,7 +19637,9 @@
     "matched_name": "Julián López",
     "match_score": 93.0
   },
-  "f castro::atlanta": null,
+  "f castro::atlanta": {
+    "photo": "/photos/790757.webp"
+  },
   "m quiroga::atletico rafaela": {
     "id": "158770",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/158770-1579704393.png",
@@ -18641,7 +19655,9 @@
     "matched_name": "Mauro Quiroga",
     "match_score": 111.0
   },
-  "f coronel::san martin san juan": null,
+  "f coronel::san martin san juan": {
+    "photo": "/photos/974679.png"
+  },
   "h rivero::patronato": {
     "id": "418619",
     "photo": null,
@@ -18657,7 +19673,9 @@
     "matched_name": "Hernán Rivero",
     "match_score": 111.0
   },
-  "m veron::san martin tucuman": null,
+  "m veron::san martin tucuman": {
+    "photo": "/photos/1182500.webp"
+  },
   "j maciel::ciudad de bolivar": {
     "id": "935545",
     "photo": null,
@@ -18703,7 +19721,9 @@
     "matched_name": "Joaquín Ardaiz",
     "match_score": 111.0
   },
-  "e almiron::estudiantes caseros": null,
+  "e almiron::estudiantes caseros": {
+    "photo": "/photos/1131025.jpg"
+  },
   "s vera::almirante brown": {
     "id": "539156",
     "photo": null,
@@ -18764,7 +19784,9 @@
     "matched_name": "Milton Zanotti",
     "match_score": 107.0
   },
-  "t amilivia::club atletico guemes": null,
+  "t amilivia::club atletico guemes": {
+    "photo": "/photos/966511.webp"
+  },
   "m galeano::los andes": {
     "id": "863400",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/863400-1745525580.jpg",
@@ -18780,7 +19802,9 @@
     "matched_name": "Mario Galeano",
     "match_score": 111.0
   },
-  "j bonifacio::atletico rafaela": null,
+  "j bonifacio::atletico rafaela": {
+    "photo": "/photos/2488998.png"
+  },
   "t attis::patronato": {
     "id": "426541",
     "photo": null,
@@ -18812,8 +19836,12 @@
     "matched_name": "Mateo Mamani",
     "match_score": 95.0
   },
-  "f pons::san martin tucuman": null,
-  "j dellarossa::defensores de belgrano": null,
+  "f pons::san martin tucuman": {
+    "photo": "/photos/947212.png"
+  },
+  "j dellarossa::defensores de belgrano": {
+    "photo": "/photos/1126363.webp"
+  },
   "b medina::all boys": {
     "id": "1370707",
     "photo": null,
@@ -18874,9 +19902,15 @@
     "matched_name": "Joaquín Barolín",
     "match_score": 107.0
   },
-  "j cuevas::chacarita juniors": null,
-  "b juncos::san martin san juan": null,
-  "l garate::colon": null,
+  "j cuevas::chacarita juniors": {
+    "photo": "/photos/37937.png"
+  },
+  "b juncos::san martin san juan": {
+    "photo": "/photos/1523681.png"
+  },
+  "l garate::colon": {
+    "photo": "/photos/364980.webp"
+  },
   "a berrondo::tristan suarez": {
     "id": "995721",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/995721-1777562117.JPG",
@@ -18937,7 +19971,9 @@
     "matched_name": "Érik Bodencer",
     "match_score": 111.0
   },
-  "t dornell::almagro": null,
+  "t dornell::almagro": {
+    "photo": "/photos/1464536.webp"
+  },
   "p bonacci::quilmes": {
     "id": "849613",
     "photo": null,
@@ -19013,9 +20049,15 @@
     "matched_name": "Lorenzo Barrera",
     "match_score": 107.0
   },
-  "felipe rivarola::deportivo maipu": null,
-  "t salas::estudiantes caseros": null,
-  "j zarate::club atletico mitre": null,
+  "felipe rivarola::deportivo maipu": {
+    "photo": "/photos/2153445.png"
+  },
+  "t salas::estudiantes caseros": {
+    "photo": "/photos/2218842.webp"
+  },
+  "j zarate::club atletico mitre": {
+    "photo": "/photos/881250.png"
+  },
   "a duarte::acassuso": {
     "id": "1375691",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1375691-1753195614.jpg",
@@ -19031,7 +20073,9 @@
     "matched_name": "Alexis Gónzalez Duarte",
     "match_score": 105.0
   },
-  "n reniero::ferro carril oeste": null,
+  "n reniero::ferro carril oeste": {
+    "photo": "/photos/992523.webp"
+  },
   "f echevarria::los andes": {
     "id": "844792",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/844792-1621172738.jpg",
@@ -19062,7 +20106,9 @@
     "matched_name": "Alexis Rodríguez",
     "match_score": 111.0
   },
-  "c campostrini::all boys": null,
+  "c campostrini::all boys": {
+    "photo": "/photos/1169583.png"
+  },
   "n alejandro molina::temperley": null,
   "t puccarelli::all boys": null,
   "m nouet::all boys": {
@@ -19093,7 +20139,9 @@
     "foot": "Destro",
     "height": 188
   },
-  "l mendoza::club atletico mitre": null,
+  "l mendoza::club atletico mitre": {
+    "photo": "/photos/2537812.png"
+  },
   "c delgado escobar::all boys": {
     "id": "1447326",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/1447326-1771517843.jpeg",
@@ -19109,7 +20157,9 @@
     "matched_name": "Ulices Delgado",
     "match_score": 78.5
   },
-  "j buosi::colon": null,
+  "j buosi::colon": {
+    "photo": "/photos/2625834.webp"
+  },
   "t blanco::los andes": {
     "id": "613092",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/613092-1740501711.jpg",
@@ -19125,7 +20175,9 @@
     "matched_name": "Tomás Blanco",
     "match_score": 111.0
   },
-  "l ovando::san martin tucuman": null,
+  "l ovando::san martin tucuman": {
+    "photo": "/photos/1117068.webp"
+  },
   "m schlotthauer::acassuso": {
     "id": "997411",
     "photo": null,
@@ -19233,7 +20285,11 @@
     "match_score": 111.0
   },
   "j carranza::club atletico guemes": null,
-  "a chavez::almagro": null,
+  "a chavez::almagro": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/193768-1747859973.png",
+    "id": "193768",
+    "profile_url": "https://www.transfermarkt.com.br/andres-chavez/profil/spieler/193768"
+  },
   "l villegas::ciudad de bolivar": {
     "id": "857226",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/857226-1709949424.jpg",
@@ -19251,12 +20307,24 @@
   },
   "t zarate::chacarita juniors": null,
   "e abondetto::central norte": null,
-  "f oviedo::godoy cruz": null,
+  "f oviedo::godoy cruz": {
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1022385-1776251360.png",
+    "id": "1022385",
+    "profile_url": "https://www.transfermarkt.com.br/fabricio-oviedo/profil/spieler/1022385"
+  },
   "j mendoza::club atletico guemes": null,
-  "f juarez::racing cordoba": null,
-  "jose barreto::quilmes": null,
-  "leandro espejo::chaco for ever": null,
-  "t perri::colegiales": null,
+  "f juarez::racing cordoba": {
+    "photo": "/photos/894138.webp"
+  },
+  "jose barreto::quilmes": {
+    "photo": "/photos/974746.jpg"
+  },
+  "leandro espejo::chaco for ever": {
+    "photo": "/photos/1173284.jpg"
+  },
+  "t perri::colegiales": {
+    "photo": "/photos/2238490.webp"
+  },
   "l vega::almirante brown": {
     "id": "1329182",
     "photo": null,
@@ -19272,9 +20340,15 @@
     "matched_name": "Lucas Vega",
     "match_score": 111.0
   },
-  "t modlin::los andes": null,
-  "j aimale::quilmes": null,
-  "g aquilino::defensores de belgrano": null,
+  "t modlin::los andes": {
+    "photo": "/photos/2728732.png"
+  },
+  "j aimale::quilmes": {
+    "photo": "/photos/2805329.png"
+  },
+  "g aquilino::defensores de belgrano": {
+    "photo": "/photos/941474.webp"
+  },
   "tomas bolzicco::chaco for ever": {
     "id": "369707",
     "photo": "https://img.a.transfermarkt.technology/portrait/big/369707-1704726622.jpg",
@@ -19319,7 +20393,9 @@
     "match_score": 100.0
   },
   "g sebastian miranda::atlanta": null,
-  "f gorla::club atletico mitre": null,
+  "f gorla::club atletico mitre": {
+    "photo": "/photos/1654088.jpg"
+  },
   "santiago villalba::almirante brown": {
     "id": "1186937",
     "photo": null,
@@ -19333,6 +20409,10 @@
     "foot": "Destro",
     "height": 184
   },
-  "joel lucero::estudiantes caseros": null,
-  "l vico::midland": null
+  "joel lucero::estudiantes caseros": {
+    "photo": "/photos/2153442.webp"
+  },
+  "l vico::midland": {
+    "photo": "/photos/1831281.png"
+  }
 }

@@ -1,7 +1,7 @@
 {
  "generated_for": "identity audit",
  "counts": {
-  "homonym-collision": 1
+  "homonym-collision": 41
  },
  "findings": {
   "homonym-collision": [
@@ -12,6 +12,370 @@
     "athlete_ids": [
      "ath-000008",
      "ath-000274"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "c. gonzalez",
+    "athlete_ids": [
+     "ath-001881",
+     "ath-001882",
+     "ath-001883"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "d. acevedo",
+    "athlete_ids": [
+     "ath-001915",
+     "ath-001916"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "d. arias",
+    "athlete_ids": [
+     "ath-001917",
+     "ath-001918"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "d. gonzalez",
+    "athlete_ids": [
+     "ath-001928",
+     "ath-001929"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "d. pereira",
+    "athlete_ids": [
+     "ath-001935",
+     "ath-001936"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "j. arias",
+    "athlete_ids": [
+     "ath-002044",
+     "ath-002045"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "j. gonzalez",
+    "athlete_ids": [
+     "ath-002057",
+     "ath-002058"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "m. gonzalez",
+    "athlete_ids": [
+     "ath-002122",
+     "ath-002123"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "m. lopez",
+    "athlete_ids": [
+     "ath-002127",
+     "ath-002128",
+     "ath-002130"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "r. gonzalez",
+    "athlete_ids": [
+     "ath-002194",
+     "ath-002195"
+    ]
+   },
+   {
+    "league": "chi-ascenso",
+    "season": "2026",
+    "name": "r. valenzuela",
+    "athlete_ids": [
+     "ath-002206",
+     "ath-002207"
+    ]
+   },
+   {
+    "league": "chi-primera",
+    "season": "2026",
+    "name": "a. castillo",
+    "athlete_ids": [
+     "ath-002262",
+     "ath-002263"
+    ]
+   },
+   {
+    "league": "chi-primera",
+    "season": "2026",
+    "name": "c. diaz",
+    "athlete_ids": [
+     "ath-002329",
+     "ath-002330"
+    ]
+   },
+   {
+    "league": "chi-primera",
+    "season": "2026",
+    "name": "c. morales",
+    "athlete_ids": [
+     "ath-002336",
+     "ath-002337"
+    ]
+   },
+   {
+    "league": "chi-primera",
+    "season": "2026",
+    "name": "l. romero",
+    "athlete_ids": [
+     "ath-002548",
+     "ath-002549"
+    ]
+   },
+   {
+    "league": "chi-primera",
+    "season": "2026",
+    "name": "m. sandoval",
+    "athlete_ids": [
+     "ath-002599",
+     "ath-002600"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "a. hernandez",
+    "athlete_ids": [
+     "ath-002732",
+     "ath-002733"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "f. gonzalez",
+    "athlete_ids": [
+     "ath-002857",
+     "ath-002858"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "f. martinez",
+    "athlete_ids": [
+     "ath-002863",
+     "ath-002864",
+     "ath-002865"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "f. perez",
+    "athlete_ids": [
+     "ath-002870",
+     "ath-002873"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "j. millan",
+    "athlete_ids": [
+     "ath-002950",
+     "ath-002951"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "l. fernandez",
+    "athlete_ids": [
+     "ath-002991",
+     "ath-002992"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "l. rodriguez",
+    "athlete_ids": [
+     "ath-003005",
+     "ath-003007"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "m. ferreira",
+    "athlete_ids": [
+     "ath-003032",
+     "ath-003033"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "m. gonzalez",
+    "athlete_ids": [
+     "ath-003037",
+     "ath-003038",
+     "ath-003039"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "n. fernandez",
+    "athlete_ids": [
+     "ath-003076",
+     "ath-003077"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "n. lopez",
+    "athlete_ids": [
+     "ath-003082",
+     "ath-003084"
+    ]
+   },
+   {
+    "league": "uru-primera",
+    "season": "2026",
+    "name": "s. rodriguez",
+    "athlete_ids": [
+     "ath-003149",
+     "ath-003150"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "a. garcia",
+    "athlete_ids": [
+     "ath-003194",
+     "ath-003195"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "a. rodriguez",
+    "athlete_ids": [
+     "ath-003206",
+     "ath-003207"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "e. garcia",
+    "athlete_ids": [
+     "ath-003275",
+     "ath-003276"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "f. fernandez",
+    "athlete_ids": [
+     "ath-003298",
+     "ath-003299"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "f. piriz",
+    "athlete_ids": [
+     "ath-003313",
+     "ath-003314"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "g. pereira",
+    "athlete_ids": [
+     "ath-003345",
+     "ath-003346"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "l. lopez",
+    "athlete_ids": [
+     "ath-003430",
+     "ath-003431"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "m. gonzalez",
+    "athlete_ids": [
+     "ath-003476",
+     "ath-003477"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "m. nunez",
+    "athlete_ids": [
+     "ath-003487",
+     "ath-003488"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "m. rodriguez",
+    "athlete_ids": [
+     "ath-003496",
+     "ath-003497"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "n. gonzalez",
+    "athlete_ids": [
+     "ath-003517",
+     "ath-003518"
+    ]
+   },
+   {
+    "league": "uru-segunda",
+    "season": "2026",
+    "name": "u. player",
+    "athlete_ids": [
+     "ath-003598",
+     "ath-003599"
     ]
    }
   ]

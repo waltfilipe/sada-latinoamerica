@@ -68,9 +68,18 @@ const LOGO_ALIASES: Record<string, string> = {
   "quilmes-ac": "quilmes",
 };
 
-export function clubLogoSrc(club: string): string {
+/**
+ * Clubes homônimos entre ligas (River Plate e Colón no Uruguai e na
+ * Argentina): na liga indicada, o slug aponta para o arquivo com sufixo do país.
+ */
+const LEAGUE_LOGOS: Record<string, Record<string, string>> = {
+  "uru-segunda": { colon: "colon-uru", "river-plate": "river-plate-uru" },
+};
+
+export function clubLogoSrc(club: string, league?: string | null): string {
   const slug = clubSlug(club);
-  return `/clubs/${LOGO_ALIASES[slug] ?? slug}.png`;
+  const byLeague = league ? LEAGUE_LOGOS[league]?.[slug] : undefined;
+  return `/clubs/${byLeague ?? LOGO_ALIASES[slug] ?? slug}.png`;
 }
 
 export function clubInitials(club: string): string {

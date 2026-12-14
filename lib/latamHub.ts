@@ -6,7 +6,14 @@
  * scripts/latam/competitions.json (ids SofaScore/Transfermarkt).
  */
 
-export const LATAM_LEAGUE_IDS = ["arg-primera", "arg-nacional"] as const;
+export const LATAM_LEAGUE_IDS = [
+  "arg-primera",
+  "arg-nacional",
+  "uru-primera",
+  "uru-segunda",
+  "chi-primera",
+  "chi-ascenso",
+] as const;
 
 export type LatamLeagueId = (typeof LATAM_LEAGUE_IDS)[number];
 
@@ -65,6 +72,58 @@ export const LATAM_COUNTRIES: LatamCountry[] = [
       },
     ],
   },
+  {
+    iso: "URY",
+    name: "Uruguai",
+    nationality: "Uruguay",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "uru-primera",
+        name: "Liga AUF Uruguaya",
+        short: "Primera División",
+        logo: "/competitions/uru-primera.svg",
+        brand: "AUF",
+        tier: 1,
+        season: "2026",
+      },
+      {
+        id: "uru-segunda",
+        name: "Segunda División",
+        short: "Segunda División",
+        logo: "/competitions/uru-segunda.svg",
+        brand: "SDU",
+        tier: 2,
+        season: "2026",
+      },
+    ],
+  },
+  {
+    iso: "CHL",
+    name: "Chile",
+    nationality: "Chile",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "chi-primera",
+        name: "Liga de Primera",
+        short: "Primera División",
+        logo: "/competitions/chi-primera.svg",
+        brand: "CHI",
+        tier: 1,
+        season: "2026",
+      },
+      {
+        id: "chi-ascenso",
+        name: "Liga de Ascenso",
+        short: "Primera B",
+        logo: "/competitions/chi-ascenso.svg",
+        brand: "ASC",
+        tier: 2,
+        season: "2026",
+      },
+    ],
+  },
 ];
 
 export const LATAM_LEAGUES: LatamLeague[] = LATAM_COUNTRIES.flatMap((country) => country.members);
@@ -91,20 +150,6 @@ export type LatamUpcomingLeague = {
 export type LatamUpcomingCountry = Omit<LatamCountry, "members"> & { members: LatamUpcomingLeague[] };
 
 export const LATAM_UPCOMING: LatamUpcomingCountry[] = [
-  {
-    iso: "URY",
-    name: "Uruguai",
-    nationality: "Uruguay",
-    confederation: "CONMEBOL",
-    members: [{ id: "uru-primera", name: "Liga AUF Uruguaya", short: "Primera División", logo: "/competitions/uru-primera.svg", brand: "AUF", tier: 1 }],
-  },
-  {
-    iso: "CHL",
-    name: "Chile",
-    nationality: "Chile",
-    confederation: "CONMEBOL",
-    members: [{ id: "chi-primera", name: "Liga de Primera", short: "Primera División", logo: "/competitions/chi-primera.svg", brand: "CHI", tier: 1 }],
-  },
   {
     iso: "COL",
     name: "Colômbia",

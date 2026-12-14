@@ -50,11 +50,43 @@
     },
     "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
   },
+  "uru-segunda": {
+    "label": "Segunda División",
+    "country": "Uruguai",
+    "season": "2026",
+    "wyscout_prefix": "uru-segunda",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
   "chi-primera": {
     "label": "Liga de Primera",
     "country": "Chile",
     "season": "2026",
     "wyscout_prefix": "chi-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "chi-ascenso": {
+    "label": "Liga de Ascenso",
+    "country": "Chile",
+    "season": "2026",
+    "wyscout_prefix": "chi-ascenso",
     "sofascore": {
       "tournament_url": null,
       "unique_tournament_id": null,

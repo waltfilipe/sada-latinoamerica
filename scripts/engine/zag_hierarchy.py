@@ -20,6 +20,11 @@ DUAL_COMB_DD_THRESHOLD = 1.5
 PRIMARY_SHARE_BOOST = 1.0
 
 AREA_COLS = ["total_clearance_p90", "duelos_aereos", "outfielder_block_p90"]
+# Equivalentes Wyscout das métricas SofaScore (modo provisório sem SofaScore)
+WY_FALLBACK = {
+    "outfielder_block_p90": "Remates intercetados/90",
+    "interception_won_p90": "Interceções ajust. à posse",
+}
 CON_COLS = ["passes_terco_final", "share_prog", "conducao_prog"]
 COM_COLS = ["duelos_def", "interception_won_p90", "m4_ratio"]
 
@@ -64,7 +69,10 @@ def _zscore_season(feat_df: pd.DataFrame, col: str) -> pd.Series:
 
 
 def _axis_z(feat_df: pd.DataFrame, cols: list[str]) -> pd.Series:
-    return pd.DataFrame({col: _zscore_season(feat_df, col) for col in cols}).mean(axis=1)
+    # coluna sem variação = fonte ausente (ex.: rebatidas sem SofaScore): fica
+    # fora do eixo em vez de entrar como z = 0 e diluir as outras
+    live = [c for c in cols if pd.to_numeric(feat_df[c], errors="coerce").fillna(0).std() > 1e-9] or cols
+    return pd.DataFrame({col: _zscore_season(feat_df, col) for col in live}).mean(axis=1)
 
 
 def _softmax_shares(scores: np.ndarray) -> np.ndarray:
@@ -203,14 +211,24 @@ def apply_zag_hierarchical_clusters(pool: pd.DataFrame) -> pd.DataFrame:
         col in out.columns and pd.to_numeric(out[col], errors="coerce").fillna(0).gt(0).any()
         for col in ("interception_won_p90", "total_clearance_p90")
     )
-    if not has_attached and not SS_PATH.exists():
+    # Liga ainda sem SofaScore: classificação provisória com o que o Wyscout
+    # tem — bloqueios de remate e interceptações (rebatidas não existem lá);
+    # o build com o CSV defensivo da liga volta ao modelo completo.
+    wy_fallback = not has_attached and not SS_PATH.exists()
+    if wy_fallback and not any(col in out.columns for col in WY_FALLBACK.values()):
         for col, default in empty_cols.items():
             out[col] = default
         return out
 
     feature_rows: list[dict[str, float]] = []
     for _, row in out.iterrows():
-        if float(row.get("interception_won_p90") or 0) > 0 or float(row.get("total_clearance_p90") or 0) > 0:
+        if wy_fallback:
+            ss_hit = {f"{col}_p90": 0.0 for col in SS_STAT_COLS}
+            for key, wy_col in WY_FALLBACK.items():
+                value = pd.to_numeric(row.get(wy_col), errors="coerce")
+                ss_hit[key] = 0.0 if pd.isna(value) else float(value)
+            feature_rows.append(_build_feature_row(row, pd.Series(ss_hit)))
+        elif float(row.get("interception_won_p90") or 0) > 0 or float(row.get("total_clearance_p90") or 0) > 0:
             ss_hit = {
                 "interception_won_p90": row["interception_won_p90"],
                 "total_clearance_p90": row["total_clearance_p90"],
