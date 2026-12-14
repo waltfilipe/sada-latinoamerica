@@ -310,13 +310,15 @@
   },
   "hybrid_lean": null,
   "transfermarkt": {
-    "photo": "/photos/966531.webp"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/426523-1771937165.jpg",
+    "id": "426523",
+    "profile_url": "https://www.transfermarkt.com.br/joaquin-novillo/profil/spieler/426523"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 35.0,
@@ -1735,5 +1737,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-001652",
+  "person_key": "ss:966531"
 }

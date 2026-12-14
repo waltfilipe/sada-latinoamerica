@@ -406,7 +406,7 @@
   },
   "transfermarkt": {
     "id": "668549",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/668549-1739899443.jpg",
+    "photo": "/photos/1084962.webp",
     "market_value": "€ 2.8 mi",
     "market_value_eur": 2800000,
     "contract_until": "2026-12-31",
@@ -423,7 +423,7 @@
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 70.0,
@@ -2526,5 +2526,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-000122",
+  "person_key": "ss:1084962"
 }

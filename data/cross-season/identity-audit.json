@@ -1,0 +1,19 @@
+{
+ "generated_for": "identity audit",
+ "counts": {
+  "homonym-collision": 1
+ },
+ "findings": {
+  "homonym-collision": [
+   {
+    "league": "arg-nacional",
+    "season": "2026",
+    "name": "j. rodriguez",
+    "athlete_ids": [
+     "ath-000008",
+     "ath-000274"
+    ]
+   }
+  ]
+ }
+}

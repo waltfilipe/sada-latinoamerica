@@ -395,7 +395,9 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/1179175.png"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/906961-1742329147.jpg",
+    "id": "906961",
+    "profile_url": "https://www.transfermarkt.com.br/manuel-monaco/profil/spieler/906961"
   },
   "sofascore_id": "1179175",
   "sofascore_rating": {
@@ -492,5 +494,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-000326",
+  "person_key": "ss:1179175"
 }

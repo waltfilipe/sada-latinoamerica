@@ -473,26 +473,11 @@
       "boxtobox": 6.6
     }
   },
-  "transfermarkt": {
-    "id": "211395",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/211395-1637344433.JPG",
-    "market_value": "€ 100 mil",
-    "market_value_eur": 100000,
-    "contract_until": "2027-12-31",
-    "contract_remaining": "1 ano",
-    "on_loan_from": null,
-    "club": "CA Chacarita Juniors",
-    "profile_url": "https://www.transfermarkt.com.br/mauricio-cuero/profil/spieler/211395",
-    "foot": "Destro",
-    "height": 178,
-    "matched_name": "Mauricio Cuero",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 54.0,
@@ -1885,5 +1870,10 @@
       ]
     ],
     "league": "Primera Nacional"
+  },
+  "athlete_id": "ath-001466",
+  "person_key": "ss:892444",
+  "transfermarkt": {
+    "photo": "/photos/892444.webp"
   }
 }

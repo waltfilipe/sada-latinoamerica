@@ -309,26 +309,11 @@
     "passes_prog": 8.3
   },
   "hybrid_lean": null,
-  "transfermarkt": {
-    "id": "971630",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/971630-1657826563.jpg",
-    "market_value": "€ 1 mi",
-    "market_value_eur": 1000000,
-    "contract_until": "2027-06-30",
-    "contract_remaining": "6 meses",
-    "on_loan_from": null,
-    "club": "Tigres UANL",
-    "profile_url": "https://www.transfermarkt.com.br/rafael-guerrero/profil/spieler/971630",
-    "foot": "Destro",
-    "height": 183,
-    "matched_name": "Rafael Guerrero",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 46.0,
@@ -1287,5 +1272,12 @@
       ]
     ],
     "league": "Liga Profesional"
+  },
+  "athlete_id": "ath-000521",
+  "person_key": "ss:1479428",
+  "transfermarkt": {
+    "id": "971630",
+    "profile_url": "https://www.transfermarkt.com.br/rafael-guerrero/profil/spieler/971630",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/971630-1657826563.jpg"
   }
 }

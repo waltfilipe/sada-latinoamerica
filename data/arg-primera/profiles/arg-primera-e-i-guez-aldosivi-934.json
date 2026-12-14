@@ -495,13 +495,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/900191.jpg"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/542138-1739480387.jpg",
+    "id": "542138",
+    "profile_url": "https://www.transfermarkt.com.br/emanuel-iniguez/profil/spieler/542138"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 83.0,
@@ -902,5 +904,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-001514",
+  "person_key": "ss:900191"
 }

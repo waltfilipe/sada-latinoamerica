@@ -409,13 +409,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/1382064.webp"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1022385-1776251360.png",
+    "id": "1022385",
+    "profile_url": "https://www.transfermarkt.com.br/fabricio-oviedo/profil/spieler/1022385"
   },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 69.0,
@@ -1168,5 +1170,7 @@
       ]
     ],
     "league": "Primera Nacional"
-  }
+  },
+  "athlete_id": "ath-000445",
+  "person_key": "ss:1382064"
 }

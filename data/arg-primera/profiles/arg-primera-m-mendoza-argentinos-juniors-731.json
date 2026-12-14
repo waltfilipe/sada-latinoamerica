@@ -310,13 +310,15 @@
   },
   "hybrid_lean": null,
   "transfermarkt": {
-    "photo": "/photos/1467092.webp"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1103933-1739373252.JPG",
+    "id": "1103933",
+    "profile_url": "https://www.transfermarkt.com.br/mateo-mendoza/profil/spieler/1103933"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 22.0,
@@ -1641,5 +1643,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-000500",
+  "person_key": "ss:1467092"
 }

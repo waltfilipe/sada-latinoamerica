@@ -474,13 +474,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/33958.webp"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/56066-1625771376.png",
+    "id": "56066",
+    "profile_url": "https://www.transfermarkt.com.br/enzo-perez/profil/spieler/56066"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 59.0,
@@ -1303,5 +1305,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-001156",
+  "person_key": "ss:33958"
 }

@@ -495,13 +495,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/1085930.png"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1110143-1739197126.jpg",
+    "id": "1110143",
+    "profile_url": "https://www.transfermarkt.com.br/diego-mastrangelo/profil/spieler/1110143"
   },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 63.0,
@@ -1906,5 +1908,7 @@
       ]
     ],
     "league": "Primera Nacional"
-  }
+  },
+  "athlete_id": "ath-000132",
+  "person_key": "ss:1085930"
 }

@@ -408,26 +408,11 @@
       "movel": 6.6
     }
   },
-  "transfermarkt": {
-    "id": "343163",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/343163-1771518014.jpg",
-    "market_value": "€ 75 mil",
-    "market_value_eur": 75000,
-    "contract_until": "2026-12-31",
-    "contract_remaining": "17 dia(s)",
-    "on_loan_from": null,
-    "club": "CA Banfield",
-    "profile_url": "https://www.transfermarkt.com.br/federico-anselmo/profil/spieler/343163",
-    "foot": "Destro",
-    "height": 186,
-    "matched_name": "Federico Anselmo",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 85.0,
@@ -1850,5 +1835,10 @@
       ]
     ],
     "league": "Liga Profesional"
+  },
+  "athlete_id": "ath-001185",
+  "person_key": "ss:368422",
+  "transfermarkt": {
+    "photo": "/photos/368422.webp"
   }
 }

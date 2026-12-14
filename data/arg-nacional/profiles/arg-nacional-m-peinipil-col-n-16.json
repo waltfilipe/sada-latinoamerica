@@ -494,26 +494,11 @@
       "ofensivo": 7.4
     }
   },
-  "transfermarkt": {
-    "id": "335103",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/335103-1721139567.jpg",
-    "market_value": "€ 3 mi",
-    "market_value_eur": 3000000,
-    "contract_until": null,
-    "contract_remaining": null,
-    "on_loan_from": null,
-    "club": "1.FC Colônia",
-    "profile_url": "https://www.transfermarkt.com.br/linton-maina/profil/spieler/335103",
-    "foot": "Destro",
-    "height": 180,
-    "matched_name": "Linton Maina",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 38.0,
@@ -7164,5 +7149,12 @@
       ]
     ],
     "league": "Primera Nacional"
+  },
+  "athlete_id": "ath-000265",
+  "person_key": "ss:1118570",
+  "transfermarkt": {
+    "id": "335103",
+    "profile_url": "https://www.transfermarkt.com.br/linton-maina/profil/spieler/335103",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/335103-1721139567.jpg"
   }
 }

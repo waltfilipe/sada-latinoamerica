@@ -495,13 +495,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/988953.webp"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/491691-1758830791.png",
+    "id": "491691",
+    "profile_url": "https://www.transfermarkt.com.br/elias-lopez/profil/spieler/491691"
   },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 5.0,
@@ -1568,5 +1570,7 @@
       ]
     ],
     "league": "Primera Nacional"
-  }
+  },
+  "athlete_id": "ath-001729",
+  "person_key": "ss:988953"
 }

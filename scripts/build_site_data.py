@@ -124,7 +124,9 @@ def build_league(
                 csv_path=def_csv,
             )
             print(f"  Heatmaps importados de {heatmaps_source_dir.name}: {imported}")
-            attached = attach_heatmaps_to_players(all_players, out_dir=tmp_dir, public_dir=tmp_dir)
+            attached = attach_heatmaps_to_players(
+                all_players, out_dir=tmp_dir, public_dir=tmp_dir, competition=league.get("label")
+            )
         print(f"  Heatmaps anexados: {attached}/{len(all_players)}")
     elif use_heatmaps:
         imported = import_heatmaps_from_br26(
@@ -133,7 +135,7 @@ def build_league(
             csv_path=def_csv,
         )
         print(f"  Heatmaps importados de {league['heatmaps_dir'].name if league['heatmaps_dir'] else 'HeatmapsBR26'}: {imported}")
-        attached = attach_heatmaps_to_players(all_players)
+        attached = attach_heatmaps_to_players(all_players, competition=league.get("label"))
         print(f"  Heatmaps anexados: {attached}/{len(all_players)}")
     else:
         print("  Heatmaps: omitido para esta liga")

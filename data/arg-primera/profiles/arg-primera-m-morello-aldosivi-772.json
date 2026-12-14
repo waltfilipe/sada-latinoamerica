@@ -310,13 +310,15 @@
   },
   "hybrid_lean": null,
   "transfermarkt": {
-    "photo": "/photos/1087031.png"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/907004-1771937617.jpg",
+    "id": "907004",
+    "profile_url": "https://www.transfermarkt.com.br/matias-morello/profil/spieler/907004"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 28.0,
@@ -1015,5 +1017,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-000151",
+  "person_key": "ss:1087031"
 }

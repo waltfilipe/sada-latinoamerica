@@ -405,13 +405,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/106294.png"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/116277-1755786043.jpg",
+    "id": "116277",
+    "profile_url": "https://www.transfermarkt.com.br/nicolas-colazo/profil/spieler/116277"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 78.0,
@@ -864,5 +866,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-000096",
+  "person_key": "ss:106294"
 }

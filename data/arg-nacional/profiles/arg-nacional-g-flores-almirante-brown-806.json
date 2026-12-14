@@ -404,26 +404,11 @@
       "ruptura": 6.9
     }
   },
-  "transfermarkt": {
-    "id": "1043035",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/1043035-1771012319.JPG",
-    "market_value": "€ 100 mil",
-    "market_value_eur": 100000,
-    "contract_until": "2026-12-31",
-    "contract_remaining": "17 dia(s)",
-    "on_loan_from": "Club Deportivo Riestra",
-    "club": "Club Almirante Brown",
-    "profile_url": "https://www.transfermarkt.com.br/ramon-gonzalez/profil/spieler/1043035",
-    "foot": "Canhoto",
-    "height": 180,
-    "matched_name": "Ramón González",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 68.0,
@@ -1606,5 +1591,12 @@
       ]
     ],
     "league": "Primera Nacional"
+  },
+  "athlete_id": "ath-001674",
+  "person_key": "ss:974690",
+  "transfermarkt": {
+    "id": "900895",
+    "profile_url": "https://www.transfermarkt.com.br/gonzalo-flores/profil/spieler/900895",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/900895-1713562256.JPG"
   }
 }

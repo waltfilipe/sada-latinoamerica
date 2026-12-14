@@ -473,26 +473,11 @@
       "boxtobox": 7.2
     }
   },
-  "transfermarkt": {
-    "id": "668549",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/668549-1739899443.jpg",
-    "market_value": "€ 2.8 mi",
-    "market_value_eur": 2800000,
-    "contract_until": "2026-12-31",
-    "contract_remaining": "17 dia(s)",
-    "on_loan_from": "CA Boca Juniors",
-    "club": "Club Estudiantes de La Plata",
-    "profile_url": "https://www.transfermarkt.com.br/brian-aguirre/profil/spieler/668549",
-    "foot": "Destro",
-    "height": 175,
-    "matched_name": "Brian Aguirre",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 41.0,
@@ -4623,5 +4608,10 @@
       ]
     ],
     "league": "Liga Profesional"
+  },
+  "athlete_id": "ath-000402",
+  "person_key": "ss:1201515",
+  "transfermarkt": {
+    "photo": "/photos/1201515.webp"
   }
 }

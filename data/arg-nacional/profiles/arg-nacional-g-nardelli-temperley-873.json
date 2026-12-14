@@ -309,26 +309,11 @@
     "passes_prog": 9.38
   },
   "hybrid_lean": null,
-  "transfermarkt": {
-    "id": "697064",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/697064-1729685156.png",
-    "market_value": "€ 100 mil",
-    "market_value_eur": 100000,
-    "contract_until": "2026-12-31",
-    "contract_remaining": "17 dia(s)",
-    "on_loan_from": "CA Belgrano",
-    "club": "CA Temperley",
-    "profile_url": "https://www.transfermarkt.com.br/geronimo-tomasetti/profil/spieler/697064",
-    "foot": "Destro",
-    "height": 180,
-    "matched_name": "Gerónimo Tomasetti",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 22.0,
@@ -1421,5 +1406,10 @@
       ]
     ],
     "league": "Primera Nacional"
+  },
+  "athlete_id": "ath-000123",
+  "person_key": "ss:1084966",
+  "transfermarkt": {
+    "photo": "/photos/1084966.jpg"
   }
 }

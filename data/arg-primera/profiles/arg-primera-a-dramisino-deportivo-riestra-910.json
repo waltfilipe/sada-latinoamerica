@@ -473,26 +473,11 @@
       "boxtobox": 6.4
     }
   },
-  "transfermarkt": {
-    "id": "618986",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/618986-1771011906.JPG",
-    "market_value": "€ 1.2 mi",
-    "market_value_eur": 1200000,
-    "contract_until": "2028-12-31",
-    "contract_remaining": "2 anos",
-    "on_loan_from": null,
-    "club": "Club Deportivo Riestra",
-    "profile_url": "https://www.transfermarkt.com.br/alexander-diaz/profil/spieler/618986",
-    "foot": "Canhoto",
-    "height": 172,
-    "matched_name": "Alexander Díaz",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 56.0,
@@ -954,5 +939,10 @@
       ]
     ],
     "league": "Liga Profesional"
+  },
+  "athlete_id": "ath-000166",
+  "person_key": "ss:1092324",
+  "transfermarkt": {
+    "photo": "/photos/1092324.jpg"
   }
 }

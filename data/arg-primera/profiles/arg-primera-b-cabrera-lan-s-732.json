@@ -404,26 +404,11 @@
       "ruptura": 6.5
     }
   },
-  "transfermarkt": {
-    "id": "829381",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/829381-1721935796.png",
-    "market_value": "€ 650 mil",
-    "market_value_eur": 650000,
-    "contract_until": "2028-12-31",
-    "contract_remaining": "2 anos",
-    "on_loan_from": null,
-    "club": "CA Lanús",
-    "profile_url": "https://www.transfermarkt.com.br/lucas-besozzi/profil/spieler/829381",
-    "foot": "Destro",
-    "height": 176,
-    "matched_name": "Lucas Besozzi",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 65.0,
@@ -1468,5 +1453,10 @@
       ]
     ],
     "league": "Liga Profesional"
+  },
+  "athlete_id": "ath-000680",
+  "person_key": "ss:1651228",
+  "transfermarkt": {
+    "photo": "/photos/1651228.png"
   }
 }

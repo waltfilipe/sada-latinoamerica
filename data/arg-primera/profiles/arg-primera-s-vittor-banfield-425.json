@@ -310,13 +310,15 @@
   },
   "hybrid_lean": null,
   "transfermarkt": {
-    "photo": "/photos/122616.png"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/91597-1771516149.jpg",
+    "id": "91597",
+    "profile_url": "https://www.transfermarkt.com.br/sergio-vittor/profil/spieler/91597"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 31.0,
@@ -3081,5 +3083,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-000431",
+  "person_key": "ss:122616"
 }

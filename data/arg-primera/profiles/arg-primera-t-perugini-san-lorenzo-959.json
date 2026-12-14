@@ -403,26 +403,11 @@
       "movel": 6.4
     }
   },
-  "transfermarkt": {
-    "id": "1282698",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/1282698-1749582842.jpg",
-    "market_value": "€ 2.5 mi",
-    "market_value_eur": 2500000,
-    "contract_until": "2027-12-31",
-    "contract_remaining": "1 ano",
-    "on_loan_from": null,
-    "club": "CA San Lorenzo de Almagro",
-    "profile_url": "https://www.transfermarkt.com.br/teo-rodriguez-pagano/profil/spieler/1282698",
-    "foot": "Canhoto",
-    "height": 178,
-    "matched_name": "Teo Rodríguez Pagano",
-    "match_score": 78.5
-  },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 95.0,
@@ -583,5 +568,10 @@
       ]
     ],
     "league": "Liga Profesional"
+  },
+  "athlete_id": "ath-000707",
+  "person_key": "ss:1801827",
+  "transfermarkt": {
+    "photo": "/photos/1801827.jpg"
   }
 }

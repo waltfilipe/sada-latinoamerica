@@ -262,6 +262,7 @@ def attach_heatmaps_to_players(
     players: list[dict[str, Any]],
     out_dir: Path | None = None,
     public_dir: Path | None = None,
+    competition: str | None = None,
 ) -> int:
     attached = 0
     public_target = public_dir or PUBLIC_HEATMAP_DIR
@@ -276,7 +277,7 @@ def attach_heatmaps_to_players(
                 "tournament_id": hm.get("tournament_id"),
                 "season_id": hm.get("season_id"),
                 "scope": hm.get("scope", "overall"),
-                "competition": hm.get("competition"),
+                "competition": competition or hm.get("competition"),
                 "points": hm.get("points"),
                 "point_count": hm.get("point_count", len(hm.get("points", []))),
                 "image_url": image_url,

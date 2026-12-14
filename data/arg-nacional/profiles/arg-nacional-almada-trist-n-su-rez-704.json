@@ -405,13 +405,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/1180582.webp"
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/996005-1777561756.JPG",
+    "id": "996005",
+    "profile_url": "https://www.transfermarkt.com.br/angel-almada/profil/spieler/996005"
   },
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 94.0,
@@ -2336,5 +2338,7 @@
       ]
     ],
     "league": "Primera Nacional"
-  }
+  },
+  "athlete_id": "ath-000330",
+  "person_key": "ss:1180582"
 }

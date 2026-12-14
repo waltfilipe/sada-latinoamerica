@@ -406,7 +406,7 @@
   },
   "transfermarkt": {
     "id": "1043035",
-    "photo": "https://img.a.transfermarkt.technology/portrait/big/1043035-1771012319.JPG",
+    "photo": "/photos/1393522.png",
     "market_value": "€ 100 mil",
     "market_value_eur": 100000,
     "contract_until": "2026-12-31",
@@ -423,7 +423,7 @@
     "tournament_id": 703,
     "season_id": 87940,
     "scope": "overall",
-    "competition": "tournament 703",
+    "competition": "Primera Nacional",
     "points": [
       {
         "x": 26.0,
@@ -3608,5 +3608,7 @@
       ]
     ],
     "league": "Primera Nacional"
-  }
+  },
+  "athlete_id": "ath-000464",
+  "person_key": "ss:1393522"
 }

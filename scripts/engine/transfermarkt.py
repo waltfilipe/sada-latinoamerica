@@ -479,11 +479,17 @@ def _name_similarity(query: str, candidate: str) -> float:
             leftover.remove(word)
             matched += 1
 
+    matched_words = matched
     for initial in q_initials:
         hit = next((token for token in leftover if token.startswith(initial)), None)
         if hit:
             leftover.remove(hit)
             matched += 1
+    # só a inicial bater não é casamento ("B. Rodríguez" x "Brian Aguirre"):
+    # sem palavra em comum, vale apenas a semelhança do texto
+    # (sobrenome grafado junto/separado conta: "De Jesús" x "Dejesús")
+    if q_words and not matched_words and "".join(q_words) not in "".join(c_tokens):
+        matched = 0
 
     coverage_query = matched / len(q_tokens) if q_tokens else 0.0
     coverage_candidate = matched / len(c_tokens) if c_tokens else 0.0

@@ -16,7 +16,9 @@ Etapas (cada uma pode ser pulada com --skip-<etapa>; todas são retomáveis):
   build      scripts/build_site_data.py --league <liga> (Wyscout + SofaScore + Transfermarkt)
   stamp      scripts/stamp_sofascore_ids.py --only <liga> (id SofaScore nas linhas)
   photos     scripts/sync_sofascore_photos.py (fotos SofaScore em photos/)
-  identity   apply_athlete_ids.py (cartão canônico: nome + foto por atleta)
+             + scripts/latam/apply_heatmaps_by_ss.py (mapa de calor pelo id carimbado)
+  identity   scripts/latam/build_latam_people.py → build_athlete_registry.py →
+             apply_athlete_ids.py (athlete_id + cartão canônico: nome + foto)
 
 Os ids SofaScore/Transfermarkt de cada liga ficam em scripts/latam/competitions.json.
 """
@@ -154,7 +156,13 @@ def main() -> int:
     if not args.skip_photos:
         run([py, SCRIPTS / "sync_sofascore_photos.py"])
 
+    if not args.skip_stamp:
+        # o import do build casa mapa por nome; com o id carimbado, refaz pelo id
+        run([py, SCRIPTS / "latam" / "apply_heatmaps_by_ss.py"])
+
     if not args.skip_identity:
+        run([py, SCRIPTS / "latam" / "build_latam_people.py"])
+        run([py, SCRIPTS / "build_athlete_registry.py"])
         run([py, SCRIPTS / "apply_athlete_ids.py"], check=False)
 
     log(f"\nPronto: data/{args.league}/ — confira com `npm run dev` e faça commit de data/, photos/ e public/heatmaps/.")

@@ -409,13 +409,15 @@
     }
   },
   "transfermarkt": {
-    "photo": "/photos/2058971.png"
+    "photo": "/photos/2058971.png",
+    "id": "1371326",
+    "profile_url": "https://www.transfermarkt.com.br/diego-diaz/profil/spieler/1371326"
   },
   "heatmap": {
     "tournament_id": 155,
     "season_id": 87913,
     "scope": "overall",
-    "competition": "tournament 155",
+    "competition": "Liga Profesional",
     "points": [
       {
         "x": 75.0,
@@ -912,5 +914,7 @@
       ]
     ],
     "league": "Liga Profesional"
-  }
+  },
+  "athlete_id": "ath-000874",
+  "person_key": "ss:2058971"
 }

@@ -58,7 +58,7 @@ python -u scripts/latam/collect_league.py --league arg-primera
 
 O script resolve as temporadas 2026 da liga no SofaScore (Apertura + Clausura) e roda, em
 ordem: stats defensivas → heatmaps → build (Wyscout + SofaScore + Transfermarkt) → carimbo
-do id SofaScore → fotos → cartão canônico. Tudo é retomável (`--resume`), e cada etapa pode
+do id SofaScore → fotos → mapas de calor pelo id carimbado → identidade (`athlete_id`). Tudo é retomável (`--resume`), e cada etapa pode
 ser pulada com `--skip-<etapa>`. Para um teste rápido, use `--limit 5`.
 
 Só o build (com os arquivos já no lugar):
@@ -75,6 +75,18 @@ npm run build      # build de produção (Vercel)
 npx tsc --noEmit   # typecheck
 ```
 
+## Publicar no Vercel
+
+O branch de produção é o `main`.
+
+1. vercel.com → **Add New… → Project** → importe `waltfilipe/sada-latinoamerica`.
+2. Framework: **Next.js** (detectado; `vercel.json` já fixa). Build: `npm run build`.
+   Nenhuma variável de ambiente é obrigatória.
+3. Em **Settings → Git**, confirme **Production Branch = `main`**.
+4. Cada push no `main` publica; outros branches viram preview.
+
+Os dados vão no próprio repositório (`data/`, `photos/`), sem banco externo.
+
 ## Diferenças em relação ao SADA Brasil
 
 - **Valor SADA desligado** (`SADA_VALUE_ENABLED` em `lib/valorSada.server.ts`): o modelo
@@ -84,5 +96,17 @@ npx tsc --noEmit   # typecheck
 - **Mapa de ações / xPass / GPS**: dependem de coletas extras (coordenadas de passe, Run).
   Ficam desligados até a coleta da liga (`ACTION_MAP_SEASONS` em `lib/actionMap.ts`).
 - **Elencos / time sombra**: continuam no app SADA-Elencos compartilhado.
+- **Identidade**: sem o grafo das Séries A/B/C, `scripts/latam/build_latam_people.py`
+  substitui os passos 1–2 da cadeia (pessoas pelo id SofaScore carimbado, depois tm_id;
+  nascimento ±1; duplicata do Wyscout no mesmo clube junta). Depois:
+  `build_athlete_registry.py` → `apply_athlete_ids.py`. Os `athlete_id` são estáveis
+  entre execuções (registro em `data/cross-season/athletes.json`).
+- **Mapas de calor**: `scripts/latam/apply_heatmaps_by_ss.py` casa o mapa só pelo id
+  SofaScore carimbado (o import do build casa por nome e erra homônimos como "L. Paredes").
+- **Transfermarkt**: casamento exige uma palavra do nome em comum — só a inicial
+  ("B." × "Brian") não basta, mesmo com clube + nascimento batendo.
+- **Tamanho no Vercel**: as funções levam as `family-*.json` de todas as ligas
+  (~75 MB por liga; 2 ligas ≈ 153 MB de 250 MB). Antes da 3ª–4ª liga, mover os dados para
+  um storage (Blob) ou dividir por liga.
 - As notas técnicas do motor (cadeia de identidade, heatmap, PDF etc.) estão em `AGENTS.md`
   e valem igual. As partes de estaduais e Séries A–D são histórico do SADA Brasil.

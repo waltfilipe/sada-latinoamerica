@@ -469,5 +469,45 @@
       ]
     ],
     "league": "Liga Profesional"
+  },
+  "athlete_id": "ath-001139",
+  "person_key": "ss:316414",
+  "heatmap": {
+    "tournament_id": 155,
+    "season_id": 87913,
+    "scope": "overall",
+    "competition": "Liga Profesional",
+    "points": [
+      {
+        "x": 58.0,
+        "y": 72.0
+      },
+      {
+        "x": 89.0,
+        "y": 52.0
+      },
+      {
+        "x": 86.0,
+        "y": 51.0
+      },
+      {
+        "x": 90.0,
+        "y": 47.0
+      },
+      {
+        "x": 39.0,
+        "y": 70.0
+      },
+      {
+        "x": 42.0,
+        "y": 35.0
+      },
+      {
+        "x": 40.0,
+        "y": 36.0
+      }
+    ],
+    "point_count": 7,
+    "image_url": null
   }
 }
