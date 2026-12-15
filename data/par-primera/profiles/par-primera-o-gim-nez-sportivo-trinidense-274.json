@@ -422,5 +422,21 @@
     "height": 195,
     "matched_name": "Oscar Giménez",
     "match_score": 95.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 3.36,
+    "fouls_total": 26,
+    "yellow_per90": 0.91,
+    "yellow_total": 7,
+    "red_per90": 0.13,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 16.33,
+  "athlete_id": "ath-008963",
+  "person_key": "tm:423143"
 }

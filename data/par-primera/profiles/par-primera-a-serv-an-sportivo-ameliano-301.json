@@ -410,5 +410,38 @@
     "height": null,
     "matched_name": "Alex Servían",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.41,
+    "fouls_total": 9,
+    "yellow_per90": 0.31,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.28,
+    "expected": 2.44,
+    "delta": 0.84,
+    "delta_pct": 85.2,
+    "passes90": 19.7,
+    "pass_pct": 75.4,
+    "team_p90": 36.3,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 52.4,
+    "acc_expected": 73.6,
+    "acc_delta": -21.2,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 16.25,
+  "athlete_id": "ath-008496",
+  "person_key": "tm:1160082"
 }

@@ -410,5 +410,38 @@
     "height": 171,
     "matched_name": "Tobías Morinigo",
     "match_score": 109.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.81,
+    "fouls_total": 61,
+    "yellow_per90": 0.24,
+    "yellow_total": 8,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.48,
+    "expected": 4.47,
+    "delta": 0.01,
+    "delta_pct": 57.4,
+    "passes90": 22.0,
+    "pass_pct": 61.3,
+    "team_p90": 27.8,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 68.9,
+    "acc_expected": 66.4,
+    "acc_delta": 2.4,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 19.9,
+  "athlete_id": "ath-008334",
+  "person_key": "tm:1017546"
 }

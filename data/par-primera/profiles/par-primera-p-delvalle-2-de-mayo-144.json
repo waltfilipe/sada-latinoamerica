@@ -410,5 +410,38 @@
     "height": 172,
     "matched_name": "Pedro Delvalle",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.43,
+    "fouls_total": 8,
+    "yellow_per90": 0.05,
+    "yellow_total": 1,
+    "red_per90": 0.05,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.25,
+    "expected": 3.81,
+    "delta": 0.44,
+    "delta_pct": 68.9,
+    "passes90": 24.0,
+    "pass_pct": 70.6,
+    "team_p90": 34.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 81.0,
+    "acc_expected": 71.4,
+    "acc_delta": 9.6,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.93,
+  "athlete_id": "ath-008902",
+  "person_key": "tm:312545"
 }

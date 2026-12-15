@@ -471,5 +471,38 @@
     "height": 177,
     "matched_name": "Luis Alejandro Delgadillo",
     "match_score": 101.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.01,
+    "fouls_total": 21,
+    "yellow_per90": 0.19,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.0,
+    "expected": 5.06,
+    "delta": 1.94,
+    "delta_pct": 95.2,
+    "passes90": 36.2,
+    "pass_pct": 83.3,
+    "team_p90": 34.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 74.0,
+    "acc_expected": 72.8,
+    "acc_delta": 1.1,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.62,
+  "athlete_id": "ath-008751",
+  "person_key": "tm:1485188"
 }

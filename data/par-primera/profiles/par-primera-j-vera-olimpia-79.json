@@ -324,5 +324,38 @@
     "height": 180,
     "matched_name": "Juan Vera",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.28,
+    "fouls_total": 32,
+    "yellow_per90": 0.28,
+    "yellow_total": 7,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.81,
+    "expected": 7.8,
+    "delta": 0.01,
+    "delta_pct": 56.5,
+    "passes90": 46.6,
+    "pass_pct": 87.8,
+    "team_p90": 36.2,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 72.8,
+    "acc_expected": 67.6,
+    "acc_delta": 5.2,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 20.66,
+  "athlete_id": "ath-009064",
+  "person_key": "tm:634813"
 }

@@ -396,5 +396,38 @@
       "ruptura": 6.6
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.91,
+    "fouls_total": 6,
+    "yellow_per90": 0.15,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 1.98,
+    "expected": 2.73,
+    "delta": -0.75,
+    "delta_pct": 16.4,
+    "passes90": 18.3,
+    "pass_pct": 70.0,
+    "team_p90": 35.4,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 61.5,
+    "acc_expected": 70.2,
+    "acc_delta": -8.6,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 14.77,
+  "athlete_id": "ath-008207",
+  "person_key": "row:par-primera/2026/par-primera-j-falcon-deportivo-recoleta-298"
 }

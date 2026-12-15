@@ -410,5 +410,38 @@
     "height": 180,
     "matched_name": "Matías Rojas",
     "match_score": 90.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.94,
+    "fouls_total": 7,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.5,
+    "expected": 4.19,
+    "delta": 3.31,
+    "delta_pct": 100.0,
+    "passes90": 30.8,
+    "pass_pct": 79.3,
+    "team_p90": 38.8,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 70.4,
+    "acc_expected": 77.3,
+    "acc_delta": -6.9,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.99,
+  "athlete_id": "ath-008958",
+  "person_key": "tm:417327"
 }

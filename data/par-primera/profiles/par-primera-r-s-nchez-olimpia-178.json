@@ -471,5 +471,38 @@
     "height": 170,
     "matched_name": "Richard Sánchez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.84,
+    "fouls_total": 13,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.4,
+    "expected": 8.15,
+    "delta": -0.75,
+    "delta_pct": 22.2,
+    "passes90": 54.2,
+    "pass_pct": 89.0,
+    "team_p90": 36.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 81.6,
+    "acc_expected": 76.0,
+    "acc_delta": 5.6,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 17.82,
+  "athlete_id": "ath-009023",
+  "person_key": "tm:542344"
 }

@@ -492,5 +492,38 @@
     "height": 175,
     "matched_name": "Rodrigo Gómez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.12,
+    "fouls_total": 19,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.11,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.81,
+    "expected": 8.35,
+    "delta": -1.54,
+    "delta_pct": 6.7,
+    "passes90": 41.1,
+    "pass_pct": 81.2,
+    "team_p90": 34.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 77.0,
+    "acc_expected": 68.6,
+    "acc_delta": 8.5,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 18.84,
+  "athlete_id": "ath-008439",
+  "person_key": "tm:1124279"
 }

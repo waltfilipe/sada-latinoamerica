@@ -410,5 +410,38 @@
     "height": null,
     "matched_name": "Jonathan Ramos",
     "match_score": 105.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.44,
+    "fouls_total": 18,
+    "yellow_per90": 0.24,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.21,
+    "expected": 3.94,
+    "delta": -0.73,
+    "delta_pct": 19.7,
+    "passes90": 22.3,
+    "pass_pct": 66.5,
+    "team_p90": 31.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 62.5,
+    "acc_expected": 68.8,
+    "acc_delta": -6.3,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 21.26,
+  "athlete_id": "ath-008612",
+  "person_key": "tm:1375809"
 }

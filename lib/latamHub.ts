@@ -19,6 +19,9 @@ export const LATAM_LEAGUE_IDS = [
   "ecu-segunda",
   "per-primera",
   "ven-primera",
+  "par-primera",
+  "par-segunda",
+  "bol-primera",
 ] as const;
 
 export type LatamLeagueId = (typeof LATAM_LEAGUE_IDS)[number];
@@ -216,6 +219,49 @@ export const LATAM_COUNTRIES: LatamCountry[] = [
       },
     ],
   },
+  {
+    iso: "PRY",
+    name: "Paraguai",
+    nationality: "Paraguay",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "par-primera",
+        name: "Copa de Primera",
+        short: "Primera División",
+        logo: "/competitions/par-primera.svg",
+        brand: "PAR",
+        tier: 1,
+        season: "2026",
+      },
+      {
+        id: "par-segunda",
+        name: "División Intermedia",
+        short: "Intermedia",
+        logo: "/competitions/par-segunda.svg",
+        brand: "PAR2",
+        tier: 2,
+        season: "2026",
+      },
+    ],
+  },
+  {
+    iso: "BOL",
+    name: "Bolívia",
+    nationality: "Bolivia",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "bol-primera",
+        name: "División Profesional",
+        short: "Primera División",
+        logo: "/competitions/bol-primera.svg",
+        brand: "BOL",
+        tier: 1,
+        season: "2026",
+      },
+    ],
+  },
 ];
 
 export const LATAM_LEAGUES: LatamLeague[] = LATAM_COUNTRIES.flatMap((country) => country.members);
@@ -241,12 +287,4 @@ export type LatamUpcomingLeague = {
 
 export type LatamUpcomingCountry = Omit<LatamCountry, "members"> & { members: LatamUpcomingLeague[] };
 
-export const LATAM_UPCOMING: LatamUpcomingCountry[] = [
-  {
-    iso: "PRY",
-    name: "Paraguai",
-    nationality: "Paraguay",
-    confederation: "CONMEBOL",
-    members: [{ id: "par-primera", name: "Primera División", short: "Copa de Primera", logo: "/competitions/par-primera.svg", brand: "PAR", tier: 1 }],
-  },
-];
+export const LATAM_UPCOMING: LatamUpcomingCountry[] = [];

@@ -492,5 +492,38 @@
     "height": 172,
     "matched_name": "Fabrizio Baruja",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 3.26,
+    "fouls_total": 14,
+    "yellow_per90": 1.17,
+    "yellow_total": 5,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.46,
+    "expected": 7.57,
+    "delta": -0.11,
+    "delta_pct": 48.3,
+    "passes90": 27.5,
+    "pass_pct": 68.6,
+    "team_p90": 27.8,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": true,
+    "acc_actual": 81.2,
+    "acc_expected": 65.7,
+    "acc_delta": 15.6,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.52,
+  "athlete_id": "ath-008441",
+  "person_key": "tm:1124284"
 }

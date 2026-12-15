@@ -52,6 +52,9 @@ export const LEAGUE_COEF: Record<string, number> = {
   "ecu-segunda": -3,
   "per-primera": -1.5,
   "ven-primera": -2,
+  "par-primera": -1.5,
+  "par-segunda": -3,
+  "bol-primera": -2,
 };
 
 /** Coeficiente da liga (liga fora da tabela = −3,5, o piso antigo). */

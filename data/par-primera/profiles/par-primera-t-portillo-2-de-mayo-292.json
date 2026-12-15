@@ -410,5 +410,38 @@
     "height": 175,
     "matched_name": "Tobias Portillo",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.44,
+    "fouls_total": 3,
+    "yellow_per90": 0.15,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.97,
+    "expected": 5.33,
+    "delta": 0.64,
+    "delta_pct": 78.7,
+    "passes90": 32.2,
+    "pass_pct": 71.5,
+    "team_p90": 34.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 63.4,
+    "acc_expected": 72.5,
+    "acc_delta": -9.1,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 15.14,
+  "athlete_id": "ath-008328",
+  "person_key": "tm:1005890"
 }

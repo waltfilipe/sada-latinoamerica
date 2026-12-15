@@ -396,5 +396,38 @@
       "ruptura": 6.3
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.05,
+    "fouls_total": 13,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.03,
+    "expected": 2.94,
+    "delta": 1.09,
+    "delta_pct": 93.4,
+    "passes90": 20.7,
+    "pass_pct": 73.5,
+    "team_p90": 28.6,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 70.0,
+    "acc_expected": 72.9,
+    "acc_delta": -2.9,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 15.81,
+  "athlete_id": "ath-008225",
+  "person_key": "row:par-primera/2026/par-primera-l-montiel-rodr-guez-rubio-215"
 }

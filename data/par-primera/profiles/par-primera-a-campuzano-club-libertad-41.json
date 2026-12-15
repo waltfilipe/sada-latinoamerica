@@ -471,5 +471,38 @@
     "height": 185,
     "matched_name": "Álvaro Campuzano",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.61,
+    "fouls_total": 50,
+    "yellow_per90": 0.26,
+    "yellow_total": 8,
+    "red_per90": 0.06,
+    "red_total": 2,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.6,
+    "expected": 8.72,
+    "delta": -1.12,
+    "delta_pct": 12.7,
+    "passes90": 57.8,
+    "pass_pct": 88.5,
+    "team_p90": 38.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 70.3,
+    "acc_expected": 76.0,
+    "acc_delta": -5.7,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 17.44,
+  "athlete_id": "ath-009163",
+  "person_key": "tm:750770"
 }

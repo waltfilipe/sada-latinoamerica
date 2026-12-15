@@ -410,5 +410,38 @@
     "height": null,
     "matched_name": "Wilfrido Báez",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.59,
+    "fouls_total": 47,
+    "yellow_per90": 0.24,
+    "yellow_total": 7,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.76,
+    "expected": 5.31,
+    "delta": 1.45,
+    "delta_pct": 100.0,
+    "passes90": 30.8,
+    "pass_pct": 68.8,
+    "team_p90": 35.4,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 74.0,
+    "acc_expected": 71.4,
+    "acc_delta": 2.6,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 18.63,
+  "athlete_id": "ath-009165",
+  "person_key": "tm:750773"
 }

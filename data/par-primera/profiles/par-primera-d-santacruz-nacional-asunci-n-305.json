@@ -410,5 +410,37 @@
     "height": 177,
     "matched_name": "Jordan Santacruz",
     "match_score": 86.7
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.63,
+    "fouls_total": 10,
+    "yellow_per90": 0.49,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.54,
+    "expected": 6.07,
+    "delta": -0.53,
+    "delta_pct": 27.9,
+    "passes90": 41.9,
+    "pass_pct": 82.9,
+    "team_p90": 33.9,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 82.3,
+    "acc_expected": 78.5,
+    "acc_delta": 3.9,
+    "acc_r2": 0.141
+  },
+  "athlete_id": "ath-009093",
+  "person_key": "tm:661246"
 }

@@ -492,5 +492,38 @@
     "height": 182,
     "matched_name": "Claudio Figueredo",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.63,
+    "fouls_total": 12,
+    "yellow_per90": 0.27,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.78,
+    "expected": 6.65,
+    "delta": 0.13,
+    "delta_pct": 58.3,
+    "passes90": 28.1,
+    "pass_pct": 72.5,
+    "team_p90": 35.4,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 66.0,
+    "acc_expected": 65.9,
+    "acc_delta": 0.1,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 18.06,
+  "athlete_id": "ath-008595",
+  "person_key": "tm:1368897"
 }

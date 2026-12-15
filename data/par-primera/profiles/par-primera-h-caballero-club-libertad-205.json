@@ -471,5 +471,38 @@
     "height": 183,
     "matched_name": "Hernesto Caballero",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.15,
+    "fouls_total": 15,
+    "yellow_per90": 0.15,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.93,
+    "expected": 5.66,
+    "delta": 1.27,
+    "delta_pct": 88.9,
+    "passes90": 42.7,
+    "pass_pct": 85.2,
+    "team_p90": 38.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 64.4,
+    "acc_expected": 73.6,
+    "acc_delta": -9.1,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.19,
+  "athlete_id": "ath-009024",
+  "person_key": "tm:542345"
 }

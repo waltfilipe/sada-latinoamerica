@@ -410,5 +410,38 @@
     "height": 167,
     "matched_name": "Luis Ortíz",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.89,
+    "fouls_total": 10,
+    "yellow_per90": 0.27,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 2.31,
+    "expected": 3.29,
+    "delta": -0.98,
+    "delta_pct": 3.3,
+    "passes90": 20.8,
+    "pass_pct": 69.4,
+    "team_p90": 36.3,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 88.5,
+    "acc_expected": 69.9,
+    "acc_delta": 18.5,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 18.82,
+  "athlete_id": "ath-009116",
+  "person_key": "tm:670967"
 }

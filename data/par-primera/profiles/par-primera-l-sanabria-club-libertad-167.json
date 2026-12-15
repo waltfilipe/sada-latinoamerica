@@ -471,5 +471,38 @@
     "height": 173,
     "matched_name": "Lucas Sanabria",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.5,
+    "fouls_total": 8,
+    "yellow_per90": 0.06,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.19,
+    "expected": 7.82,
+    "delta": -0.63,
+    "delta_pct": 28.6,
+    "passes90": 53.3,
+    "pass_pct": 87.4,
+    "team_p90": 38.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 81.0,
+    "acc_expected": 75.0,
+    "acc_delta": 6.1,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.53,
+  "athlete_id": "ath-009065",
+  "person_key": "tm:643254"
 }

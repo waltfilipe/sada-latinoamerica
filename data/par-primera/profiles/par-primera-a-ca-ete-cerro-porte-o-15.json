@@ -324,5 +324,38 @@
     "height": 185,
     "matched_name": "Alexis Cañete",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.09,
+    "fouls_total": 40,
+    "yellow_per90": 0.16,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.45,
+    "expected": 8.24,
+    "delta": 1.21,
+    "delta_pct": 91.3,
+    "passes90": 45.2,
+    "pass_pct": 83.7,
+    "team_p90": 36.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 68.6,
+    "acc_expected": 69.2,
+    "acc_delta": -0.6,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 21.28,
+  "athlete_id": "ath-008494",
+  "person_key": "tm:1159145"
 }

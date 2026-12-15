@@ -310,5 +310,20 @@
       "combativo": 6.4
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.38,
+    "fouls_total": 1,
+    "yellow_per90": 0.38,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "athlete_id": "ath-008182",
+  "person_key": "row:par-primera/2026/par-primera-e-diaz-club-libertad-370"
 }

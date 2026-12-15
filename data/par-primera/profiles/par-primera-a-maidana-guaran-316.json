@@ -478,5 +478,37 @@
       "ofensivo": 6.3
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.18,
+    "fouls_total": 1,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.21,
+    "expected": 8.49,
+    "delta": -1.28,
+    "delta_pct": 13.3,
+    "passes90": 31.6,
+    "pass_pct": 65.6,
+    "team_p90": 31.9,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": true,
+    "acc_actual": 63.4,
+    "acc_expected": 64.4,
+    "acc_delta": -1.0,
+    "acc_r2": 0.139
+  },
+  "athlete_id": "ath-008158",
+  "person_key": "row:par-primera/2026/par-primera-a-maidana-guaran-316"
 }

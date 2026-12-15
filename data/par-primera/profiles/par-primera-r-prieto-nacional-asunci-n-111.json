@@ -471,5 +471,38 @@
     "height": 179,
     "matched_name": "Richard Prieto",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.69,
+    "fouls_total": 36,
+    "yellow_per90": 0.23,
+    "yellow_total": 5,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.78,
+    "expected": 6.37,
+    "delta": -0.59,
+    "delta_pct": 30.2,
+    "passes90": 33.6,
+    "pass_pct": 72.1,
+    "team_p90": 33.9,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 64.2,
+    "acc_expected": 66.0,
+    "acc_delta": -1.8,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.26,
+  "athlete_id": "ath-008951",
+  "person_key": "tm:415841"
 }

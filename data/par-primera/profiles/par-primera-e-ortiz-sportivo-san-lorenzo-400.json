@@ -396,5 +396,21 @@
       "ruptura": 6.2
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.81,
+    "fouls_total": 3,
+    "yellow_per90": 0.6,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 12.26,
+  "athlete_id": "ath-008183",
+  "person_key": "row:par-primera/2026/par-primera-e-ortiz-sportivo-san-lorenzo-400"
 }

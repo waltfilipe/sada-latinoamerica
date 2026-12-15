@@ -457,5 +457,37 @@
       "boxtobox": 6.5
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.99,
+    "fouls_total": 7,
+    "yellow_per90": 0.14,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.09,
+    "expected": 6.13,
+    "delta": -1.04,
+    "delta_pct": 14.3,
+    "passes90": 41.8,
+    "pass_pct": 81.1,
+    "team_p90": 38.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 77.8,
+    "acc_expected": 69.1,
+    "acc_delta": 8.7,
+    "acc_r2": 0.204
+  },
+  "athlete_id": "ath-008201",
+  "person_key": "row:par-primera/2026/par-primera-h-mart-nez-club-libertad-287"
 }

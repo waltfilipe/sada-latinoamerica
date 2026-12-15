@@ -471,5 +471,38 @@
     "height": 172,
     "matched_name": "Aldo Maíz",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.42,
+    "fouls_total": 32,
+    "yellow_per90": 0.27,
+    "yellow_total": 6,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.91,
+    "expected": 4.57,
+    "delta": 0.34,
+    "delta_pct": 68.3,
+    "passes90": 26.6,
+    "pass_pct": 75.1,
+    "team_p90": 31.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 69.4,
+    "acc_expected": 66.1,
+    "acc_delta": 3.3,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 17.93,
+  "athlete_id": "ath-009137",
+  "person_key": "tm:738247"
 }

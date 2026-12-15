@@ -471,5 +471,38 @@
     "height": 183,
     "matched_name": "Tobías Leiva",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.76,
+    "fouls_total": 8,
+    "yellow_per90": 0.09,
+    "yellow_total": 1,
+    "red_per90": 0.09,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.59,
+    "expected": 6.97,
+    "delta": 0.62,
+    "delta_pct": 79.4,
+    "passes90": 38.9,
+    "pass_pct": 80.5,
+    "team_p90": 28.6,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 68.8,
+    "acc_expected": 72.4,
+    "acc_delta": -3.6,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.93,
+  "athlete_id": "ath-008504",
+  "person_key": "tm:1203744"
 }

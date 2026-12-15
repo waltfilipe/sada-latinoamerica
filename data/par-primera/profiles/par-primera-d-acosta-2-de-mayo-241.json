@@ -408,5 +408,20 @@
       "movel": 6.7
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.51,
+    "fouls_total": 16,
+    "yellow_per90": 0.19,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "athlete_id": "ath-008174",
+  "person_key": "row:par-primera/2026/par-primera-d-acosta-2-de-mayo-241"
 }

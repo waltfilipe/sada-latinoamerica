@@ -410,5 +410,38 @@
     "height": 172,
     "matched_name": "Santiago Mosquera",
     "match_score": 104.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.29,
+    "fouls_total": 1,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.12,
+    "expected": 6.16,
+    "delta": -0.04,
+    "delta_pct": 52.5,
+    "passes90": 30.3,
+    "pass_pct": 59.6,
+    "team_p90": 36.0,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 76.2,
+    "acc_expected": 66.2,
+    "acc_delta": 10.0,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 20.79,
+  "athlete_id": "ath-008995",
+  "person_key": "tm:490621"
 }

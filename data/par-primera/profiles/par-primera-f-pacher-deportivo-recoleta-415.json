@@ -410,5 +410,21 @@
     "height": 175,
     "matched_name": "Francisco Pacher",
     "match_score": 106.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 3.53,
+    "fouls_total": 4,
+    "yellow_per90": 0.88,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 24.28,
+  "athlete_id": "ath-008762",
+  "person_key": "tm:1515076"
 }

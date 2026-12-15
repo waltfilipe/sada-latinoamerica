@@ -492,5 +492,38 @@
     "height": 169,
     "matched_name": "Diego Melgarejo",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.93,
+    "fouls_total": 16,
+    "yellow_per90": 0.12,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.77,
+    "expected": 6.4,
+    "delta": 0.37,
+    "delta_pct": 68.3,
+    "passes90": 23.3,
+    "pass_pct": 71.2,
+    "team_p90": 27.8,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 74.4,
+    "acc_expected": 65.5,
+    "acc_delta": 8.9,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 21.66,
+  "athlete_id": "ath-008972",
+  "person_key": "tm:436381"
 }

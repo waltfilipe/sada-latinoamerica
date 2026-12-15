@@ -324,5 +324,38 @@
     "height": 175,
     "matched_name": "Thiago Fernández",
     "match_score": 109.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.18,
+    "fouls_total": 15,
+    "yellow_per90": 0.08,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.01,
+    "expected": 8.53,
+    "delta": -1.52,
+    "delta_pct": 6.5,
+    "passes90": 55.0,
+    "pass_pct": 91.6,
+    "team_p90": 38.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 70.8,
+    "acc_expected": 67.8,
+    "acc_delta": 3.0,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 20.38,
+  "athlete_id": "ath-008647",
+  "person_key": "tm:1423494"
 }

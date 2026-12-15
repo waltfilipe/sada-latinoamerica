@@ -471,5 +471,38 @@
     "height": 182,
     "matched_name": "Raúl Cabral",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.73,
+    "fouls_total": 55,
+    "yellow_per90": 0.28,
+    "yellow_total": 9,
+    "red_per90": 0.03,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.92,
+    "expected": 6.38,
+    "delta": 0.54,
+    "delta_pct": 77.8,
+    "passes90": 39.7,
+    "pass_pct": 78.8,
+    "team_p90": 36.3,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 74.5,
+    "acc_expected": 70.7,
+    "acc_delta": 3.9,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.23,
+  "athlete_id": "ath-008558",
+  "person_key": "tm:1291013"
 }

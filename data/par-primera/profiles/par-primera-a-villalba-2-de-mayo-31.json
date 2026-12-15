@@ -492,5 +492,38 @@
     "height": 180,
     "matched_name": "Alexis Villalba",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.84,
+    "fouls_total": 28,
+    "yellow_per90": 0.09,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.22,
+    "expected": 7.77,
+    "delta": 1.45,
+    "delta_pct": 85.0,
+    "passes90": 35.6,
+    "pass_pct": 76.8,
+    "team_p90": 34.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 72.4,
+    "acc_expected": 70.5,
+    "acc_delta": 1.9,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 22.44,
+  "athlete_id": "ath-009109",
+  "person_key": "tm:664547"
 }

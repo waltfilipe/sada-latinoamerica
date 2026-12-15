@@ -322,5 +322,21 @@
     "profile_url": "https://www.transfermarkt.com.br/ulises-nunez/profil/spieler/304712",
     "foot": null,
     "height": null
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.4,
+    "fouls_total": 4,
+    "yellow_per90": 1.05,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 22.84,
+  "athlete_id": "ath-008895",
+  "person_key": "tm:304712"
 }

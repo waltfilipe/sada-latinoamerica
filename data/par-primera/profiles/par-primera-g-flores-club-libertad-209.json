@@ -324,5 +324,38 @@
     "height": 180,
     "matched_name": "Gilberto Flores",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.47,
+    "fouls_total": 6,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.08,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.88,
+    "expected": 9.59,
+    "delta": -1.71,
+    "delta_pct": 4.3,
+    "passes90": 55.5,
+    "pass_pct": 85.8,
+    "team_p90": 38.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 58.0,
+    "acc_expected": 66.7,
+    "acc_delta": -8.7,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 22.14,
+  "athlete_id": "ath-008325",
+  "person_key": "tm:1001531"
 }

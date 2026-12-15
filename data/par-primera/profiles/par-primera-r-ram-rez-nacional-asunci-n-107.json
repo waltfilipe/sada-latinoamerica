@@ -471,5 +471,38 @@
     "height": 178,
     "matched_name": "Roberto Ramírez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.53,
+    "fouls_total": 34,
+    "yellow_per90": 0.45,
+    "yellow_total": 10,
+    "red_per90": 0.09,
+    "red_total": 2,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.22,
+    "expected": 5.82,
+    "delta": 0.4,
+    "delta_pct": 74.6,
+    "passes90": 38.0,
+    "pass_pct": 81.6,
+    "team_p90": 33.9,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 66.7,
+    "acc_expected": 70.9,
+    "acc_delta": -4.3,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.32,
+  "athlete_id": "ath-009261",
+  "person_key": "tm:894741"
 }

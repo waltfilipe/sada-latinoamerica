@@ -457,5 +457,37 @@
       "boxtobox": 6.0
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.38,
+    "fouls_total": 28,
+    "yellow_per90": 0.15,
+    "yellow_total": 3,
+    "red_per90": 0.05,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.79,
+    "expected": 6.02,
+    "delta": -0.23,
+    "delta_pct": 44.4,
+    "passes90": 35.4,
+    "pass_pct": 81.2,
+    "team_p90": 28.6,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 65.0,
+    "acc_expected": 70.1,
+    "acc_delta": -5.1,
+    "acc_r2": 0.204
+  },
+  "athlete_id": "ath-008195",
+  "person_key": "row:par-primera/2026/par-primera-fernando-mart-nez-rubio-124"
 }

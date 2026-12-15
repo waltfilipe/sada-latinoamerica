@@ -492,5 +492,38 @@
     "height": 177,
     "matched_name": "Alan Benítez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.3,
+    "fouls_total": 8,
+    "yellow_per90": 0.04,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.04,
+    "expected": 8.92,
+    "delta": -1.88,
+    "delta_pct": 3.3,
+    "passes90": 45.8,
+    "pass_pct": 81.7,
+    "team_p90": 38.8,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 72.3,
+    "acc_expected": 69.0,
+    "acc_delta": 3.3,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 17.19,
+  "athlete_id": "ath-008913",
+  "person_key": "tm:344676"
 }

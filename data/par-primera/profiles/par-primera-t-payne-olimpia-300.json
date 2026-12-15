@@ -492,5 +492,38 @@
     "height": 179,
     "matched_name": "Tim Payne",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.56,
+    "fouls_total": 10,
+    "yellow_per90": 0.31,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.92,
+    "expected": 7.62,
+    "delta": -1.7,
+    "delta_pct": 5.0,
+    "passes90": 36.9,
+    "pass_pct": 78.9,
+    "team_p90": 36.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": true,
+    "acc_actual": 71.0,
+    "acc_expected": 66.6,
+    "acc_delta": 4.4,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 15.9,
+  "athlete_id": "ath-008755",
+  "person_key": "tm:149901"
 }

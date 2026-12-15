@@ -410,5 +410,38 @@
     "height": null,
     "matched_name": "José Duarte",
     "match_score": 105.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.15,
+    "fouls_total": 7,
+    "yellow_per90": 0.16,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.13,
+    "expected": 3.83,
+    "delta": -0.7,
+    "delta_pct": 19.7,
+    "passes90": 20.2,
+    "pass_pct": 64.2,
+    "team_p90": 27.0,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 63.2,
+    "acc_expected": 67.5,
+    "acc_delta": -4.3,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.43,
+  "athlete_id": "ath-008664",
+  "person_key": "tm:1446739"
 }

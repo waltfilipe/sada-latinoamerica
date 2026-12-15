@@ -324,5 +324,38 @@
     "height": 181,
     "matched_name": "Bruno Valdez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.96,
+    "fouls_total": 23,
+    "yellow_per90": 0.21,
+    "yellow_total": 5,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.06,
+    "expected": 6.81,
+    "delta": -0.75,
+    "delta_pct": 17.4,
+    "passes90": 32.9,
+    "pass_pct": 84.0,
+    "team_p90": 27.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 64.8,
+    "acc_expected": 61.4,
+    "acc_delta": 3.4,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 20.17,
+  "athlete_id": "ath-008910",
+  "person_key": "tm:335768"
 }

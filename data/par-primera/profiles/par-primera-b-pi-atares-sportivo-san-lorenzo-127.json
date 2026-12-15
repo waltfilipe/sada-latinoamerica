@@ -471,5 +471,38 @@
     "height": 183,
     "matched_name": "Bruno Piñatares",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.05,
+    "fouls_total": 21,
+    "yellow_per90": 0.15,
+    "yellow_total": 3,
+    "red_per90": 0.05,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.62,
+    "expected": 8.41,
+    "delta": 0.21,
+    "delta_pct": 61.9,
+    "passes90": 46.7,
+    "pass_pct": 84.3,
+    "team_p90": 27.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 74.0,
+    "acc_expected": 75.6,
+    "acc_delta": -1.6,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.08,
+  "athlete_id": "ath-008843",
+  "person_key": "tm:202217"
 }

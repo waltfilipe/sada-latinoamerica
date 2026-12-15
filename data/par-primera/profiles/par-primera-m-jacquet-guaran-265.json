@@ -324,5 +324,38 @@
     "height": 187,
     "matched_name": "Miguel Jacquet",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.96,
+    "fouls_total": 8,
+    "yellow_per90": 0.24,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.5,
+    "expected": 7.26,
+    "delta": -1.76,
+    "delta_pct": 2.2,
+    "passes90": 40.6,
+    "pass_pct": 87.3,
+    "team_p90": 31.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 41.3,
+    "acc_expected": 61.9,
+    "acc_delta": -20.6,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 24.61,
+  "athlete_id": "ath-008940",
+  "person_key": "tm:391348"
 }

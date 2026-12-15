@@ -324,5 +324,38 @@
     "height": 185,
     "matched_name": "Paul Riveros",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.53,
+    "fouls_total": 9,
+    "yellow_per90": 0.06,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.26,
+    "expected": 6.62,
+    "delta": 0.64,
+    "delta_pct": 73.9,
+    "passes90": 34.3,
+    "pass_pct": 83.5,
+    "team_p90": 31.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 61.0,
+    "acc_expected": 64.0,
+    "acc_delta": -3.0,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 19.91,
+  "athlete_id": "ath-008369",
+  "person_key": "tm:1037539"
 }

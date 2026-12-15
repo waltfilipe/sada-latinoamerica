@@ -324,5 +324,38 @@
     "height": 187,
     "matched_name": "Lucas Gómez",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.84,
+    "fouls_total": 7,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.95,
+    "expected": 7.71,
+    "delta": -0.76,
+    "delta_pct": 15.2,
+    "passes90": 35.4,
+    "pass_pct": 81.0,
+    "team_p90": 28.6,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 63.8,
+    "acc_expected": 61.9,
+    "acc_delta": 1.9,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 18.86,
+  "athlete_id": "ath-008594",
+  "person_key": "tm:1367782"
 }

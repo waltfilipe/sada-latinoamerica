@@ -422,5 +422,21 @@
     "height": 181,
     "matched_name": "Fernando Cáceres",
     "match_score": 100.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.94,
+    "fouls_total": 15,
+    "yellow_per90": 0.31,
+    "yellow_total": 5,
+    "red_per90": 0.06,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 14.02,
+  "athlete_id": "ath-008370",
+  "person_key": "tm:1037828"
 }

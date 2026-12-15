@@ -422,5 +422,21 @@
     "height": 177,
     "matched_name": "Thiago Vidal",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.19,
+    "fouls_total": 6,
+    "yellow_per90": 0.2,
+    "yellow_total": 1,
+    "red_per90": 0.2,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 11.53,
+  "athlete_id": "ath-008453",
+  "person_key": "tm:1127336"
 }

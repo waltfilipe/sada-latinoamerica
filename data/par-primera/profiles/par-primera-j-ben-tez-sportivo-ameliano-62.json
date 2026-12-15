@@ -471,5 +471,38 @@
     "height": 180,
     "matched_name": "Jonathan Benítez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.65,
+    "fouls_total": 45,
+    "yellow_per90": 0.4,
+    "yellow_total": 11,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.11,
+    "expected": 5.27,
+    "delta": 0.84,
+    "delta_pct": 84.1,
+    "passes90": 37.3,
+    "pass_pct": 82.0,
+    "team_p90": 36.3,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 52.7,
+    "acc_expected": 70.9,
+    "acc_delta": -18.2,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 20.49,
+  "athlete_id": "ath-009235",
+  "person_key": "tm:863646"
 }

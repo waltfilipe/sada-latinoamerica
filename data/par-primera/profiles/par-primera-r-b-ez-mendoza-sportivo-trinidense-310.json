@@ -410,5 +410,38 @@
     "height": 168,
     "matched_name": "Ronaldo Báez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.0,
+    "fouls_total": 6,
+    "yellow_per90": 0.33,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.33,
+    "expected": 2.34,
+    "delta": 0.99,
+    "delta_pct": 90.2,
+    "passes90": 17.3,
+    "pass_pct": 73.1,
+    "team_p90": 27.8,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 70.0,
+    "acc_expected": 72.3,
+    "acc_delta": -2.3,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 20.25,
+  "athlete_id": "ath-009043",
+  "person_key": "tm:577119"
 }

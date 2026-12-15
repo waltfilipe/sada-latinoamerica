@@ -396,5 +396,37 @@
       "ruptura": 6.0
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.31,
+    "fouls_total": 15,
+    "yellow_per90": 0.09,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.14,
+    "expected": 6.06,
+    "delta": -0.92,
+    "delta_pct": 6.6,
+    "passes90": 44.7,
+    "pass_pct": 88.7,
+    "team_p90": 31.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 76.3,
+    "acc_expected": 81.5,
+    "acc_delta": -5.2,
+    "acc_r2": 0.141
+  },
+  "athlete_id": "ath-008249",
+  "person_key": "row:par-primera/2026/par-primera-s-d-az-sportivo-luque-o-224"
 }

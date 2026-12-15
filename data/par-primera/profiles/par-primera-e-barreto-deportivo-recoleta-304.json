@@ -478,5 +478,38 @@
       "ofensivo": 6.3
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.13,
+    "fouls_total": 7,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.66,
+    "expected": 6.3,
+    "delta": -0.64,
+    "delta_pct": 30.0,
+    "passes90": 25.2,
+    "pass_pct": 70.5,
+    "team_p90": 35.4,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": true,
+    "acc_actual": 65.7,
+    "acc_expected": 63.8,
+    "acc_delta": 1.9,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 22.07,
+  "athlete_id": "ath-008180",
+  "person_key": "row:par-primera/2026/par-primera-e-barreto-deportivo-recoleta-304"
 }

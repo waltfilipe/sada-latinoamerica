@@ -310,5 +310,37 @@
       "combativo": 5.6
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.19,
+    "fouls_total": 25,
+    "yellow_per90": 0.24,
+    "yellow_total": 5,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.71,
+    "expected": 7.19,
+    "delta": 1.52,
+    "delta_pct": 100.0,
+    "passes90": 37.8,
+    "pass_pct": 84.4,
+    "team_p90": 31.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 68.8,
+    "acc_expected": 67.9,
+    "acc_delta": 1.0,
+    "acc_r2": 0.342
+  },
+  "athlete_id": "ath-008255",
+  "person_key": "row:par-primera/2026/par-primera-sebasti-n-zaracho-guaran-115"
 }

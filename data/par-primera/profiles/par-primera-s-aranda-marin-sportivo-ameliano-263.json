@@ -396,5 +396,38 @@
       "ruptura": 6.7
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 2.33,
+    "fouls_total": 20,
+    "yellow_per90": 0.35,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 1.75,
+    "expected": 2.52,
+    "delta": -0.77,
+    "delta_pct": 14.8,
+    "passes90": 18.2,
+    "pass_pct": 71.8,
+    "team_p90": 36.3,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 60.0,
+    "acc_expected": 71.0,
+    "acc_delta": -11.0,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 16.73,
+  "athlete_id": "ath-008246",
+  "person_key": "row:par-primera/2026/par-primera-s-aranda-marin-sportivo-ameliano-263"
 }

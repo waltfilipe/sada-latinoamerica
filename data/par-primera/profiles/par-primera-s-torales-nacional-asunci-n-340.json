@@ -471,5 +471,38 @@
     "height": 176,
     "matched_name": "Silvio Torales",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.52,
+    "fouls_total": 2,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.72,
+    "expected": 5.1,
+    "delta": 0.62,
+    "delta_pct": 77.8,
+    "passes90": 34.9,
+    "pass_pct": 81.3,
+    "team_p90": 33.9,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 68.2,
+    "acc_expected": 70.1,
+    "acc_delta": -1.9,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 13.48,
+  "athlete_id": "ath-008451",
+  "person_key": "tm:112577"
 }

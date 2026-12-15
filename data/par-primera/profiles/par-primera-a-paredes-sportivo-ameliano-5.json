@@ -492,5 +492,38 @@
     "height": 177,
     "matched_name": "Abel Paredes",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.74,
+    "fouls_total": 30,
+    "yellow_per90": 0.15,
+    "yellow_total": 6,
+    "red_per90": 0.02,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 11.22,
+    "expected": 8.75,
+    "delta": 2.47,
+    "delta_pct": 98.3,
+    "passes90": 41.2,
+    "pass_pct": 76.8,
+    "team_p90": 36.3,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 69.5,
+    "acc_expected": 73.2,
+    "acc_delta": -3.8,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 21.11,
+  "athlete_id": "ath-009032",
+  "person_key": "tm:563407"
 }

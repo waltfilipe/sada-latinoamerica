@@ -422,5 +422,21 @@
     "height": 185,
     "matched_name": "Cristhian Ocampos",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.25,
+    "fouls_total": 52,
+    "yellow_per90": 0.17,
+    "yellow_total": 4,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 13.42,
+  "athlete_id": "ath-009229",
+  "person_key": "tm:846155"
 }

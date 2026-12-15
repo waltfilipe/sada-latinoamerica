@@ -324,5 +324,38 @@
     "height": 182,
     "matched_name": "Lucas Monzón",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.55,
+    "fouls_total": 20,
+    "yellow_per90": 0.25,
+    "yellow_total": 9,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 10.19,
+    "expected": 8.97,
+    "delta": 1.22,
+    "delta_pct": 95.7,
+    "passes90": 49.4,
+    "pass_pct": 84.9,
+    "team_p90": 35.4,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 69.8,
+    "acc_expected": 71.7,
+    "acc_delta": -1.9,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 21.16,
+  "athlete_id": "ath-009349",
+  "person_key": "tm:985684"
 }

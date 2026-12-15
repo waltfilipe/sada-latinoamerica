@@ -469,5 +469,38 @@
     "profile_url": "https://www.transfermarkt.com.br/carlos-franco/profil/spieler/1339237",
     "foot": "Destro",
     "height": 171
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.93,
+    "fouls_total": 10,
+    "yellow_per90": 0.58,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.4,
+    "expected": 5.46,
+    "delta": -0.06,
+    "delta_pct": 52.4,
+    "passes90": 31.0,
+    "pass_pct": 72.0,
+    "team_p90": 36.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 75.0,
+    "acc_expected": 65.4,
+    "acc_delta": 9.6,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 17.65,
+  "athlete_id": "ath-008582",
+  "person_key": "tm:1339237"
 }

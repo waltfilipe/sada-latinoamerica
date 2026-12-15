@@ -396,5 +396,37 @@
       "ruptura": 6.5
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.37,
+    "fouls_total": 9,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.19,
+    "expected": 4.24,
+    "delta": -1.05,
+    "delta_pct": 1.6,
+    "passes90": 17.5,
+    "pass_pct": 54.8,
+    "team_p90": 28.6,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 66.7,
+    "acc_expected": 62.4,
+    "acc_delta": 4.2,
+    "acc_r2": 0.141
+  },
+  "athlete_id": "ath-008156",
+  "person_key": "row:par-primera/2026/par-primera-a-leg-izam-n-rubio-297"
 }

@@ -322,5 +322,38 @@
     "profile_url": "https://www.transfermarkt.com.br/andrea-falabella/profil/spieler/715799",
     "foot": "Canhoto",
     "height": 193
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.46,
+    "fouls_total": 21,
+    "yellow_per90": 0.17,
+    "yellow_total": 8,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.34,
+    "expected": 8.63,
+    "delta": -0.29,
+    "delta_pct": 39.1,
+    "passes90": 51.1,
+    "pass_pct": 88.3,
+    "team_p90": 36.3,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 66.2,
+    "acc_expected": 69.2,
+    "acc_delta": -2.9,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 21.25,
+  "athlete_id": "ath-009129",
+  "person_key": "tm:715799"
 }

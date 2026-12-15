@@ -492,5 +492,38 @@
     "height": 175,
     "matched_name": "Marcelo Medina",
     "match_score": 100.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.79,
+    "fouls_total": 8,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.74,
+    "expected": 7.98,
+    "delta": 0.76,
+    "delta_pct": 73.3,
+    "passes90": 37.8,
+    "pass_pct": 77.9,
+    "team_p90": 35.4,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 59.5,
+    "acc_expected": 70.2,
+    "acc_delta": -10.6,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 16.56,
+  "athlete_id": "ath-008601",
+  "person_key": "tm:1369136"
 }

@@ -471,5 +471,38 @@
     "height": 178,
     "matched_name": "Giovanni Gómez",
     "match_score": 109.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.83,
+    "fouls_total": 11,
+    "yellow_per90": 0.23,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.19,
+    "expected": 6.32,
+    "delta": -1.13,
+    "delta_pct": 11.1,
+    "passes90": 37.2,
+    "pass_pct": 79.2,
+    "team_p90": 31.9,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 56.5,
+    "acc_expected": 68.4,
+    "acc_delta": -11.8,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 16.77,
+  "athlete_id": "ath-008649",
+  "person_key": "tm:1423882"
 }

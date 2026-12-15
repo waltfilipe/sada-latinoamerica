@@ -324,5 +324,38 @@
     "height": 185,
     "matched_name": "Teodoro Paredes",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.93,
+    "fouls_total": 8,
+    "yellow_per90": 0.23,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.28,
+    "expected": 8.3,
+    "delta": -0.02,
+    "delta_pct": 54.3,
+    "passes90": 30.4,
+    "pass_pct": 72.8,
+    "team_p90": 27.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 59.1,
+    "acc_expected": 60.6,
+    "acc_delta": -1.4,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 25.58,
+  "athlete_id": "ath-008874",
+  "person_key": "tm:262254"
 }

@@ -471,5 +471,38 @@
     "height": 172,
     "matched_name": "José Espínola",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.71,
+    "fouls_total": 22,
+    "yellow_per90": 0.1,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.82,
+    "expected": 7.21,
+    "delta": -0.39,
+    "delta_pct": 34.9,
+    "passes90": 47.2,
+    "pass_pct": 85.1,
+    "team_p90": 35.4,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 64.9,
+    "acc_expected": 73.4,
+    "acc_delta": -8.5,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.9,
+  "athlete_id": "ath-008602",
+  "person_key": "tm:1369137"
 }

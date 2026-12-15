@@ -457,5 +457,37 @@
       "boxtobox": 6.5
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.97,
+    "fouls_total": 12,
+    "yellow_per90": 0.16,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 10.51,
+    "expected": 10.8,
+    "delta": -0.29,
+    "delta_pct": 41.3,
+    "passes90": 58.5,
+    "pass_pct": 79.5,
+    "team_p90": 36.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 68.8,
+    "acc_expected": 76.1,
+    "acc_delta": -7.4,
+    "acc_r2": 0.204
+  },
+  "athlete_id": "ath-008189",
+  "person_key": "row:par-primera/2026/par-primera-f-peralta-cerro-porte-o-306"
 }

@@ -324,5 +324,38 @@
     "height": 182,
     "matched_name": "Adrián Brizuela",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.53,
+    "fouls_total": 3,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 12.78,
+    "expected": 11.03,
+    "delta": 1.75,
+    "delta_pct": 100.0,
+    "passes90": 53.4,
+    "pass_pct": 81.1,
+    "team_p90": 31.2,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": true,
+    "acc_actual": 65.3,
+    "acc_expected": 75.7,
+    "acc_delta": -10.4,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 26.82,
+  "athlete_id": "ath-008468",
+  "person_key": "tm:1142296"
 }

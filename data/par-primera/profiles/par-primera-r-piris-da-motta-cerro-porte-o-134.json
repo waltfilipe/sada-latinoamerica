@@ -471,5 +471,38 @@
     "height": 180,
     "matched_name": "Piris da Motta",
     "match_score": 105.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.32,
+    "fouls_total": 26,
+    "yellow_per90": 0.2,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.52,
+    "expected": 7.26,
+    "delta": 0.26,
+    "delta_pct": 65.1,
+    "passes90": 48.7,
+    "pass_pct": 86.5,
+    "team_p90": 36.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 75.7,
+    "acc_expected": 75.0,
+    "acc_delta": 0.7,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.62,
+  "athlete_id": "ath-008884",
+  "person_key": "tm:273033"
 }

@@ -410,5 +410,38 @@
     "height": 171,
     "matched_name": "Alejandro Samudio",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.46,
+    "fouls_total": 11,
+    "yellow_per90": 0.13,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.12,
+    "expected": 3.47,
+    "delta": 0.65,
+    "delta_pct": 80.3,
+    "passes90": 21.3,
+    "pass_pct": 68.8,
+    "team_p90": 33.9,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 74.2,
+    "acc_expected": 70.3,
+    "acc_delta": 3.9,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.83,
+  "athlete_id": "ath-009160",
+  "person_key": "tm:748791"
 }

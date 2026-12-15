@@ -410,5 +410,38 @@
     "height": null,
     "matched_name": "Hector López",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.79,
+    "fouls_total": 9,
+    "yellow_per90": 0.18,
+    "yellow_total": 2,
+    "red_per90": 0.09,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.22,
+    "expected": 4.86,
+    "delta": -0.64,
+    "delta_pct": 24.6,
+    "passes90": 31.5,
+    "pass_pct": 74.6,
+    "team_p90": 35.4,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 58.3,
+    "acc_expected": 73.5,
+    "acc_delta": -15.2,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 16.46,
+  "athlete_id": "ath-008638",
+  "person_key": "tm:1400055"
 }

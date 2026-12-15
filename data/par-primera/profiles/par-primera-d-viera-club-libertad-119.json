@@ -310,5 +310,37 @@
       "combativo": 7.0
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.53,
+    "fouls_total": 11,
+    "yellow_per90": 0.1,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.68,
+    "expected": 7.17,
+    "delta": -0.49,
+    "delta_pct": 19.6,
+    "passes90": 47.6,
+    "pass_pct": 90.6,
+    "team_p90": 38.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 62.6,
+    "acc_expected": 66.5,
+    "acc_delta": -3.9,
+    "acc_r2": 0.342
+  },
+  "athlete_id": "ath-008178",
+  "person_key": "row:par-primera/2026/par-primera-d-viera-club-libertad-119"
 }

@@ -478,5 +478,21 @@
       "ofensivo": 6.2
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.91,
+    "fouls_total": 1,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 21.88,
+  "athlete_id": "ath-008238",
+  "person_key": "row:par-primera/2026/par-primera-p-gonz-lez-guaran-419"
 }

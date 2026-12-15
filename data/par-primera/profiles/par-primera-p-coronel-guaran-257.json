@@ -410,5 +410,38 @@
     "height": null,
     "matched_name": "Patricio Coronel",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.0,
+    "fouls_total": 18,
+    "yellow_per90": 0.22,
+    "yellow_total": 2,
+    "red_per90": 0.11,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 2.78,
+    "expected": 3.64,
+    "delta": -0.86,
+    "delta_pct": 8.2,
+    "passes90": 20.0,
+    "pass_pct": 65.0,
+    "team_p90": 31.9,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 52.0,
+    "acc_expected": 67.8,
+    "acc_delta": -15.8,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 19.91,
+  "athlete_id": "ath-008500",
+  "person_key": "tm:1192627"
 }

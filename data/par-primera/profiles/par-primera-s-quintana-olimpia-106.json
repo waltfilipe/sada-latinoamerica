@@ -471,5 +471,38 @@
     "height": 176,
     "matched_name": "Sebastián Quintana",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.34,
+    "fouls_total": 30,
+    "yellow_per90": 0.13,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.53,
+    "expected": 5.41,
+    "delta": 0.12,
+    "delta_pct": 55.6,
+    "passes90": 36.9,
+    "pass_pct": 80.6,
+    "team_p90": 36.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 69.3,
+    "acc_expected": 69.5,
+    "acc_delta": -0.1,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 17.86,
+  "athlete_id": "ath-008337",
+  "person_key": "tm:1018447"
 }

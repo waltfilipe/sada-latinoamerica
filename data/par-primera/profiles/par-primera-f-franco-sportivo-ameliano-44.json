@@ -492,5 +492,38 @@
     "height": 187,
     "matched_name": "Fabián Franco",
     "match_score": 95.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.95,
+    "fouls_total": 29,
+    "yellow_per90": 0.23,
+    "yellow_total": 7,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 11.49,
+    "expected": 9.35,
+    "delta": 2.14,
+    "delta_pct": 93.3,
+    "passes90": 43.0,
+    "pass_pct": 74.9,
+    "team_p90": 36.3,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 74.4,
+    "acc_expected": 73.0,
+    "acc_delta": 1.4,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 23.48,
+  "athlete_id": "ath-009019",
+  "person_key": "tm:539409"
 }

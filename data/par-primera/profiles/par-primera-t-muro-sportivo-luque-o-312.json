@@ -471,5 +471,38 @@
     "height": 180,
     "matched_name": "Tomás Muro",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.53,
+    "fouls_total": 9,
+    "yellow_per90": 0.34,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.11,
+    "expected": 4.66,
+    "delta": 0.45,
+    "delta_pct": 76.2,
+    "passes90": 32.2,
+    "pass_pct": 82.5,
+    "team_p90": 31.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 70.0,
+    "acc_expected": 69.8,
+    "acc_delta": 0.2,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 17.61,
+  "athlete_id": "ath-009347",
+  "person_key": "tm:984869"
 }

@@ -457,5 +457,37 @@
       "boxtobox": 6.6
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 2.21,
+    "fouls_total": 10,
+    "yellow_per90": 0.44,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.97,
+    "expected": 6.08,
+    "delta": -2.11,
+    "delta_pct": 1.6,
+    "passes90": 38.4,
+    "pass_pct": 85.1,
+    "team_p90": 28.6,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 66.7,
+    "acc_expected": 69.3,
+    "acc_delta": -2.6,
+    "acc_r2": 0.204
+  },
+  "athlete_id": "ath-008198",
+  "person_key": "row:par-primera/2026/par-primera-g-manzur-rubio-331"
 }

@@ -478,5 +478,21 @@
       "ofensivo": 6.5
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 2.06,
+    "fouls_total": 4,
+    "yellow_per90": 0.51,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 27.37,
+  "athlete_id": "ath-008206",
+  "person_key": "row:par-primera/2026/par-primera-j-estigarribia-club-libertad-394"
 }

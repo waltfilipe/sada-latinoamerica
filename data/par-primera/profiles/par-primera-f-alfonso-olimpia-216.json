@@ -410,5 +410,38 @@
     "height": 165,
     "matched_name": "Franco Alfonso",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.37,
+    "fouls_total": 17,
+    "yellow_per90": 0.32,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.04,
+    "expected": 4.07,
+    "delta": -0.03,
+    "delta_pct": 52.5,
+    "passes90": 31.1,
+    "pass_pct": 81.3,
+    "team_p90": 36.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 74.0,
+    "acc_expected": 77.0,
+    "acc_delta": -3.0,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 16.87,
+  "athlete_id": "ath-009353",
+  "person_key": "tm:988412"
 }

@@ -492,5 +492,38 @@
     "height": 175,
     "matched_name": "Daniel Pérez",
     "match_score": 104.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.13,
+    "fouls_total": 17,
+    "yellow_per90": 0.26,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.21,
+    "expected": 7.42,
+    "delta": 0.79,
+    "delta_pct": 78.3,
+    "passes90": 28.3,
+    "pass_pct": 68.6,
+    "team_p90": 31.9,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 64.5,
+    "acc_expected": 66.7,
+    "acc_delta": -2.2,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 22.05,
+  "athlete_id": "ath-008954",
+  "person_key": "tm:417181"
 }

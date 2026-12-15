@@ -324,5 +324,38 @@
     "height": 176,
     "matched_name": "Julio González",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.52,
+    "fouls_total": 21,
+    "yellow_per90": 0.12,
+    "yellow_total": 5,
+    "red_per90": 0.02,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.98,
+    "expected": 7.37,
+    "delta": -0.39,
+    "delta_pct": 30.4,
+    "passes90": 44.8,
+    "pass_pct": 88.2,
+    "team_p90": 36.3,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 56.6,
+    "acc_expected": 65.9,
+    "acc_delta": -9.3,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 22.57,
+  "athlete_id": "ath-008956",
+  "person_key": "tm:417196"
 }

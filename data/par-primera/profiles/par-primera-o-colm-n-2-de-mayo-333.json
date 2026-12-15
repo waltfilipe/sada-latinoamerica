@@ -457,5 +457,37 @@
       "boxtobox": 6.1
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 2.27,
+    "fouls_total": 10,
+    "yellow_per90": 0.23,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.64,
+    "expected": 4.62,
+    "delta": -0.98,
+    "delta_pct": 15.9,
+    "passes90": 29.1,
+    "pass_pct": 75.8,
+    "team_p90": 34.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 75.0,
+    "acc_expected": 64.6,
+    "acc_delta": 10.4,
+    "acc_r2": 0.204
+  },
+  "athlete_id": "ath-008235",
+  "person_key": "row:par-primera/2026/par-primera-o-colm-n-2-de-mayo-333"
 }

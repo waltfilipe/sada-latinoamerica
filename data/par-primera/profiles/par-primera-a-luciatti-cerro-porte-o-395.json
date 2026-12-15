@@ -324,5 +324,21 @@
     "height": 179,
     "matched_name": "Abel Luciatti",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.09,
+    "fouls_total": 4,
+    "yellow_per90": 0.52,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 17.63,
+  "athlete_id": "ath-008854",
+  "person_key": "tm:220751"
 }

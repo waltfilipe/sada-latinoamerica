@@ -422,5 +422,21 @@
     "height": 183,
     "matched_name": "Hugo Adrián Benítez",
     "match_score": 109.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.7,
+    "fouls_total": 46,
+    "yellow_per90": 0.07,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 16.23,
+  "athlete_id": "ath-008400",
+  "person_key": "tm:1069577"
 }

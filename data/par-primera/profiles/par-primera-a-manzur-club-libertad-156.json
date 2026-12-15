@@ -471,5 +471,38 @@
     "height": 169,
     "matched_name": "Agustín Manzur",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.3,
+    "fouls_total": 22,
+    "yellow_per90": 0.35,
+    "yellow_total": 6,
+    "red_per90": 0.06,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.79,
+    "expected": 8.37,
+    "delta": 1.42,
+    "delta_pct": 90.5,
+    "passes90": 52.9,
+    "pass_pct": 83.6,
+    "team_p90": 38.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 78.3,
+    "acc_expected": 77.0,
+    "acc_delta": 1.4,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.46,
+  "athlete_id": "ath-009033",
+  "person_key": "tm:563717"
 }

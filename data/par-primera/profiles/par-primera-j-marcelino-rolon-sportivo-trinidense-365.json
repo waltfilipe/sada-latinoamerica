@@ -471,5 +471,21 @@
     "height": 183,
     "matched_name": "Jorge Marcelino",
     "match_score": 109.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.12,
+    "fouls_total": 6,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 17.51,
+  "athlete_id": "ath-008618",
+  "person_key": "tm:1380448"
 }

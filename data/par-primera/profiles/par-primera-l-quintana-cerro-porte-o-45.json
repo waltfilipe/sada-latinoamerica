@@ -324,5 +324,38 @@
     "height": 185,
     "matched_name": "Lucas Quintana",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.64,
+    "fouls_total": 19,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.03,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.77,
+    "expected": 8.87,
+    "delta": -0.1,
+    "delta_pct": 47.8,
+    "passes90": 52.9,
+    "pass_pct": 89.3,
+    "team_p90": 36.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 68.6,
+    "acc_expected": 70.7,
+    "acc_delta": -2.1,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 21.15,
+  "athlete_id": "ath-008419",
+  "person_key": "tm:1103677"
 }

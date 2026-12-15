@@ -471,5 +471,38 @@
     "height": 181,
     "matched_name": "Christian Martínez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.65,
+    "fouls_total": 6,
+    "yellow_per90": 0.82,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 12.07,
+    "expected": 8.58,
+    "delta": 3.49,
+    "delta_pct": 100.0,
+    "passes90": 55.1,
+    "pass_pct": 85.6,
+    "team_p90": 38.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 79.5,
+    "acc_expected": 81.1,
+    "acc_delta": -1.6,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.13,
+  "athlete_id": "ath-009310",
+  "person_key": "tm:963014"
 }

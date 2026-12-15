@@ -322,5 +322,38 @@
     "profile_url": "https://www.transfermarkt.com.br/luis-caceres/profil/spieler/752713",
     "foot": "Destro",
     "height": 185
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.75,
+    "fouls_total": 26,
+    "yellow_per90": 0.35,
+    "yellow_total": 12,
+    "red_per90": 0.03,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.3,
+    "expected": 6.96,
+    "delta": 0.34,
+    "delta_pct": 67.4,
+    "passes90": 31.6,
+    "pass_pct": 82.2,
+    "team_p90": 27.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 69.2,
+    "acc_expected": 63.4,
+    "acc_delta": 5.8,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 24.16,
+  "athlete_id": "ath-009173",
+  "person_key": "tm:752713"
 }

@@ -471,5 +471,38 @@
     "height": 176,
     "matched_name": "Fabrizio Jara",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.1,
+    "fouls_total": 40,
+    "yellow_per90": 0.03,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.71,
+    "expected": 9.08,
+    "delta": -0.37,
+    "delta_pct": 39.7,
+    "passes90": 49.2,
+    "pass_pct": 78.1,
+    "team_p90": 33.9,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 72.2,
+    "acc_expected": 72.9,
+    "acc_delta": -0.7,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.0,
+  "athlete_id": "ath-008469",
+  "person_key": "tm:1143129"
 }

@@ -410,5 +410,38 @@
     "height": 176,
     "matched_name": "Kevin Pereira",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.28,
+    "fouls_total": 12,
+    "yellow_per90": 0.11,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 1.91,
+    "expected": 2.72,
+    "delta": -0.81,
+    "delta_pct": 13.1,
+    "passes90": 21.4,
+    "pass_pct": 76.6,
+    "team_p90": 31.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 77.8,
+    "acc_expected": 73.7,
+    "acc_delta": 4.1,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.91,
+  "athlete_id": "ath-009251",
+  "person_key": "tm:878394"
 }

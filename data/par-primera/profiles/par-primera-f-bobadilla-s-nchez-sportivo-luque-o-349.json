@@ -471,5 +471,38 @@
     "height": null,
     "matched_name": "Fernando Bobadilla",
     "match_score": 105.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.44,
+    "fouls_total": 5,
+    "yellow_per90": 0.29,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.33,
+    "expected": 5.69,
+    "delta": 0.64,
+    "delta_pct": 79.4,
+    "passes90": 32.8,
+    "pass_pct": 77.2,
+    "team_p90": 31.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 54.5,
+    "acc_expected": 69.1,
+    "acc_delta": -14.5,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.8,
+  "athlete_id": "ath-008656",
+  "person_key": "tm:1431793"
 }

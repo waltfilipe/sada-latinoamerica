@@ -471,5 +471,38 @@
     "height": 175,
     "matched_name": "Gustavo Viera",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.09,
+    "fouls_total": 39,
+    "yellow_per90": 0.28,
+    "yellow_total": 10,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.27,
+    "expected": 6.88,
+    "delta": 0.39,
+    "delta_pct": 73.0,
+    "passes90": 34.3,
+    "pass_pct": 75.0,
+    "team_p90": 27.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 67.4,
+    "acc_expected": 69.5,
+    "acc_delta": -2.0,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 21.07,
+  "athlete_id": "ath-008886",
+  "person_key": "tm:273042"
 }

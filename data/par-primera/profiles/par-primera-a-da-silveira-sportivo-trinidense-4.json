@@ -324,5 +324,38 @@
     "height": 179,
     "matched_name": "Agustín Da Silveira",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.74,
+    "fouls_total": 30,
+    "yellow_per90": 0.22,
+    "yellow_total": 9,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.25,
+    "expected": 7.74,
+    "delta": -0.49,
+    "delta_pct": 21.7,
+    "passes90": 32.8,
+    "pass_pct": 78.4,
+    "team_p90": 27.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 58.8,
+    "acc_expected": 61.2,
+    "acc_delta": -2.4,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 22.59,
+  "athlete_id": "ath-009238",
+  "person_key": "tm:868524"
 }

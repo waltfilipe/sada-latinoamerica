@@ -1,9 +1,9 @@
 {
  "generated_for": "identity audit",
  "counts": {
-  "homonym-collision": 41,
+  "homonym-collision": 71,
   "improbable-family-pair": 5,
-  "name-divergence": 8,
+  "name-divergence": 16,
   "position-mismatch": 5,
   "same-season-family": 5,
   "ss-id-split": 2
@@ -227,6 +227,42 @@
   ],
   "name-divergence": [
    {
+    "athlete_id": "ath-009141",
+    "person_key": "tm:741975",
+    "names": [
+     "Boris Condori",
+     "E. Condori"
+    ],
+    "rows": [
+     "bol-primera/2026:Boris Condori",
+     "bol-primera/2026:E. Condori"
+    ]
+   },
+   {
+    "athlete_id": "ath-008819",
+    "person_key": "tm:1544124",
+    "names": [
+     "W. Fernández Mamani",
+     "Williams Wallas Fernandez Von Boeck"
+    ],
+    "rows": [
+     "bol-primera/2026:Williams Wallas Fernandez Von Boeck",
+     "bol-primera/2026:W. Fernández Mamani"
+    ]
+   },
+   {
+    "athlete_id": "ath-009204",
+    "person_key": "tm:823507",
+    "names": [
+     "J. Herrera",
+     "J. Herrera Taborga"
+    ],
+    "rows": [
+     "bol-primera/2026:J. Herrera",
+     "bol-primera/2026:J. Herrera Taborga"
+    ]
+   },
+   {
     "athlete_id": "ath-005330",
     "person_key": "ss:925147",
     "names": [
@@ -302,6 +338,66 @@
     ]
    },
    {
+    "athlete_id": "ath-008538",
+    "person_key": "tm:1255612",
+    "names": [
+     "O. Alfonso",
+     "O. Alfonso Dure"
+    ],
+    "rows": [
+     "par-primera/2026:O. Alfonso Dure",
+     "par-primera/2026:O. Alfonso"
+    ]
+   },
+   {
+    "athlete_id": "ath-009093",
+    "person_key": "tm:661246",
+    "names": [
+     "D. Santacruz",
+     "J. Santacruz"
+    ],
+    "rows": [
+     "par-primera/2026:D. Santacruz",
+     "par-primera/2026:J. Santacruz"
+    ]
+   },
+   {
+    "athlete_id": "ath-008776",
+    "person_key": "tm:1533282",
+    "names": [
+     "I. Maciel",
+     "Iván Maciel"
+    ],
+    "rows": [
+     "par-segunda/2026:I. Maciel",
+     "par-segunda/2026:Iván Maciel"
+    ]
+   },
+   {
+    "athlete_id": "ath-008812",
+    "person_key": "tm:1539247",
+    "names": [
+     "J. González",
+     "M. González"
+    ],
+    "rows": [
+     "par-segunda/2026:M. González",
+     "par-segunda/2026:J. González"
+    ]
+   },
+   {
+    "athlete_id": "ath-008793",
+    "person_key": "tm:1534371",
+    "names": [
+     "C. Rolón",
+     "César Rolón"
+    ],
+    "rows": [
+     "par-segunda/2026:César Rolón",
+     "par-segunda/2026:C. Rolón"
+    ]
+   },
+   {
     "athlete_id": "ath-004725",
     "person_key": "ss:2360879",
     "names": [
@@ -361,6 +457,52 @@
     "athlete_ids": [
      "ath-000008",
      "ath-000274"
+    ]
+   },
+   {
+    "league": "bol-primera",
+    "season": "2026",
+    "name": "j. flores",
+    "athlete_ids": [
+     "ath-008856",
+     "ath-009103"
+    ]
+   },
+   {
+    "league": "bol-primera",
+    "season": "2026",
+    "name": "j. gomez",
+    "athlete_ids": [
+     "ath-008082",
+     "ath-008984"
+    ]
+   },
+   {
+    "league": "bol-primera",
+    "season": "2026",
+    "name": "j. herrera",
+    "athlete_ids": [
+     "ath-009054",
+     "ath-009204"
+    ]
+   },
+   {
+    "league": "bol-primera",
+    "season": "2026",
+    "name": "j. rojas",
+    "athlete_ids": [
+     "ath-008091",
+     "ath-008092",
+     "ath-009083"
+    ]
+   },
+   {
+    "league": "bol-primera",
+    "season": "2026",
+    "name": "s. galindo",
+    "athlete_ids": [
+     "ath-008137",
+     "ath-008492"
     ]
    },
    {
@@ -656,6 +798,233 @@
     "athlete_ids": [
      "ath-005531",
      "ath-006072"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "a. benitez",
+    "athlete_ids": [
+     "ath-008168",
+     "ath-008913"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "a. canete",
+    "athlete_ids": [
+     "ath-008374",
+     "ath-008494"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "e. diaz",
+    "athlete_ids": [
+     "ath-008182",
+     "ath-008478"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "g. benitez",
+    "athlete_ids": [
+     "ath-008960",
+     "ath-009097"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "h. benitez",
+    "athlete_ids": [
+     "ath-008400",
+     "ath-009313"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "j. dominguez",
+    "athlete_ids": [
+     "ath-008876",
+     "ath-009198"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "j. espinola",
+    "athlete_ids": [
+     "ath-008602",
+     "ath-009271"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "j. gonzalez",
+    "athlete_ids": [
+     "ath-008956",
+     "ath-009288"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "l. gonzalez",
+    "athlete_ids": [
+     "ath-008499",
+     "ath-009170"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "m. lopez",
+    "athlete_ids": [
+     "ath-008228",
+     "ath-009330"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2026",
+    "name": "m. perez",
+    "athlete_ids": [
+     "ath-005452",
+     "ath-009147"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "a. arce",
+    "athlete_ids": [
+     "ath-008340",
+     "ath-008974"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "a. gimenez",
+    "athlete_ids": [
+     "ath-008715",
+     "ath-008880"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "b. diaz",
+    "athlete_ids": [
+     "ath-008493",
+     "ath-008863",
+     "ath-009228"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "c. rolon",
+    "athlete_ids": [
+     "ath-008793",
+     "ath-008934"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "d. zarate",
+    "athlete_ids": [
+     "ath-008659",
+     "ath-008714"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "g. medina",
+    "athlete_ids": [
+     "ath-009255",
+     "ath-009273"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "j. godoy",
+    "athlete_ids": [
+     "ath-008786",
+     "ath-009187"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "j. ojeda",
+    "athlete_ids": [
+     "ath-008375",
+     "ath-008942"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "j. pineda",
+    "athlete_ids": [
+     "ath-008741",
+     "ath-009119"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "l. rolon",
+    "athlete_ids": [
+     "ath-008393",
+     "ath-009327"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "m. benitez",
+    "athlete_ids": [
+     "ath-009262",
+     "ath-009340"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "m. gonzalez",
+    "athlete_ids": [
+     "ath-008308",
+     "ath-008347",
+     "ath-008812"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "p. aranda",
+    "athlete_ids": [
+     "ath-008414",
+     "ath-009216"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2026",
+    "name": "v. benitez",
+    "athlete_ids": [
+     "ath-008351",
+     "ath-009272"
     ]
    },
    {

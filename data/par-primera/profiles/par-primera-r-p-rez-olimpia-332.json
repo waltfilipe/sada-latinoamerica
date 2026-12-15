@@ -457,5 +457,37 @@
       "boxtobox": 6.9
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.35,
+    "fouls_total": 6,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.53,
+    "expected": 11.33,
+    "delta": -4.8,
+    "delta_pct": 0.0,
+    "passes90": 66.2,
+    "pass_pct": 87.1,
+    "team_p90": 36.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 51.7,
+    "acc_expected": 73.9,
+    "acc_delta": -22.1,
+    "acc_r2": 0.204
+  },
+  "athlete_id": "ath-008243",
+  "person_key": "row:par-primera/2026/par-primera-r-p-rez-olimpia-332"
 }

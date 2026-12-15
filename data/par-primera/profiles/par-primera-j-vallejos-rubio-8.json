@@ -324,5 +324,38 @@
     "height": 187,
     "matched_name": "Javier Vallejos",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.88,
+    "fouls_total": 35,
+    "yellow_per90": 0.3,
+    "yellow_total": 12,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.31,
+    "expected": 6.4,
+    "delta": -0.09,
+    "delta_pct": 52.2,
+    "passes90": 28.5,
+    "pass_pct": 80.5,
+    "team_p90": 28.6,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 65.1,
+    "acc_expected": 60.1,
+    "acc_delta": 5.0,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 23.72,
+  "athlete_id": "ath-008389",
+  "person_key": "tm:1063923"
 }

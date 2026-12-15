@@ -457,5 +457,37 @@
       "boxtobox": 5.9
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.35,
+    "fouls_total": 27,
+    "yellow_per90": 0.35,
+    "yellow_total": 7,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.51,
+    "expected": 5.55,
+    "delta": 1.96,
+    "delta_pct": 96.8,
+    "passes90": 34.0,
+    "pass_pct": 83.2,
+    "team_p90": 27.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 76.0,
+    "acc_expected": 73.5,
+    "acc_delta": 2.5,
+    "acc_r2": 0.204
+  },
+  "athlete_id": "ath-008161",
+  "person_key": "row:par-primera/2026/par-primera-a-qui-nez-sportivo-san-lorenzo-130"
 }

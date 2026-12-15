@@ -422,5 +422,21 @@
     "height": 190,
     "matched_name": "Estiven Pérez",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.03,
+    "fouls_total": 25,
+    "yellow_per90": 0.08,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 15.74,
+  "athlete_id": "ath-009120",
+  "person_key": "tm:671034"
 }

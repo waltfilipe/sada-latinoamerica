@@ -471,5 +471,38 @@
     "height": 174,
     "matched_name": "Richard Ortiz",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.96,
+    "fouls_total": 58,
+    "yellow_per90": 0.41,
+    "yellow_total": 12,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.62,
+    "expected": 6.53,
+    "delta": 1.09,
+    "delta_pct": 85.7,
+    "passes90": 42.3,
+    "pass_pct": 81.6,
+    "team_p90": 36.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 73.8,
+    "acc_expected": 72.9,
+    "acc_delta": 0.9,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.94,
+  "athlete_id": "ath-008540",
+  "person_key": "tm:125757"
 }

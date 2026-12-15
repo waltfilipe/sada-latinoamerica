@@ -322,5 +322,38 @@
     "profile_url": "https://www.transfermarkt.com.br/pedro-sosa/profil/spieler/1146727",
     "foot": null,
     "height": 180
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.69,
+    "fouls_total": 25,
+    "yellow_per90": 0.17,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.39,
+    "expected": 6.2,
+    "delta": 0.19,
+    "delta_pct": 65.2,
+    "passes90": 37.2,
+    "pass_pct": 87.6,
+    "team_p90": 34.2,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 67.5,
+    "acc_expected": 64.2,
+    "acc_delta": 3.4,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 22.66,
+  "athlete_id": "ath-008472",
+  "person_key": "tm:1146727"
 }

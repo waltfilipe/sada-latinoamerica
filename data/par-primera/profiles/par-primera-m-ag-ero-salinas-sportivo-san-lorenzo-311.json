@@ -324,5 +324,38 @@
     "height": 176,
     "matched_name": "Matías Agüero",
     "match_score": 105.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.34,
+    "fouls_total": 2,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.68,
+    "expected": 9.38,
+    "delta": 0.3,
+    "delta_pct": 65.2,
+    "passes90": 36.9,
+    "pass_pct": 74.2,
+    "team_p90": 27.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": true,
+    "acc_actual": 56.1,
+    "acc_expected": 64.6,
+    "acc_delta": -8.5,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 22.22,
+  "athlete_id": "ath-008665",
+  "person_key": "tm:1446740"
 }

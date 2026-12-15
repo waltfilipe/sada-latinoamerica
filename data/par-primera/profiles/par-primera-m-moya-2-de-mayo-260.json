@@ -410,5 +410,38 @@
     "height": 169,
     "matched_name": "Matías Moya",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.79,
+    "fouls_total": 7,
+    "yellow_per90": 0.34,
+    "yellow_total": 3,
+    "red_per90": 0.11,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.29,
+    "expected": 5.12,
+    "delta": -0.83,
+    "delta_pct": 9.8,
+    "passes90": 33.8,
+    "pass_pct": 76.7,
+    "team_p90": 34.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 84.2,
+    "acc_expected": 74.6,
+    "acc_delta": 9.6,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.15,
+  "athlete_id": "ath-008987",
+  "person_key": "tm:476616"
 }

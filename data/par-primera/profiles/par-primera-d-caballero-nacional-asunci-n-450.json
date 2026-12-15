@@ -457,5 +457,21 @@
       "boxtobox": 6.6
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 3.83,
+    "fouls_total": 2,
+    "yellow_per90": 1.91,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 15.78,
+  "athlete_id": "ath-008175",
+  "person_key": "row:par-primera/2026/par-primera-d-caballero-nacional-asunci-n-450"
 }

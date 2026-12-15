@@ -324,5 +324,38 @@
     "height": 177,
     "matched_name": "Hugo Benítez",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.5,
+    "fouls_total": 4,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.71,
+    "expected": 9.94,
+    "delta": -0.23,
+    "delta_pct": 43.5,
+    "passes90": 55.3,
+    "pass_pct": 85.7,
+    "team_p90": 36.3,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 67.5,
+    "acc_expected": 70.9,
+    "acc_delta": -3.4,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 19.88,
+  "athlete_id": "ath-009313",
+  "person_key": "tm:970507"
 }

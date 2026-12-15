@@ -492,5 +492,38 @@
     "height": 177,
     "matched_name": "Esteban Matus",
     "match_score": 95.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.96,
+    "fouls_total": 9,
+    "yellow_per90": 0.21,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.06,
+    "expected": 8.13,
+    "delta": -2.07,
+    "delta_pct": 3.3,
+    "passes90": 37.1,
+    "pass_pct": 75.1,
+    "team_p90": 36.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 68.4,
+    "acc_expected": 65.7,
+    "acc_delta": 2.7,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.43,
+  "athlete_id": "ath-002396",
+  "person_key": "tm:982626"
 }

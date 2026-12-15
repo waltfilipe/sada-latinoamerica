@@ -396,5 +396,37 @@
       "ruptura": 6.2
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.65,
+    "fouls_total": 2,
+    "yellow_per90": 0.32,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 0.65,
+    "expected": 1.8,
+    "delta": -1.15,
+    "delta_pct": 0.0,
+    "passes90": 11.3,
+    "pass_pct": 65.7,
+    "team_p90": 36.3,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 50.0,
+    "acc_expected": 67.3,
+    "acc_delta": -17.3,
+    "acc_r2": 0.141
+  },
+  "athlete_id": "ath-008190",
+  "person_key": "row:par-primera/2026/par-primera-f-portillo-sportivo-ameliano-358"
 }

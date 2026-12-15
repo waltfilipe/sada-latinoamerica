@@ -324,5 +324,38 @@
     "height": 184,
     "matched_name": "David Villalba",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.74,
+    "fouls_total": 4,
+    "yellow_per90": 0.37,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.11,
+    "expected": 7.22,
+    "delta": -1.11,
+    "delta_pct": 13.0,
+    "passes90": 27.6,
+    "pass_pct": 75.2,
+    "team_p90": 27.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": true,
+    "acc_actual": 60.6,
+    "acc_expected": 56.8,
+    "acc_delta": 3.8,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 25.35,
+  "athlete_id": "ath-009037",
+  "person_key": "tm:569085"
 }

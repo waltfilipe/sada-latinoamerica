@@ -492,5 +492,38 @@
     "height": 177,
     "matched_name": "César Benítez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.58,
+    "fouls_total": 15,
+    "yellow_per90": 0.04,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.18,
+    "expected": 7.01,
+    "delta": 1.17,
+    "delta_pct": 85.0,
+    "passes90": 31.0,
+    "pass_pct": 79.1,
+    "team_p90": 27.8,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 68.7,
+    "acc_expected": 69.8,
+    "acc_delta": -1.1,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 22.36,
+  "athlete_id": "ath-008548",
+  "person_key": "tm:127812"
 }

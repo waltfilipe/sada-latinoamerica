@@ -310,5 +310,21 @@
       "combativo": 6.7
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 2.27,
+    "fouls_total": 3,
+    "yellow_per90": 0.76,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 17.22,
+  "athlete_id": "ath-008250",
+  "person_key": "row:par-primera/2026/par-primera-s-del-valle-club-libertad-411"
 }

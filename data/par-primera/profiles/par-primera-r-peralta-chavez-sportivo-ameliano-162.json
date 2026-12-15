@@ -478,5 +478,38 @@
       "ofensivo": 5.9
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.04,
+    "fouls_total": 17,
+    "yellow_per90": 0.24,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.69,
+    "expected": 8.3,
+    "delta": -0.61,
+    "delta_pct": 31.7,
+    "passes90": 38.0,
+    "pass_pct": 75.1,
+    "team_p90": 36.3,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 54.0,
+    "acc_expected": 67.9,
+    "acc_delta": -13.9,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 21.44,
+  "athlete_id": "ath-008244",
+  "person_key": "row:par-primera/2026/par-primera-r-peralta-chavez-sportivo-ameliano-162"
 }

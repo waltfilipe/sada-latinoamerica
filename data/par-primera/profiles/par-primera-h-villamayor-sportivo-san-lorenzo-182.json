@@ -457,5 +457,38 @@
       "boxtobox": 5.9
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.99,
+    "fouls_total": 15,
+    "yellow_per90": 0.13,
+    "yellow_total": 2,
+    "red_per90": 0.13,
+    "red_total": 2,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.48,
+    "expected": 5.55,
+    "delta": -0.07,
+    "delta_pct": 52.4,
+    "passes90": 33.6,
+    "pass_pct": 82.7,
+    "team_p90": 27.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 79.5,
+    "acc_expected": 70.4,
+    "acc_delta": 9.1,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.39,
+  "athlete_id": "ath-008203",
+  "person_key": "row:par-primera/2026/par-primera-h-villamayor-sportivo-san-lorenzo-182"
 }

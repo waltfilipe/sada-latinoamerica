@@ -471,5 +471,38 @@
     "height": 178,
     "matched_name": "Alejandro Silva",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.45,
+    "fouls_total": 5,
+    "yellow_per90": 0.18,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 10.85,
+    "expected": 10.97,
+    "delta": -0.12,
+    "delta_pct": 49.2,
+    "passes90": 60.1,
+    "pass_pct": 81.2,
+    "team_p90": 35.4,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 78.5,
+    "acc_expected": 77.4,
+    "acc_delta": 1.1,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.69,
+  "athlete_id": "ath-008628",
+  "person_key": "tm:138872"
 }

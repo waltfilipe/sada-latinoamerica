@@ -422,5 +422,21 @@
     "height": 182,
     "matched_name": "Rodrigo Acuña",
     "match_score": 98.4
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.35,
+    "fouls_total": 1,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.35,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 13.96,
+  "athlete_id": "ath-008471",
+  "person_key": "tm:1145113"
 }

@@ -422,5 +422,21 @@
     "height": 180,
     "matched_name": "Jorge Sanguina",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.48,
+    "fouls_total": 20,
+    "yellow_per90": 0.3,
+    "yellow_total": 4,
+    "red_per90": 0.07,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 15.17,
+  "athlete_id": "ath-009015",
+  "person_key": "tm:511665"
 }

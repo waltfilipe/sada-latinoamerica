@@ -490,5 +490,38 @@
     "profile_url": "https://www.transfermarkt.com.br/raul-caceres/profil/spieler/147410",
     "foot": "Destro",
     "height": 180
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.43,
+    "fouls_total": 15,
+    "yellow_per90": 0.06,
+    "yellow_total": 2,
+    "red_per90": 0.03,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.41,
+    "expected": 7.51,
+    "delta": 0.9,
+    "delta_pct": 81.7,
+    "passes90": 37.0,
+    "pass_pct": 79.9,
+    "team_p90": 36.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 81.4,
+    "acc_expected": 70.3,
+    "acc_delta": 11.0,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.3,
+  "athlete_id": "ath-008748",
+  "person_key": "tm:147410"
 }

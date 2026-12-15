@@ -410,5 +410,38 @@
     "height": 180,
     "matched_name": "Junior Gamarra",
     "match_score": 105.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.83,
+    "fouls_total": 4,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 2.89,
+    "expected": 3.92,
+    "delta": -1.03,
+    "delta_pct": 1.6,
+    "passes90": 19.0,
+    "pass_pct": 60.9,
+    "team_p90": 27.8,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 71.4,
+    "acc_expected": 65.6,
+    "acc_delta": 5.8,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 13.8,
+  "athlete_id": "ath-008648",
+  "person_key": "tm:1423864"
 }

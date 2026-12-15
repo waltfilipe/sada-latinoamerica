@@ -478,5 +478,37 @@
       "ofensivo": 6.1
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.85,
+    "fouls_total": 6,
+    "yellow_per90": 0.28,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.59,
+    "expected": 6.84,
+    "delta": 1.75,
+    "delta_pct": 86.7,
+    "passes90": 32.5,
+    "pass_pct": 79.2,
+    "team_p90": 34.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 78.7,
+    "acc_expected": 70.4,
+    "acc_delta": 8.3,
+    "acc_r2": 0.139
+  },
+  "athlete_id": "ath-008261",
+  "person_key": "row:par-primera/2026/par-primera-v-d-valos-2-de-mayo-286"
 }

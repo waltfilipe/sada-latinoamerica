@@ -471,5 +471,38 @@
     "height": 182,
     "matched_name": "Cristhian Paredes",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.84,
+    "fouls_total": 4,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.47,
+    "expected": 5.58,
+    "delta": -0.11,
+    "delta_pct": 49.2,
+    "passes90": 37.2,
+    "pass_pct": 80.2,
+    "team_p90": 36.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 73.1,
+    "acc_expected": 69.2,
+    "acc_delta": 3.8,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 13.46,
+  "athlete_id": "ath-008945",
+  "person_key": "tm:401728"
 }

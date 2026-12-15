@@ -422,5 +422,21 @@
     "height": 187,
     "matched_name": "Jonatan Torres",
     "match_score": 106.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.44,
+    "fouls_total": 23,
+    "yellow_per90": 0.13,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 16.57,
+  "athlete_id": "ath-008933",
+  "person_key": "tm:386610"
 }

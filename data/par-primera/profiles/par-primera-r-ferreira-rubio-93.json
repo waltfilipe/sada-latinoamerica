@@ -492,5 +492,38 @@
     "height": 171,
     "matched_name": "Rodi Ferreira",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.89,
+    "fouls_total": 21,
+    "yellow_per90": 0.13,
+    "yellow_total": 3,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.61,
+    "expected": 7.73,
+    "delta": -0.12,
+    "delta_pct": 48.3,
+    "passes90": 28.8,
+    "pass_pct": 69.0,
+    "team_p90": 28.6,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 68.3,
+    "acc_expected": 66.0,
+    "acc_delta": 2.4,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 18.61,
+  "athlete_id": "ath-008948",
+  "person_key": "tm:401734"
 }

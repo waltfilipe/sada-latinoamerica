@@ -457,5 +457,38 @@
       "boxtobox": 6.6
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.35,
+    "fouls_total": 15,
+    "yellow_per90": 0.18,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.49,
+    "expected": 7.95,
+    "delta": -1.46,
+    "delta_pct": 4.8,
+    "passes90": 49.5,
+    "pass_pct": 83.6,
+    "team_p90": 36.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 70.8,
+    "acc_expected": 72.2,
+    "acc_delta": -1.4,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.78,
+  "athlete_id": "ath-008172",
+  "person_key": "row:par-primera/2026/par-primera-c-rub-n-chena-b-ez-cerro-porte-o-233"
 }

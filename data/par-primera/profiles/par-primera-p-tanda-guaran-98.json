@@ -471,5 +471,38 @@
     "height": 177,
     "matched_name": "Patricio Tanda",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.51,
+    "fouls_total": 35,
+    "yellow_per90": 0.3,
+    "yellow_total": 7,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.25,
+    "expected": 7.14,
+    "delta": -0.89,
+    "delta_pct": 17.5,
+    "passes90": 42.5,
+    "pass_pct": 81.8,
+    "team_p90": 31.9,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 67.6,
+    "acc_expected": 71.1,
+    "acc_delta": -3.5,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 19.61,
+  "athlete_id": "ath-009221",
+  "person_key": "tm:837974"
 }

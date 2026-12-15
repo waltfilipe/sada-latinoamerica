@@ -492,5 +492,38 @@
     "height": 180,
     "matched_name": "Carlos Giménez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.17,
+    "fouls_total": 27,
+    "yellow_per90": 0.22,
+    "yellow_total": 5,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.4,
+    "expected": 7.47,
+    "delta": -1.07,
+    "delta_pct": 25.0,
+    "passes90": 28.1,
+    "pass_pct": 70.0,
+    "team_p90": 28.6,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 72.3,
+    "acc_expected": 64.6,
+    "acc_delta": 7.7,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 18.27,
+  "athlete_id": "ath-008512",
+  "person_key": "tm:1226353"
 }

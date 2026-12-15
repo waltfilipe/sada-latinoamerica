@@ -471,5 +471,21 @@
     "height": 172,
     "matched_name": "Matías Alfonso",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.0,
+    "fouls_total": 0,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 17.08,
+  "athlete_id": "ath-009239",
+  "person_key": "tm:870035"
 }

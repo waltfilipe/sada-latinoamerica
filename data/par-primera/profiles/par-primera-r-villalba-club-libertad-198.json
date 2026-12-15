@@ -410,5 +410,38 @@
     "height": 173,
     "matched_name": "Rodrigo Villalba",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.55,
+    "fouls_total": 21,
+    "yellow_per90": 0.07,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.4,
+    "expected": 4.47,
+    "delta": -1.07,
+    "delta_pct": 1.6,
+    "passes90": 28.6,
+    "pass_pct": 72.3,
+    "team_p90": 38.8,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 73.9,
+    "acc_expected": 72.0,
+    "acc_delta": 1.9,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.48,
+  "athlete_id": "ath-008360",
+  "person_key": "tm:1034801"
 }

@@ -410,5 +410,38 @@
     "height": 179,
     "matched_name": "Fredy Vera",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.39,
+    "fouls_total": 8,
+    "yellow_per90": 0.1,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.35,
+    "expected": 4.21,
+    "delta": 1.14,
+    "delta_pct": 95.1,
+    "passes90": 22.2,
+    "pass_pct": 63.0,
+    "team_p90": 36.3,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 73.4,
+    "acc_expected": 67.7,
+    "acc_delta": 5.7,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 21.25,
+  "athlete_id": "ath-009179",
+  "person_key": "tm:766145"
 }

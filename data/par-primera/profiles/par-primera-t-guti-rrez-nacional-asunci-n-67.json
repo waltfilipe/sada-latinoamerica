@@ -324,5 +324,38 @@
     "height": 186,
     "matched_name": "Thomás Gutiérrez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.89,
+    "fouls_total": 24,
+    "yellow_per90": 0.15,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.24,
+    "expected": 6.61,
+    "delta": 0.63,
+    "delta_pct": 71.7,
+    "passes90": 40.8,
+    "pass_pct": 89.8,
+    "team_p90": 33.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 76.5,
+    "acc_expected": 67.3,
+    "acc_delta": 9.2,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 21.63,
+  "athlete_id": "ath-008996",
+  "person_key": "tm:491535"
 }

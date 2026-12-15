@@ -469,5 +469,38 @@
     "profile_url": "https://www.transfermarkt.com.br/juan-fernando-alfaro/profil/spieler/728870",
     "foot": "Destro",
     "height": 184
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.29,
+    "fouls_total": 33,
+    "yellow_per90": 0.23,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.78,
+    "expected": 6.55,
+    "delta": -0.77,
+    "delta_pct": 20.6,
+    "passes90": 46.3,
+    "pass_pct": 87.2,
+    "team_p90": 36.2,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 77.0,
+    "acc_expected": 72.8,
+    "acc_delta": 4.2,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 16.19,
+  "athlete_id": "ath-009133",
+  "person_key": "tm:728870"
 }

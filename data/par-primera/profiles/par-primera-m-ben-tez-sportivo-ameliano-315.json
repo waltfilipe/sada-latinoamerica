@@ -492,5 +492,38 @@
     "height": 172,
     "matched_name": "Miguel Benítez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.35,
+    "fouls_total": 2,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.41,
+    "expected": 7.5,
+    "delta": -2.09,
+    "delta_pct": 1.7,
+    "passes90": 33.3,
+    "pass_pct": 73.8,
+    "team_p90": 36.3,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": true,
+    "acc_actual": 67.7,
+    "acc_expected": 64.4,
+    "acc_delta": 3.3,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.07,
+  "athlete_id": "ath-009036",
+  "person_key": "tm:567295"
 }

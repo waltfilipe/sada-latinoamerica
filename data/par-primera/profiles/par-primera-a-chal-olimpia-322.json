@@ -492,5 +492,38 @@
     "height": 175,
     "matched_name": "Aníbal Chalá",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.16,
+    "fouls_total": 6,
+    "yellow_per90": 0.19,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.95,
+    "expected": 6.83,
+    "delta": 1.12,
+    "delta_pct": 81.7,
+    "passes90": 31.8,
+    "pass_pct": 76.8,
+    "team_p90": 36.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": true,
+    "acc_actual": 85.4,
+    "acc_expected": 68.8,
+    "acc_delta": 16.6,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 18.94,
+  "athlete_id": "ath-008888",
+  "person_key": "tm:278796"
 }

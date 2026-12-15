@@ -410,5 +410,38 @@
     "height": 170,
     "matched_name": "Romeo Benítez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.96,
+    "fouls_total": 19,
+    "yellow_per90": 0.3,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.8,
+    "expected": 5.02,
+    "delta": -0.22,
+    "delta_pct": 44.3,
+    "passes90": 29.2,
+    "pass_pct": 68.6,
+    "team_p90": 36.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 72.6,
+    "acc_expected": 70.5,
+    "acc_delta": 2.1,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.11,
+  "athlete_id": "ath-009320",
+  "person_key": "tm:978951"
 }

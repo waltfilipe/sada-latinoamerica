@@ -492,5 +492,38 @@
     "height": 178,
     "matched_name": "Axel Balbuena",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.99,
+    "fouls_total": 11,
+    "yellow_per90": 0.18,
+    "yellow_total": 2,
+    "red_per90": 0.09,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.3,
+    "expected": 7.8,
+    "delta": -0.5,
+    "delta_pct": 35.0,
+    "passes90": 34.5,
+    "pass_pct": 76.5,
+    "team_p90": 31.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 63.0,
+    "acc_expected": 67.8,
+    "acc_delta": -4.8,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 20.6,
+  "athlete_id": "ath-008443",
+  "person_key": "tm:1124293"
 }

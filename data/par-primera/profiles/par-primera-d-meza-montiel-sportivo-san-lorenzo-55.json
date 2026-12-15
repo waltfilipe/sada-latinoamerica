@@ -492,5 +492,38 @@
     "height": 165,
     "matched_name": "Daniel Meza",
     "match_score": 109.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.82,
+    "fouls_total": 23,
+    "yellow_per90": 0.14,
+    "yellow_total": 4,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.1,
+    "expected": 7.26,
+    "delta": -0.16,
+    "delta_pct": 46.7,
+    "passes90": 28.5,
+    "pass_pct": 73.4,
+    "team_p90": 27.0,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 65.8,
+    "acc_expected": 66.6,
+    "acc_delta": -0.8,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.05,
+  "athlete_id": "ath-008509",
+  "person_key": "tm:1225294"
 }

@@ -478,5 +478,38 @@
       "ofensivo": 6.1
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.17,
+    "fouls_total": 5,
+    "yellow_per90": 0.47,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.27,
+    "expected": 7.44,
+    "delta": -0.17,
+    "delta_pct": 45.0,
+    "passes90": 36.1,
+    "pass_pct": 79.2,
+    "team_p90": 36.0,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": true,
+    "acc_actual": 64.5,
+    "acc_expected": 68.6,
+    "acc_delta": -4.1,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.88,
+  "athlete_id": "ath-008215",
+  "person_key": "row:par-primera/2026/par-primera-j-serv-n-leon-cerro-porte-o-335"
 }

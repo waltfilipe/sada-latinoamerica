@@ -396,5 +396,37 @@
       "ruptura": 5.8
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.09,
+    "fouls_total": 5,
+    "yellow_per90": 0.43,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 2.17,
+    "expected": 1.49,
+    "delta": 0.68,
+    "delta_pct": 80.3,
+    "passes90": 12.6,
+    "pass_pct": 72.4,
+    "team_p90": 27.0,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 80.0,
+    "acc_expected": 71.5,
+    "acc_delta": 8.5,
+    "acc_r2": 0.141
+  },
+  "athlete_id": "ath-008260",
+  "person_key": "row:par-primera/2026/par-primera-tob-as-jara-sportivo-san-lorenzo-328"
 }

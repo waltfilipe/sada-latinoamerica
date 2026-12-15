@@ -410,5 +410,38 @@
     "height": 172,
     "matched_name": "Lautaro Comas",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.69,
+    "fouls_total": 14,
+    "yellow_per90": 0.15,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.73,
+    "expected": 3.19,
+    "delta": 0.54,
+    "delta_pct": 73.8,
+    "passes90": 19.9,
+    "pass_pct": 69.1,
+    "team_p90": 31.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 79.0,
+    "acc_expected": 70.4,
+    "acc_delta": 8.6,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.79,
+  "athlete_id": "ath-008879",
+  "person_key": "tm:267734"
 }

@@ -471,5 +471,38 @@
     "height": null,
     "matched_name": "Hugo González",
     "match_score": 105.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.13,
+    "fouls_total": 28,
+    "yellow_per90": 0.08,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.68,
+    "expected": 5.06,
+    "delta": -0.38,
+    "delta_pct": 36.5,
+    "passes90": 30.1,
+    "pass_pct": 80.6,
+    "team_p90": 27.0,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 56.9,
+    "acc_expected": 68.3,
+    "acc_delta": -11.4,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 18.81,
+  "athlete_id": "ath-008662",
+  "person_key": "tm:1446727"
 }

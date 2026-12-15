@@ -471,5 +471,21 @@
     "height": null,
     "matched_name": "Mathias León",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.94,
+    "fouls_total": 5,
+    "yellow_per90": 0.59,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 19.62,
+  "athlete_id": "ath-008569",
+  "person_key": "tm:1324223"
 }

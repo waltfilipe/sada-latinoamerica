@@ -324,5 +324,38 @@
     "height": 187,
     "matched_name": "Camilo Saiz",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.64,
+    "fouls_total": 17,
+    "yellow_per90": 0.11,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.28,
+    "expected": 6.44,
+    "delta": -0.16,
+    "delta_pct": 47.8,
+    "passes90": 41.3,
+    "pass_pct": 91.1,
+    "team_p90": 34.2,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 68.1,
+    "acc_expected": 65.8,
+    "acc_delta": 2.3,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 20.26,
+  "athlete_id": "ath-008502",
+  "person_key": "tm:119918"
 }

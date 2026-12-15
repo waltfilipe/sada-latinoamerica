@@ -410,5 +410,38 @@
     "height": 171,
     "matched_name": "Diego Fernández",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.56,
+    "fouls_total": 18,
+    "yellow_per90": 0.19,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.23,
+    "expected": 4.06,
+    "delta": 1.17,
+    "delta_pct": 96.7,
+    "passes90": 25.7,
+    "pass_pct": 71.7,
+    "team_p90": 31.9,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 72.2,
+    "acc_expected": 72.3,
+    "acc_delta": -0.2,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 18.06,
+  "athlete_id": "ath-009091",
+  "person_key": "tm:661239"
 }

@@ -396,5 +396,20 @@
       "ruptura": 6.5
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 1.11,
+    "fouls_total": 3,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "athlete_id": "ath-008229",
+  "person_key": "row:par-primera/2026/par-primera-m-mart-nez-sportivo-san-lorenzo-367"
 }

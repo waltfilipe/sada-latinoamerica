@@ -492,5 +492,38 @@
     "height": 171,
     "matched_name": "Marcelo Chaparro",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.43,
+    "fouls_total": 7,
+    "yellow_per90": 0.06,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.1,
+    "expected": 8.43,
+    "delta": 0.67,
+    "delta_pct": 73.3,
+    "passes90": 37.4,
+    "pass_pct": 73.2,
+    "team_p90": 36.0,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 74.5,
+    "acc_expected": 69.3,
+    "acc_delta": 5.2,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 20.49,
+  "athlete_id": "ath-008763",
+  "person_key": "tm:1515764"
 }

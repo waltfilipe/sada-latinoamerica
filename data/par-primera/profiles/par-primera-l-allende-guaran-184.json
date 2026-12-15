@@ -478,5 +478,38 @@
       "ofensivo": 6.0
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.87,
+    "fouls_total": 13,
+    "yellow_per90": 0.2,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.2,
+    "expected": 9.47,
+    "delta": -1.27,
+    "delta_pct": 15.0,
+    "passes90": 41.7,
+    "pass_pct": 74.4,
+    "team_p90": 31.9,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 67.5,
+    "acc_expected": 68.4,
+    "acc_delta": -0.9,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 18.8,
+  "athlete_id": "ath-008221",
+  "person_key": "row:par-primera/2026/par-primera-l-allende-guaran-184"
 }

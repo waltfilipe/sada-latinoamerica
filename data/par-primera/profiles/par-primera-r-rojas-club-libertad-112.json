@@ -324,5 +324,38 @@
     "height": 177,
     "matched_name": "Robert Rojas",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.75,
+    "fouls_total": 16,
+    "yellow_per90": 0.24,
+    "yellow_total": 5,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.75,
+    "expected": 8.39,
+    "delta": 0.36,
+    "delta_pct": 69.6,
+    "passes90": 52.9,
+    "pass_pct": 89.8,
+    "team_p90": 38.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 68.8,
+    "acc_expected": 70.9,
+    "acc_delta": -2.1,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 20.43,
+  "athlete_id": "ath-009018",
+  "person_key": "tm:527494"
 }

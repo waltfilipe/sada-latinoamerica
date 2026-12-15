@@ -410,5 +410,21 @@
     "height": 181,
     "matched_name": "Alan Fernández",
     "match_score": 102.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.44,
+    "fouls_total": 1,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 16.51,
+  "athlete_id": "ath-008809",
+  "person_key": "tm:1538648"
 }

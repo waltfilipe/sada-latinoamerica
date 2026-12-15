@@ -478,5 +478,38 @@
       "ofensivo": 6.7
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.82,
+    "fouls_total": 9,
+    "yellow_per90": 0.18,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.71,
+    "expected": 6.42,
+    "delta": 2.29,
+    "delta_pct": 95.0,
+    "passes90": 24.1,
+    "pass_pct": 71.9,
+    "team_p90": 28.6,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 61.0,
+    "acc_expected": 68.3,
+    "acc_delta": -7.3,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 21.28,
+  "athlete_id": "ath-008239",
+  "person_key": "row:par-primera/2026/par-primera-r-alborno-rubio-236"
 }

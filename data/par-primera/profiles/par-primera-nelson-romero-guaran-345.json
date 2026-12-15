@@ -420,5 +420,21 @@
     "profile_url": "https://www.transfermarkt.com.br/nelson-romero/profil/spieler/1433120",
     "foot": "Destro",
     "height": 182
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.39,
+    "fouls_total": 5,
+    "yellow_per90": 0.28,
+    "yellow_total": 1,
+    "red_per90": 0.28,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 16.86,
+  "athlete_id": "ath-008658",
+  "person_key": "tm:1433120"
 }

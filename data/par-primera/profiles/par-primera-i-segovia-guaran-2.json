@@ -324,5 +324,38 @@
     "height": 192,
     "matched_name": "Imanol Segovia",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.83,
+    "fouls_total": 36,
+    "yellow_per90": 0.16,
+    "yellow_total": 7,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.99,
+    "expected": 8.29,
+    "delta": -0.3,
+    "delta_pct": 37.0,
+    "passes90": 42.6,
+    "pass_pct": 83.6,
+    "team_p90": 31.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 64.9,
+    "acc_expected": 65.8,
+    "acc_delta": -0.9,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 23.14,
+  "athlete_id": "ath-009220",
+  "person_key": "tm:836423"
 }

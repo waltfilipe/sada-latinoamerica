@@ -471,5 +471,38 @@
     "height": 182,
     "matched_name": "Lucas González",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.89,
+    "fouls_total": 15,
+    "yellow_per90": 0.38,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.16,
+    "expected": 5.49,
+    "delta": -1.33,
+    "delta_pct": 6.3,
+    "passes90": 31.3,
+    "pass_pct": 79.0,
+    "team_p90": 27.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 75.8,
+    "acc_expected": 66.8,
+    "acc_delta": 8.9,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 17.08,
+  "athlete_id": "ath-008499",
+  "person_key": "tm:1190050"
 }

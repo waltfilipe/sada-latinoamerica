@@ -492,5 +492,38 @@
     "height": 165,
     "matched_name": "Ángel Aguilera",
     "match_score": 109.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 2.09,
+    "fouls_total": 14,
+    "yellow_per90": 0.15,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.34,
+    "expected": 5.58,
+    "delta": -1.24,
+    "delta_pct": 15.0,
+    "passes90": 28.0,
+    "pass_pct": 81.8,
+    "team_p90": 34.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 51.7,
+    "acc_expected": 65.4,
+    "acc_delta": -13.7,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 14.93,
+  "athlete_id": "ath-008483",
+  "person_key": "tm:1150204"
 }

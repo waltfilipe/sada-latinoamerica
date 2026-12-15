@@ -492,5 +492,38 @@
     "height": 183,
     "matched_name": "Lucas Morales",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.7,
+    "fouls_total": 7,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.06,
+    "expected": 9.18,
+    "delta": -1.12,
+    "delta_pct": 21.7,
+    "passes90": 38.7,
+    "pass_pct": 72.2,
+    "team_p90": 31.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 66.7,
+    "acc_expected": 67.6,
+    "acc_delta": -0.9,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.12,
+  "athlete_id": "ath-009190",
+  "person_key": "tm:809082"
 }

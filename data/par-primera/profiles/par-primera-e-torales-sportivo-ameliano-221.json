@@ -410,5 +410,38 @@
     "height": 169,
     "matched_name": "Édgar Páez",
     "match_score": 104.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.35,
+    "fouls_total": 16,
+    "yellow_per90": 0.08,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.13,
+    "expected": 3.37,
+    "delta": -0.24,
+    "delta_pct": 42.6,
+    "passes90": 26.1,
+    "pass_pct": 78.6,
+    "team_p90": 36.3,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 70.3,
+    "acc_expected": 75.3,
+    "acc_delta": -5.0,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 16.39,
+  "athlete_id": "ath-008490",
+  "person_key": "tm:1153762"
 }

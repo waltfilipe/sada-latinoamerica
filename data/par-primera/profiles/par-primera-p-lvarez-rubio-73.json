@@ -492,5 +492,38 @@
     "height": 182,
     "matched_name": "Pedro Álvarez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.89,
+    "fouls_total": 23,
+    "yellow_per90": 0.19,
+    "yellow_total": 5,
+    "red_per90": 0.04,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 10.54,
+    "expected": 7.94,
+    "delta": 2.6,
+    "delta_pct": 100.0,
+    "passes90": 35.2,
+    "pass_pct": 78.1,
+    "team_p90": 28.6,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 71.4,
+    "acc_expected": 72.7,
+    "acc_delta": -1.2,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 23.76,
+  "athlete_id": "ath-009027",
+  "person_key": "tm:543372"
 }

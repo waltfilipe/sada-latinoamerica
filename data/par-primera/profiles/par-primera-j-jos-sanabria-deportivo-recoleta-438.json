@@ -457,5 +457,21 @@
       "boxtobox": 6.3
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 3.0,
+    "fouls_total": 2,
+    "yellow_per90": 1.5,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 21.31,
+  "athlete_id": "ath-008210",
+  "person_key": "row:par-primera/2026/par-primera-j-jos-sanabria-deportivo-recoleta-438"
 }

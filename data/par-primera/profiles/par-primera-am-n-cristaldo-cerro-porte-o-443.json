@@ -408,5 +408,21 @@
     "profile_url": "https://www.transfermarkt.com.br/amin-cristaldo/profil/spieler/1432640",
     "foot": "Destro",
     "height": 177
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.0,
+    "fouls_total": 0,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 18.0,
+  "athlete_id": "ath-008657",
+  "person_key": "tm:1432640"
 }

@@ -478,5 +478,20 @@
       "ofensivo": 6.3
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 2.87,
+    "fouls_total": 3,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "athlete_id": "ath-008191",
+  "person_key": "row:par-primera/2026/par-primera-f-pumpido-nacional-asunci-n-425"
 }

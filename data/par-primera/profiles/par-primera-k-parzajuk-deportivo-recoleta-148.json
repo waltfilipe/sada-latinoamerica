@@ -422,5 +422,21 @@
     "height": 190,
     "matched_name": "Kevin Parzajuk",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.85,
+    "fouls_total": 33,
+    "yellow_per90": 0.17,
+    "yellow_total": 3,
+    "red_per90": 0.06,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 14.84,
+  "athlete_id": "ath-009195",
+  "person_key": "tm:816665"
 }

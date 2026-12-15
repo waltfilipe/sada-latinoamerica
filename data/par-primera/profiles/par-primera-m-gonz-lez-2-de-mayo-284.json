@@ -410,5 +410,38 @@
     "height": 171,
     "matched_name": "Marcelo González",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.38,
+    "fouls_total": 10,
+    "yellow_per90": 0.42,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.88,
+    "expected": 2.94,
+    "delta": 0.94,
+    "delta_pct": 86.9,
+    "passes90": 23.0,
+    "pass_pct": 77.1,
+    "team_p90": 34.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 78.6,
+    "acc_expected": 74.7,
+    "acc_delta": 3.8,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 18.56,
+  "athlete_id": "ath-008899",
+  "person_key": "tm:312516"
 }

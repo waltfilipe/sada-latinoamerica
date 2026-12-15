@@ -410,5 +410,38 @@
     "height": 172,
     "matched_name": "Elías Alfonso",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.94,
+    "fouls_total": 15,
+    "yellow_per90": 0.19,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.4,
+    "expected": 5.16,
+    "delta": -0.76,
+    "delta_pct": 16.4,
+    "passes90": 31.2,
+    "pass_pct": 72.0,
+    "team_p90": 28.6,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 82.9,
+    "acc_expected": 72.2,
+    "acc_delta": 10.7,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.57,
+  "athlete_id": "ath-009086",
+  "person_key": "tm:660865"
 }

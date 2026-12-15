@@ -324,5 +324,38 @@
     "height": 185,
     "matched_name": "Jonathan Díaz",
     "match_score": 109.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.63,
+    "fouls_total": 10,
+    "yellow_per90": 0.38,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.2,
+    "expected": 9.06,
+    "delta": 0.14,
+    "delta_pct": 63.0,
+    "passes90": 44.2,
+    "pass_pct": 81.6,
+    "team_p90": 31.2,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 69.7,
+    "acc_expected": 67.6,
+    "acc_delta": 2.1,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 25.94,
+  "athlete_id": "ath-008642",
+  "person_key": "tm:1413727"
 }

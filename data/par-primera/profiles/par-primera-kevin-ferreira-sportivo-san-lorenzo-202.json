@@ -408,5 +408,38 @@
     "profile_url": "https://www.transfermarkt.com.br/kevin-ferreira/profil/spieler/1508579",
     "foot": "Destro",
     "height": 170
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.98,
+    "fouls_total": 13,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.01,
+    "expected": 3.82,
+    "delta": -0.81,
+    "delta_pct": 11.5,
+    "passes90": 19.9,
+    "pass_pct": 63.6,
+    "team_p90": 27.0,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 65.0,
+    "acc_expected": 67.1,
+    "acc_delta": -2.1,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.57,
+  "athlete_id": "ath-008761",
+  "person_key": "tm:1508579"
 }

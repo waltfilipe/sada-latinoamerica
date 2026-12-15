@@ -410,5 +410,38 @@
     "height": 184,
     "matched_name": "Luis Abreu",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.18,
+    "fouls_total": 16,
+    "yellow_per90": 0.22,
+    "yellow_total": 3,
+    "red_per90": 0.07,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.05,
+    "expected": 4.42,
+    "delta": -0.37,
+    "delta_pct": 36.1,
+    "passes90": 27.6,
+    "pass_pct": 72.5,
+    "team_p90": 27.8,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 81.8,
+    "acc_expected": 72.3,
+    "acc_delta": 9.5,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 15.93,
+  "athlete_id": "ath-008520",
+  "person_key": "tm:1239954"
 }

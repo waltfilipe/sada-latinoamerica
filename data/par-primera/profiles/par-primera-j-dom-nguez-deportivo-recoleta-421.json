@@ -471,5 +471,21 @@
     "height": 180,
     "matched_name": "Julio Domínguez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.93,
+    "fouls_total": 1,
+    "yellow_per90": 0.93,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 19.2,
+  "athlete_id": "ath-008876",
+  "person_key": "tm:265580"
 }

@@ -492,5 +492,38 @@
     "height": 175,
     "matched_name": "Sebastián Vargas",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.0,
+    "fouls_total": 32,
+    "yellow_per90": 0.22,
+    "yellow_total": 7,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.18,
+    "expected": 7.7,
+    "delta": 0.48,
+    "delta_pct": 71.7,
+    "passes90": 34.0,
+    "pass_pct": 74.8,
+    "team_p90": 33.9,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 62.1,
+    "acc_expected": 68.5,
+    "acc_delta": -6.4,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.1,
+  "athlete_id": "ath-009199",
+  "person_key": "tm:821654"
 }

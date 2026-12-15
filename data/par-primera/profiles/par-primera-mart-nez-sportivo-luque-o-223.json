@@ -492,5 +492,38 @@
     "height": 184,
     "matched_name": "Álvaro Martínez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.87,
+    "fouls_total": 10,
+    "yellow_per90": 0.17,
+    "yellow_total": 2,
+    "red_per90": 0.09,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.64,
+    "expected": 7.59,
+    "delta": 0.05,
+    "delta_pct": 53.3,
+    "passes90": 32.0,
+    "pass_pct": 74.0,
+    "team_p90": 31.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 65.9,
+    "acc_expected": 67.5,
+    "acc_delta": -1.6,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 19.93,
+  "athlete_id": "ath-008333",
+  "person_key": "tm:1016847"
 }

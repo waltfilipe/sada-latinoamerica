@@ -471,5 +471,38 @@
     "height": 175,
     "matched_name": "Amín Molinas",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.35,
+    "fouls_total": 15,
+    "yellow_per90": 0.27,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.94,
+    "expected": 6.94,
+    "delta": 2.0,
+    "delta_pct": 98.4,
+    "passes90": 50.5,
+    "pass_pct": 88.8,
+    "team_p90": 38.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 82.8,
+    "acc_expected": 78.1,
+    "acc_delta": 4.8,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 15.84,
+  "athlete_id": "ath-008503",
+  "person_key": "tm:1202811"
 }

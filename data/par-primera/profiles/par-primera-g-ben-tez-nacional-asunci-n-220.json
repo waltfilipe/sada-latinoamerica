@@ -324,5 +324,38 @@
     "height": 183,
     "matched_name": "Gastón Benítez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.5,
+    "fouls_total": 6,
+    "yellow_per90": 0.08,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.89,
+    "expected": 7.38,
+    "delta": -1.49,
+    "delta_pct": 8.7,
+    "passes90": 36.2,
+    "pass_pct": 79.5,
+    "team_p90": 33.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 58.6,
+    "acc_expected": 58.6,
+    "acc_delta": -0.0,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 20.64,
+  "athlete_id": "ath-009097",
+  "person_key": "tm:661266"
 }

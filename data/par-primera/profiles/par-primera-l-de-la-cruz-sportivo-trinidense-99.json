@@ -471,5 +471,38 @@
     "height": 178,
     "matched_name": "Luis de la Cruz",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.08,
+    "fouls_total": 25,
+    "yellow_per90": 0.26,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.12,
+    "expected": 8.02,
+    "delta": 1.1,
+    "delta_pct": 87.3,
+    "passes90": 41.5,
+    "pass_pct": 78.7,
+    "team_p90": 27.8,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": false,
+    "acc_actual": 77.7,
+    "acc_expected": 73.8,
+    "acc_delta": 4.0,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 21.54,
+  "athlete_id": "ath-008838",
+  "person_key": "tm:178402"
 }

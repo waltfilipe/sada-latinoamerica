@@ -324,5 +324,21 @@
     "height": 188,
     "matched_name": "Maximiliano Centurión",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.04,
+    "fouls_total": 3,
+    "yellow_per90": 0.35,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 24.62,
+  "athlete_id": "ath-009111",
+  "person_key": "tm:665933"
 }

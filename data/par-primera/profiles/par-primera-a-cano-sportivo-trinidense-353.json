@@ -422,5 +422,21 @@
     "height": 182,
     "matched_name": "Alan Cano",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.51,
+    "fouls_total": 5,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 20.37,
+  "athlete_id": "ath-008479",
+  "person_key": "tm:1149323"
 }

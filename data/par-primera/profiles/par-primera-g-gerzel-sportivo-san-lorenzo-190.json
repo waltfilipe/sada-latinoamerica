@@ -410,5 +410,38 @@
     "height": 172,
     "matched_name": "Gastón Gerzel",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.96,
+    "fouls_total": 28,
+    "yellow_per90": 0.21,
+    "yellow_total": 3,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.27,
+    "expected": 4.75,
+    "delta": -0.48,
+    "delta_pct": 32.8,
+    "passes90": 26.1,
+    "pass_pct": 66.4,
+    "team_p90": 27.0,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 62.3,
+    "acc_expected": 69.1,
+    "acc_delta": -6.8,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 21.71,
+  "athlete_id": "ath-009217",
+  "person_key": "tm:830479"
 }

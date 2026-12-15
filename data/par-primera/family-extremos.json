@@ -413,7 +413,40 @@
         "height": 171,
         "matched_name": "Tobías Morinigo",
         "match_score": 109.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.81,
+        "fouls_total": 61,
+        "yellow_per90": 0.24,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.48,
+        "expected": 4.47,
+        "delta": 0.01,
+        "delta_pct": 57.4,
+        "passes90": 22.0,
+        "pass_pct": 61.3,
+        "team_p90": 27.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 68.9,
+        "acc_expected": 66.4,
+        "acc_delta": 2.4,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 19.9,
+      "athlete_id": "ath-008334",
+      "person_key": "tm:1017546"
     },
     {
       "player_id": "par-primera-d-fern-ndez-guaran-34",
@@ -827,7 +860,40 @@
         "height": 171,
         "matched_name": "Diego Fernández",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.56,
+        "fouls_total": 18,
+        "yellow_per90": 0.19,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.23,
+        "expected": 4.06,
+        "delta": 1.17,
+        "delta_pct": 96.7,
+        "passes90": 25.7,
+        "pass_pct": 71.7,
+        "team_p90": 31.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 72.2,
+        "acc_expected": 72.3,
+        "acc_delta": -0.2,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.06,
+      "athlete_id": "ath-009091",
+      "person_key": "tm:661239"
     },
     {
       "player_id": "par-primera-w-b-ez-deportivo-recoleta-48",
@@ -1241,7 +1307,40 @@
         "height": null,
         "matched_name": "Wilfrido Báez",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.59,
+        "fouls_total": 47,
+        "yellow_per90": 0.24,
+        "yellow_total": 7,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 6.76,
+        "expected": 5.31,
+        "delta": 1.45,
+        "delta_pct": 100.0,
+        "passes90": 30.8,
+        "pass_pct": 68.8,
+        "team_p90": 35.4,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 74.0,
+        "acc_expected": 71.4,
+        "acc_delta": 2.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.63,
+      "athlete_id": "ath-009165",
+      "person_key": "tm:750773"
     },
     {
       "player_id": "par-primera-i-valdez-nacional-asunci-n-50",
@@ -1655,7 +1754,40 @@
         "height": 178,
         "matched_name": "Iván Valdez",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.22,
+        "fouls_total": 36,
+        "yellow_per90": 0.17,
+        "yellow_total": 5,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.48,
+        "expected": 4.5,
+        "delta": -0.02,
+        "delta_pct": 54.1,
+        "passes90": 31.5,
+        "pass_pct": 78.4,
+        "team_p90": 33.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 69.7,
+        "acc_expected": 75.6,
+        "acc_delta": -5.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.51,
+      "athlete_id": "ath-009339",
+      "person_key": "tm:982298"
     },
     {
       "player_id": "par-primera-o-gaona-lugo-nacional-asunci-n-68",
@@ -2069,7 +2201,40 @@
         "height": 178,
         "matched_name": "Orlando Gaona Lugo",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.34,
+        "fouls_total": 36,
+        "yellow_per90": 0.04,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.33,
+        "expected": 4.43,
+        "delta": -0.1,
+        "delta_pct": 50.8,
+        "passes90": 26.0,
+        "pass_pct": 68.4,
+        "team_p90": 33.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 62.1,
+        "acc_expected": 70.2,
+        "acc_delta": -8.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.8,
+      "athlete_id": "ath-008652",
+      "person_key": "tm:142463"
     },
     {
       "player_id": "par-primera-t-rayer-sportivo-trinidense-80",
@@ -2483,7 +2648,40 @@
         "height": null,
         "matched_name": "Tomás Rayer",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.41,
+        "fouls_total": 35,
+        "yellow_per90": 0.16,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.46,
+        "expected": 2.88,
+        "delta": 0.58,
+        "delta_pct": 77.0,
+        "passes90": 22.3,
+        "pass_pct": 77.3,
+        "team_p90": 27.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 67.4,
+        "acc_expected": 74.6,
+        "acc_delta": -7.2,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.45,
+      "athlete_id": "ath-008373",
+      "person_key": "tm:1038592"
     },
     {
       "player_id": "par-primera-a-g-mez-2-de-mayo-85",
@@ -2897,7 +3095,40 @@
         "height": 174,
         "matched_name": "Alan Gómez",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.95,
+        "fouls_total": 23,
+        "yellow_per90": 0.17,
+        "yellow_total": 4,
+        "red_per90": 0.04,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.43,
+        "expected": 3.6,
+        "delta": -0.17,
+        "delta_pct": 47.5,
+        "passes90": 25.9,
+        "pass_pct": 76.3,
+        "team_p90": 34.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 74.7,
+        "acc_expected": 74.1,
+        "acc_delta": 0.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.35,
+      "athlete_id": "ath-008429",
+      "person_key": "tm:1108134"
     },
     {
       "player_id": "par-primera-i-aliseda-cerro-porte-o-91",
@@ -3311,7 +3542,40 @@
         "height": 168,
         "matched_name": "Ignacio Aliseda",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.42,
+        "fouls_total": 10,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.24,
+        "expected": 3.07,
+        "delta": 0.17,
+        "delta_pct": 59.0,
+        "passes90": 25.2,
+        "pass_pct": 79.8,
+        "team_p90": 36.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 75.3,
+        "acc_expected": 75.9,
+        "acc_delta": -0.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.01,
+      "athlete_id": "ath-009058",
+      "person_key": "tm:604616"
     },
     {
       "player_id": "par-primera-d-rodr-guez-cerro-porte-o-102",
@@ -3725,7 +3989,40 @@
         "height": 176,
         "matched_name": "Derlis Rodríguez",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.85,
+        "fouls_total": 42,
+        "yellow_per90": 0.35,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.09,
+        "expected": 4.35,
+        "delta": -0.26,
+        "delta_pct": 42.6,
+        "passes90": 25.6,
+        "pass_pct": 68.2,
+        "team_p90": 36.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 76.3,
+        "acc_expected": 70.0,
+        "acc_delta": 6.4,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.73,
+      "athlete_id": "ath-008970",
+      "person_key": "tm:436378"
     },
     {
       "player_id": "par-primera-j-colm-n-nacional-asunci-n-103",
@@ -4139,7 +4436,40 @@
         "height": 170,
         "matched_name": "Josué Colmán",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.4,
+        "fouls_total": 9,
+        "yellow_per90": 0.13,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.57,
+        "expected": 4.32,
+        "delta": 0.25,
+        "delta_pct": 65.6,
+        "passes90": 29.4,
+        "pass_pct": 76.1,
+        "team_p90": 33.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 76.9,
+        "acc_expected": 74.4,
+        "acc_delta": 2.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.11,
+      "athlete_id": "ath-008943",
+      "person_key": "tm:401726"
     },
     {
       "player_id": "par-primera-f-cardozo-olimpia-116",
@@ -4553,7 +4883,40 @@
         "height": 173,
         "matched_name": "Fernando Cardozo",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.71,
+        "fouls_total": 36,
+        "yellow_per90": 0.24,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 7.43,
+        "expected": 6.44,
+        "delta": 0.99,
+        "delta_pct": 90.2,
+        "passes90": 40.8,
+        "pass_pct": 76.8,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 72.4,
+        "acc_expected": 75.9,
+        "acc_delta": -3.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.89,
+      "athlete_id": "ath-009002",
+      "person_key": "tm:491598"
     },
     {
       "player_id": "par-primera-l-comas-sportivo-luque-o-120",
@@ -4967,7 +5330,40 @@
         "height": 172,
         "matched_name": "Lautaro Comas",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.69,
+        "fouls_total": 14,
+        "yellow_per90": 0.15,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.73,
+        "expected": 3.19,
+        "delta": 0.54,
+        "delta_pct": 73.8,
+        "passes90": 19.9,
+        "pass_pct": 69.1,
+        "team_p90": 31.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 79.0,
+        "acc_expected": 70.4,
+        "acc_delta": 8.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.79,
+      "athlete_id": "ath-008879",
+      "person_key": "tm:267734"
     },
     {
       "player_id": "par-primera-f-vera-sportivo-ameliano-121",
@@ -5381,7 +5777,40 @@
         "height": 179,
         "matched_name": "Fredy Vera",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.39,
+        "fouls_total": 8,
+        "yellow_per90": 0.1,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.35,
+        "expected": 4.21,
+        "delta": 1.14,
+        "delta_pct": 95.1,
+        "passes90": 22.2,
+        "pass_pct": 63.0,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 73.4,
+        "acc_expected": 67.7,
+        "acc_delta": 5.7,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 21.25,
+      "athlete_id": "ath-009179",
+      "person_key": "tm:766145"
     },
     {
       "player_id": "par-primera-ruiz-sportivo-luque-o-123",
@@ -5795,7 +6224,40 @@
         "height": 168,
         "matched_name": "Óscar Ruiz",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.25,
+        "fouls_total": 5,
+        "yellow_per90": 0.15,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.04,
+        "expected": 3.31,
+        "delta": 0.73,
+        "delta_pct": 80.3,
+        "passes90": 26.7,
+        "pass_pct": 81.0,
+        "team_p90": 31.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 79.3,
+        "acc_expected": 76.9,
+        "acc_delta": 2.4,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.14,
+      "athlete_id": "ath-008912",
+      "person_key": "tm:336390"
     },
     {
       "player_id": "par-primera-r-ben-tez-olimpia-131",
@@ -6209,7 +6671,40 @@
         "height": 170,
         "matched_name": "Romeo Benítez",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.96,
+        "fouls_total": 19,
+        "yellow_per90": 0.3,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.8,
+        "expected": 5.02,
+        "delta": -0.22,
+        "delta_pct": 44.3,
+        "passes90": 29.2,
+        "pass_pct": 68.6,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 72.6,
+        "acc_expected": 70.5,
+        "acc_delta": 2.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.11,
+      "athlete_id": "ath-009320",
+      "person_key": "tm:978951"
     },
     {
       "player_id": "par-primera-l-ayala-sportivo-ameliano-132",
@@ -6623,7 +7118,40 @@
         "height": null,
         "matched_name": "Luis Ayala",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.25,
+        "fouls_total": 5,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 6.36,
+        "expected": 5.47,
+        "delta": 0.89,
+        "delta_pct": 85.2,
+        "passes90": 36.3,
+        "pass_pct": 77.8,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 74.6,
+        "acc_expected": 76.0,
+        "acc_delta": -1.4,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.6,
+      "athlete_id": "ath-008557",
+      "person_key": "tm:1290997"
     },
     {
       "player_id": "par-primera-s-fretes-rubio-140",
@@ -7037,7 +7565,40 @@
         "height": null,
         "matched_name": "Sergio Fretes",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.2,
+        "fouls_total": 23,
+        "yellow_per90": 0.37,
+        "yellow_total": 7,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.84,
+        "expected": 5.38,
+        "delta": 0.46,
+        "delta_pct": 72.1,
+        "passes90": 31.9,
+        "pass_pct": 71.2,
+        "team_p90": 28.6,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 75.9,
+        "acc_expected": 72.3,
+        "acc_delta": 3.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.04,
+      "athlete_id": "ath-009072",
+      "person_key": "tm:647326"
     },
     {
       "player_id": "par-primera-i-franco-club-libertad-142",
@@ -7451,7 +8012,40 @@
         "height": 165,
         "matched_name": "Iván Franco",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.96,
+        "fouls_total": 18,
+        "yellow_per90": 0.16,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.83,
+        "expected": 5.34,
+        "delta": -0.51,
+        "delta_pct": 31.1,
+        "passes90": 37.3,
+        "pass_pct": 80.5,
+        "team_p90": 38.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 71.4,
+        "acc_expected": 76.9,
+        "acc_delta": -5.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.92,
+      "athlete_id": "ath-009042",
+      "person_key": "tm:573409"
     },
     {
       "player_id": "par-primera-p-delvalle-2-de-mayo-144",
@@ -7865,7 +8459,40 @@
         "height": 172,
         "matched_name": "Pedro Delvalle",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.43,
+        "fouls_total": 8,
+        "yellow_per90": 0.05,
+        "yellow_total": 1,
+        "red_per90": 0.05,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.25,
+        "expected": 3.81,
+        "delta": 0.44,
+        "delta_pct": 68.9,
+        "passes90": 24.0,
+        "pass_pct": 70.6,
+        "team_p90": 34.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 81.0,
+        "acc_expected": 71.4,
+        "acc_delta": 9.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.93,
+      "athlete_id": "ath-008902",
+      "person_key": "tm:312545"
     },
     {
       "player_id": "par-primera-m-ojeda-sportivo-luque-o-147",
@@ -8279,7 +8906,40 @@
         "height": null,
         "matched_name": "Marcelo Ojeda",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.78,
+        "fouls_total": 14,
+        "yellow_per90": 0.06,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.1,
+        "expected": 5.21,
+        "delta": -0.11,
+        "delta_pct": 49.2,
+        "passes90": 33.0,
+        "pass_pct": 74.5,
+        "team_p90": 31.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 70.3,
+        "acc_expected": 73.8,
+        "acc_delta": -3.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.26,
+      "athlete_id": "ath-008529",
+      "person_key": "tm:1249399"
     },
     {
       "player_id": "par-primera-n-man-sportivo-trinidense-153",
@@ -8693,7 +9353,40 @@
         "height": 178,
         "matched_name": "Nicolás Maná",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.82,
+        "fouls_total": 14,
+        "yellow_per90": 0.29,
+        "yellow_total": 5,
+        "red_per90": 0.06,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.71,
+        "expected": 4.67,
+        "delta": 1.04,
+        "delta_pct": 91.8,
+        "passes90": 27.6,
+        "pass_pct": 70.0,
+        "team_p90": 27.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 74.5,
+        "acc_expected": 71.6,
+        "acc_delta": 2.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.5,
+      "athlete_id": "ath-008890",
+      "person_key": "tm:282631"
     },
     {
       "player_id": "par-primera-m-klimowicz-cerro-porte-o-165",
@@ -9107,7 +9800,40 @@
         "height": 181,
         "matched_name": "Mateo Klimowicz",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.68,
+        "fouls_total": 11,
+        "yellow_per90": 0.06,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.81,
+        "expected": 4.1,
+        "delta": -0.29,
+        "delta_pct": 41.0,
+        "passes90": 29.2,
+        "pass_pct": 77.5,
+        "team_p90": 36.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 83.9,
+        "acc_expected": 74.9,
+        "acc_delta": 9.0,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.3,
+      "athlete_id": "ath-009021",
+      "person_key": "tm:540302"
     },
     {
       "player_id": "par-primera-a-galeano-duarte-sportivo-san-lorenzo-172",
@@ -9521,7 +10247,39 @@
         "height": 175,
         "matched_name": "Axel Galeano",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.44,
+        "fouls_total": 7,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.7,
+        "expected": 3.41,
+        "delta": 0.29,
+        "delta_pct": 67.2,
+        "passes90": 23.3,
+        "pass_pct": 74.1,
+        "team_p90": 27.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 72.9,
+        "acc_expected": 73.0,
+        "acc_delta": -0.2,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008663",
+      "person_key": "tm:1446733"
     },
     {
       "player_id": "par-primera-e-alfonso-rubio-174",
@@ -9935,7 +10693,40 @@
         "height": 172,
         "matched_name": "Elías Alfonso",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.94,
+        "fouls_total": 15,
+        "yellow_per90": 0.19,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.4,
+        "expected": 5.16,
+        "delta": -0.76,
+        "delta_pct": 16.4,
+        "passes90": 31.2,
+        "pass_pct": 72.0,
+        "team_p90": 28.6,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 82.9,
+        "acc_expected": 72.2,
+        "acc_delta": 10.7,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.57,
+      "athlete_id": "ath-009086",
+      "person_key": "tm:660865"
     },
     {
       "player_id": "par-primera-c-dom-nguez-cerro-porte-o-179",
@@ -10349,7 +11140,40 @@
         "height": 177,
         "matched_name": "Cecilio Domínguez",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.91,
+        "fouls_total": 14,
+        "yellow_per90": 0.26,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.42,
+        "expected": 4.85,
+        "delta": 0.57,
+        "delta_pct": 75.4,
+        "passes90": 29.0,
+        "pass_pct": 69.9,
+        "team_p90": 36.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 81.9,
+        "acc_expected": 71.4,
+        "acc_delta": 10.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 19.12,
+      "athlete_id": "ath-008882",
+      "person_key": "tm:273012"
     },
     {
       "player_id": "par-primera-r-lezcano-olimpia-181",
@@ -10763,7 +11587,40 @@
         "height": 178,
         "matched_name": "Rubén Lezcano",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.53,
+        "fouls_total": 8,
+        "yellow_per90": 0.07,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.43,
+        "expected": 3.98,
+        "delta": -0.55,
+        "delta_pct": 26.2,
+        "passes90": 31.4,
+        "pass_pct": 82.8,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 80.8,
+        "acc_expected": 77.6,
+        "acc_delta": 3.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.18,
+      "athlete_id": "ath-008376",
+      "person_key": "tm:1039533"
     },
     {
       "player_id": "par-primera-g-gerzel-sportivo-san-lorenzo-190",
@@ -11177,7 +12034,40 @@
         "height": 172,
         "matched_name": "Gastón Gerzel",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.96,
+        "fouls_total": 28,
+        "yellow_per90": 0.21,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.27,
+        "expected": 4.75,
+        "delta": -0.48,
+        "delta_pct": 32.8,
+        "passes90": 26.1,
+        "pass_pct": 66.4,
+        "team_p90": 27.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 62.3,
+        "acc_expected": 69.1,
+        "acc_delta": -6.8,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 21.71,
+      "athlete_id": "ath-009217",
+      "person_key": "tm:830479"
     },
     {
       "player_id": "par-primera-m-a-asco-guaran-193",
@@ -11591,7 +12481,40 @@
         "height": 174,
         "matched_name": "Maximiliano Añasco",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.2,
+        "fouls_total": 17,
+        "yellow_per90": 0.21,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.4,
+        "expected": 3.71,
+        "delta": -0.31,
+        "delta_pct": 39.3,
+        "passes90": 25.4,
+        "pass_pct": 74.7,
+        "team_p90": 31.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 68.8,
+        "acc_expected": 73.2,
+        "acc_delta": -4.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.94,
+      "athlete_id": "ath-004073",
+      "person_key": "ss:1466258"
     },
     {
       "player_id": "par-primera-j-iturbe-cerro-porte-o-195",
@@ -12005,7 +12928,40 @@
         "height": 173,
         "matched_name": "Juan Iturbe",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.73,
+        "fouls_total": 10,
+        "yellow_per90": 0.29,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.85,
+        "expected": 3.4,
+        "delta": 0.45,
+        "delta_pct": 70.5,
+        "passes90": 23.1,
+        "pass_pct": 72.6,
+        "team_p90": 36.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 69.8,
+        "acc_expected": 72.3,
+        "acc_delta": -2.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 19.64,
+      "athlete_id": "ath-009193",
+      "person_key": "tm:81455"
     },
     {
       "player_id": "par-primera-l-abreu-sportivo-trinidense-197",
@@ -12419,7 +13375,40 @@
         "height": 184,
         "matched_name": "Luis Abreu",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.18,
+        "fouls_total": 16,
+        "yellow_per90": 0.22,
+        "yellow_total": 3,
+        "red_per90": 0.07,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.05,
+        "expected": 4.42,
+        "delta": -0.37,
+        "delta_pct": 36.1,
+        "passes90": 27.6,
+        "pass_pct": 72.5,
+        "team_p90": 27.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 81.8,
+        "acc_expected": 72.3,
+        "acc_delta": 9.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.93,
+      "athlete_id": "ath-008520",
+      "person_key": "tm:1239954"
     },
     {
       "player_id": "par-primera-r-villalba-club-libertad-198",
@@ -12833,7 +13822,40 @@
         "height": 173,
         "matched_name": "Rodrigo Villalba",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.55,
+        "fouls_total": 21,
+        "yellow_per90": 0.07,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.4,
+        "expected": 4.47,
+        "delta": -1.07,
+        "delta_pct": 1.6,
+        "passes90": 28.6,
+        "pass_pct": 72.3,
+        "team_p90": 38.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 73.9,
+        "acc_expected": 72.0,
+        "acc_delta": 1.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.48,
+      "athlete_id": "ath-008360",
+      "person_key": "tm:1034801"
     },
     {
       "player_id": "par-primera-kevin-ferreira-sportivo-san-lorenzo-202",
@@ -13245,7 +14267,40 @@
         "profile_url": "https://www.transfermarkt.com.br/kevin-ferreira/profil/spieler/1508579",
         "foot": "Destro",
         "height": 170
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.98,
+        "fouls_total": 13,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.01,
+        "expected": 3.82,
+        "delta": -0.81,
+        "delta_pct": 11.5,
+        "passes90": 19.9,
+        "pass_pct": 63.6,
+        "team_p90": 27.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 65.0,
+        "acc_expected": 67.1,
+        "acc_delta": -2.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.57,
+      "athlete_id": "ath-008761",
+      "person_key": "tm:1508579"
     },
     {
       "player_id": "par-primera-v-cespedes-guaran-204",
@@ -13659,7 +14714,40 @@
         "height": 176,
         "matched_name": "Víctor Céspedes",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.06,
+        "fouls_total": 14,
+        "yellow_per90": 0.15,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.28,
+        "expected": 2.13,
+        "delta": 0.15,
+        "delta_pct": 59.0,
+        "passes90": 17.5,
+        "pass_pct": 74.8,
+        "team_p90": 31.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 76.7,
+        "acc_expected": 72.9,
+        "acc_delta": 3.8,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.3,
+      "athlete_id": "ath-009185",
+      "person_key": "tm:798004"
     },
     {
       "player_id": "par-primera-b-ferreira-ben-tez-deportivo-recoleta-211",
@@ -14073,7 +15161,40 @@
         "height": 178,
         "matched_name": "Brahian Ferreira",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.19,
+        "fouls_total": 15,
+        "yellow_per90": 0.16,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.77,
+        "expected": 5.43,
+        "delta": -0.66,
+        "delta_pct": 23.0,
+        "passes90": 27.7,
+        "pass_pct": 61.9,
+        "team_p90": 35.4,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 65.0,
+        "acc_expected": 66.9,
+        "acc_delta": -1.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 20.77,
+      "athlete_id": "ath-008598",
+      "person_key": "tm:1369132"
     },
     {
       "player_id": "par-primera-j-ramos-benitez-sportivo-luque-o-213",
@@ -14487,7 +15608,40 @@
         "height": null,
         "matched_name": "Jonathan Ramos",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.44,
+        "fouls_total": 18,
+        "yellow_per90": 0.24,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.21,
+        "expected": 3.94,
+        "delta": -0.73,
+        "delta_pct": 19.7,
+        "passes90": 22.3,
+        "pass_pct": 66.5,
+        "team_p90": 31.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 62.5,
+        "acc_expected": 68.8,
+        "acc_delta": -6.3,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 21.26,
+      "athlete_id": "ath-008612",
+      "person_key": "tm:1375809"
     },
     {
       "player_id": "par-primera-p-zarza-olimpia-214",
@@ -14901,7 +16055,40 @@
         "height": 167,
         "matched_name": "Pedro Zarza",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.04,
+        "fouls_total": 13,
+        "yellow_per90": 0.08,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.54,
+        "expected": 2.8,
+        "delta": 0.74,
+        "delta_pct": 83.6,
+        "passes90": 18.2,
+        "pass_pct": 69.2,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 70.5,
+        "acc_expected": 70.3,
+        "acc_delta": 0.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 21.88,
+      "athlete_id": "ath-008553",
+      "person_key": "tm:1284465"
     },
     {
       "player_id": "par-primera-l-montiel-rodr-guez-rubio-215",
@@ -15301,7 +16488,40 @@
           "ruptura": 6.3
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.05,
+        "fouls_total": 13,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.03,
+        "expected": 2.94,
+        "delta": 1.09,
+        "delta_pct": 93.4,
+        "passes90": 20.7,
+        "pass_pct": 73.5,
+        "team_p90": 28.6,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 70.0,
+        "acc_expected": 72.9,
+        "acc_delta": -2.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.81,
+      "athlete_id": "ath-008225",
+      "person_key": "row:par-primera/2026/par-primera-l-montiel-rodr-guez-rubio-215"
     },
     {
       "player_id": "par-primera-f-alfonso-olimpia-216",
@@ -15715,7 +16935,40 @@
         "height": 165,
         "matched_name": "Franco Alfonso",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.37,
+        "fouls_total": 17,
+        "yellow_per90": 0.32,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.04,
+        "expected": 4.07,
+        "delta": -0.03,
+        "delta_pct": 52.5,
+        "passes90": 31.1,
+        "pass_pct": 81.3,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 74.0,
+        "acc_expected": 77.0,
+        "acc_delta": -3.0,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.87,
+      "athlete_id": "ath-009353",
+      "person_key": "tm:988412"
     },
     {
       "player_id": "par-primera-e-torales-sportivo-ameliano-221",
@@ -16129,7 +17382,40 @@
         "height": 169,
         "matched_name": "Édgar Páez",
         "match_score": 104.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.35,
+        "fouls_total": 16,
+        "yellow_per90": 0.08,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.13,
+        "expected": 3.37,
+        "delta": -0.24,
+        "delta_pct": 42.6,
+        "passes90": 26.1,
+        "pass_pct": 78.6,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 70.3,
+        "acc_expected": 75.3,
+        "acc_delta": -5.0,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.39,
+      "athlete_id": "ath-008490",
+      "person_key": "tm:1153762"
     },
     {
       "player_id": "par-primera-s-d-az-sportivo-luque-o-224",
@@ -16529,7 +17815,39 @@
           "ruptura": 6.0
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.31,
+        "fouls_total": 15,
+        "yellow_per90": 0.09,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.14,
+        "expected": 6.06,
+        "delta": -0.92,
+        "delta_pct": 6.6,
+        "passes90": 44.7,
+        "pass_pct": 88.7,
+        "team_p90": 31.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 76.3,
+        "acc_expected": 81.5,
+        "acc_delta": -5.2,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008249",
+      "person_key": "row:par-primera/2026/par-primera-s-d-az-sportivo-luque-o-224"
     },
     {
       "player_id": "par-primera-h-l-pez-gayoso-deportivo-recoleta-227",
@@ -16943,7 +18261,40 @@
         "height": null,
         "matched_name": "Hector López",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.79,
+        "fouls_total": 9,
+        "yellow_per90": 0.18,
+        "yellow_total": 2,
+        "red_per90": 0.09,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.22,
+        "expected": 4.86,
+        "delta": -0.64,
+        "delta_pct": 24.6,
+        "passes90": 31.5,
+        "pass_pct": 74.6,
+        "team_p90": 35.4,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 58.3,
+        "acc_expected": 73.5,
+        "acc_delta": -15.2,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.46,
+      "athlete_id": "ath-008638",
+      "person_key": "tm:1400055"
     },
     {
       "player_id": "par-primera-l-ortiz-sportivo-ameliano-228",
@@ -17357,7 +18708,40 @@
         "height": 167,
         "matched_name": "Luis Ortíz",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.89,
+        "fouls_total": 10,
+        "yellow_per90": 0.27,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.31,
+        "expected": 3.29,
+        "delta": -0.98,
+        "delta_pct": 3.3,
+        "passes90": 20.8,
+        "pass_pct": 69.4,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 88.5,
+        "acc_expected": 69.9,
+        "acc_delta": 18.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.82,
+      "athlete_id": "ath-009116",
+      "person_key": "tm:670967"
     },
     {
       "player_id": "par-primera-m-fern-ndez-club-libertad-239",
@@ -17771,7 +19155,40 @@
         "height": 178,
         "matched_name": "Marcelo Fernández",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.75,
+        "fouls_total": 8,
+        "yellow_per90": 0.09,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.68,
+        "expected": 4.49,
+        "delta": 0.19,
+        "delta_pct": 62.3,
+        "passes90": 27.9,
+        "pass_pct": 70.8,
+        "team_p90": 38.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 80.0,
+        "acc_expected": 71.6,
+        "acc_delta": 8.4,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.59,
+      "athlete_id": "ath-009270",
+      "person_key": "tm:909925"
     },
     {
       "player_id": "par-primera-c-arr-a-guaran-250",
@@ -18185,7 +19602,40 @@
         "height": 172,
         "matched_name": "Carlos Arrúa",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.25,
+        "fouls_total": 12,
+        "yellow_per90": 0.42,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 6.06,
+        "expected": 6.12,
+        "delta": -0.06,
+        "delta_pct": 52.5,
+        "passes90": 40.8,
+        "pass_pct": 80.5,
+        "team_p90": 31.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 79.3,
+        "acc_expected": 77.4,
+        "acc_delta": 1.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.3,
+      "athlete_id": "ath-009088",
+      "person_key": "tm:660894"
     },
     {
       "player_id": "par-primera-k-pereira-sportivo-luque-o-252",
@@ -18599,7 +20049,40 @@
         "height": 176,
         "matched_name": "Kevin Pereira",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.28,
+        "fouls_total": 12,
+        "yellow_per90": 0.11,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 1.91,
+        "expected": 2.72,
+        "delta": -0.81,
+        "delta_pct": 13.1,
+        "passes90": 21.4,
+        "pass_pct": 76.6,
+        "team_p90": 31.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 77.8,
+        "acc_expected": 73.7,
+        "acc_delta": 4.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.91,
+      "athlete_id": "ath-009251",
+      "person_key": "tm:878394"
     },
     {
       "player_id": "par-primera-p-coronel-guaran-257",
@@ -19013,7 +20496,40 @@
         "height": null,
         "matched_name": "Patricio Coronel",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 2.0,
+        "fouls_total": 18,
+        "yellow_per90": 0.22,
+        "yellow_total": 2,
+        "red_per90": 0.11,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.78,
+        "expected": 3.64,
+        "delta": -0.86,
+        "delta_pct": 8.2,
+        "passes90": 20.0,
+        "pass_pct": 65.0,
+        "team_p90": 31.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 52.0,
+        "acc_expected": 67.8,
+        "acc_delta": -15.8,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 19.91,
+      "athlete_id": "ath-008500",
+      "person_key": "tm:1192627"
     },
     {
       "player_id": "par-primera-m-shupp-astigarraga-deportivo-recoleta-259",
@@ -19427,7 +20943,40 @@
         "height": null,
         "matched_name": "Manuel Schupp",
         "match_score": 87.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.23,
+        "fouls_total": 11,
+        "yellow_per90": 0.11,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.92,
+        "expected": 2.72,
+        "delta": 0.2,
+        "delta_pct": 63.9,
+        "passes90": 21.2,
+        "pass_pct": 75.7,
+        "team_p90": 35.4,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 65.4,
+        "acc_expected": 73.6,
+        "acc_delta": -8.2,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.89,
+      "athlete_id": "ath-008599",
+      "person_key": "tm:1369133"
     },
     {
       "player_id": "par-primera-m-moya-2-de-mayo-260",
@@ -19841,7 +21390,40 @@
         "height": 169,
         "matched_name": "Matías Moya",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.79,
+        "fouls_total": 7,
+        "yellow_per90": 0.34,
+        "yellow_total": 3,
+        "red_per90": 0.11,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.29,
+        "expected": 5.12,
+        "delta": -0.83,
+        "delta_pct": 9.8,
+        "passes90": 33.8,
+        "pass_pct": 76.7,
+        "team_p90": 34.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 84.2,
+        "acc_expected": 74.6,
+        "acc_delta": 9.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.15,
+      "athlete_id": "ath-008987",
+      "person_key": "tm:476616"
     },
     {
       "player_id": "par-primera-s-aranda-marin-sportivo-ameliano-263",
@@ -20241,7 +21823,40 @@
           "ruptura": 6.7
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 2.33,
+        "fouls_total": 20,
+        "yellow_per90": 0.35,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 1.75,
+        "expected": 2.52,
+        "delta": -0.77,
+        "delta_pct": 14.8,
+        "passes90": 18.2,
+        "pass_pct": 71.8,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 60.0,
+        "acc_expected": 71.0,
+        "acc_delta": -11.0,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.73,
+      "athlete_id": "ath-008246",
+      "person_key": "row:par-primera/2026/par-primera-s-aranda-marin-sportivo-ameliano-263"
     },
     {
       "player_id": "par-primera-i-leguizam-n-olimpia-264",
@@ -20655,7 +22270,40 @@
         "height": 175,
         "matched_name": "Iván Leguizamón",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 2.22,
+        "fouls_total": 19,
+        "yellow_per90": 0.12,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.69,
+        "expected": 3.44,
+        "delta": -0.75,
+        "delta_pct": 18.0,
+        "passes90": 27.0,
+        "pass_pct": 79.7,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 87.0,
+        "acc_expected": 75.6,
+        "acc_delta": 11.3,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.27,
+      "athlete_id": "ath-009305",
+      "person_key": "tm:959248"
     },
     {
       "player_id": "par-primera-j-noguera-deportivo-recoleta-267",
@@ -21055,7 +22703,39 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.73,
+        "fouls_total": 6,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 6.73,
+        "expected": 5.97,
+        "delta": 0.76,
+        "delta_pct": 85.2,
+        "passes90": 38.2,
+        "pass_pct": 76.6,
+        "team_p90": 35.4,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 70.9,
+        "acc_expected": 75.6,
+        "acc_delta": -4.6,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008211",
+      "person_key": "row:par-primera/2026/par-primera-j-noguera-deportivo-recoleta-267"
     },
     {
       "player_id": "par-primera-j-gim-nez-rubio-271",
@@ -21455,7 +23135,39 @@
           "ruptura": 6.7
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.77,
+        "fouls_total": 6,
+        "yellow_per90": 0.13,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.95,
+        "expected": 3.3,
+        "delta": -0.35,
+        "delta_pct": 37.7,
+        "passes90": 22.1,
+        "pass_pct": 72.7,
+        "team_p90": 28.6,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 73.9,
+        "acc_expected": 72.0,
+        "acc_delta": 1.9,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008209",
+      "person_key": "row:par-primera/2026/par-primera-j-gim-nez-rubio-271"
     },
     {
       "player_id": "par-primera-o-alfonso-dure-rubio-272",
@@ -21869,7 +23581,40 @@
         "height": 179,
         "matched_name": "Octavio Alfonso",
         "match_score": 88.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.38,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.49,
+        "expected": 5.08,
+        "delta": -0.59,
+        "delta_pct": 26.2,
+        "passes90": 29.5,
+        "pass_pct": 69.6,
+        "team_p90": 28.6,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 71.4,
+        "acc_expected": 70.9,
+        "acc_delta": 0.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.0,
+      "athlete_id": "ath-008538",
+      "person_key": "tm:1255612"
     },
     {
       "player_id": "par-primera-r-amarilla-sportivo-san-lorenzo-277",
@@ -22269,7 +24014,40 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.79,
+        "fouls_total": 6,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.51,
+        "expected": 3.47,
+        "delta": -0.96,
+        "delta_pct": 4.9,
+        "passes90": 20.9,
+        "pass_pct": 69.0,
+        "team_p90": 27.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 47.4,
+        "acc_expected": 69.8,
+        "acc_delta": -22.5,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.92,
+      "athlete_id": "ath-008240",
+      "person_key": "row:par-primera/2026/par-primera-r-amarilla-sportivo-san-lorenzo-277"
     },
     {
       "player_id": "par-primera-a-samudio-nacional-asunci-n-279",
@@ -22683,7 +24461,40 @@
         "height": 171,
         "matched_name": "Alejandro Samudio",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.46,
+        "fouls_total": 11,
+        "yellow_per90": 0.13,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.12,
+        "expected": 3.47,
+        "delta": 0.65,
+        "delta_pct": 80.3,
+        "passes90": 21.3,
+        "pass_pct": 68.8,
+        "team_p90": 33.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 74.2,
+        "acc_expected": 70.3,
+        "acc_delta": 3.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.83,
+      "athlete_id": "ath-009160",
+      "person_key": "tm:748791"
     },
     {
       "player_id": "par-primera-m-gonz-lez-2-de-mayo-284",
@@ -23097,7 +24908,40 @@
         "height": 171,
         "matched_name": "Marcelo González",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.38,
+        "fouls_total": 10,
+        "yellow_per90": 0.42,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.88,
+        "expected": 2.94,
+        "delta": 0.94,
+        "delta_pct": 86.9,
+        "passes90": 23.0,
+        "pass_pct": 77.1,
+        "team_p90": 34.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 78.6,
+        "acc_expected": 74.7,
+        "acc_delta": 3.8,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.56,
+      "athlete_id": "ath-008899",
+      "person_key": "tm:312516"
     },
     {
       "player_id": "par-primera-j-s-nchez-guaran-290",
@@ -23497,7 +25341,39 @@
           "ruptura": 5.7
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.85,
+        "fouls_total": 6,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.14,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.98,
+        "expected": 3.7,
+        "delta": 1.28,
+        "delta_pct": 98.4,
+        "passes90": 27.6,
+        "pass_pct": 78.9,
+        "team_p90": 31.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 68.6,
+        "acc_expected": 76.1,
+        "acc_delta": -7.5,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008213",
+      "person_key": "row:par-primera/2026/par-primera-j-s-nchez-guaran-290"
     },
     {
       "player_id": "par-primera-t-portillo-2-de-mayo-292",
@@ -23911,7 +25787,40 @@
         "height": 175,
         "matched_name": "Tobias Portillo",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.44,
+        "fouls_total": 3,
+        "yellow_per90": 0.15,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.97,
+        "expected": 5.33,
+        "delta": 0.64,
+        "delta_pct": 78.7,
+        "passes90": 32.2,
+        "pass_pct": 71.5,
+        "team_p90": 34.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 63.4,
+        "acc_expected": 72.5,
+        "acc_delta": -9.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.14,
+      "athlete_id": "ath-008328",
+      "person_key": "tm:1005890"
     },
     {
       "player_id": "par-primera-h-fern-ndez-club-libertad-293",
@@ -24325,7 +26234,40 @@
         "height": 172,
         "matched_name": "Hugo Fernández",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.03,
+        "fouls_total": 7,
+        "yellow_per90": 0.15,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.43,
+        "expected": 4.96,
+        "delta": -0.53,
+        "delta_pct": 29.5,
+        "passes90": 35.3,
+        "pass_pct": 80.3,
+        "team_p90": 38.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 76.7,
+        "acc_expected": 76.7,
+        "acc_delta": -0.0,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.42,
+      "athlete_id": "ath-009085",
+      "person_key": "tm:660853"
     },
     {
       "player_id": "par-primera-r-redes-olimpia-294",
@@ -24725,7 +26667,40 @@
           "ruptura": 6.7
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.89,
+        "fouls_total": 6,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.87,
+        "expected": 4.54,
+        "delta": -0.67,
+        "delta_pct": 21.3,
+        "passes90": 27.1,
+        "pass_pct": 69.2,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 65.4,
+        "acc_expected": 70.5,
+        "acc_delta": -5.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.31,
+      "athlete_id": "ath-008245",
+      "person_key": "row:par-primera/2026/par-primera-r-redes-olimpia-294"
     },
     {
       "player_id": "par-primera-h-riquelme-barrios-2-de-mayo-296",
@@ -25139,7 +27114,40 @@
         "height": 169,
         "matched_name": "Henry Riquelme",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.45,
+        "fouls_total": 3,
+        "yellow_per90": 0.15,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.4,
+        "expected": 2.81,
+        "delta": -0.41,
+        "delta_pct": 34.4,
+        "passes90": 22.4,
+        "pass_pct": 77.2,
+        "team_p90": 34.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": false,
+        "acc_actual": 87.5,
+        "acc_expected": 74.2,
+        "acc_delta": 13.3,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.77,
+      "athlete_id": "ath-008650",
+      "person_key": "tm:1423887"
     },
     {
       "player_id": "par-primera-a-leg-izam-n-rubio-297",
@@ -25539,7 +27547,39 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.37,
+        "fouls_total": 9,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.19,
+        "expected": 4.24,
+        "delta": -1.05,
+        "delta_pct": 1.6,
+        "passes90": 17.5,
+        "pass_pct": 54.8,
+        "team_p90": 28.6,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 66.7,
+        "acc_expected": 62.4,
+        "acc_delta": 4.2,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008156",
+      "person_key": "row:par-primera/2026/par-primera-a-leg-izam-n-rubio-297"
     },
     {
       "player_id": "par-primera-j-falcon-deportivo-recoleta-298",
@@ -25939,7 +27979,40 @@
           "ruptura": 6.6
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.91,
+        "fouls_total": 6,
+        "yellow_per90": 0.15,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 1.98,
+        "expected": 2.73,
+        "delta": -0.75,
+        "delta_pct": 16.4,
+        "passes90": 18.3,
+        "pass_pct": 70.0,
+        "team_p90": 35.4,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 61.5,
+        "acc_expected": 70.2,
+        "acc_delta": -8.6,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 14.77,
+      "athlete_id": "ath-008207",
+      "person_key": "row:par-primera/2026/par-primera-j-falcon-deportivo-recoleta-298"
     },
     {
       "player_id": "par-primera-a-serv-an-sportivo-ameliano-301",
@@ -26353,7 +28426,40 @@
         "height": null,
         "matched_name": "Alex Servían",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.41,
+        "fouls_total": 9,
+        "yellow_per90": 0.31,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.28,
+        "expected": 2.44,
+        "delta": 0.84,
+        "delta_pct": 85.2,
+        "passes90": 19.7,
+        "pass_pct": 75.4,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 52.4,
+        "acc_expected": 73.6,
+        "acc_delta": -21.2,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.25,
+      "athlete_id": "ath-008496",
+      "person_key": "tm:1160082"
     },
     {
       "player_id": "par-primera-d-santacruz-nacional-asunci-n-305",
@@ -26767,7 +28873,39 @@
         "height": 177,
         "matched_name": "Jordan Santacruz",
         "match_score": 86.7
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.63,
+        "fouls_total": 10,
+        "yellow_per90": 0.49,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 5.54,
+        "expected": 6.07,
+        "delta": -0.53,
+        "delta_pct": 27.9,
+        "passes90": 41.9,
+        "pass_pct": 82.9,
+        "team_p90": 33.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 82.3,
+        "acc_expected": 78.5,
+        "acc_delta": 3.9,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-009093",
+      "person_key": "tm:661246"
     },
     {
       "player_id": "par-primera-j-duarte-gonz-lez-sportivo-san-lorenzo-307",
@@ -27181,7 +29319,40 @@
         "height": null,
         "matched_name": "José Duarte",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.15,
+        "fouls_total": 7,
+        "yellow_per90": 0.16,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.13,
+        "expected": 3.83,
+        "delta": -0.7,
+        "delta_pct": 19.7,
+        "passes90": 20.2,
+        "pass_pct": 64.2,
+        "team_p90": 27.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 63.2,
+        "acc_expected": 67.5,
+        "acc_delta": -4.3,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.43,
+      "athlete_id": "ath-008664",
+      "person_key": "tm:1446739"
     },
     {
       "player_id": "par-primera-r-b-ez-mendoza-sportivo-trinidense-310",
@@ -27595,7 +29766,40 @@
         "height": 168,
         "matched_name": "Ronaldo Báez",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.0,
+        "fouls_total": 6,
+        "yellow_per90": 0.33,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.33,
+        "expected": 2.34,
+        "delta": 0.99,
+        "delta_pct": 90.2,
+        "passes90": 17.3,
+        "pass_pct": 73.1,
+        "team_p90": 27.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 70.0,
+        "acc_expected": 72.3,
+        "acc_delta": -2.3,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 20.25,
+      "athlete_id": "ath-009043",
+      "person_key": "tm:577119"
     },
     {
       "player_id": "par-primera-j-gamarra-figueredo-sportivo-trinidense-326",
@@ -28009,7 +30213,40 @@
         "height": 180,
         "matched_name": "Junior Gamarra",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.83,
+        "fouls_total": 4,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.89,
+        "expected": 3.92,
+        "delta": -1.03,
+        "delta_pct": 1.6,
+        "passes90": 19.0,
+        "pass_pct": 60.9,
+        "team_p90": 27.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 71.4,
+        "acc_expected": 65.6,
+        "acc_delta": 5.8,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 13.8,
+      "athlete_id": "ath-008648",
+      "person_key": "tm:1423864"
     },
     {
       "player_id": "par-primera-tob-as-jara-sportivo-san-lorenzo-328",
@@ -28409,7 +30646,39 @@
           "ruptura": 5.8
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.09,
+        "fouls_total": 5,
+        "yellow_per90": 0.43,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.17,
+        "expected": 1.49,
+        "delta": 0.68,
+        "delta_pct": 80.3,
+        "passes90": 12.6,
+        "pass_pct": 72.4,
+        "team_p90": 27.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 80.0,
+        "acc_expected": 71.5,
+        "acc_delta": 8.5,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008260",
+      "person_key": "row:par-primera/2026/par-primera-tob-as-jara-sportivo-san-lorenzo-328"
     },
     {
       "player_id": "par-primera-c-mi-o-olimpia-336",
@@ -28809,7 +31078,40 @@
           "ruptura": 6.3
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.43,
+        "fouls_total": 6,
+        "yellow_per90": 0.24,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 4.29,
+        "expected": 4.19,
+        "delta": 0.1,
+        "delta_pct": 57.4,
+        "passes90": 25.0,
+        "pass_pct": 68.6,
+        "team_p90": 36.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 83.3,
+        "acc_expected": 70.3,
+        "acc_delta": 13.0,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 18.1,
+      "athlete_id": "ath-008171",
+      "person_key": "row:par-primera/2026/par-primera-c-mi-o-olimpia-336"
     },
     {
       "player_id": "par-primera-t-franco-sportivo-luque-o-338",
@@ -29209,7 +31511,40 @@
           "ruptura": 5.8
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.24,
+        "fouls_total": 5,
+        "yellow_per90": 0.25,
+        "yellow_total": 1,
+        "red_per90": 0.25,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 2.23,
+        "expected": 1.96,
+        "delta": 0.27,
+        "delta_pct": 65.6,
+        "passes90": 15.9,
+        "pass_pct": 73.4,
+        "team_p90": 31.2,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 66.7,
+        "acc_expected": 72.1,
+        "acc_delta": -5.4,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.72,
+      "athlete_id": "ath-008257",
+      "person_key": "row:par-primera/2026/par-primera-t-franco-sportivo-luque-o-338"
     },
     {
       "player_id": "par-primera-m-ca-ete-deportivo-recoleta-343",
@@ -29623,7 +31958,40 @@
         "height": 177,
         "matched_name": "Marcelo Cañete",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.1,
+        "fouls_total": 4,
+        "yellow_per90": 0.28,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 9.11,
+        "expected": 9.2,
+        "delta": -0.09,
+        "delta_pct": 50.8,
+        "passes90": 58.8,
+        "pass_pct": 84.5,
+        "team_p90": 35.4,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 81.8,
+        "acc_expected": 80.7,
+        "acc_delta": 1.1,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.67,
+      "athlete_id": "ath-008408",
+      "person_key": "tm:108810"
     },
     {
       "player_id": "par-primera-m-rojas-club-libertad-344",
@@ -30037,7 +32405,40 @@
         "height": 180,
         "matched_name": "Matías Rojas",
         "match_score": 90.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.94,
+        "fouls_total": 7,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 7.5,
+        "expected": 4.19,
+        "delta": 3.31,
+        "delta_pct": 100.0,
+        "passes90": 30.8,
+        "pass_pct": 79.3,
+        "team_p90": 38.8,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 70.4,
+        "acc_expected": 77.3,
+        "acc_delta": -6.9,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 17.99,
+      "athlete_id": "ath-008958",
+      "person_key": "tm:417327"
     },
     {
       "player_id": "par-primera-mart-n-maldonado-guaran-348",
@@ -30449,7 +32850,40 @@
         "profile_url": "https://www.transfermarkt.com.br/martin-maldonado/profil/spieler/1506813",
         "foot": "Canhoto",
         "height": null
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.13,
+        "fouls_total": 4,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.11,
+        "expected": 4.5,
+        "delta": -1.39,
+        "delta_pct": 0.0,
+        "passes90": 31.4,
+        "pass_pct": 78.4,
+        "team_p90": 31.9,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 72.7,
+        "acc_expected": 75.1,
+        "acc_delta": -2.4,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 15.28,
+      "athlete_id": "ath-008759",
+      "person_key": "tm:1506813"
     },
     {
       "player_id": "par-primera-h-mosquera-cerro-porte-o-351",
@@ -30863,7 +33297,40 @@
         "height": 172,
         "matched_name": "Santiago Mosquera",
         "match_score": 104.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.29,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 6.12,
+        "expected": 6.16,
+        "delta": -0.04,
+        "delta_pct": 52.5,
+        "passes90": 30.3,
+        "pass_pct": 59.6,
+        "team_p90": 36.0,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 76.2,
+        "acc_expected": 66.2,
+        "acc_delta": 10.0,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 20.79,
+      "athlete_id": "ath-008995",
+      "person_key": "tm:490621"
     },
     {
       "player_id": "par-primera-c-favero-villasanti-sportivo-ameliano-354",
@@ -31277,7 +33744,40 @@
         "height": null,
         "matched_name": "Carlos Favero",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.22,
+        "fouls_total": 4,
+        "yellow_per90": 0.31,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 3.66,
+        "expected": 3.62,
+        "delta": 0.04,
+        "delta_pct": 57.4,
+        "passes90": 25.3,
+        "pass_pct": 74.7,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 75.0,
+        "acc_expected": 73.3,
+        "acc_delta": 1.7,
+        "acc_r2": 0.141
+      },
+      "pass_distance_m": 16.04,
+      "athlete_id": "ath-008489",
+      "person_key": "tm:1153266"
     },
     {
       "player_id": "par-primera-f-portillo-sportivo-ameliano-358",
@@ -31677,7 +34177,39 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.65,
+        "fouls_total": 2,
+        "yellow_per90": 0.32,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "xprog": {
+        "actual": 0.65,
+        "expected": 1.8,
+        "delta": -1.15,
+        "delta_pct": 0.0,
+        "passes90": 11.3,
+        "pass_pct": 65.7,
+        "team_p90": 36.3,
+        "sd": 0.7,
+        "r2": 0.683,
+        "n": 61,
+        "low_sample": true,
+        "acc_actual": 50.0,
+        "acc_expected": 67.3,
+        "acc_delta": -17.3,
+        "acc_r2": 0.141
+      },
+      "athlete_id": "ath-008190",
+      "person_key": "row:par-primera/2026/par-primera-f-portillo-sportivo-ameliano-358"
     },
     {
       "player_id": "par-primera-s-ara-jo-cerro-porte-o-362",
@@ -32091,7 +34623,23 @@
         "height": 180,
         "matched_name": "Sergio Araujo",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.7,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 16.95,
+      "athlete_id": "ath-008418",
+      "person_key": "tm:110366"
     },
     {
       "player_id": "par-primera-m-mart-nez-sportivo-san-lorenzo-367",
@@ -32491,7 +35039,22 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.11,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "athlete_id": "ath-008229",
+      "person_key": "row:par-primera/2026/par-primera-m-mart-nez-sportivo-san-lorenzo-367"
     },
     {
       "player_id": "par-primera-m-masi-deportivo-recoleta-371",
@@ -32891,7 +35454,23 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 16.97,
+      "athlete_id": "ath-008230",
+      "person_key": "row:par-primera/2026/par-primera-m-masi-deportivo-recoleta-371"
     },
     {
       "player_id": "par-primera-s-ruiz-d-az-rubio-372",
@@ -33291,7 +35870,22 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.57,
+        "fouls_total": 4,
+        "yellow_per90": 0.39,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "athlete_id": "ath-008253",
+      "person_key": "row:par-primera/2026/par-primera-s-ruiz-d-az-rubio-372"
     },
     {
       "player_id": "par-primera-k-fern-ndez-sportivo-san-lorenzo-374",
@@ -33691,7 +36285,23 @@
           "ruptura": 6.3
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.26,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 16.06,
+      "athlete_id": "ath-008219",
+      "person_key": "row:par-primera/2026/par-primera-k-fern-ndez-sportivo-san-lorenzo-374"
     },
     {
       "player_id": "par-primera-b-l-pez-sportivo-ameliano-375",
@@ -34105,7 +36715,23 @@
         "height": 168,
         "matched_name": "Bruno López",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 18.88,
+      "athlete_id": "ath-009260",
+      "person_key": "tm:894740"
     },
     {
       "player_id": "par-primera-k-paredes-rubio-376",
@@ -34505,7 +37131,23 @@
           "ruptura": 7.0
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.86,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 20.02,
+      "athlete_id": "ath-008220",
+      "person_key": "row:par-primera/2026/par-primera-k-paredes-rubio-376"
     },
     {
       "player_id": "par-primera-a-fern-ndez-2-de-mayo-378",
@@ -34919,7 +37561,23 @@
         "height": 181,
         "matched_name": "Alan Fernández",
         "match_score": 102.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.44,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 16.51,
+      "athlete_id": "ath-008809",
+      "person_key": "tm:1538648"
     },
     {
       "player_id": "par-primera-m-cabrera-bogado-nacional-asunci-n-379",
@@ -35333,7 +37991,23 @@
         "height": null,
         "matched_name": "Mauricio Cabrera",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.33,
+        "fouls_total": 3,
+        "yellow_per90": 0.44,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 13.85,
+      "athlete_id": "ath-008744",
+      "person_key": "tm:1463343"
     },
     {
       "player_id": "par-primera-g-aguayo-cerro-porte-o-383",
@@ -35747,7 +38421,23 @@
         "height": 172,
         "matched_name": "Gabriel Aguayo",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.36,
+        "fouls_total": 3,
+        "yellow_per90": 0.45,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 13.94,
+      "athlete_id": "ath-008407",
+      "person_key": "tm:1086991"
     },
     {
       "player_id": "par-primera-g-guggiari-deportivo-recoleta-390",
@@ -36147,7 +38837,23 @@
           "ruptura": 6.3
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.93,
+        "fouls_total": 4,
+        "yellow_per90": 0.96,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 18.4,
+      "athlete_id": "ath-008197",
+      "person_key": "row:par-primera/2026/par-primera-g-guggiari-deportivo-recoleta-390"
     },
     {
       "player_id": "par-primera-s-duarte-gonz-lez-sportivo-san-lorenzo-392",
@@ -36547,7 +39253,23 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.46,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 17.88,
+      "athlete_id": "ath-008251",
+      "person_key": "row:par-primera/2026/par-primera-s-duarte-gonz-lez-sportivo-san-lorenzo-392"
     },
     {
       "player_id": "par-primera-e-ortiz-sportivo-san-lorenzo-400",
@@ -36947,7 +39669,23 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.81,
+        "fouls_total": 3,
+        "yellow_per90": 0.6,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 12.26,
+      "athlete_id": "ath-008183",
+      "person_key": "row:par-primera/2026/par-primera-e-ortiz-sportivo-san-lorenzo-400"
     },
     {
       "player_id": "par-primera-h-mart-nez-aquino-rubio-402",
@@ -37347,7 +40085,23 @@
           "ruptura": 6.8
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.24,
+        "fouls_total": 2,
+        "yellow_per90": 0.62,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 19.76,
+      "athlete_id": "ath-008200",
+      "person_key": "row:par-primera/2026/par-primera-h-mart-nez-aquino-rubio-402"
     },
     {
       "player_id": "par-primera-e-d-az-2-de-mayo-403",
@@ -37761,7 +40515,23 @@
         "height": 175,
         "matched_name": "Estifen Díaz",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 3.19,
+        "fouls_total": 5,
+        "yellow_per90": 0.64,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 20.12,
+      "athlete_id": "ath-008478",
+      "person_key": "tm:1148816"
     },
     {
       "player_id": "par-primera-a-so-ora-cerro-porte-o-405",
@@ -38161,7 +40931,22 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "athlete_id": "ath-008162",
+      "person_key": "row:par-primera/2026/par-primera-a-so-ora-cerro-porte-o-405"
     },
     {
       "player_id": "par-primera-m-de-carvalho-rubio-407",
@@ -38575,7 +41360,23 @@
         "height": 173,
         "matched_name": "Mauricio De Carvalho",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.37,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 12.46,
+      "athlete_id": "ath-008579",
+      "person_key": "tm:1339229"
     },
     {
       "player_id": "par-primera-p-villalba-gaona-club-libertad-408",
@@ -38989,7 +41790,23 @@
         "height": 178,
         "matched_name": "Pedro Villalba",
         "match_score": 105.5
-      }
+      },
+      "discipline": {
+        "fouls_per90": 2.09,
+        "fouls_total": 3,
+        "yellow_per90": 0.7,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 19.06,
+      "athlete_id": "ath-008539",
+      "person_key": "tm:1255911"
     },
     {
       "player_id": "par-primera-o-barreto-deportivo-recoleta-412",
@@ -39389,7 +42206,23 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 14.27,
+      "athlete_id": "ath-008234",
+      "person_key": "row:par-primera/2026/par-primera-o-barreto-deportivo-recoleta-412"
     },
     {
       "player_id": "par-primera-f-pacher-deportivo-recoleta-415",
@@ -39803,7 +42636,23 @@
         "height": 175,
         "matched_name": "Francisco Pacher",
         "match_score": 106.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 3.53,
+        "fouls_total": 4,
+        "yellow_per90": 0.88,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 24.28,
+      "athlete_id": "ath-008762",
+      "person_key": "tm:1515076"
     },
     {
       "player_id": "par-primera-w-gaona-2-de-mayo-416",
@@ -40203,7 +43052,22 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.88,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "athlete_id": "ath-008263",
+      "person_key": "row:par-primera/2026/par-primera-w-gaona-2-de-mayo-416"
     },
     {
       "player_id": "par-primera-j-rom-n-sportivo-trinidense-417",
@@ -40617,7 +43481,23 @@
         "height": 169,
         "matched_name": "Joel Román",
         "match_score": 111.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 18.19,
+      "athlete_id": "ath-009188",
+      "person_key": "tm:801348"
     },
     {
       "player_id": "par-primera-l-amarilla-cerro-porte-o-427",
@@ -41017,7 +43897,23 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 3.87,
+        "fouls_total": 4,
+        "yellow_per90": 0.97,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 15.09,
+      "athlete_id": "ath-008222",
+      "person_key": "row:par-primera/2026/par-primera-l-amarilla-cerro-porte-o-427"
     },
     {
       "player_id": "par-primera-f-rivas-balbuena-sportivo-san-lorenzo-429",
@@ -41417,7 +44313,23 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.98,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 17.89,
+      "athlete_id": "ath-008192",
+      "person_key": "row:par-primera/2026/par-primera-f-rivas-balbuena-sportivo-san-lorenzo-429"
     },
     {
       "player_id": "par-primera-f-pelozo-nacional-asunci-n-430",
@@ -41831,7 +44743,23 @@
         "height": null,
         "matched_name": "Franco Pelozo",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.1,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 16.73,
+      "athlete_id": "ath-008523",
+      "person_key": "tm:1240045"
     },
     {
       "player_id": "par-primera-j-gamarra-arbiniagaldez-sportivo-luque-o-432",
@@ -42231,7 +45159,22 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "athlete_id": "ath-008208",
+      "person_key": "row:par-primera/2026/par-primera-j-gamarra-arbiniagaldez-sportivo-luque-o-432"
     },
     {
       "player_id": "par-primera-ever-rodrigo-br-tez-cabrera-sportivo-ameliano-434",
@@ -42631,7 +45574,23 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 2.69,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 16.22,
+      "athlete_id": "ath-008185",
+      "person_key": "row:par-primera/2026/par-primera-ever-rodrigo-br-tez-cabrera-sportivo-ameliano-434"
     },
     {
       "player_id": "par-primera-b-roman-leguizamon-britez-sportivo-trinidense-436",
@@ -43031,7 +45990,23 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 12.11,
+      "athlete_id": "ath-008167",
+      "person_key": "row:par-primera/2026/par-primera-b-roman-leguizamon-britez-sportivo-trinidense-436"
     },
     {
       "player_id": "par-primera-d-gonz-lez-olimpia-442",
@@ -43445,7 +46420,23 @@
         "height": 172,
         "matched_name": "Derlis González",
         "match_score": 107.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.64,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 14.65,
+      "athlete_id": "ath-008842",
+      "person_key": "tm:182577"
     },
     {
       "player_id": "par-primera-am-n-cristaldo-cerro-porte-o-443",
@@ -43857,7 +46848,23 @@
         "profile_url": "https://www.transfermarkt.com.br/amin-cristaldo/profil/spieler/1432640",
         "foot": "Destro",
         "height": 177
-      }
+      },
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 18.0,
+      "athlete_id": "ath-008657",
+      "person_key": "tm:1432640"
     },
     {
       "player_id": "par-primera-b-ariel-machuca-sportivo-san-lorenzo-444",
@@ -44257,7 +47264,23 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 1.7,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 19.88,
+      "athlete_id": "ath-008165",
+      "person_key": "row:par-primera/2026/par-primera-b-ariel-machuca-sportivo-san-lorenzo-444"
     },
     {
       "player_id": "par-primera-o-alfonso-rubio-446",
@@ -44671,7 +47694,23 @@
         "height": 179,
         "matched_name": "Octavio Alfonso",
         "match_score": 106.0
-      }
+      },
+      "discipline": {
+        "fouls_per90": 1.84,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 16.78,
+      "athlete_id": "ath-008538",
+      "person_key": "tm:1255612"
     },
     {
       "player_id": "par-primera-f-zayas-cerro-porte-o-448",
@@ -45071,7 +48110,23 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.11,
+          "yellow_per90": 0.18,
+          "red_per90": 0.01
+        }
+      },
+      "pass_distance_m": 19.04,
+      "athlete_id": "ath-008194",
+      "person_key": "row:par-primera/2026/par-primera-f-zayas-cerro-porte-o-448"
     },
     {
       "player_id": "par-primera-d-mereles-rubio-457",
@@ -45461,7 +48516,9 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "athlete_id": "ath-008176",
+      "person_key": "row:par-primera/2026/par-primera-d-mereles-rubio-457"
     },
     {
       "player_id": "par-primera-b-pereira-villagra-rubio-459",
@@ -45851,7 +48908,10 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "pass_distance_m": 13.73,
+      "athlete_id": "ath-008166",
+      "person_key": "row:par-primera/2026/par-primera-b-pereira-villagra-rubio-459"
     },
     {
       "player_id": "par-primera-p-ayala-rubio-466",
@@ -46255,7 +49315,10 @@
         "height": 169,
         "matched_name": "Pablo Ayala",
         "match_score": 111.0
-      }
+      },
+      "pass_distance_m": 15.89,
+      "athlete_id": "ath-008898",
+      "person_key": "tm:312505"
     },
     {
       "player_id": "par-primera-t-vega-nacional-asunci-n-469",
@@ -46645,7 +49708,10 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null
+      "transfermarkt": null,
+      "pass_distance_m": 3.99,
+      "athlete_id": "ath-008259",
+      "person_key": "row:par-primera/2026/par-primera-t-vega-nacional-asunci-n-469"
     },
     {
       "player_id": "par-primera-thiago-alcaraz-sportivo-ameliano-471",
@@ -47047,7 +50113,10 @@
         "profile_url": "https://www.transfermarkt.com.br/thiago-alcaraz/profil/spieler/1506863",
         "foot": "Destro",
         "height": 182
-      }
+      },
+      "pass_distance_m": 18.44,
+      "athlete_id": "ath-008760",
+      "person_key": "tm:1506863"
     }
   ]
 }

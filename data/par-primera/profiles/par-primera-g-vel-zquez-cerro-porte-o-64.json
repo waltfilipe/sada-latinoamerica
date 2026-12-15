@@ -324,5 +324,38 @@
     "height": 179,
     "matched_name": "Gustavo Velázquez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.48,
+    "fouls_total": 13,
+    "yellow_per90": 0.15,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.27,
+    "expected": 9.62,
+    "delta": -0.35,
+    "delta_pct": 32.6,
+    "passes90": 53.9,
+    "pass_pct": 86.1,
+    "team_p90": 36.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 70.8,
+    "acc_expected": 70.1,
+    "acc_delta": 0.6,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 21.79,
+  "athlete_id": "ath-008937",
+  "person_key": "tm:389399"
 }

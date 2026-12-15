@@ -324,5 +324,37 @@
     "height": 181,
     "matched_name": "Matías Pérez",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.75,
+    "fouls_total": 16,
+    "yellow_per90": 0.42,
+    "yellow_total": 9,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.19,
+    "expected": 9.37,
+    "delta": -1.18,
+    "delta_pct": 10.9,
+    "passes90": 56.4,
+    "pass_pct": 90.6,
+    "team_p90": 36.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 71.3,
+    "acc_expected": 70.0,
+    "acc_delta": 1.2,
+    "acc_r2": 0.342
+  },
+  "athlete_id": "ath-009147",
+  "person_key": "tm:744416"
 }

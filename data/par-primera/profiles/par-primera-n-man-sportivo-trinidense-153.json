@@ -410,5 +410,38 @@
     "height": 178,
     "matched_name": "Nicolás Maná",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.82,
+    "fouls_total": 14,
+    "yellow_per90": 0.29,
+    "yellow_total": 5,
+    "red_per90": 0.06,
+    "red_total": 1,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.71,
+    "expected": 4.67,
+    "delta": 1.04,
+    "delta_pct": 91.8,
+    "passes90": 27.6,
+    "pass_pct": 70.0,
+    "team_p90": 27.8,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 74.5,
+    "acc_expected": 71.6,
+    "acc_delta": 2.9,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 16.5,
+  "athlete_id": "ath-008890",
+  "person_key": "tm:282631"
 }

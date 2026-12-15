@@ -410,5 +410,38 @@
     "height": 169,
     "matched_name": "Henry Riquelme",
     "match_score": 105.5
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.45,
+    "fouls_total": 3,
+    "yellow_per90": 0.15,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 2.4,
+    "expected": 2.81,
+    "delta": -0.41,
+    "delta_pct": 34.4,
+    "passes90": 22.4,
+    "pass_pct": 77.2,
+    "team_p90": 34.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 87.5,
+    "acc_expected": 74.2,
+    "acc_delta": 13.3,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 15.77,
+  "athlete_id": "ath-008650",
+  "person_key": "tm:1423887"
 }

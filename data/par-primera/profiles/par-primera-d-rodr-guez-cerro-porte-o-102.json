@@ -410,5 +410,38 @@
     "height": 176,
     "matched_name": "Derlis Rodríguez",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.85,
+    "fouls_total": 42,
+    "yellow_per90": 0.35,
+    "yellow_total": 8,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 4.09,
+    "expected": 4.35,
+    "delta": -0.26,
+    "delta_pct": 42.6,
+    "passes90": 25.6,
+    "pass_pct": 68.2,
+    "team_p90": 36.0,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 76.3,
+    "acc_expected": 70.0,
+    "acc_delta": 6.4,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.73,
+  "athlete_id": "ath-008970",
+  "person_key": "tm:436378"
 }

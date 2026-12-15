@@ -324,5 +324,38 @@
     "height": 177,
     "matched_name": "Thiago Servín",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.73,
+    "fouls_total": 23,
+    "yellow_per90": 0.06,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 8.66,
+    "expected": 9.05,
+    "delta": -0.39,
+    "delta_pct": 28.3,
+    "passes90": 42.6,
+    "pass_pct": 79.2,
+    "team_p90": 31.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 65.6,
+    "acc_expected": 64.9,
+    "acc_delta": 0.6,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 20.1,
+  "athlete_id": "ath-009325",
+  "person_key": "tm:980780"
 }

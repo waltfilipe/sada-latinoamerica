@@ -408,5 +408,38 @@
     "profile_url": "https://www.transfermarkt.com.br/martin-maldonado/profil/spieler/1506813",
     "foot": "Canhoto",
     "height": null
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.13,
+    "fouls_total": 4,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.11,
+    "expected": 4.5,
+    "delta": -1.39,
+    "delta_pct": 0.0,
+    "passes90": 31.4,
+    "pass_pct": 78.4,
+    "team_p90": 31.9,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": true,
+    "acc_actual": 72.7,
+    "acc_expected": 75.1,
+    "acc_delta": -2.4,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 15.28,
+  "athlete_id": "ath-008759",
+  "person_key": "tm:1506813"
 }

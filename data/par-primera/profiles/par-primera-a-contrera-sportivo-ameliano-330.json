@@ -471,5 +471,38 @@
     "height": 185,
     "matched_name": "Alberto Contrera",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.75,
+    "fouls_total": 8,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.35,
+      "yellow_per90": 0.26,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.17,
+    "expected": 7.18,
+    "delta": 1.99,
+    "delta_pct": 96.8,
+    "passes90": 40.6,
+    "pass_pct": 75.3,
+    "team_p90": 36.3,
+    "sd": 1.0,
+    "r2": 0.688,
+    "n": 63,
+    "low_sample": true,
+    "acc_actual": 78.6,
+    "acc_expected": 72.3,
+    "acc_delta": 6.3,
+    "acc_r2": 0.204
+  },
+  "pass_distance_m": 22.97,
+  "athlete_id": "ath-008498",
+  "person_key": "tm:118773"
 }

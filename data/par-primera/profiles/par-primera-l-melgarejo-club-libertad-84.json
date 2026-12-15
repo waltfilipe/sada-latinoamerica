@@ -422,5 +422,21 @@
     "height": 178,
     "matched_name": "Lorenzo Melgarejo",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.49,
+    "fouls_total": 12,
+    "yellow_per90": 0.16,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 16.55,
+  "athlete_id": "ath-008550",
+  "person_key": "tm:127822"
 }

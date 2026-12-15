@@ -324,5 +324,38 @@
     "height": 180,
     "matched_name": "Mateo Gamarra",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.79,
+    "fouls_total": 29,
+    "yellow_per90": 0.25,
+    "yellow_total": 9,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 10.6,
+    "expected": 9.7,
+    "delta": 0.9,
+    "delta_pct": 78.3,
+    "passes90": 53.9,
+    "pass_pct": 85.3,
+    "team_p90": 36.2,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 74.5,
+    "acc_expected": 72.8,
+    "acc_delta": 1.7,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 23.81,
+  "athlete_id": "ath-009092",
+  "person_key": "tm:661245"
 }

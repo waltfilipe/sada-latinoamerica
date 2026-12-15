@@ -410,5 +410,38 @@
     "height": 176,
     "matched_name": "Víctor Céspedes",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 1.06,
+    "fouls_total": 14,
+    "yellow_per90": 0.15,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 2.28,
+    "expected": 2.13,
+    "delta": 0.15,
+    "delta_pct": 59.0,
+    "passes90": 17.5,
+    "pass_pct": 74.8,
+    "team_p90": 31.9,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 76.7,
+    "acc_expected": 72.9,
+    "acc_delta": 3.8,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 15.3,
+  "athlete_id": "ath-009185",
+  "person_key": "tm:798004"
 }

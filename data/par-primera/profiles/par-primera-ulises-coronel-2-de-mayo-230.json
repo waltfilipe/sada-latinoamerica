@@ -490,5 +490,38 @@
     "profile_url": "https://www.transfermarkt.com.br/ulises-coronel/profil/spieler/1151243",
     "foot": "Canhoto",
     "height": 176
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.45,
+    "fouls_total": 5,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.0,
+      "yellow_per90": 0.17,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.86,
+    "expected": 9.19,
+    "delta": -1.33,
+    "delta_pct": 11.7,
+    "passes90": 43.2,
+    "pass_pct": 77.9,
+    "team_p90": 34.2,
+    "sd": 1.24,
+    "r2": 0.337,
+    "n": 60,
+    "low_sample": false,
+    "acc_actual": 70.5,
+    "acc_expected": 69.0,
+    "acc_delta": 1.5,
+    "acc_r2": 0.139
+  },
+  "pass_distance_m": 17.23,
+  "athlete_id": "ath-008486",
+  "person_key": "tm:1151243"
 }

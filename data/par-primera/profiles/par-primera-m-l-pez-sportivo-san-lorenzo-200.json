@@ -310,5 +310,37 @@
       "combativo": 6.0
     }
   },
-  "transfermarkt": null
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.67,
+    "fouls_total": 9,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.16,
+    "expected": 6.13,
+    "delta": 1.03,
+    "delta_pct": 91.3,
+    "passes90": 29.5,
+    "pass_pct": 84.6,
+    "team_p90": 27.0,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 66.7,
+    "acc_expected": 64.4,
+    "acc_delta": 2.3,
+    "acc_r2": 0.342
+  },
+  "athlete_id": "ath-008228",
+  "person_key": "row:par-primera/2026/par-primera-m-l-pez-sportivo-san-lorenzo-200"
 }

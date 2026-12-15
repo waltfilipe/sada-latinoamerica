@@ -410,5 +410,38 @@
     "height": null,
     "matched_name": "Marcelo Ojeda",
     "match_score": 107.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.78,
+    "fouls_total": 14,
+    "yellow_per90": 0.06,
+    "yellow_total": 1,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 5.1,
+    "expected": 5.21,
+    "delta": -0.11,
+    "delta_pct": 49.2,
+    "passes90": 33.0,
+    "pass_pct": 74.5,
+    "team_p90": 31.2,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 70.3,
+    "acc_expected": 73.8,
+    "acc_delta": -3.5,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 17.26,
+  "athlete_id": "ath-008529",
+  "person_key": "tm:1249399"
 }

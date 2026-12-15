@@ -324,5 +324,38 @@
     "height": 180,
     "matched_name": "Brian Blasi",
     "match_score": 111.0
-  }
+  },
+  "discipline": {
+    "fouls_per90": 0.65,
+    "fouls_total": 22,
+    "yellow_per90": 0.18,
+    "yellow_total": 6,
+    "red_per90": 0.06,
+    "red_total": 2,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.29,
+    "expected": 6.27,
+    "delta": 1.02,
+    "delta_pct": 87.0,
+    "passes90": 30.6,
+    "pass_pct": 83.8,
+    "team_p90": 28.6,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 75.2,
+    "acc_expected": 64.2,
+    "acc_delta": 11.0,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 22.96,
+  "athlete_id": "ath-008949",
+  "person_key": "tm:409090"
 }
