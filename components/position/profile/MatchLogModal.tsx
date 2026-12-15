@@ -330,7 +330,10 @@ export function MatchLogModal({ tmId, ssId, playerName, seasonYear, seasonStats,
   const [tipPos, setTipPos] = useState<{ x: number; flip: boolean } | null>(null);
   const { league, family } = routeContext(usePathname());
   // competição sem Transfermarkt (ou atleta sem tm): histórico pelo SofaScore
-  const fromSofascore = Boolean(ssId) && (!tmId || (league != null && LEAGUE_TM_COMPS[league]?.length === 0));
+  // Sem match log do Transfermarkt para o tm (404), cai no SofaScore quando há id SS.
+  const [tmMissing, setTmMissing] = useState(false);
+  const fromSofascore =
+    Boolean(ssId) && (!tmId || tmMissing || (league != null && LEAGUE_TM_COMPS[league]?.length === 0));
   // histórico só da competição da ficha aberta (Série C → só jogos da Série C)
   const leagueComps = fromSofascore ? (league ? [league] : undefined) : league ? LEAGUE_TM_COMPS[league] : undefined;
   const logUrl = fromSofascore
@@ -344,13 +347,15 @@ export function MatchLogModal({ tmId, ssId, playerName, seasonYear, seasonStats,
       .then((log: MatchLogFile) => {
         if (!cancelled) setState({ status: "ok", log });
       })
-      .catch(() => {
-        if (!cancelled) setState({ status: "error" });
+      .catch((err: Error) => {
+        if (cancelled) return;
+        if (!fromSofascore && ssId && err.message === "404") setTmMissing(true);
+        else setState({ status: "error" });
       });
     return () => {
       cancelled = true;
     };
-  }, [logUrl]);
+  }, [logUrl, fromSofascore, ssId]);
 
   const yearGames = useMemo(() => {
     if (state.status !== "ok") return [];
