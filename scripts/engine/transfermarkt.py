@@ -323,15 +323,41 @@ def _format_foot_pt(raw: str | None) -> str | None:
     return None
 
 
-# As ligas do catálogo LatAm são puxadas como diretório de clubes, para que os
-# clubes da casa nunca caiam na busca global (que devolve homônimos de outros
-# países). Códigos TM: AR1N = Liga Profesional, AR2N = Primera Nacional.
-# Liga nova → acrescente o código aqui (ou via SCOUT_TM_DIRECTORY="AR1N,URU1").
+# Diretório de clubes POR LIGA: cada liga do catálogo LatAm só procura clubes
+# nas competições TM dela (`transfermarkt.codes` em scripts/latam/competitions.json).
+# Um diretório único misturava países ("Racing" do Uruguai virava Racing Club ou
+# Racing Santander, "Nacional" virava SC Internacional) e a busca global devolvia
+# times B/reservas ("Güemes II", "Águilas Doradas B") com elenco vazio.
+# SCOUT_TM_DIRECTORY="AR1N,URU1" força a lista para chamadas sem liga.
+_COMPETITIONS_FILE = Path(__file__).resolve().parents[1] / "latam" / "competitions.json"
+
+
+def league_tm_codes(league: str | None) -> tuple[str, ...]:
+    try:
+        catalog = json.loads(_COMPETITIONS_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return ()
+    if league:
+        entry = catalog.get(league) or {}
+        return tuple((entry.get("transfermarkt") or {}).get("codes") or ())
+    codes: list[str] = []
+    for key, entry in catalog.items():
+        if isinstance(entry, dict) and not key.startswith("_"):
+            codes.extend((entry.get("transfermarkt") or {}).get("codes") or ())
+    return tuple(dict.fromkeys(codes))
+
+
 DIRECTORY_COMPETITIONS = tuple(
-    code.strip()
-    for code in (os.environ.get("SCOUT_TM_DIRECTORY") or "AR1N,AR2N").split(",")
-    if code.strip()
-)
+    code.strip() for code in (os.environ.get("SCOUT_TM_DIRECTORY") or "").split(",") if code.strip()
+) or league_tm_codes(None)
+
+# Times B, reservas e de base: nunca são o clube de um atleta da liga principal.
+_RESERVE_RE = re.compile(r"(\bii\b|\biii\b|\bb\b|\breserv|\bu-?\d{2}\b|\bsub-?\d{2}\b|\bjuvenil)")
+
+
+def _is_reserve(name: str) -> bool:
+    return bool(_RESERVE_RE.search(_normalize_text(name)))
+
 
 # Nomes que o scorer não separa sozinho (nome normalizado do Wyscout → nome
 # normalizado do TM). Preencha ao conferir o primeiro build de cada liga:
@@ -355,21 +381,61 @@ def build_club_directory(
     club_cache: dict[str, Any],
     season: int = DEFAULT_SEASON,
     delay: float = 0.8,
+    league: str | None = None,
 ) -> list[dict[str, Any]]:
-    directory = club_cache.get("__directory__")
+    key = f"__directory__:{league}" if league else "__directory__"
+    directory = club_cache.get(key)
     if directory:
         return directory
 
-    collected: list[dict[str, Any]] = []
-    for code in DIRECTORY_COMPETITIONS:
-        try:
-            collected.extend(fetch_competition_clubs(code, season))
-            time.sleep(delay)
-        except Exception:
-            continue
+    codes = league_tm_codes(league) if league else DIRECTORY_COMPETITIONS
+    collected: dict[str, dict[str, Any]] = {}
+    # temporada do calendário sul-americano: o TM às vezes lista em season ou season+1
+    for code in codes:
+        for year in (season, season + 1):
+            try:
+                for club in fetch_competition_clubs(code, year):
+                    if not _is_reserve(club["name"]):
+                        collected.setdefault(club["id"], club)
+                time.sleep(delay)
+            except Exception:
+                continue
 
-    club_cache["__directory__"] = collected
-    return collected
+    out = list(collected.values())
+    if out:  # diretório vazio = falha de rede/código: tenta de novo na próxima
+        club_cache[key] = out
+    return out
+
+
+# Palavras genéricas de nome de clube: comparar só o "miolo" evita que
+# "Atlético Rafaela" case com "Club Atlético Mitre" e faz "Club Atlético
+# Güemes" = "CA Güemes".
+_CLUB_GENERIC = {
+    "club", "clube", "ca", "cd", "cs", "csd", "sc", "fc", "cf", "ac", "ad", "sd", "cad", "cac", "cyd",
+    "atletico", "atletica", "deportivo", "deportiva", "deportes", "sociedad", "social", "sportivo",
+    "sporting", "sport", "futbol", "football", "asociacion", "corporacion", "sad", "de", "del", "la",
+    "las", "los", "el", "y", "e", "the", "s", "a", "fbc",
+}
+
+# Clube do Wyscout cujo nome não lembra o do TM: miolo exigido no nome TM.
+LATAM_CLUB_HINTS: dict[str, str] = {
+    "estudiantes caseros": "buenos aires",  # TM: Estudiantes de Buenos Aires
+}
+
+
+def _club_core(name: str) -> set[str]:
+    return {tok for tok in _normalize_text(name).split() if tok not in _CLUB_GENERIC}
+
+
+def _core_score(name: str, candidate: str) -> float:
+    q, c = _club_core(name), _club_core(candidate)
+    if not q or not c:
+        return 100.0 if _normalize_text(name) == _normalize_text(candidate) else 0.0
+    if q == c:
+        return 100.0
+    if q <= c or c <= q:
+        return 90.0 - 3.0 * abs(len(c) - len(q))
+    return 80.0 * len(q & c) / len(q | c)
 
 
 def match_club_in_directory(name: str, directory: list[dict[str, Any]]) -> dict[str, Any] | None:
@@ -390,15 +456,20 @@ def match_club_in_directory(name: str, directory: list[dict[str, Any]]) -> dict[
             if _normalize_text(club["name"]) == override:
                 return club
 
+    hint = LATAM_CLUB_HINTS.get(normalized)
+    if hint:
+        hits = [club for club in directory if hint in _normalize_text(club["name"])]
+        if len(hits) == 1:
+            return hits[0]
+
     scored: list[tuple[float, dict[str, Any]]] = []
     for club in directory:
-        score = max(float(_club_match_score(name, club["name"])), _name_similarity(name, club["name"]))
-        scored.append((score, club))
+        scored.append((_core_score(name, club["name"]), club))
 
     scored.sort(key=lambda item: item[0], reverse=True)
     best_score, best = scored[0]
     runner_up = scored[1][0] if len(scored) > 1 else 0.0
-    if best_score < 55 or (best_score - runner_up) < 5:
+    if best_score < 70 or (best_score - runner_up) < 8:
         return None
     return best
 
@@ -421,6 +492,8 @@ def search_club(name: str) -> dict[str, Any] | None:
         is_youth = bool(re.search(r"\bu-?\d{2}\b", _normalize_text(candidate["name"])))
         if is_youth != wants_youth:
             score -= 45
+        if not wants_youth and _is_reserve(candidate["name"]):
+            score -= 60
         scored.append((score, candidate))
 
     scored.sort(key=lambda item: item[0], reverse=True)
@@ -795,26 +868,36 @@ def resolve_club_squad(
     club_cache: dict[str, Any],
     season: int = DEFAULT_SEASON,
     delay: float = 0.9,
+    league: str | None = None,
 ) -> list[dict[str, Any]]:
-    """Fetch (and cache) a club's squad list, keyed by the club name we hold."""
-    key = _normalize_text(club)
+    """Fetch (and cache) a club's squad list, keyed by liga + nome do clube.
+
+    Com liga, o clube só é procurado no diretório das competições TM da liga;
+    se a liga tem diretório e o clube não está nele, não cai na busca global
+    (homônimo de outro país é pior que ficar sem TM).
+    """
+    key = f"{league}::{_normalize_text(club)}" if league else _normalize_text(club)
     cached = club_cache.get(key)
-    if cached is not None:
+    if cached is not None and (cached.get("squad") or not league):
         return cached.get("squad", [])
     if _tm_offline():
         return []
 
     try:
-        directory = build_club_directory(club_cache, season=season, delay=delay)
+        directory = build_club_directory(club_cache, season=season, delay=delay, league=league)
         found = match_club_in_directory(club, directory)
-        if not found:
+        if not found and not (league and directory):
             found = search_club(club)
             time.sleep(delay)
-        if not found:
+        if not found or _is_reserve(found["name"]):
             club_cache[key] = {"id": None, "name": None, "squad": []}
             return []
-        squad = fetch_club_squad(found["id"], season)
-        time.sleep(delay)
+        squad: list[dict[str, Any]] = []
+        for year in (season, season + 1):
+            squad = fetch_club_squad(found["id"], year)
+            time.sleep(delay)
+            if squad:
+                break
         club_cache[key] = {"id": found["id"], "name": found["name"], "squad": squad}
         return squad
     except Exception:
@@ -831,7 +914,7 @@ def fetch_player_via_squad(
     """Fallback lookup that searches inside the player's club squad."""
     if _tm_offline():
         return None
-    squad = resolve_club_squad(player["club"], club_cache, season=season, delay=delay)
+    squad = resolve_club_squad(player["club"], club_cache, season=season, delay=delay, league=player.get("league"))
     match = match_player_in_squad(player, squad)
     if not match:
         return None
@@ -845,7 +928,9 @@ def fetch_player_via_squad(
         return None
 
 
-def enrich_players_with_transfermarkt(players: list[dict[str, Any]], delay: float = 0.9) -> list[dict[str, Any]]:
+def enrich_players_with_transfermarkt(
+    players: list[dict[str, Any]], delay: float = 0.9, league: str | None = None
+) -> list[dict[str, Any]]:
     cache = _load_cache()
     club_cache = load_club_cache()
     total = len(players)
@@ -856,9 +941,13 @@ def enrich_players_with_transfermarkt(players: list[dict[str, Any]], delay: floa
             continue
 
         tm = fetch_player_transfermarkt(player["name"], player["club"], cache, delay=delay)
-        if not tm:
-            tm = fetch_player_via_squad(player, club_cache, delay=delay)
-            if tm:
+        # entrada só com foto (SofaScore) não é casamento TM: tenta o elenco do clube
+        if not tm or not tm.get("id"):
+            via_squad = fetch_player_via_squad({**player, "league": league}, club_cache, delay=delay)
+            if via_squad:
+                if tm and tm.get("photo"):
+                    via_squad["photo"] = tm["photo"]
+                tm = via_squad
                 recovered += 1
                 cache[f"{_normalize_text(player['name'])}::{_normalize_text(player['club'])}"] = tm
 

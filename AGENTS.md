@@ -7,6 +7,15 @@ arquivos por liga: `wyscout/<ano>/<liga>-ptN.xlsx` e `sofascore/<liga>/<ano>/`.
 Valor SADA desligado (calibrado no Brasil). Todas as ligas são "fora do grafo"
 (`NON_GRAPH_LEAGUES` = catálogo inteiro): identidade via âncora tm/SofaScore.
 
+Transfermarkt LatAm: clubes resolvidos **por liga**, só no diretório das
+competições TM da própria liga (`transfermarkt.codes` no catálogo), sem times
+B/reservas/base, comparando o miolo do nome ("Club Atlético Güemes" = "CA
+Güemes"); cache `data/transfermarkt-clubs.json` com chave `{liga}::{clube}`.
+Completar os atletas sem TM (no PC, com acesso ao TM):
+`python scripts/latam/backfill_tm_latam.py --dry-run` → sem `--dry-run` →
+build_latam_people → build_athlete_registry → apply_athlete_ids. Clube cujo nome
+não lembra o do TM: `LATAM_CLUB_HINTS` em `engine/transfermarkt.py`.
+
 As notas abaixo vêm do SADA Brasil e descrevem o motor compartilhado. Trechos de
 estaduais e Séries A–D são histórico.
 
