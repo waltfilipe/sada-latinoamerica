@@ -16,7 +16,7 @@ export const SITE_NAME = "SADA Latam";
 
 export const PEER_NAME = "SADA Brasil";
 
-export const PEER_ORIGIN = (process.env.NEXT_PUBLIC_SADA_PEER_ORIGIN ?? "").replace(
+export const PEER_ORIGIN = (process.env.NEXT_PUBLIC_SADA_PEER_ORIGIN ?? "https://sada-test-v2.vercel.app").replace(
   /\/+$/,
   "",
 );
