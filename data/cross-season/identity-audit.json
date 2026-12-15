@@ -3,7 +3,7 @@
  "counts": {
   "homonym-collision": 41,
   "improbable-family-pair": 5,
-  "name-divergence": 7,
+  "name-divergence": 8,
   "position-mismatch": 5,
   "same-season-family": 5,
   "ss-id-split": 2
@@ -262,6 +262,19 @@
     "rows": [
      "ecu-primera/2026:Luis Gomez",
      "ecu-primera/2026:L. Gómez"
+    ]
+   },
+   {
+    "athlete_id": "ath-005753",
+    "person_key": "ss:1094577",
+    "names": [
+     "E. Emerson",
+     "E. Espinoza"
+    ],
+    "rows": [
+     "ecu-primera/2026:E. Espinoza",
+     "ecu-segunda/2026:E. Emerson",
+     "ecu-segunda/2026:E. Espinoza"
     ]
    },
    {
