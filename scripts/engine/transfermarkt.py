@@ -431,6 +431,7 @@ LATAM_CLUB_HINTS: dict[str, str] = {
     "estudiantes": "la plata",  # Liga Profesional: "Estudiantes" = La Plata (Río Cuarto vem com o nome)
     "atletico": "atletico fc",
     "independiente yumbo": "valle del cauca",  # TM: Independiente Valle del Cauca
+    "encarnacion fc": "encarnacena",  # TM: Encarnacena FC (Intermedia PAR)
 }
 
 
