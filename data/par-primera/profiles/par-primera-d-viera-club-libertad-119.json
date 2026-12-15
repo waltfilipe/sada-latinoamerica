@@ -1,0 +1,346 @@
+{
+  "player_id": "par-primera-d-viera-club-libertad-119",
+  "name": "D. Viera",
+  "club": "Club Libertad",
+  "label": "D. Viera (Club Libertad)",
+  "position": "Zagueiro",
+  "position_family": "zagueiros",
+  "nationality": "Paraguay",
+  "birth_year": 1991,
+  "height": 185,
+  "foot": "Destro",
+  "minutes": 1872,
+  "minutes_pct": 45.3,
+  "goals": 0,
+  "assists": 1,
+  "rating": 6.4,
+  "ratings": {
+    "geral": 6.4,
+    "construcao": 6.9,
+    "defesa": 7.0,
+    "perfil": 6.7
+  },
+  "ranks": {
+    "geral": 35,
+    "construcao": 22,
+    "defesa": 31,
+    "perfil": 22
+  },
+  "profile": "Defensor de Área",
+  "profile_shares": {
+    "construcao": 50.0,
+    "defesa": 50.0
+  },
+  "tendencies": {
+    "construcao": 15.0,
+    "ofensividade": 44.0,
+    "def1v1": 49.0,
+    "contencao": 3.0,
+    "duelo_aereo": 61.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 18.2,
+        "stats": [],
+        "display_value": "3,6",
+        "efficiency_pct": 97.4,
+        "efficiency_value": "76%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 9.1,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 2.8,
+            "display_value": "3,3"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 15.4,
+            "display_value": "0,4"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "B",
+        "percentile": 66.7,
+        "pair_badge": [
+          100.0,
+          66.7
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 66.7,
+            "display_value": "+0,6"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 24.2,
+        "stats": [],
+        "display_value": "0,5"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 6.68,
+        "display_value": "6,7",
+        "percentile": 15.4,
+        "efficiency_pct": 20.5,
+        "efficiency_value": "63%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 3.41,
+        "display_value": "3,4",
+        "percentile": 7.9,
+        "efficiency_pct": 94.7,
+        "efficiency_value": "73%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 4.62,
+        "display_value": "4,6",
+        "percentile": 16.2,
+        "efficiency_pct": 89.5,
+        "efficiency_value": "61%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 69.2,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 69.2,
+            "display_value": "47,6"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 71.8,
+            "display_value": "34,7"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 12.8,
+        "display_value": "10%",
+        "share_pct": 9.7,
+        "pool_avg_pct": 13.9,
+        "scale_max_pct": 24.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 2.6,
+        "display_value": "14%",
+        "share_pct": 14.0,
+        "pool_avg_pct": 18.9,
+        "scale_max_pct": 37.7,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 2.6,
+        "display_value": "1,33",
+        "share_pct": 2.6,
+        "pool_avg_pct": 1.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "B",
+        "percentile": 66.7,
+        "display_value": "24%",
+        "share_pct": 24.2,
+        "pool_avg_pct": 0.7,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 5.9,
+        "stats": [],
+        "display_value": "0,3",
+        "efficiency_pct": 18.9,
+        "efficiency_value": "38%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "B+",
+        "percentile": 78.1,
+        "stats": [],
+        "display_value": "0,9"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 44.7,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xG",
+            "percentile": 44.7,
+            "display_value": "1,10"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 10.8,
+            "display_value": "-1,1"
+          },
+          {
+            "label": "xA",
+            "percentile": 73.3,
+            "display_value": "0,65"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 60.0,
+        "stats": [],
+        "display_value": "5,1",
+        "efficiency_pct": 69.2,
+        "efficiency_value": "62%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Construtor",
+    "Defensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 3.65,
+    "confrontos_of": 0.28,
+    "intervencoes": 0.0,
+    "construcao": 15.384615384615385,
+    "duelo_ar": 60.526315789473685,
+    "contencao": 2.7777777777777777,
+    "ofensividade": 43.58974358974359,
+    "passes_prog": 6.68
+  },
+  "hybrid_lean": "+ Construtor",
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Defensor de Área",
+    "archetype_label": "Defensor de Área",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 68.8,
+      "construtor": 20.0,
+      "combativo": 11.2
+    },
+    "ratings": {
+      "defensor_area": 6.7,
+      "construtor": 6.6,
+      "combativo": 7.0
+    }
+  },
+  "transfermarkt": null,
+  "discipline": {
+    "fouls_per90": 0.53,
+    "fouls_total": 11,
+    "yellow_per90": 0.1,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 6.68,
+    "expected": 7.17,
+    "delta": -0.49,
+    "delta_pct": 19.6,
+    "passes90": 47.6,
+    "pass_pct": 90.6,
+    "team_p90": 38.8,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 62.6,
+    "acc_expected": 66.5,
+    "acc_delta": -3.9,
+    "acc_r2": 0.342
+  },
+  "athlete_id": "ath-008178",
+  "person_key": "row:par-primera/2026/par-primera-d-viera-club-libertad-119"
+}

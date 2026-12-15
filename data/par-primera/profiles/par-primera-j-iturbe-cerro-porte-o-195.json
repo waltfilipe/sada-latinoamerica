@@ -1,0 +1,447 @@
+{
+  "player_id": "par-primera-j-iturbe-cerro-porte-o-195",
+  "name": "J. Iturbe",
+  "club": "Cerro Porteño",
+  "label": "J. Iturbe (Cerro Porteño)",
+  "position": "Extremo Direito",
+  "position_family": "extremos",
+  "nationality": "Argentina",
+  "birth_year": 1993,
+  "height": 171,
+  "foot": "Canhoto",
+  "minutes": 1240,
+  "minutes_pct": 30.0,
+  "goals": 5,
+  "assists": 1,
+  "rating": 6.2,
+  "ratings": {
+    "geral": 6.2,
+    "driblador": 6.1,
+    "meia_ponta": 6.6,
+    "ruptura": 5.5
+  },
+  "ranks": {
+    "geral": 101,
+    "driblador": 86,
+    "meia_ponta": 33,
+    "ruptura": 112
+  },
+  "profile": "Driblador",
+  "profile_shares": {
+    "driblador": 62.0,
+    "meia_ponta": 29.0,
+    "ruptura": 9.0
+  },
+  "tendencies": {
+    "construcao": 59.0,
+    "ofensividade": 0.0,
+    "def1v1": 55.0,
+    "contencao": 0.0,
+    "duelo_aereo": 0.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Vencidos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 2.3,
+        "stats": [],
+        "display_value": "1,3",
+        "efficiency_pct": 4.5,
+        "efficiency_value": "44%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 4.7,
+        "stats": [],
+        "display_value": "1,7"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "C",
+        "certos_per90": 3.85,
+        "display_value": "3,9",
+        "percentile": 35.0,
+        "efficiency_pct": 21.4,
+        "efficiency_value": "70%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "B+",
+        "certos_per90": 3.63,
+        "display_value": "3,6",
+        "percentile": 75.6,
+        "efficiency_pct": 65.0,
+        "efficiency_value": "68%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "B+",
+        "certos_per90": 2.69,
+        "display_value": "2,7",
+        "percentile": 82.1,
+        "efficiency_pct": 28.9,
+        "efficiency_value": "46%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 25.0,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 25.0,
+            "display_value": "23,1"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 23.3,
+            "display_value": "16,8"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 21.4,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 21.4,
+            "display_value": "1,8"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 53.8,
+            "display_value": "32%"
+          },
+          {
+            "label": "CPPA",
+            "percentile": 16.7,
+            "display_value": "0,1"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 53.8,
+        "efficiency_value": "32%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 51.4,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 51.4,
+            "display_value": "1,2"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 43.2,
+            "display_value": "1,2"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 3.1,
+            "display_value": "0,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 23.3,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 23.3,
+            "display_value": "1"
+          },
+          {
+            "label": "xA",
+            "percentile": 7.3,
+            "display_value": "1,14"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 14.3,
+            "display_value": "1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 23.3,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 23.3,
+            "display_value": "1"
+          },
+          {
+            "label": "xA",
+            "percentile": 7.3,
+            "display_value": "1,14"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 96.9,
+        "stats": [],
+        "display_value": "0,9",
+        "efficiency_pct": 45.6,
+        "efficiency_value": "53%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 96.9,
+            "display_value": "0,9"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 90.5,
+            "display_value": "0,3"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 100.0,
+            "display_value": "0,7"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 62.5,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 62.5,
+            "display_value": "5"
+          },
+          {
+            "label": "xG",
+            "percentile": 61.0,
+            "display_value": "3,16"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 97.6,
+            "display_value": "+1,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 73.7,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 73.7,
+            "display_value": "2,0"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 23.7,
+            "display_value": "33%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 23.7,
+        "efficiency_value": "33%"
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 61.4,
+        "stats": [],
+        "display_value": "7,0",
+        "efficiency_pct": 34.1,
+        "efficiency_value": "38%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 12.2,
+        "stats": [],
+        "display_value": "1,2"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 29.3,
+        "stats": [],
+        "display_value": "2,3",
+        "efficiency_pct": 63.4,
+        "efficiency_value": "56%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 31.0,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 4.7,
+            "display_value": "1,5"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 31.0,
+            "display_value": "2,6"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 22.7,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 22.7,
+            "display_value": "9%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 9.3,
+            "display_value": "1,1"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "B",
+        "percentile": 65.9,
+        "stats": [],
+        "display_value": "2,6",
+        "efficiency_pct": 92.3,
+        "efficiency_value": "44%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Driblador",
+    "Meia Ponta",
+    "Ruptura",
+    "Híbrido"
+  ],
+  "scatter": {
+    "dribles": 2.32,
+    "xa": 1.14,
+    "progressao": 1.16,
+    "cruzamentos": 1.81,
+    "toques_area": 1.52
+  },
+  "cluster": {
+    "family": "extremos",
+    "archetype": "Driblador",
+    "archetype_label": "Driblador",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "driblador": 61.5,
+      "meia_ponta": 29.4,
+      "ruptura": 9.1
+    },
+    "ratings": {
+      "driblador": 6.1,
+      "meia_ponta": 6.6,
+      "ruptura": 5.5
+    }
+  },
+  "transfermarkt": {
+    "id": "81455",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/81455-1772565875.PNG",
+    "market_value": "€ 350 mil",
+    "market_value_eur": 350000,
+    "contract_until": "2027-12-31",
+    "contract_remaining": "1 ano",
+    "on_loan_from": null,
+    "club": "Club Cerro Porteño",
+    "profile_url": "https://www.transfermarkt.com.br/juan-iturbe/profil/spieler/81455",
+    "foot": "Canhoto",
+    "height": 173,
+    "matched_name": "Juan Iturbe",
+    "match_score": 111.0
+  },
+  "discipline": {
+    "fouls_per90": 0.73,
+    "fouls_total": 10,
+    "yellow_per90": 0.29,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.11,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 3.85,
+    "expected": 3.4,
+    "delta": 0.45,
+    "delta_pct": 70.5,
+    "passes90": 23.1,
+    "pass_pct": 72.6,
+    "team_p90": 36.0,
+    "sd": 0.7,
+    "r2": 0.683,
+    "n": 61,
+    "low_sample": false,
+    "acc_actual": 69.8,
+    "acc_expected": 72.3,
+    "acc_delta": -2.5,
+    "acc_r2": 0.141
+  },
+  "pass_distance_m": 19.64,
+  "athlete_id": "ath-009193",
+  "person_key": "tm:81455"
+}

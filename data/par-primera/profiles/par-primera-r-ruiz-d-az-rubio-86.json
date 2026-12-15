@@ -1,0 +1,442 @@
+{
+  "player_id": "par-primera-r-ruiz-d-az-rubio-86",
+  "name": "R. Ruiz Díaz",
+  "club": "Rubio Ñú",
+  "label": "R. Ruiz Díaz (Rubio Ñú)",
+  "position": "Atacante",
+  "position_family": "atacantes",
+  "nationality": "Paraguay",
+  "birth_year": 1999,
+  "height": 184,
+  "foot": "Destro",
+  "minutes": 2180,
+  "minutes_pct": 52.8,
+  "goals": 5,
+  "assists": 3,
+  "rating": 6.3,
+  "ratings": {
+    "geral": 6.3,
+    "finalizador": 5.6,
+    "alvo": 6.0,
+    "movel": 6.0
+  },
+  "ranks": {
+    "geral": 62,
+    "finalizador": 69,
+    "alvo": 54,
+    "movel": 63
+  },
+  "profile": "Alvo",
+  "profile_shares": {
+    "finalizador": 10.0,
+    "alvo": 63.0,
+    "movel": 27.0
+  },
+  "tendencies": {
+    "construcao": 65.0,
+    "ofensividade": 11.0,
+    "def1v1": 60.0,
+    "contencao": 62.0,
+    "duelo_aereo": 62.0
+  },
+  "aspects": {
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "B-",
+        "certos_per90": 1.86,
+        "display_value": "1,9",
+        "percentile": 60.0,
+        "efficiency_pct": 71.9,
+        "efficiency_value": "73%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "B+",
+        "certos_per90": 2.85,
+        "display_value": "2,9",
+        "percentile": 78.1,
+        "efficiency_pct": 7.1,
+        "efficiency_value": "48%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "C+",
+        "certos_per90": 0.87,
+        "display_value": "0,9",
+        "percentile": 45.5,
+        "efficiency_pct": 29.0,
+        "efficiency_value": "52%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 61.1,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 61.1,
+            "display_value": "18,8"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 52.8,
+            "display_value": "12,6"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 40.6,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 40.6,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 33.3,
+            "display_value": "29%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 33.3,
+        "efficiency_value": "29%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 74.2,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 74.2,
+            "display_value": "0,9"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 59.5,
+            "display_value": "0,6"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 31.0,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 61.8,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 13.0,
+            "display_value": "1"
+          },
+          {
+            "label": "xA",
+            "percentile": 61.8,
+            "display_value": "1,77"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 50.0,
+            "display_value": "3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 61.8,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 13.0,
+            "display_value": "1"
+          },
+          {
+            "label": "xA",
+            "percentile": 61.8,
+            "display_value": "1,77"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 32.0,
+        "stats": [],
+        "display_value": "0,2",
+        "efficiency_pct": 63.9,
+        "efficiency_value": "85%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 32.0,
+            "display_value": "0,2"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 27.8,
+            "display_value": "0,1"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 27.8,
+            "display_value": "0,1"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 28.6,
+        "stats": [],
+        "display_value": "5"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 38.9,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 28.6,
+            "display_value": "5"
+          },
+          {
+            "label": "xG",
+            "percentile": 38.9,
+            "display_value": "5,44"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 50.0,
+            "display_value": "-0,4"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 20.6,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 20.6,
+            "display_value": "1,8"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 12.9,
+            "display_value": "34%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 12.9,
+        "efficiency_value": "34%"
+      },
+      {
+        "label": "Efetividade",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 32.4,
+        "sub_metrics": [
+          {
+            "label": "Finalizações certas / passe recebido",
+            "percentile": 21.6,
+            "display_value": "0,05"
+          },
+          {
+            "label": "Gols / toques na área",
+            "percentile": 32.4,
+            "display_value": "0,06"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 8.1,
+        "stats": [],
+        "display_value": "3,9",
+        "efficiency_pct": 8.6,
+        "efficiency_value": "27%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 19.4,
+        "stats": [],
+        "display_value": "0,3"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 12.1,
+        "stats": [],
+        "display_value": "0,3",
+        "efficiency_pct": 44.4,
+        "efficiency_value": "50%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 38.2,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 38.2,
+            "display_value": "3,3"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 8.1,
+            "display_value": "1,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 62.9,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 48.6,
+            "display_value": "26%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 62.9,
+            "display_value": "2,6"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 68.6,
+        "sub_metrics": [
+          {
+            "label": "Duelos Aéreos",
+            "percentile": 68.6,
+            "display_value": "8,2"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 35.1,
+            "display_value": "37%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 35.1,
+        "efficiency_value": "37%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Finalizador",
+    "Alvo",
+    "Móvel",
+    "Híbrido"
+  ],
+  "scatter": {
+    "gols": 5.0,
+    "finalizacao": 1.82,
+    "toques_area": 3.26,
+    "progressao": 0.33
+  },
+  "cluster": {
+    "family": "atacantes",
+    "archetype": "Alvo",
+    "archetype_label": "Alvo",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "finalizador": 10.5,
+      "alvo": 62.7,
+      "movel": 26.7
+    },
+    "ratings": {
+      "finalizador": 5.6,
+      "alvo": 6.0,
+      "movel": 6.0
+    }
+  },
+  "transfermarkt": {
+    "id": "584139",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/584139-1772032231.png",
+    "market_value": "€ 200 mil",
+    "market_value_eur": 200000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Rubio Ñu",
+    "profile_url": "https://www.transfermarkt.com.br/rodrigo-ruiz-diaz/profil/spieler/584139",
+    "foot": "Destro",
+    "height": 185,
+    "matched_name": "Rodrigo Ruiz Díaz",
+    "match_score": 111.0
+  },
+  "discipline": {
+    "fouls_per90": 0.99,
+    "fouls_total": 24,
+    "yellow_per90": 0.25,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 15.9,
+  "athlete_id": "ath-009049",
+  "person_key": "tm:584139"
+}

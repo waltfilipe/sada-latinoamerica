@@ -1,0 +1,442 @@
+{
+  "player_id": "par-primera-j-garc-a-guaran-238",
+  "name": "J. García",
+  "club": "Guaraní",
+  "label": "J. García (Guaraní)",
+  "position": "Atacante",
+  "position_family": "atacantes",
+  "nationality": "Argentina",
+  "birth_year": 1992,
+  "height": 183,
+  "foot": "Destro",
+  "minutes": 967,
+  "minutes_pct": 23.4,
+  "goals": 2,
+  "assists": 0,
+  "rating": 6.4,
+  "ratings": {
+    "geral": 6.4,
+    "finalizador": 5.8,
+    "alvo": 6.0,
+    "movel": 6.3
+  },
+  "ranks": {
+    "geral": 37,
+    "finalizador": 65,
+    "alvo": 54,
+    "movel": 51
+  },
+  "profile": "Alvo",
+  "profile_shares": {
+    "finalizador": 11.0,
+    "alvo": 80.0,
+    "movel": 9.0
+  },
+  "tendencies": {
+    "construcao": 86.0,
+    "ofensividade": 8.0,
+    "def1v1": 46.0,
+    "contencao": 57.0,
+    "duelo_aereo": 84.0
+  },
+  "aspects": {
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "C",
+        "certos_per90": 1.68,
+        "display_value": "1,7",
+        "percentile": 40.0,
+        "efficiency_pct": 81.2,
+        "efficiency_value": "78%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "B+",
+        "certos_per90": 2.51,
+        "display_value": "2,5",
+        "percentile": 75.0,
+        "efficiency_pct": 10.7,
+        "efficiency_value": "48%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "B",
+        "certos_per90": 1.12,
+        "display_value": "1,1",
+        "percentile": 66.7,
+        "efficiency_pct": 54.8,
+        "efficiency_value": "58%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 63.9,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 63.9,
+            "display_value": "18,9"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 58.3,
+            "display_value": "13,2"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 28.1,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 28.1,
+            "display_value": "0,6"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 14.8,
+            "display_value": "17%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 14.8,
+        "efficiency_value": "17%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 80.6,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 80.6,
+            "display_value": "1,0"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 54.1,
+            "display_value": "0,6"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 27.6,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 20.6,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 20.6,
+            "display_value": "0,78"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 20.6,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 20.6,
+            "display_value": "0,78"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 88.0,
+        "stats": [],
+        "display_value": "0,6",
+        "efficiency_pct": 25.0,
+        "efficiency_value": "50%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 88.0,
+            "display_value": "0,6"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 100.0,
+            "display_value": "0,3"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 83.3,
+            "display_value": "0,3"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 7.1,
+        "stats": [],
+        "display_value": "2"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 30.6,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 7.1,
+            "display_value": "2"
+          },
+          {
+            "label": "xG",
+            "percentile": 30.6,
+            "display_value": "4,37"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 22.2,
+            "display_value": "-2,4"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 32.4,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 32.4,
+            "display_value": "1,9"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 25.8,
+            "display_value": "38%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 25.8,
+        "efficiency_value": "38%"
+      },
+      {
+        "label": "Efetividade",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 32.4,
+        "sub_metrics": [
+          {
+            "label": "Finalizações certas / passe recebido",
+            "percentile": 32.4,
+            "display_value": "0,06"
+          },
+          {
+            "label": "Gols / toques na área",
+            "percentile": 18.9,
+            "display_value": "0,06"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 27.0,
+        "stats": [],
+        "display_value": "4,5",
+        "efficiency_pct": 20.0,
+        "efficiency_value": "29%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 9.7,
+        "stats": [],
+        "display_value": "0,3"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 18.2,
+        "stats": [],
+        "display_value": "0,4",
+        "efficiency_pct": 44.4,
+        "efficiency_value": "50%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 29.4,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 29.4,
+            "display_value": "3,2"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 10.8,
+            "display_value": "1,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 37.8,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 37.8,
+            "display_value": "24%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 11.4,
+            "display_value": "1,6"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 82.9,
+        "sub_metrics": [
+          {
+            "label": "Duelos Aéreos",
+            "percentile": 82.9,
+            "display_value": "8,9"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 86.5,
+            "display_value": "45%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 86.5,
+        "efficiency_value": "45%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Finalizador",
+    "Alvo",
+    "Móvel",
+    "Híbrido"
+  ],
+  "scatter": {
+    "gols": 2.0,
+    "finalizacao": 1.95,
+    "toques_area": 3.16,
+    "progressao": 0.28
+  },
+  "cluster": {
+    "family": "atacantes",
+    "archetype": "Alvo",
+    "archetype_label": "Alvo",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "finalizador": 10.8,
+      "alvo": 79.9,
+      "movel": 9.3
+    },
+    "ratings": {
+      "finalizador": 5.8,
+      "alvo": 6.0,
+      "movel": 6.3
+    }
+  },
+  "transfermarkt": {
+    "id": "457244",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/457244-1777761484.png",
+    "market_value": "€ 125 mil",
+    "market_value_eur": 125000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Guaraní",
+    "profile_url": "https://www.transfermarkt.com.br/juan-manuel-garcia/profil/spieler/457244",
+    "foot": "Destro",
+    "height": 183,
+    "matched_name": "Juan Manuel García",
+    "match_score": 109.0
+  },
+  "discipline": {
+    "fouls_per90": 1.12,
+    "fouls_total": 12,
+    "yellow_per90": 0.19,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 15.67,
+  "athlete_id": "ath-008983",
+  "person_key": "tm:457244"
+}

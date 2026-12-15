@@ -1,0 +1,442 @@
+{
+  "player_id": "par-primera-r-torales-sportivo-ameliano-135",
+  "name": "R. Torales",
+  "club": "Sportivo Ameliano",
+  "label": "R. Torales (Sportivo Ameliano)",
+  "position": "Atacante",
+  "position_family": "atacantes",
+  "nationality": "Paraguay",
+  "birth_year": 2001,
+  "height": 182,
+  "foot": "Destro",
+  "minutes": 1761,
+  "minutes_pct": 42.6,
+  "goals": 6,
+  "assists": 1,
+  "rating": 6.5,
+  "ratings": {
+    "geral": 6.5,
+    "finalizador": 6.9,
+    "alvo": 6.0,
+    "movel": 6.4
+  },
+  "ranks": {
+    "geral": 30,
+    "finalizador": 11,
+    "alvo": 54,
+    "movel": 37
+  },
+  "profile": "Finalizador",
+  "profile_shares": {
+    "finalizador": 39.0,
+    "alvo": 22.0,
+    "movel": 39.0
+  },
+  "tendencies": {
+    "construcao": 43.0,
+    "ofensividade": 78.0,
+    "def1v1": 43.0,
+    "contencao": 35.0,
+    "duelo_aereo": 51.0
+  },
+  "aspects": {
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 1.48,
+        "display_value": "1,5",
+        "percentile": 25.7,
+        "efficiency_pct": 65.6,
+        "efficiency_value": "72%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 1.64,
+        "display_value": "1,6",
+        "percentile": 25.0,
+        "efficiency_pct": 85.7,
+        "efficiency_value": "69%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 0.41,
+        "display_value": "0,4",
+        "percentile": 9.1,
+        "efficiency_pct": 96.8,
+        "efficiency_value": "88%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 5.6,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 5.6,
+            "display_value": "14,6"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 11.1,
+            "display_value": "10,3"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 68.8,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 68.8,
+            "display_value": "1,1"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 77.8,
+            "display_value": "38%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 77.8,
+        "efficiency_value": "38%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 73.0,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 29.0,
+            "display_value": "0,6"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 73.0,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 37.9,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 52.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 52.9,
+            "display_value": "1,33"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 16.7,
+            "display_value": "1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 52.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 52.9,
+            "display_value": "1,33"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 48.0,
+        "stats": [],
+        "display_value": "0,2",
+        "efficiency_pct": 51.4,
+        "efficiency_value": "68%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 48.0,
+            "display_value": "0,2"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 38.9,
+            "display_value": "0,1"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 55.6,
+            "display_value": "0,1"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 35.7,
+        "stats": [],
+        "display_value": "6"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 63.9,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 35.7,
+            "display_value": "6"
+          },
+          {
+            "label": "xG",
+            "percentile": 63.9,
+            "display_value": "7,52"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 27.8,
+            "display_value": "-1,5"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 76.5,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 76.5,
+            "display_value": "2,7"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 77.4,
+            "display_value": "50%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 77.4,
+        "efficiency_value": "50%"
+      },
+      {
+        "label": "Efetividade",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 97.3,
+        "sub_metrics": [
+          {
+            "label": "Finalizações certas / passe recebido",
+            "percentile": 97.3,
+            "display_value": "0,13"
+          },
+          {
+            "label": "Gols / toques na área",
+            "percentile": 35.1,
+            "display_value": "0,07"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 43.2,
+        "stats": [],
+        "display_value": "4,3",
+        "efficiency_pct": 80.0,
+        "efficiency_value": "40%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 58.1,
+        "stats": [],
+        "display_value": "0,7"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "B+",
+        "percentile": 78.8,
+        "stats": [],
+        "display_value": "1,9",
+        "efficiency_pct": 40.7,
+        "efficiency_value": "49%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 83.8,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 76.5,
+            "display_value": "4,1"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 83.8,
+            "display_value": "2,7"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 89.2,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 89.2,
+            "display_value": "40%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 88.6,
+            "display_value": "3,0"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 54.3,
+        "sub_metrics": [
+          {
+            "label": "Duelos Aéreos",
+            "percentile": 54.3,
+            "display_value": "7,3"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 45.9,
+            "display_value": "38%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 45.9,
+        "efficiency_value": "38%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Finalizador",
+    "Alvo",
+    "Móvel",
+    "Híbrido"
+  ],
+  "scatter": {
+    "gols": 6.0,
+    "finalizacao": 2.66,
+    "toques_area": 4.14,
+    "progressao": 0.66
+  },
+  "cluster": {
+    "family": "atacantes",
+    "archetype": "Finalizador",
+    "archetype_label": "Finalizador",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "finalizador": 39.4,
+      "alvo": 21.5,
+      "movel": 39.1
+    },
+    "ratings": {
+      "finalizador": 6.9,
+      "alvo": 6.0,
+      "movel": 6.4
+    }
+  },
+  "transfermarkt": {
+    "id": "1119123",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1119123-1773351718.jpg",
+    "market_value": "€ 300 mil",
+    "market_value_eur": 300000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Sportivo Ameliano",
+    "profile_url": "https://www.transfermarkt.com.br/richard-torales/profil/spieler/1119123",
+    "foot": "Destro",
+    "height": 184,
+    "matched_name": "Richard Torales",
+    "match_score": 111.0
+  },
+  "discipline": {
+    "fouls_per90": 0.72,
+    "fouls_total": 14,
+    "yellow_per90": 0.1,
+    "yellow_total": 2,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 1.29,
+      "yellow_per90": 0.18,
+      "red_per90": 0.02
+    }
+  },
+  "pass_distance_m": 15.51,
+  "athlete_id": "ath-008437",
+  "person_key": "tm:1119123"
+}

@@ -1,0 +1,361 @@
+{
+  "player_id": "par-primera-b-blasi-rubio-29",
+  "name": "B. Blasi",
+  "club": "Rubio Ñú",
+  "label": "B. Blasi (Rubio Ñú)",
+  "position": "Zagueiro",
+  "position_family": "zagueiros",
+  "nationality": "Argentina",
+  "birth_year": 1996,
+  "height": 180,
+  "foot": "Destro",
+  "minutes": 3037,
+  "minutes_pct": 73.5,
+  "goals": 1,
+  "assists": 0,
+  "rating": 6.2,
+  "ratings": {
+    "geral": 6.2,
+    "construcao": 7.2,
+    "defesa": 6.6,
+    "perfil": 6.2
+  },
+  "ranks": {
+    "geral": 56,
+    "construcao": 18,
+    "defesa": 38,
+    "perfil": 51
+  },
+  "profile": "Combativo",
+  "profile_shares": {
+    "construcao": 53.0,
+    "defesa": 47.0
+  },
+  "tendencies": {
+    "construcao": 62.0,
+    "ofensividade": 18.0,
+    "def1v1": 41.0,
+    "contencao": 8.0,
+    "duelo_aereo": 34.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 36.4,
+        "stats": [],
+        "display_value": "4,1",
+        "efficiency_pct": 47.4,
+        "efficiency_value": "64%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 6.1,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 8.3,
+            "display_value": "4,2"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 3.8,
+            "display_value": "0,4"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "C-",
+        "percentile": 25.6,
+        "pair_badge": [
+          100.0,
+          25.6
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 25.6,
+            "display_value": "-0,7"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 39.4,
+        "stats": [],
+        "display_value": "0,7"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "C",
+        "certos_per90": 7.29,
+        "display_value": "7,3",
+        "percentile": 38.5,
+        "efficiency_pct": 92.3,
+        "efficiency_value": "75%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "C+",
+        "certos_per90": 5.25,
+        "display_value": "5,2",
+        "percentile": 50.0,
+        "efficiency_pct": 36.8,
+        "efficiency_value": "61%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "B",
+        "certos_per90": 6.4,
+        "display_value": "6,4",
+        "percentile": 73.0,
+        "efficiency_pct": 39.5,
+        "efficiency_value": "52%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 5.1,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 5.1,
+            "display_value": "30,6"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 7.7,
+            "display_value": "18,9"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 92.3,
+        "display_value": "21%",
+        "share_pct": 20.9,
+        "pool_avg_pct": 13.9,
+        "scale_max_pct": 24.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 94.9,
+        "display_value": "24%",
+        "share_pct": 23.8,
+        "pool_avg_pct": 18.9,
+        "scale_max_pct": 37.7,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "C+",
+        "percentile": 51.3,
+        "display_value": "1,88",
+        "share_pct": 51.3,
+        "pool_avg_pct": 1.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "C-",
+        "percentile": 25.6,
+        "display_value": "39%",
+        "share_pct": 39.4,
+        "pool_avg_pct": 0.7,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 44.1,
+        "stats": [],
+        "display_value": "0,8",
+        "efficiency_pct": 59.5,
+        "efficiency_value": "46%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 18.8,
+        "stats": [],
+        "display_value": "0,2"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 92.1,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 25.0,
+            "display_value": "1"
+          },
+          {
+            "label": "xG",
+            "percentile": 92.1,
+            "display_value": "2,66"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 2.7,
+            "display_value": "-1,7"
+          },
+          {
+            "label": "xA",
+            "percentile": 46.7,
+            "display_value": "0,36"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 25.7,
+        "stats": [],
+        "display_value": "4,3",
+        "efficiency_pct": 56.4,
+        "efficiency_value": "60%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Construtor",
+    "Defensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 4.09,
+    "confrontos_of": 0.77,
+    "intervencoes": 0.0,
+    "construcao": 61.53846153846154,
+    "duelo_ar": 34.21052631578947,
+    "contencao": 8.333333333333332,
+    "ofensividade": 17.94871794871795,
+    "passes_prog": 7.29
+  },
+  "hybrid_lean": "+ Construtor",
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 12.2,
+      "construtor": 43.5,
+      "combativo": 44.4
+    },
+    "ratings": {
+      "defensor_area": 5.9,
+      "construtor": 6.8,
+      "combativo": 6.2
+    }
+  },
+  "transfermarkt": {
+    "id": "409090",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/409090-1636582738.JPG",
+    "market_value": "€ 125 mil",
+    "market_value_eur": 125000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Rubio Ñu",
+    "profile_url": "https://www.transfermarkt.com.br/brian-blasi/profil/spieler/409090",
+    "foot": "Destro",
+    "height": 180,
+    "matched_name": "Brian Blasi",
+    "match_score": 111.0
+  },
+  "discipline": {
+    "fouls_per90": 0.65,
+    "fouls_total": 22,
+    "yellow_per90": 0.18,
+    "yellow_total": 6,
+    "red_per90": 0.06,
+    "red_total": 2,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.29,
+    "expected": 6.27,
+    "delta": 1.02,
+    "delta_pct": 87.0,
+    "passes90": 30.6,
+    "pass_pct": 83.8,
+    "team_p90": 28.6,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 75.2,
+    "acc_expected": 64.2,
+    "acc_delta": 11.0,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 22.96,
+  "athlete_id": "ath-008949",
+  "person_key": "tm:409090"
+}

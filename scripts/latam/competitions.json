@@ -12,6 +12,7 @@
     },
     "transfermarkt": {
       "codes": [
+        "ARG1",
         "AR1N"
       ],
       "season_id": 2025
@@ -195,7 +196,7 @@
       ],
       "season_id": 2025
     },
-    "_pendente": "sem exportação Wyscout; SofaScore coletado em sofascore-download/nacionais/pry-apertura e pry-clausura (Clausura = torneio 11541)"
+    "_nota": "SofaScore: Apertura 11540 + Clausura 11541 (coleta em sofascore-download/nacionais/pry-apertura e pry-clausura)"
   },
   "col-segunda": {
     "label": "Primera B",
@@ -209,7 +210,8 @@
     },
     "transfermarkt": {
       "codes": [
-        "COL2"
+        "CO22",
+        "CO2T"
       ],
       "season_id": 2025
     }
@@ -232,5 +234,41 @@
       ],
       "season_id": 2025
     }
+  },
+  "par-segunda": {
+    "label": "División Intermedia",
+    "country": "Paraguai",
+    "season": "2026",
+    "wyscout_prefix": "par-segunda",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [
+        "PAR2"
+      ],
+      "season_id": 2025
+    },
+    "_pendente": "id SofaScore a confirmar"
+  },
+  "bol-primera": {
+    "label": "División Profesional",
+    "country": "Bolívia",
+    "season": "2026",
+    "wyscout_prefix": "bol-primera",
+    "sofascore": {
+      "tournament_url": null,
+      "unique_tournament_id": null,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [
+        "BO1A"
+      ],
+      "season_id": 2025
+    },
+    "_pendente": "id SofaScore a confirmar"
   }
 }

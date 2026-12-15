@@ -1,0 +1,361 @@
+{
+  "player_id": "par-primera-t-guti-rrez-nacional-asunci-n-67",
+  "name": "T. Gutiérrez",
+  "club": "Nacional Asunción",
+  "label": "T. Gutiérrez (Nacional Asunción)",
+  "position": "Zagueiro",
+  "position_family": "zagueiros",
+  "nationality": "Venezuela",
+  "birth_year": 2000,
+  "height": 188,
+  "foot": "Canhoto",
+  "minutes": 2435,
+  "minutes_pct": 59.0,
+  "goals": 1,
+  "assists": 1,
+  "rating": 6.3,
+  "ratings": {
+    "geral": 6.3,
+    "construcao": 6.9,
+    "defesa": 6.9,
+    "perfil": 6.5
+  },
+  "ranks": {
+    "geral": 44,
+    "construcao": 22,
+    "defesa": 33,
+    "perfil": 32
+  },
+  "profile": "Defensor de Área",
+  "profile_shares": {
+    "construcao": 31.0,
+    "defesa": 69.0
+  },
+  "tendencies": {
+    "construcao": 23.0,
+    "ofensividade": 21.0,
+    "def1v1": 10.0,
+    "contencao": 28.0,
+    "duelo_aereo": 79.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 9.1,
+        "stats": [],
+        "display_value": "3,2",
+        "efficiency_pct": 34.2,
+        "efficiency_value": "63%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 56.2,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 27.8,
+            "display_value": "4,8"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 84.6,
+            "display_value": "0,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "C-",
+        "percentile": 30.8,
+        "pair_badge": [
+          100.0,
+          30.8
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 30.8,
+            "display_value": "-0,6"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "B",
+        "percentile": 72.7,
+        "stats": [],
+        "display_value": "0,9"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 7.24,
+        "display_value": "7,2",
+        "percentile": 30.8,
+        "efficiency_pct": 94.9,
+        "efficiency_value": "77%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 3.7,
+        "display_value": "3,7",
+        "percentile": 15.8,
+        "efficiency_pct": 78.9,
+        "efficiency_value": "69%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 3.84,
+        "display_value": "3,8",
+        "percentile": 0.0,
+        "efficiency_pct": 71.1,
+        "efficiency_value": "58%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 35.9,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 35.9,
+            "display_value": "40,8"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 41.0,
+            "display_value": "27,1"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 7.7,
+        "display_value": "9%",
+        "share_pct": 9.4,
+        "pool_avg_pct": 13.9,
+        "scale_max_pct": 24.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "C",
+        "percentile": 38.5,
+        "display_value": "18%",
+        "share_pct": 17.7,
+        "pool_avg_pct": 18.9,
+        "scale_max_pct": 37.7,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 20.5,
+        "display_value": "1,51",
+        "share_pct": 20.5,
+        "pool_avg_pct": 1.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "C-",
+        "percentile": 30.8,
+        "display_value": "73%",
+        "share_pct": 72.7,
+        "pool_avg_pct": 0.7,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 29.4,
+        "stats": [],
+        "display_value": "0,7",
+        "efficiency_pct": 29.7,
+        "efficiency_value": "41%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 9.4,
+        "stats": [],
+        "display_value": "0,1"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 36.8,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 25.0,
+            "display_value": "1"
+          },
+          {
+            "label": "xG",
+            "percentile": 36.8,
+            "display_value": "0,97"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 70.3,
+            "display_value": "+0,0"
+          },
+          {
+            "label": "xA",
+            "percentile": 83.3,
+            "display_value": "0,80"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 62.9,
+        "stats": [],
+        "display_value": "5,2",
+        "efficiency_pct": 84.6,
+        "efficiency_value": "66%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Construtor",
+    "Defensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 3.22,
+    "confrontos_of": 0.7000000000000001,
+    "intervencoes": 0.0,
+    "construcao": 23.076923076923077,
+    "duelo_ar": 78.94736842105263,
+    "contencao": 27.77777777777778,
+    "ofensividade": 20.51282051282051,
+    "passes_prog": 7.24
+  },
+  "hybrid_lean": "+ Defensivo",
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Defensor de Área",
+    "archetype_label": "Defensor de Área",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 85.4,
+      "construtor": 7.5,
+      "combativo": 7.2
+    },
+    "ratings": {
+      "defensor_area": 6.5,
+      "construtor": 6.1,
+      "combativo": 5.6
+    }
+  },
+  "transfermarkt": {
+    "id": "491535",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/491535-1645014728.JPG",
+    "market_value": "€ 500 mil",
+    "market_value_eur": 500000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": "Sportivo Ameliano",
+    "club": "Club Nacional Asunción",
+    "profile_url": "https://www.transfermarkt.com.br/thomas-gutierrez/profil/spieler/491535",
+    "foot": "Canhoto",
+    "height": 186,
+    "matched_name": "Thomás Gutiérrez",
+    "match_score": 111.0
+  },
+  "discipline": {
+    "fouls_per90": 0.89,
+    "fouls_total": 24,
+    "yellow_per90": 0.15,
+    "yellow_total": 4,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 7.24,
+    "expected": 6.61,
+    "delta": 0.63,
+    "delta_pct": 71.7,
+    "passes90": 40.8,
+    "pass_pct": 89.8,
+    "team_p90": 33.9,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 76.5,
+    "acc_expected": 67.3,
+    "acc_delta": 9.2,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 21.63,
+  "athlete_id": "ath-008996",
+  "person_key": "tm:491535"
+}

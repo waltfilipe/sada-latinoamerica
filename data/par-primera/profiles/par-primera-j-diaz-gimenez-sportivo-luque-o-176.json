@@ -1,0 +1,361 @@
+{
+  "player_id": "par-primera-j-diaz-gimenez-sportivo-luque-o-176",
+  "name": "J. Diaz Gimenez",
+  "club": "Sportivo Luqueño",
+  "label": "J. Diaz Gimenez (Sportivo Luqueño)",
+  "position": "Zagueiro",
+  "position_family": "zagueiros",
+  "nationality": "Paraguay",
+  "birth_year": 2005,
+  "height": 185,
+  "foot": null,
+  "minutes": 1418,
+  "minutes_pct": 34.3,
+  "goals": 0,
+  "assists": 0,
+  "rating": 6.8,
+  "ratings": {
+    "geral": 6.8,
+    "construcao": 7.3,
+    "defesa": 7.4,
+    "perfil": 6.9
+  },
+  "ranks": {
+    "geral": 16,
+    "construcao": 14,
+    "defesa": 17,
+    "perfil": 16
+  },
+  "profile": "Combativo",
+  "profile_shares": {
+    "construcao": 55.0,
+    "defesa": 45.0
+  },
+  "tendencies": {
+    "construcao": 90.0,
+    "ofensividade": 13.0,
+    "def1v1": 79.0,
+    "contencao": 92.0,
+    "duelo_aereo": 18.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 60.6,
+        "stats": [],
+        "display_value": "4,8",
+        "efficiency_pct": 81.6,
+        "efficiency_value": "69%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 78.6,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 91.7,
+            "display_value": "7,1"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 65.4,
+            "display_value": "0,7"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "A",
+        "percentile": 97.4,
+        "pair_badge": [
+          100.0,
+          97.4
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 97.4,
+            "display_value": "+1,7"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 33.3,
+        "stats": [],
+        "display_value": "0,6"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "B+",
+        "certos_per90": 9.2,
+        "display_value": "9,2",
+        "percentile": 79.5,
+        "efficiency_pct": 69.2,
+        "efficiency_value": "70%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 7.05,
+        "display_value": "7,0",
+        "percentile": 89.5,
+        "efficiency_pct": 26.3,
+        "efficiency_value": "59%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 10.03,
+        "display_value": "10,0",
+        "percentile": 100.0,
+        "efficiency_pct": 44.7,
+        "efficiency_value": "53%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 53.8,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 53.8,
+            "display_value": "44,2"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 66.7,
+            "display_value": "31,8"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 100.0,
+        "display_value": "23%",
+        "share_pct": 22.7,
+        "pool_avg_pct": 13.9,
+        "scale_max_pct": 24.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "B",
+        "percentile": 71.8,
+        "display_value": "21%",
+        "share_pct": 20.8,
+        "pool_avg_pct": 18.9,
+        "scale_max_pct": 37.7,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 92.3,
+        "display_value": "2,56",
+        "share_pct": 92.3,
+        "pool_avg_pct": 1.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 97.4,
+        "display_value": "33%",
+        "share_pct": 33.3,
+        "pool_avg_pct": 0.7,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 20.6,
+        "stats": [],
+        "display_value": "0,4",
+        "efficiency_pct": 70.3,
+        "efficiency_value": "50%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 37.5,
+        "stats": [],
+        "display_value": "0,4"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 5.3,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xG",
+            "percentile": 5.3,
+            "display_value": "0,20"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 56.8,
+            "display_value": "-0,2"
+          },
+          {
+            "label": "xA",
+            "percentile": 66.7,
+            "display_value": "0,53"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 28.6,
+        "stats": [],
+        "display_value": "4,3",
+        "efficiency_pct": 17.9,
+        "efficiency_value": "54%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Construtor",
+    "Defensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 4.76,
+    "confrontos_of": 0.38,
+    "intervencoes": 0.0,
+    "construcao": 89.74358974358975,
+    "duelo_ar": 18.421052631578945,
+    "contencao": 91.66666666666666,
+    "ofensividade": 12.82051282051282,
+    "passes_prog": 9.2
+  },
+  "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 9.5,
+      "construtor": 17.0,
+      "combativo": 73.4
+    },
+    "ratings": {
+      "defensor_area": 6.9,
+      "construtor": 6.9,
+      "combativo": 6.9
+    }
+  },
+  "transfermarkt": {
+    "id": "1413727",
+    "photo": null,
+    "market_value": "€ 250 mil",
+    "market_value_eur": 250000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Sportivo Luqueño",
+    "profile_url": "https://www.transfermarkt.com.br/jonathan-diaz/profil/spieler/1413727",
+    "foot": "Destro",
+    "height": 185,
+    "matched_name": "Jonathan Díaz",
+    "match_score": 109.5
+  },
+  "discipline": {
+    "fouls_per90": 0.63,
+    "fouls_total": 10,
+    "yellow_per90": 0.38,
+    "yellow_total": 6,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "xprog": {
+    "actual": 9.2,
+    "expected": 9.06,
+    "delta": 0.14,
+    "delta_pct": 63.0,
+    "passes90": 44.2,
+    "pass_pct": 81.6,
+    "team_p90": 31.2,
+    "sd": 0.88,
+    "r2": 0.622,
+    "n": 46,
+    "low_sample": false,
+    "acc_actual": 69.7,
+    "acc_expected": 67.6,
+    "acc_delta": 2.1,
+    "acc_r2": 0.342
+  },
+  "pass_distance_m": 25.94,
+  "athlete_id": "ath-008642",
+  "person_key": "tm:1413727"
+}

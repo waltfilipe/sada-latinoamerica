@@ -1,0 +1,342 @@
+{
+  "player_id": "par-primera-alcides-dom-nguez-guaran-418",
+  "name": "Alcides Domínguez",
+  "club": "Guaraní",
+  "label": "Alcides Domínguez (Guaraní)",
+  "position": "Zagueiro",
+  "position_family": "zagueiros",
+  "nationality": "Paraguay",
+  "birth_year": 2007,
+  "height": 0,
+  "foot": null,
+  "minutes": 99,
+  "minutes_pct": 2.4,
+  "goals": 0,
+  "assists": 0,
+  "rating": 6.5,
+  "ratings": {
+    "geral": 6.5,
+    "construcao": 5.7,
+    "defesa": 6.8,
+    "perfil": 6.5
+  },
+  "ranks": {
+    "geral": 29,
+    "construcao": 53,
+    "defesa": 34,
+    "perfil": 32
+  },
+  "profile": "Combativo",
+  "profile_shares": {
+    "construcao": 44.0,
+    "defesa": 56.0
+  },
+  "tendencies": {
+    "construcao": 44.0,
+    "ofensividade": 0.0,
+    "def1v1": 100.0,
+    "contencao": 56.0,
+    "duelo_aereo": 0.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 100.0,
+        "stats": [],
+        "display_value": "6,4",
+        "efficiency_pct": 94.7,
+        "efficiency_value": "71%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 75.9,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 55.6,
+            "display_value": "5,5"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 96.2,
+            "display_value": "0,9"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "C",
+        "percentile": 43.6,
+        "pair_badge": [
+          100.0,
+          43.6
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 43.6,
+            "display_value": "-0,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 10.0,
+        "display_value": "10,0",
+        "percentile": 89.7,
+        "efficiency_pct": 0.0,
+        "efficiency_value": "36%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 4.55,
+        "display_value": "4,5",
+        "percentile": 34.2,
+        "efficiency_pct": 0.0,
+        "efficiency_value": "40%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 9.09,
+        "display_value": "9,1",
+        "percentile": 100.0,
+        "efficiency_pct": 0.0,
+        "efficiency_value": "30%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 33.3,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 33.3,
+            "display_value": "39,1"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 15.4,
+            "display_value": "19,1"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 100.0,
+        "display_value": "23%",
+        "share_pct": 23.3,
+        "pool_avg_pct": 13.9,
+        "scale_max_pct": 24.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 100.0,
+        "display_value": "26%",
+        "share_pct": 25.6,
+        "pool_avg_pct": 18.9,
+        "scale_max_pct": 37.7,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 94.9,
+        "display_value": "2,60",
+        "share_pct": 94.9,
+        "pool_avg_pct": 1.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "C",
+        "percentile": 43.6,
+        "display_value": "0%",
+        "share_pct": 0.0,
+        "pool_avg_pct": 0.7,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0",
+        "efficiency_pct": 0.0,
+        "efficiency_value": "0%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 0.0,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xG",
+            "percentile": 0.0,
+            "display_value": "0,05"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 67.6,
+            "display_value": "-0,1"
+          },
+          {
+            "label": "xA",
+            "percentile": 0.0,
+            "display_value": "0,00"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 42.9,
+        "stats": [],
+        "display_value": "4,5",
+        "efficiency_pct": 0.0,
+        "efficiency_value": "40%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Construtor",
+    "Defensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 6.36,
+    "confrontos_of": 0.0,
+    "intervencoes": 0.0,
+    "construcao": 43.58974358974359,
+    "duelo_ar": 0.0,
+    "contencao": 55.55555555555556,
+    "ofensividade": 0.0,
+    "passes_prog": 10.0
+  },
+  "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 13.7,
+      "construtor": 8.7,
+      "combativo": 77.7
+    },
+    "ratings": {
+      "defensor_area": 6.4,
+      "construtor": 6.5,
+      "combativo": 6.5
+    }
+  },
+  "transfermarkt": {
+    "id": "1506812",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1506812-1773352764.jpg",
+    "market_value": null,
+    "market_value_eur": null,
+    "contract_until": null,
+    "contract_remaining": null,
+    "on_loan_from": null,
+    "club": "Club Guaraní U20",
+    "profile_url": "https://www.transfermarkt.com.br/alcides-dominguez/profil/spieler/1506812",
+    "foot": "Destro",
+    "height": 182
+  },
+  "discipline": {
+    "fouls_per90": 0.0,
+    "fouls_total": 0,
+    "yellow_per90": 0.0,
+    "yellow_total": 0,
+    "red_per90": 0.0,
+    "red_total": 0,
+    "pool": {
+      "fouls_per90": 0.77,
+      "yellow_per90": 0.2,
+      "red_per90": 0.01
+    }
+  },
+  "pass_distance_m": 24.72,
+  "athlete_id": "ath-008758",
+  "person_key": "tm:1506812"
+}

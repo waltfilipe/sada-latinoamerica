@@ -64,6 +64,9 @@ export const LEAGUE_TM_COMPS: Record<string, readonly string[]> = {
   "ecu-segunda": ["EC2L"],
   "per-primera": ["TDeA"],
   "ven-primera": ["VZ1A"],
+  "par-primera": ["PR1A"],
+  "par-segunda": ["PAR2"],
+  "bol-primera": ["BO1A"],
 };
 
 export const CONSISTENCY_MIN_MINUTES = 45;

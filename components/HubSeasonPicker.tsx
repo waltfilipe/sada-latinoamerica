@@ -549,7 +549,8 @@ export function HubSeasonPicker({ data }: { data: HubData }) {
               </h2>
               <span>
                 {countries} {countries === 1 ? "país" : "países"} · {LEAGUES.length}{" "}
-                {LEAGUES.length === 1 ? "competição" : "competições"} · {LATAM_UPCOMING.length} em breve · temporada {season}
+                {LEAGUES.length === 1 ? "competição" : "competições"} ·{" "}
+                {LATAM_UPCOMING.length > 0 ? `${LATAM_UPCOMING.length} em breve · ` : ""}temporada {season}
               </span>
             </header>
             <HubLatamMap
