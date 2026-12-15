@@ -25,7 +25,14 @@ export type LeagueInfo = {
 };
 
 /** Ligas com heatmaps SofaScore aplicados (scripts/apply_heatmaps_to_site.py). */
-const HEATMAP_LEAGUES: ReadonlySet<string> = new Set(["arg-primera", "arg-nacional"]);
+const HEATMAP_LEAGUES: ReadonlySet<string> = new Set([
+  "arg-primera",
+  "arg-nacional",
+  "uru-primera",
+  "uru-segunda",
+  "col-primera",
+  "col-segunda",
+]);
 
 /** Ligas publicadas no site, na ordem do catálogo (país → divisão). */
 export const LEAGUES: LeagueInfo[] = LATAM_COUNTRIES.flatMap((country) =>

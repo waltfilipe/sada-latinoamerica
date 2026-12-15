@@ -40,15 +40,16 @@
     "season": "2026",
     "wyscout_prefix": "uru-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
+      "tournament_url": "https://www.sofascore.com/football/tournament/uruguay/primera-division/278",
+      "unique_tournament_id": 278,
       "season_ids": null
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "URU1"
+      ],
       "season_id": 2025
-    },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    }
   },
   "uru-segunda": {
     "label": "Segunda División",
@@ -56,15 +57,16 @@
     "season": "2026",
     "wyscout_prefix": "uru-segunda",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
+      "tournament_url": "https://www.sofascore.com/football/tournament/uruguay/segunda-division/1908",
+      "unique_tournament_id": 1908,
       "season_ids": null
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "URU2"
+      ],
       "season_id": 2025
-    },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    }
   },
   "chi-primera": {
     "label": "Liga de Primera",
@@ -104,15 +106,16 @@
     "season": "2026",
     "wyscout_prefix": "col-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
+      "tournament_url": "https://www.sofascore.com/football/tournament/colombia/primera-a-apertura/11539",
+      "unique_tournament_id": 11539,
       "season_ids": null
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "COL1"
+      ],
       "season_id": 2025
-    },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    }
   },
   "ven-primera": {
     "label": "Liga FUTVE",
@@ -120,8 +123,8 @@
     "season": "2026",
     "wyscout_prefix": "ven-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
+      "tournament_url": "https://www.sofascore.com/football/tournament/venezuela/primera-division/231",
+      "unique_tournament_id": 231,
       "season_ids": null
     },
     "transfermarkt": {
@@ -136,8 +139,8 @@
     "season": "2026",
     "wyscout_prefix": "ecu-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
+      "tournament_url": "https://www.sofascore.com/football/tournament/ecuador/ligapro-serie-a/240",
+      "unique_tournament_id": 240,
       "season_ids": null
     },
     "transfermarkt": {
@@ -152,8 +155,8 @@
     "season": "2026",
     "wyscout_prefix": "per-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
+      "tournament_url": "https://www.sofascore.com/football/tournament/peru/liga-1/406",
+      "unique_tournament_id": 406,
       "season_ids": null
     },
     "transfermarkt": {
@@ -177,5 +180,38 @@
       "season_id": 2025
     },
     "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+  },
+  "col-segunda": {
+    "label": "Primera B",
+    "country": "Colômbia",
+    "season": "2026",
+    "wyscout_prefix": "col-segunda",
+    "sofascore": {
+      "tournament_url": "https://www.sofascore.com/football/tournament/colombia/primera-b/1238",
+      "unique_tournament_id": 1238,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [
+        "COL2"
+      ],
+      "season_id": 2025
+    }
+  },
+  "ecu-segunda": {
+    "label": "LigaPro Serie B",
+    "country": "Equador",
+    "season": "2026",
+    "wyscout_prefix": "ecu-segunda",
+    "sofascore": {
+      "tournament_url": "https://www.sofascore.com/football/tournament/ecuador/ligapro-serie-b/10240",
+      "unique_tournament_id": 10240,
+      "season_ids": null
+    },
+    "transfermarkt": {
+      "codes": [],
+      "season_id": 2025
+    },
+    "_pendente": "liga ainda fora do site (só coleta SofaScore)"
   }
 }

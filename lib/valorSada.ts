@@ -44,6 +44,10 @@ export const VALOR_BASE = 11.644;
 export const LEAGUE_COEF: Record<string, number> = {
   "arg-primera": 0,
   "arg-nacional": -1.5,
+  "uru-primera": -1.5,
+  "uru-segunda": -3,
+  "col-primera": -1.5,
+  "col-segunda": -3,
 };
 
 /** Coeficiente da liga (liga fora da tabela = −3,5, o piso antigo). */
