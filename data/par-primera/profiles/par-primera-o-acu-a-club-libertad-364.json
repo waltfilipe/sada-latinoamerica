@@ -1,0 +1,426 @@
+{
+  "player_id": "par-primera-o-acu-a-club-libertad-364",
+  "name": "O. Acuña",
+  "club": "Club Libertad",
+  "label": "O. Acuña (Club Libertad)",
+  "position": "Atacante",
+  "position_family": "atacantes",
+  "nationality": "Paraguay",
+  "birth_year": 2008,
+  "height": 182,
+  "foot": null,
+  "minutes": 257,
+  "minutes_pct": 6.2,
+  "goals": 1,
+  "assists": 0,
+  "rating": 6.6,
+  "ratings": {
+    "geral": 6.6,
+    "finalizador": 6.5,
+    "alvo": 6.1,
+    "movel": 6.4
+  },
+  "ranks": {
+    "geral": 25,
+    "finalizador": 25,
+    "alvo": 50,
+    "movel": 37
+  },
+  "profile": "Finalizador",
+  "profile_shares": {
+    "finalizador": 94.0,
+    "alvo": 2.0,
+    "movel": 4.0
+  },
+  "tendencies": {
+    "construcao": 3.0,
+    "ofensividade": 3.0,
+    "def1v1": 29.0,
+    "contencao": 57.0,
+    "duelo_aereo": 0.0
+  },
+  "aspects": {
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 2.8,
+        "display_value": "2,8",
+        "percentile": 88.6,
+        "efficiency_pct": 31.2,
+        "efficiency_value": "62%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "B",
+        "certos_per90": 2.1,
+        "display_value": "2,1",
+        "percentile": 71.9,
+        "efficiency_pct": 100.0,
+        "efficiency_value": "83%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 0.35,
+        "display_value": "0,3",
+        "percentile": 6.1,
+        "efficiency_pct": 0.0,
+        "efficiency_value": "0%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 72.2,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 72.2,
+            "display_value": "20,3"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 83.3,
+            "display_value": "17,5"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 40.6,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 40.6,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 88.9,
+            "display_value": "50%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 88.9,
+        "efficiency_value": "50%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 100.0,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 48.4,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 73.0,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 100.0,
+            "display_value": "1,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 2.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 2.9,
+            "display_value": "0,27"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 2.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 2.9,
+            "display_value": "0,27"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0",
+        "efficiency_pct": 8.3,
+        "efficiency_value": "34%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "1"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 0.0,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "1"
+          },
+          {
+            "label": "xG",
+            "percentile": 0.0,
+            "display_value": "1,09"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 61.1,
+            "display_value": "-0,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 85.3,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 85.3,
+            "display_value": "2,8"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 77.4,
+            "display_value": "50%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 77.4,
+        "efficiency_value": "50%"
+      },
+      {
+        "label": "Efetividade",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 59.5,
+        "sub_metrics": [
+          {
+            "label": "Finalizações certas / passe recebido",
+            "percentile": 59.5,
+            "display_value": "0,08"
+          },
+          {
+            "label": "Gols / toques na área",
+            "percentile": 35.1,
+            "display_value": "0,07"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "2,5",
+        "efficiency_pct": 0.0,
+        "efficiency_value": "0%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 22.6,
+        "stats": [],
+        "display_value": "0,3"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0",
+        "efficiency_pct": 0.0,
+        "efficiency_value": "0%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 91.2,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 91.2,
+            "display_value": "4,9"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 48.6,
+            "display_value": "1,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 56.8,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 56.8,
+            "display_value": "28%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 0.0,
+            "display_value": "0,7"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 37.1,
+        "sub_metrics": [
+          {
+            "label": "Duelos Aéreos",
+            "percentile": 37.1,
+            "display_value": "4,9"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 0.0,
+            "display_value": "7%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 0.0,
+        "efficiency_value": "7%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Finalizador",
+    "Alvo",
+    "Móvel",
+    "Híbrido"
+  ],
+  "scatter": {
+    "gols": 1.0,
+    "finalizacao": 2.8,
+    "toques_area": 4.9,
+    "progressao": 0.35
+  },
+  "cluster": {
+    "family": "atacantes",
+    "archetype": "Finalizador",
+    "archetype_label": "Finalizador",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "finalizador": 94.4,
+      "alvo": 1.6,
+      "movel": 4.0
+    },
+    "ratings": {
+      "finalizador": 6.5,
+      "alvo": 6.1,
+      "movel": 6.4
+    }
+  },
+  "transfermarkt": {
+    "id": "1145113",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1145113-1772053973.jpg",
+    "market_value": "€ 500 mil",
+    "market_value_eur": 500000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Libertad Asuncion",
+    "profile_url": "https://www.transfermarkt.com.br/rodrigo-acuna/profil/spieler/1145113",
+    "foot": null,
+    "height": 182,
+    "matched_name": "Rodrigo Acuña",
+    "match_score": 98.4
+  }
+}

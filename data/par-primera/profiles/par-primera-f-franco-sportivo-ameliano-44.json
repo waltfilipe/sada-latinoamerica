@@ -1,0 +1,496 @@
+{
+  "player_id": "par-primera-f-franco-sportivo-ameliano-44",
+  "name": "F. Franco",
+  "club": "Sportivo Ameliano",
+  "label": "F. Franco (Sportivo Ameliano)",
+  "position": "Lateral Direito",
+  "position_family": "laterais",
+  "nationality": "Paraguay",
+  "birth_year": 1998,
+  "height": 177,
+  "foot": "Destro",
+  "minutes": 2757,
+  "minutes_pct": 66.8,
+  "goals": 1,
+  "assists": 2,
+  "rating": 7.4,
+  "ratings": {
+    "geral": 7.4,
+    "defensivo": 7.5,
+    "construtor": 7.4,
+    "ofensivo": 6.2
+  },
+  "ranks": {
+    "geral": 1,
+    "defensivo": 4,
+    "construtor": 7,
+    "ofensivo": 55
+  },
+  "profile": "Construtor",
+  "profile_shares": {
+    "defensivo": 3.0,
+    "construtor": 95.0,
+    "ofensivo": 2.0
+  },
+  "tendencies": {
+    "construcao": 100.0,
+    "ofensividade": 24.0,
+    "def1v1": 39.0,
+    "contencao": 18.0,
+    "duelo_aereo": 59.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 29.2,
+        "stats": [],
+        "display_value": "4,9",
+        "efficiency_pct": 54.2,
+        "efficiency_value": "62%"
+      },
+      {
+        "label": "Duelos Aéreos",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 56.2,
+        "stats": [],
+        "display_value": "2,8",
+        "efficiency_pct": 47.9,
+        "efficiency_value": "51%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 77.3,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 89.1,
+            "display_value": "5,6"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 65.6,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "B+",
+        "percentile": 84.3,
+        "pair_badge": [
+          100.0,
+          84.3
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 84.3,
+            "display_value": "+1,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 58.1,
+        "stats": [],
+        "display_value": "0,9"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 11.49,
+        "display_value": "11,5",
+        "percentile": 100.0,
+        "efficiency_pct": 85.4,
+        "efficiency_value": "74%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 7.48,
+        "display_value": "7,5",
+        "percentile": 97.9,
+        "efficiency_pct": 12.0,
+        "efficiency_value": "58%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 10.58,
+        "display_value": "10,6",
+        "percentile": 100.0,
+        "efficiency_pct": 89.6,
+        "efficiency_value": "58%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 92.2,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 92.2,
+            "display_value": "43,0"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 84.0,
+            "display_value": "29,9"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 98.0,
+        "display_value": "25%",
+        "share_pct": 24.6,
+        "pool_avg_pct": 14.1,
+        "scale_max_pct": 30.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "B+",
+        "percentile": 80.4,
+        "display_value": "27%",
+        "share_pct": 26.7,
+        "pool_avg_pct": 23.0,
+        "scale_max_pct": 46.0,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "C+",
+        "percentile": 45.1,
+        "display_value": "3,43",
+        "share_pct": 45.1,
+        "pool_avg_pct": 3.8,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "B+",
+        "percentile": 84.3,
+        "display_value": "58%",
+        "share_pct": 58.1,
+        "pool_avg_pct": 0.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 25.5,
+        "stats": [],
+        "display_value": "2,3",
+        "efficiency_pct": 66.0,
+        "efficiency_value": "48%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 48.9,
+        "stats": [],
+        "display_value": "0,9"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 34.1,
+        "stats": [],
+        "display_value": "0,9",
+        "efficiency_pct": 25.0,
+        "efficiency_value": "54%"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 78.7,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 33.3,
+            "display_value": "1"
+          },
+          {
+            "label": "xG",
+            "percentile": 78.7,
+            "display_value": "1,50"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 32.7,
+            "display_value": "-0,5"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 20.5,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 20.5,
+            "display_value": "1,7"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 10.4,
+            "display_value": "23%"
+          },
+          {
+            "label": "CPPA",
+            "percentile": 23.5,
+            "display_value": "0,2"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 10.4,
+        "efficiency_value": "23%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 59.4,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 54.8,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 52.9,
+            "display_value": "1,0"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 59.4,
+            "display_value": "0,4"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 66.7,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 66.7,
+            "display_value": "2"
+          },
+          {
+            "label": "xA",
+            "percentile": 61.7,
+            "display_value": "1,82"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 33.3,
+            "display_value": "2"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 66.7,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 66.7,
+            "display_value": "2"
+          },
+          {
+            "label": "xA",
+            "percentile": 61.7,
+            "display_value": "1,82"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 96.7,
+        "stats": [],
+        "display_value": "0,8",
+        "efficiency_pct": 46.6,
+        "efficiency_value": "58%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 96.7,
+            "display_value": "0,8"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 66.7,
+            "display_value": "0,1"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 100.0,
+            "display_value": "0,7"
+          }
+        ]
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ofensividade",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 34.9,
+        "sub_metrics": [
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 27.3,
+            "display_value": "1,3"
+          },
+          {
+            "label": "Toques na Área",
+            "percentile": 34.9,
+            "display_value": "0,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 100.0,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 100.0,
+            "display_value": "1,6"
+          },
+          {
+            "label": "xG",
+            "percentile": 78.7,
+            "display_value": "1,50"
+          },
+          {
+            "label": "Gols",
+            "percentile": 33.3,
+            "display_value": "1"
+          }
+        ],
+        "stats": []
+      }
+    ]
+  },
+  "profiles_available": [
+    "Defensivo",
+    "Construtor",
+    "Ofensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 4.93,
+    "cruzamentos": 1.73,
+    "progressao": 0.91,
+    "xa": 1.82,
+    "construcao": 100.0
+  },
+  "cluster": {
+    "family": "laterais",
+    "archetype": "Construtor",
+    "archetype_label": "Construtor",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "defensivo": 3.1,
+      "construtor": 94.8,
+      "ofensivo": 2.0
+    },
+    "ratings": {
+      "defensivo": 7.5,
+      "construtor": 7.4,
+      "ofensivo": 6.2
+    }
+  },
+  "transfermarkt": {
+    "id": "539409",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/539409-1755184083.png",
+    "market_value": "€ 250 mil",
+    "market_value_eur": 250000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Sportivo Ameliano",
+    "profile_url": "https://www.transfermarkt.com.br/fabian-franco/profil/spieler/539409",
+    "foot": "Destro",
+    "height": 187,
+    "matched_name": "Fabián Franco",
+    "match_score": 95.0
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "player_id": "par-primera-a-ben-tez-club-libertad-69",
+  "name": "A. Benítez",
+  "club": "Club Libertad",
+  "label": "A. Benítez (Club Libertad)",
+  "position": "Lateral Direito",
+  "position_family": "laterais",
+  "nationality": "Paraguay",
+  "birth_year": 1994,
+  "height": 178,
+  "foot": "Destro",
+  "minutes": 2402,
+  "minutes_pct": 58.2,
+  "goals": 2,
+  "assists": 6,
+  "rating": 6.3,
+  "ratings": {
+    "geral": 6.3,
+    "defensivo": 5.2,
+    "construtor": 6.9,
+    "ofensivo": 6.1
+  },
+  "ranks": {
+    "geral": 72,
+    "defensivo": 86,
+    "construtor": 15,
+    "ofensivo": 62
+  },
+  "profile": "Ofensivo",
+  "profile_shares": {
+    "defensivo": 11.0,
+    "construtor": 20.0,
+    "ofensivo": 70.0
+  },
+  "tendencies": {
+    "construcao": 39.0,
+    "ofensividade": 61.0,
+    "def1v1": 0.0,
+    "contencao": 53.0,
+    "duelo_aereo": 4.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 6.2,
+        "stats": [],
+        "display_value": "3,6",
+        "efficiency_pct": 45.8,
+        "efficiency_value": "60%"
+      },
+      {
+        "label": "Duelos Aéreos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,9",
+        "efficiency_pct": 56.2,
+        "efficiency_value": "52%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 13.1,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 4.3,
+            "display_value": "3,1"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 21.9,
+            "display_value": "0,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "D",
+        "percentile": 11.8,
+        "pair_badge": [
+          100.0,
+          11.8
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 11.8,
+            "display_value": "-1,0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 2.3,
+        "stats": [],
+        "display_value": "0,3"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 7.04,
+        "display_value": "7,0",
+        "percentile": 24.0,
+        "efficiency_pct": 77.1,
+        "efficiency_value": "72%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 4.12,
+        "display_value": "4,1",
+        "percentile": 23.4,
+        "efficiency_pct": 72.0,
+        "efficiency_value": "67%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 2.81,
+        "display_value": "2,8",
+        "percentile": 6.7,
+        "efficiency_pct": 60.4,
+        "efficiency_value": "52%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 96.1,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 96.1,
+            "display_value": "45,8"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 98.0,
+            "display_value": "35,0"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 0.0,
+        "display_value": "6%",
+        "share_pct": 6.1,
+        "pool_avg_pct": 14.1,
+        "scale_max_pct": 30.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 2.0,
+        "display_value": "15%",
+        "share_pct": 15.4,
+        "pool_avg_pct": 23.0,
+        "scale_max_pct": 46.0,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 98.0,
+        "display_value": "7,46",
+        "share_pct": 98.0,
+        "pool_avg_pct": 3.8,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "D",
+        "percentile": 11.8,
+        "display_value": "2%",
+        "share_pct": 2.3,
+        "pool_avg_pct": 0.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 17.6,
+        "stats": [],
+        "display_value": "1,5",
+        "efficiency_pct": 16.0,
+        "efficiency_value": "37%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 88.9,
+        "stats": [],
+        "display_value": "1,6"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 25.0,
+        "stats": [],
+        "display_value": "0,8",
+        "efficiency_pct": 22.5,
+        "efficiency_value": "52%"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 70.2,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 66.7,
+            "display_value": "2"
+          },
+          {
+            "label": "xG",
+            "percentile": 70.2,
+            "display_value": "1,26"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 89.8,
+            "display_value": "+0,7"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 40.9,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 40.9,
+            "display_value": "2,3"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 16.7,
+            "display_value": "25%"
+          },
+          {
+            "label": "CPPA",
+            "percentile": 55.9,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 16.7,
+        "efficiency_value": "25%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 90.5,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 90.5,
+            "display_value": "1,2"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 17.6,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 84.4,
+            "display_value": "0,5"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 100.0,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 91.7,
+            "display_value": "4"
+          },
+          {
+            "label": "xA",
+            "percentile": 91.5,
+            "display_value": "2,85"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 100.0,
+            "display_value": "6"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 91.7,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 91.7,
+            "display_value": "4"
+          },
+          {
+            "label": "xA",
+            "percentile": 91.5,
+            "display_value": "2,85"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0",
+        "efficiency_pct": 49.0,
+        "efficiency_value": "41%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          }
+        ]
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ofensividade",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 100.0,
+        "sub_metrics": [
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 20.5,
+            "display_value": "1,2"
+          },
+          {
+            "label": "Toques na Área",
+            "percentile": 100.0,
+            "display_value": "1,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 22.5,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 22.5,
+            "display_value": "0,3"
+          },
+          {
+            "label": "xG",
+            "percentile": 70.2,
+            "display_value": "1,26"
+          },
+          {
+            "label": "Gols",
+            "percentile": 66.7,
+            "display_value": "2"
+          }
+        ],
+        "stats": []
+      }
+    ]
+  },
+  "profiles_available": [
+    "Defensivo",
+    "Construtor",
+    "Ofensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 3.56,
+    "cruzamentos": 2.29,
+    "progressao": 1.57,
+    "xa": 2.85,
+    "construcao": 39.21568627450981
+  },
+  "cluster": {
+    "family": "laterais",
+    "archetype": "Ofensivo",
+    "archetype_label": "Ofensivo",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "defensivo": 11.0,
+      "construtor": 19.5,
+      "ofensivo": 69.5
+    },
+    "ratings": {
+      "defensivo": 5.2,
+      "construtor": 6.9,
+      "ofensivo": 6.1
+    }
+  },
+  "transfermarkt": {
+    "id": "344676",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/344676-1678624261.jpg",
+    "market_value": "€ 275 mil",
+    "market_value_eur": 275000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Libertad Asuncion",
+    "profile_url": "https://www.transfermarkt.com.br/alan-benitez/profil/spieler/344676",
+    "foot": "Destro",
+    "height": 177,
+    "matched_name": "Alan Benítez",
+    "match_score": 111.0
+  }
+}

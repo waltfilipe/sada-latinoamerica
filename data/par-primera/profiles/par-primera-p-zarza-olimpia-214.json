@@ -1,0 +1,414 @@
+{
+  "player_id": "par-primera-p-zarza-olimpia-214",
+  "name": "P. Zarza",
+  "club": "Olimpia",
+  "label": "P. Zarza (Olimpia)",
+  "position": "Extremo Esquerdo",
+  "position_family": "extremos",
+  "nationality": "Paraguay",
+  "birth_year": 2007,
+  "height": 0,
+  "foot": null,
+  "minutes": 1120,
+  "minutes_pct": 27.1,
+  "goals": 1,
+  "assists": 1,
+  "rating": 7.0,
+  "ratings": {
+    "geral": 7.0,
+    "driblador": 6.6,
+    "meia_ponta": 5.8,
+    "ruptura": 6.7
+  },
+  "ranks": {
+    "geral": 9,
+    "driblador": 39,
+    "meia_ponta": 103,
+    "ruptura": 23
+  },
+  "profile": "Híbrido",
+  "profile_shares": {
+    "driblador": 61.0,
+    "meia_ponta": 3.0,
+    "ruptura": 36.0
+  },
+  "tendencies": {
+    "construcao": 16.0,
+    "ofensividade": 100.0,
+    "def1v1": 98.0,
+    "contencao": 0.0,
+    "duelo_aereo": 0.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Vencidos",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 93.2,
+        "stats": [],
+        "display_value": "3,7",
+        "efficiency_pct": 84.1,
+        "efficiency_value": "64%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 11.6,
+        "stats": [],
+        "display_value": "2,0"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 3.54,
+        "display_value": "3,5",
+        "percentile": 25.0,
+        "efficiency_pct": 31.0,
+        "efficiency_value": "70%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 1.77,
+        "display_value": "1,8",
+        "percentile": 14.6,
+        "efficiency_pct": 20.0,
+        "efficiency_value": "59%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 1.53,
+        "display_value": "1,5",
+        "percentile": 33.3,
+        "efficiency_pct": 50.0,
+        "efficiency_value": "53%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 2.3,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 2.3,
+            "display_value": "18,2"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 0.0,
+            "display_value": "12,5"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 69.0,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 69.0,
+            "display_value": "3,8"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 30.8,
+            "display_value": "30%"
+          },
+          {
+            "label": "CPPA",
+            "percentile": 80.0,
+            "display_value": "0,6"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 30.8,
+        "efficiency_value": "30%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 21.9,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 5.4,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 11.4,
+            "display_value": "0,9"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 21.9,
+            "display_value": "0,4"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 36.7,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 36.7,
+            "display_value": "1"
+          },
+          {
+            "label": "xA",
+            "percentile": 12.2,
+            "display_value": "1,21"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 14.3,
+            "display_value": "1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 36.7,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 36.7,
+            "display_value": "1"
+          },
+          {
+            "label": "xA",
+            "percentile": 12.2,
+            "display_value": "1,21"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,0",
+        "efficiency_pct": 12.8,
+        "efficiency_value": "35%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 12.5,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 12.5,
+            "display_value": "1"
+          },
+          {
+            "label": "xG",
+            "percentile": 2.4,
+            "display_value": "0,89"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 53.7,
+            "display_value": "+0,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 47.4,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 47.4,
+            "display_value": "1,5"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 89.5,
+            "display_value": "47%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 89.5,
+        "efficiency_value": "47%"
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 93.2,
+        "stats": [],
+        "display_value": "6,4",
+        "efficiency_pct": 88.6,
+        "efficiency_value": "48%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 97.6,
+        "stats": [],
+        "display_value": "3,7"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 97.6,
+        "stats": [],
+        "display_value": "6,5",
+        "efficiency_pct": 85.4,
+        "efficiency_value": "60%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 95.2,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 37.2,
+            "display_value": "2,1"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 95.2,
+            "display_value": "5,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 84.1,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 84.1,
+            "display_value": "17%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 32.6,
+            "display_value": "1,9"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 61.0,
+        "stats": [],
+        "display_value": "2,5",
+        "efficiency_pct": 69.2,
+        "efficiency_value": "35%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Driblador",
+    "Meia Ponta",
+    "Ruptura",
+    "Híbrido"
+  ],
+  "scatter": {
+    "dribles": 6.51,
+    "xa": 1.21,
+    "progressao": 3.6899999999999995,
+    "cruzamentos": 3.78,
+    "toques_area": 2.09
+  },
+  "cluster": {
+    "family": "extremos",
+    "archetype": "Híbrido",
+    "archetype_label": "Híbrido",
+    "hybrid_badge": "Ala Direta",
+    "hybrid_badge_short": "Direta",
+    "shares": {
+      "driblador": 61.4,
+      "meia_ponta": 2.8,
+      "ruptura": 35.8
+    },
+    "ratings": {
+      "driblador": 6.6,
+      "meia_ponta": 5.8,
+      "ruptura": 6.7
+    }
+  },
+  "transfermarkt": {
+    "id": "1284465",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1284465-1770916445.jpg",
+    "market_value": "€ 2 mi",
+    "market_value_eur": 2000000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Olimpia",
+    "profile_url": "https://www.transfermarkt.com.br/pedro-zarza/profil/spieler/1284465",
+    "foot": "Destro",
+    "height": 167,
+    "matched_name": "Pedro Zarza",
+    "match_score": 107.0
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "player_id": "par-primera-m-ramos-rubio-222",
+  "name": "M. Ramos",
+  "club": "Rubio Ñú",
+  "label": "M. Ramos (Rubio Ñú)",
+  "position": "Lateral Direito",
+  "position_family": "laterais",
+  "nationality": "Argentina",
+  "birth_year": 2004,
+  "height": 0,
+  "foot": null,
+  "minutes": 1041,
+  "minutes_pct": 25.2,
+  "goals": 0,
+  "assists": 0,
+  "rating": 6.4,
+  "ratings": {
+    "geral": 6.4,
+    "defensivo": 6.4,
+    "construtor": 6.1,
+    "ofensivo": 5.9
+  },
+  "ranks": {
+    "geral": 58,
+    "defensivo": 38,
+    "construtor": 61,
+    "ofensivo": 74
+  },
+  "profile": "Defensivo",
+  "profile_shares": {
+    "defensivo": 73.0,
+    "construtor": 15.0,
+    "ofensivo": 12.0
+  },
+  "tendencies": {
+    "construcao": 16.0,
+    "ofensividade": 6.0,
+    "def1v1": 33.0,
+    "contencao": 61.0,
+    "duelo_aereo": 39.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 52.1,
+        "stats": [],
+        "display_value": "5,6",
+        "efficiency_pct": 20.8,
+        "efficiency_value": "57%"
+      },
+      {
+        "label": "Duelos Aéreos",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 33.3,
+        "stats": [],
+        "display_value": "2,2",
+        "efficiency_pct": 70.8,
+        "efficiency_value": "56%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 72.9,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 73.9,
+            "display_value": "5,1"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 71.9,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "C",
+        "percentile": 43.1,
+        "pair_badge": [
+          100.0,
+          43.1
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 43.1,
+            "display_value": "-0,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 46.5,
+        "stats": [],
+        "display_value": "0,9"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 6.92,
+        "display_value": "6,9",
+        "percentile": 20.0,
+        "efficiency_pct": 52.1,
+        "efficiency_value": "70%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 3.98,
+        "display_value": "4,0",
+        "percentile": 17.0,
+        "efficiency_pct": 38.0,
+        "efficiency_value": "61%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 4.15,
+        "display_value": "4,2",
+        "percentile": 33.3,
+        "efficiency_pct": 95.8,
+        "efficiency_value": "60%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 31.4,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 31.4,
+            "display_value": "32,1"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 24.0,
+            "display_value": "20,8"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "C",
+        "percentile": 43.1,
+        "display_value": "13%",
+        "share_pct": 12.9,
+        "pool_avg_pct": 14.1,
+        "scale_max_pct": 30.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "C",
+        "percentile": 43.1,
+        "display_value": "22%",
+        "share_pct": 21.6,
+        "pool_avg_pct": 23.0,
+        "scale_max_pct": 46.0,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "B",
+        "percentile": 74.5,
+        "display_value": "4,60",
+        "share_pct": 74.5,
+        "pool_avg_pct": 3.8,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "C",
+        "percentile": 43.1,
+        "display_value": "47%",
+        "share_pct": 46.5,
+        "pool_avg_pct": 0.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 47.1,
+        "stats": [],
+        "display_value": "3,3",
+        "efficiency_pct": 32.0,
+        "efficiency_value": "42%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "0,2"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 9.1,
+        "stats": [],
+        "display_value": "0,4",
+        "efficiency_pct": 92.5,
+        "efficiency_value": "80%"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 0.0,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xG",
+            "percentile": 0.0,
+            "display_value": "0,00"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 71.4,
+            "display_value": "+0,0"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 11.4,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 11.4,
+            "display_value": "1,5"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 62.5,
+            "display_value": "35%"
+          },
+          {
+            "label": "CPPA",
+            "percentile": 8.8,
+            "display_value": "0,1"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 62.5,
+        "efficiency_value": "35%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 54.9,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 54.8,
+            "display_value": "0,7"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 54.9,
+            "display_value": "1,0"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 46.9,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 14.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 14.9,
+            "display_value": "0,50"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 14.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 14.9,
+            "display_value": "0,50"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 16.7,
+        "stats": [],
+        "display_value": "0,1",
+        "efficiency_pct": 42.2,
+        "efficiency_value": "39%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 16.7,
+            "display_value": "0,1"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 17.9,
+            "display_value": "0,1"
+          }
+        ]
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ofensividade",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 34.9,
+        "sub_metrics": [
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 9.1,
+            "display_value": "0,9"
+          },
+          {
+            "label": "Toques na Área",
+            "percentile": 34.9,
+            "display_value": "0,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 0.0,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 0.0,
+            "display_value": "0,0"
+          },
+          {
+            "label": "xG",
+            "percentile": 0.0,
+            "display_value": "0,00"
+          },
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "0"
+          }
+        ],
+        "stats": []
+      }
+    ]
+  },
+  "profiles_available": [
+    "Defensivo",
+    "Construtor",
+    "Ofensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 5.62,
+    "cruzamentos": 1.47,
+    "progressao": 0.17,
+    "xa": 0.5,
+    "construcao": 15.686274509803921
+  },
+  "cluster": {
+    "family": "laterais",
+    "archetype": "Defensivo",
+    "archetype_label": "Defensivo",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "defensivo": 73.2,
+      "construtor": 15.2,
+      "ofensivo": 11.5
+    },
+    "ratings": {
+      "defensivo": 6.4,
+      "construtor": 6.1,
+      "ofensivo": 5.9
+    }
+  },
+  "transfermarkt": {
+    "id": "1291057",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1291057-1773350620.jpg",
+    "market_value": "€ 225 mil",
+    "market_value_eur": 225000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Rubio Ñu",
+    "profile_url": "https://www.transfermarkt.com.br/mariano-ramos/profil/spieler/1291057",
+    "foot": "Destro",
+    "height": 170,
+    "matched_name": "Mariano Ramos",
+    "match_score": 107.0
+  }
+}

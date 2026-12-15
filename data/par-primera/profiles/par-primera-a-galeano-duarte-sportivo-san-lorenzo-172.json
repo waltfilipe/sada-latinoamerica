@@ -1,0 +1,414 @@
+{
+  "player_id": "par-primera-a-galeano-duarte-sportivo-san-lorenzo-172",
+  "name": "A. Galeano Duarte",
+  "club": "Sportivo San Lorenzo",
+  "label": "A. Galeano Duarte (Sportivo San Lorenzo)",
+  "position": "Extremo Esquerdo",
+  "position_family": "extremos",
+  "nationality": "Paraguay",
+  "birth_year": 2006,
+  "height": 0,
+  "foot": null,
+  "minutes": 1434,
+  "minutes_pct": 34.7,
+  "goals": 3,
+  "assists": 0,
+  "rating": 6.5,
+  "ratings": {
+    "geral": 6.5,
+    "driblador": 6.1,
+    "meia_ponta": 6.4,
+    "ruptura": 6.4
+  },
+  "ranks": {
+    "geral": 61,
+    "driblador": 86,
+    "meia_ponta": 58,
+    "ruptura": 52
+  },
+  "profile": "Driblador",
+  "profile_shares": {
+    "driblador": 72.0,
+    "meia_ponta": 10.0,
+    "ruptura": 18.0
+  },
+  "tendencies": {
+    "construcao": 27.0,
+    "ofensividade": 48.0,
+    "def1v1": 70.0,
+    "contencao": 0.0,
+    "duelo_aereo": 0.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Vencidos",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 63.6,
+        "stats": [],
+        "display_value": "3,0",
+        "efficiency_pct": 95.5,
+        "efficiency_value": "69%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 55.8,
+        "stats": [],
+        "display_value": "2,7"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 3.7,
+        "display_value": "3,7",
+        "percentile": 27.5,
+        "efficiency_pct": 42.9,
+        "efficiency_value": "73%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "C-",
+        "certos_per90": 2.38,
+        "display_value": "2,4",
+        "percentile": 31.7,
+        "efficiency_pct": 72.5,
+        "efficiency_value": "71%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "C",
+        "certos_per90": 1.63,
+        "display_value": "1,6",
+        "percentile": 43.6,
+        "efficiency_pct": 92.1,
+        "efficiency_value": "65%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 27.3,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 27.3,
+            "display_value": "23,3"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 14.0,
+            "display_value": "15,8"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 47.6,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 47.6,
+            "display_value": "2,4"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 23.1,
+            "display_value": "29%"
+          },
+          {
+            "label": "CPPA",
+            "percentile": 53.3,
+            "display_value": "0,3"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 23.1,
+        "efficiency_value": "29%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 18.2,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 0.0,
+            "display_value": "0,6"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 18.2,
+            "display_value": "1,0"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 9.4,
+            "display_value": "0,2"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 4.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 4.9,
+            "display_value": "1,05"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 4.9,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 4.9,
+            "display_value": "1,05"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "B",
+        "percentile": 65.6,
+        "stats": [],
+        "display_value": "0,4",
+        "efficiency_pct": 72.9,
+        "efficiency_value": "70%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 65.6,
+            "display_value": "0,4"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 81.0,
+            "display_value": "0,2"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 43.3,
+            "display_value": "0,2"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "C",
+        "percentile": 37.5,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 37.5,
+            "display_value": "3"
+          },
+          {
+            "label": "xG",
+            "percentile": 12.2,
+            "display_value": "1,19"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 95.1,
+            "display_value": "+1,8"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 23.7,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 23.7,
+            "display_value": "1,3"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 2.6,
+            "display_value": "24%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 2.6,
+        "efficiency_value": "24%"
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "B",
+        "percentile": 65.9,
+        "stats": [],
+        "display_value": "5,7",
+        "efficiency_pct": 25.0,
+        "efficiency_value": "37%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "C+",
+        "percentile": 51.2,
+        "stats": [],
+        "display_value": "1,9"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "B+",
+        "percentile": 75.6,
+        "stats": [],
+        "display_value": "3,8",
+        "efficiency_pct": 22.0,
+        "efficiency_value": "48%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 51.2,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 51.2,
+            "display_value": "2,4"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 47.6,
+            "display_value": "3,0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 77.3,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 77.3,
+            "display_value": "15%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 34.9,
+            "display_value": "1,9"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 92.7,
+        "stats": [],
+        "display_value": "3,8",
+        "efficiency_pct": 35.9,
+        "efficiency_value": "28%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Driblador",
+    "Meia Ponta",
+    "Ruptura",
+    "Híbrido"
+  ],
+  "scatter": {
+    "dribles": 3.83,
+    "xa": 1.05,
+    "progressao": 1.94,
+    "cruzamentos": 2.38,
+    "toques_area": 2.38
+  },
+  "cluster": {
+    "family": "extremos",
+    "archetype": "Driblador",
+    "archetype_label": "Driblador",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "driblador": 72.4,
+      "meia_ponta": 10.1,
+      "ruptura": 17.5
+    },
+    "ratings": {
+      "driblador": 6.1,
+      "meia_ponta": 6.4,
+      "ruptura": 6.4
+    }
+  },
+  "transfermarkt": {
+    "id": "1446733",
+    "photo": null,
+    "market_value": "€ 300 mil",
+    "market_value_eur": 300000,
+    "contract_until": "2027-06-30",
+    "contract_remaining": "6 meses",
+    "on_loan_from": "Club Sportivo San Lorenzo",
+    "club": "PAOK Thessaloniki B",
+    "profile_url": "https://www.transfermarkt.com.br/axel-galeano/profil/spieler/1446733",
+    "foot": "Destro",
+    "height": 175,
+    "matched_name": "Axel Galeano",
+    "match_score": 105.5
+  }
+}

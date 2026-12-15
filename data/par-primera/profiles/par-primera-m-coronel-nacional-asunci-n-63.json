@@ -1,0 +1,328 @@
+{
+  "player_id": "par-primera-m-coronel-nacional-asunci-n-63",
+  "name": "M. Coronel",
+  "club": "Nacional Asunción",
+  "label": "M. Coronel (Nacional Asunción)",
+  "position": "Zagueiro",
+  "position_family": "zagueiros",
+  "nationality": "Paraguay",
+  "birth_year": 2008,
+  "height": 186,
+  "foot": null,
+  "minutes": 2457,
+  "minutes_pct": 59.5,
+  "goals": 0,
+  "assists": 0,
+  "rating": 6.9,
+  "ratings": {
+    "geral": 6.9,
+    "construcao": 7.3,
+    "defesa": 7.9,
+    "perfil": 6.8
+  },
+  "ranks": {
+    "geral": 11,
+    "construcao": 14,
+    "defesa": 7,
+    "perfil": 19
+  },
+  "profile": "Combativo",
+  "profile_shares": {
+    "construcao": 47.0,
+    "defesa": 53.0
+  },
+  "tendencies": {
+    "construcao": 92.0,
+    "ofensividade": 64.0,
+    "def1v1": 90.0,
+    "contencao": 86.0,
+    "duelo_aereo": 76.0
+  },
+  "aspects": {
+    "defensivos": [
+      {
+        "label": "Duelos Defensivos",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 87.9,
+        "stats": [],
+        "display_value": "5,6",
+        "efficiency_pct": 39.5,
+        "efficiency_value": "64%"
+      },
+      {
+        "label": "Ações Defensivas",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 66.2,
+        "sub_metrics": [
+          {
+            "label": "Interceptações",
+            "percentile": 86.1,
+            "display_value": "6,7"
+          },
+          {
+            "label": "Chutes Bloqueados",
+            "percentile": 46.2,
+            "display_value": "0,6"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Eficiência Defensiva",
+        "kind": "def_efficiency_group",
+        "grade": "C+",
+        "percentile": 53.8,
+        "pair_badge": [
+          100.0,
+          53.8
+        ],
+        "sub_metrics": [
+          {
+            "label": "Erros Totais",
+            "percentile": 100.0,
+            "display_value": "0"
+          },
+          {
+            "label": "Índice de Eficiência",
+            "percentile": 53.8,
+            "display_value": "+0,2"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Faltas por 90",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 63.6,
+        "stats": [],
+        "display_value": "0,8"
+      }
+    ],
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 10.33,
+        "display_value": "10,3",
+        "percentile": 94.9,
+        "efficiency_pct": 30.8,
+        "efficiency_value": "65%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 7.33,
+        "display_value": "7,3",
+        "percentile": 92.1,
+        "efficiency_pct": 15.8,
+        "efficiency_value": "56%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "A",
+        "certos_per90": 7.8,
+        "display_value": "7,8",
+        "percentile": 94.6,
+        "efficiency_pct": 7.9,
+        "efficiency_value": "45%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "B-",
+        "percentile": 64.1,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 64.1,
+            "display_value": "46,5"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 64.1,
+            "display_value": "31,2"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "perfil_construcao": [
+      {
+        "label": "Tendência de Passe",
+        "kind": "construction_share",
+        "grade": "B+",
+        "percentile": 79.5,
+        "display_value": "17%",
+        "share_pct": 16.8,
+        "pool_avg_pct": 13.9,
+        "scale_max_pct": 24.0,
+        "stats": [],
+        "bar_key": "pass_tendency",
+        "axis_left": "Curto",
+        "axis_right": "Longo"
+      },
+      {
+        "label": "Passes Progressivos",
+        "kind": "construction_share",
+        "grade": "A",
+        "percentile": 87.2,
+        "display_value": "22%",
+        "share_pct": 22.2,
+        "pool_avg_pct": 18.9,
+        "scale_max_pct": 37.7,
+        "stats": [],
+        "bar_key": "progressive_share",
+        "axis_left": "Baixo",
+        "axis_right": "Alto"
+      }
+    ],
+    "perfil_defensivo": [
+      {
+        "label": "Estilo de defesa",
+        "kind": "construction_share",
+        "grade": "B-",
+        "percentile": 64.1,
+        "display_value": "2,08",
+        "share_pct": 64.1,
+        "pool_avg_pct": 1.9,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_contact_style",
+        "axis_left": "Cobertura",
+        "axis_right": "Agressivo"
+      },
+      {
+        "label": "Disciplina defensiva",
+        "kind": "construction_share",
+        "grade": "C+",
+        "percentile": 53.8,
+        "display_value": "64%",
+        "share_pct": 63.6,
+        "pool_avg_pct": 0.7,
+        "scale_max_pct": 100.0,
+        "stats": [],
+        "bar_key": "def_foul_style",
+        "axis_left": "Disciplinado",
+        "axis_right": "Faltoso"
+      }
+    ],
+    "ofensivos": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "B-",
+        "percentile": 61.8,
+        "stats": [],
+        "display_value": "1,2",
+        "efficiency_pct": 86.5,
+        "efficiency_value": "55%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "C-",
+        "percentile": 31.2,
+        "stats": [],
+        "display_value": "0,4"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 18.4,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xG",
+            "percentile": 18.4,
+            "display_value": "0,40"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 43.2,
+            "display_value": "-0,4"
+          },
+          {
+            "label": "xA",
+            "percentile": 76.7,
+            "display_value": "0,67"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric",
+        "grade": "B",
+        "percentile": 74.3,
+        "stats": [],
+        "display_value": "5,6",
+        "efficiency_pct": 46.2,
+        "efficiency_value": "59%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Construtor",
+    "Defensivo",
+    "Híbrido"
+  ],
+  "scatter": {
+    "duelos_def": 5.6,
+    "confrontos_of": 1.24,
+    "intervencoes": 0.0,
+    "construcao": 92.3076923076923,
+    "duelo_ar": 76.31578947368422,
+    "contencao": 86.11111111111111,
+    "ofensividade": 64.1025641025641,
+    "passes_prog": 10.33
+  },
+  "hybrid_lean": null,
+  "cluster": {
+    "family": "zagueiros",
+    "archetype": "Combativo",
+    "archetype_label": "Combativo",
+    "construtor_badge": null,
+    "construtor_badge_short": null,
+    "shares": {
+      "defensor_area": 14.3,
+      "construtor": 21.4,
+      "combativo": 64.3
+    },
+    "ratings": {
+      "defensor_area": 6.8,
+      "construtor": 6.1,
+      "combativo": 6.8
+    }
+  },
+  "transfermarkt": {
+    "id": "1339223",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1339223-1762855375.jpg",
+    "market_value": "€ 3 mi",
+    "market_value_eur": 3000000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "16 dia(s)",
+    "on_loan_from": null,
+    "club": "Club Nacional Asunción",
+    "profile_url": "https://www.transfermarkt.com.br/mauro-coronel/profil/spieler/1339223",
+    "foot": "Destro",
+    "height": 187,
+    "matched_name": "Mauro Coronel",
+    "match_score": 111.0
+  }
+}

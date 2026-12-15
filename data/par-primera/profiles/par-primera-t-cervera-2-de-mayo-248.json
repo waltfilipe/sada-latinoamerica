@@ -1,0 +1,426 @@
+{
+  "player_id": "par-primera-t-cervera-2-de-mayo-248",
+  "name": "T. Cervera",
+  "club": "2 de Mayo",
+  "label": "T. Cervera (2 de Mayo)",
+  "position": "Atacante",
+  "position_family": "atacantes",
+  "nationality": "Argentina",
+  "birth_year": 2002,
+  "height": 182,
+  "foot": "Destro",
+  "minutes": 895,
+  "minutes_pct": 21.7,
+  "goals": 1,
+  "assists": 0,
+  "rating": 7.0,
+  "ratings": {
+    "geral": 7.0,
+    "finalizador": 6.1,
+    "alvo": 5.5,
+    "movel": 7.0
+  },
+  "ranks": {
+    "geral": 5,
+    "finalizador": 47,
+    "alvo": 70,
+    "movel": 8
+  },
+  "profile": "Móvel",
+  "profile_shares": {
+    "finalizador": 4.0,
+    "alvo": 2.0,
+    "movel": 95.0
+  },
+  "tendencies": {
+    "construcao": 32.0,
+    "ofensividade": 100.0,
+    "def1v1": 20.0,
+    "contencao": 16.0,
+    "duelo_aereo": 8.0
+  },
+  "aspects": {
+    "construcao": [
+      {
+        "label": "Passes Progressivos",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 1.41,
+        "display_value": "1,4",
+        "percentile": 20.0,
+        "efficiency_pct": 43.8,
+        "efficiency_value": "64%",
+        "stats": []
+      },
+      {
+        "label": "Passes para Terço Final",
+        "kind": "pass_certos",
+        "grade": "D",
+        "certos_per90": 1.61,
+        "display_value": "1,6",
+        "percentile": 21.9,
+        "efficiency_pct": 100.0,
+        "efficiency_value": "81%",
+        "stats": []
+      },
+      {
+        "label": "Passes Longos",
+        "kind": "pass_certos",
+        "grade": "C+",
+        "certos_per90": 0.91,
+        "display_value": "0,9",
+        "percentile": 48.5,
+        "efficiency_pct": 90.3,
+        "efficiency_value": "78%",
+        "stats": []
+      },
+      {
+        "label": "Distribuição",
+        "kind": "metric_group",
+        "grade": "B",
+        "percentile": 69.4,
+        "sub_metrics": [
+          {
+            "label": "Passes",
+            "percentile": 69.4,
+            "display_value": "19,9"
+          },
+          {
+            "label": "Passes Recebidos",
+            "percentile": 66.7,
+            "display_value": "15,4"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "passes_finais": [
+      {
+        "label": "Cruzamentos",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 34.4,
+        "sub_metrics": [
+          {
+            "label": "Cruzamentos",
+            "percentile": 34.4,
+            "display_value": "0,6"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 88.9,
+            "display_value": "50%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 88.9,
+        "efficiency_value": "50%"
+      },
+      {
+        "label": "Passes Chave",
+        "kind": "metric_group",
+        "grade": "B+",
+        "percentile": 78.4,
+        "sub_metrics": [
+          {
+            "label": "Assistências para remate",
+            "percentile": 64.5,
+            "display_value": "0,8"
+          },
+          {
+            "label": "Passes para Área",
+            "percentile": 78.4,
+            "display_value": "0,8"
+          },
+          {
+            "label": "Passes Chave",
+            "percentile": 6.9,
+            "display_value": "0,1"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Assistências",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 8.8,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 8.8,
+            "display_value": "0,41"
+          },
+          {
+            "label": "Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Pré Assistências e xA",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 8.8,
+        "sub_metrics": [
+          {
+            "label": "Pré Assistências",
+            "percentile": 0.0,
+            "display_value": "0"
+          },
+          {
+            "label": "xA",
+            "percentile": 8.8,
+            "display_value": "0,41"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Passes Criativos",
+        "kind": "metric",
+        "grade": "C",
+        "percentile": 40.0,
+        "stats": [],
+        "display_value": "0,2",
+        "efficiency_pct": 41.7,
+        "efficiency_value": "38%",
+        "sub_metrics": [
+          {
+            "label": "Passes Criativos",
+            "percentile": 40.0,
+            "display_value": "0,2"
+          },
+          {
+            "label": "Passes Inteligentes",
+            "percentile": 38.9,
+            "display_value": "0,1"
+          },
+          {
+            "label": "Passes em Profundidade",
+            "percentile": 38.9,
+            "display_value": "0,1"
+          }
+        ]
+      }
+    ],
+    "finalizacao": [
+      {
+        "label": "Gols",
+        "kind": "metric",
+        "grade": "D",
+        "percentile": 0.0,
+        "stats": [],
+        "display_value": "1"
+      },
+      {
+        "label": "Gols e xG",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 2.8,
+        "sub_metrics": [
+          {
+            "label": "Gols",
+            "percentile": 0.0,
+            "display_value": "1"
+          },
+          {
+            "label": "xG",
+            "percentile": 2.8,
+            "display_value": "2,32"
+          },
+          {
+            "label": "Eficiência de finalização",
+            "percentile": 30.6,
+            "display_value": "-1,3"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Finalizações",
+        "kind": "metric_group",
+        "grade": "C+",
+        "percentile": 47.1,
+        "sub_metrics": [
+          {
+            "label": "Finalizações",
+            "percentile": 47.1,
+            "display_value": "2,2"
+          },
+          {
+            "label": "Finalizações certas",
+            "percentile": 16.1,
+            "display_value": "36%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 16.1,
+        "efficiency_value": "36%"
+      },
+      {
+        "label": "Efetividade",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 27.0,
+        "sub_metrics": [
+          {
+            "label": "Finalizações certas / passe recebido",
+            "percentile": 27.0,
+            "display_value": "0,05"
+          },
+          {
+            "label": "Gols / toques na área",
+            "percentile": 2.7,
+            "display_value": "0,03"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "conducao_drible": [
+      {
+        "label": "Disputas com Bola",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 100.0,
+        "stats": [],
+        "display_value": "10,9",
+        "efficiency_pct": 100.0,
+        "efficiency_value": "48%"
+      },
+      {
+        "label": "Conduções Progressivas",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 96.8,
+        "stats": [],
+        "display_value": "2,4"
+      },
+      {
+        "label": "1v1 - Ofensivo",
+        "kind": "metric",
+        "grade": "A",
+        "percentile": 97.0,
+        "stats": [],
+        "display_value": "3,5",
+        "efficiency_pct": 77.8,
+        "efficiency_value": "60%"
+      }
+    ],
+    "ofensividade": [
+      {
+        "label": "Ações Terminais",
+        "kind": "metric_group",
+        "grade": "A",
+        "percentile": 89.2,
+        "sub_metrics": [
+          {
+            "label": "Toques na Área",
+            "percentile": 20.6,
+            "display_value": "3,0"
+          },
+          {
+            "label": "Ações Ofensivas",
+            "percentile": 89.2,
+            "display_value": "3,2"
+          }
+        ],
+        "stats": []
+      },
+      {
+        "label": "Verticalidade",
+        "kind": "metric_group",
+        "grade": "D",
+        "percentile": 24.3,
+        "sub_metrics": [
+          {
+            "label": "% Toque na Área",
+            "percentile": 24.3,
+            "display_value": "20%"
+          },
+          {
+            "label": "Recepção de Passes Longos",
+            "percentile": 20.0,
+            "display_value": "1,8"
+          }
+        ],
+        "stats": []
+      }
+    ],
+    "aereo": [
+      {
+        "label": "Aéreo",
+        "kind": "metric_group",
+        "grade": "C-",
+        "percentile": 31.4,
+        "sub_metrics": [
+          {
+            "label": "Duelos Aéreos",
+            "percentile": 31.4,
+            "display_value": "4,5"
+          },
+          {
+            "label": "Eficiência",
+            "percentile": 0.0,
+            "display_value": "20%"
+          }
+        ],
+        "stats": [],
+        "efficiency_pct": 0.0,
+        "efficiency_value": "20%"
+      }
+    ]
+  },
+  "profiles_available": [
+    "Finalizador",
+    "Alvo",
+    "Móvel",
+    "Híbrido"
+  ],
+  "scatter": {
+    "gols": 1.0,
+    "finalizacao": 2.21,
+    "toques_area": 3.02,
+    "progressao": 2.4099999999999997
+  },
+  "cluster": {
+    "family": "atacantes",
+    "archetype": "Móvel",
+    "archetype_label": "Móvel",
+    "hybrid_badge": null,
+    "hybrid_badge_short": null,
+    "shares": {
+      "finalizador": 3.5,
+      "alvo": 1.5,
+      "movel": 95.0
+    },
+    "ratings": {
+      "finalizador": 6.1,
+      "alvo": 5.5,
+      "movel": 7.0
+    }
+  },
+  "transfermarkt": {
+    "id": "1029814",
+    "photo": "https://img.a.transfermarkt.technology/portrait/big/1029814-1695216936.JPG",
+    "market_value": "€ 225 mil",
+    "market_value_eur": 225000,
+    "contract_until": "2027-06-30",
+    "contract_remaining": "6 meses",
+    "on_loan_from": "CA Rosario Central",
+    "club": "Club Sportivo 2 de Mayo",
+    "profile_url": "https://www.transfermarkt.com.br/tobias-cervera/profil/spieler/1029814",
+    "foot": "Destro",
+    "height": 182,
+    "matched_name": "Tobías Cervera",
+    "match_score": 111.0
+  }
+}
