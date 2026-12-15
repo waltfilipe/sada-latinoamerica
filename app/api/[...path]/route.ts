@@ -61,7 +61,16 @@ export async function GET(request: Request, { params }: Params) {
   if (resource === "families" && path.length === 2) {
     const league = url.searchParams.get("league") ?? undefined;
     const season = url.searchParams.get("season") ?? url.searchParams.get("temporada") ?? undefined;
-    const players = getFamilyPlayers(id as PositionFamily, league, season);
+    const full = getFamilyPlayers(id as PositionFamily, league, season);
+    // slim=1 (Panorama entre ligas): sem mapa de calor e posições por jogo — ~70% do peso
+    const players = url.searchParams.get("slim")
+      ? full.map((player) => {
+          const next = { ...player } as Record<string, unknown>;
+          delete next.heatmap;
+          delete next.match_positions;
+          return next as unknown as typeof player;
+        })
+      : full;
     return NextResponse.json(
       { family: id, players, total: players.length },
       { headers: archiveCacheHeaders(season) },

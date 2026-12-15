@@ -20,7 +20,7 @@ import { statSectionsForFamily } from "@/lib/aspectStatSections";
 import { isProjectionEligible, realisticProjection } from "@/lib/minuteProjection";
 import { familyBySlug } from "@/lib/positions";
 import { resolveSeasonPlayerId } from "@/lib/seasonRosterMatch";
-import { leaguePath } from "@/lib/leagues";
+import { LEAGUES, leaguePath, type LeagueId } from "@/lib/leagues";
 import { SITE_SEASONS, CURRENT_SEASON, hasSeasonArchive, withSeasonQuery } from "@/lib/seasons";
 import { familySectionStats, scatterAxis, scatterAxisLabel } from "@/lib/scatterAxis";
 import {
@@ -213,8 +213,10 @@ function ScatterSlotCard({ tone, ordinal, player, dossierHref, xShort, yShort, x
 
 /** Linha do atleta numa temporada somada — guarda as passagens para a média ponderada. */
 type MergedPlayer = PlayerProfile & {
-  __rows: { player: PlayerProfile; season: string }[];
+  __rows: { player: PlayerProfile; season: string; league: LeagueId }[];
   __repSeason: string;
+  /** Liga da linha exibida — no pool entre ligas cada atleta abre a ficha da própria liga. */
+  __league: LeagueId;
   /** Id real do perfil da temporada exibida (links/API) — `player_id` pode ter sufixo anti-colisão. */
   __repId: string;
   __merged: boolean;
@@ -238,6 +240,8 @@ type Props = {
   extraSeasons?: string[];
   /** Temporadas pré-selecionadas vindas da URL (`?temporadas=2026,2025`). */
   initialSeasons?: string[];
+  /** Pool entre ligas vindo da URL (`?divisao=1|2`). */
+  initialScope?: LeagueScope;
   initialA?: string;
   initialB?: string;
   initialC?: string;
@@ -252,6 +256,15 @@ type Props = {
 };
 
 const TONES: Tone[] = ["a", "b", "c"];
+
+/** Pool do Panorama: só a liga aberta, ou todas as ligas de uma divisão. */
+type LeagueScope = "league" | "tier1" | "tier2";
+const SCOPE_TIER: Record<Exclude<LeagueScope, "league">, number> = { tier1: 1, tier2: 2 };
+const SCOPE_LABEL: Record<Exclude<LeagueScope, "league">, string> = {
+  tier1: "Todas as 1ªs divisões",
+  tier2: "Todas as 2ªs divisões",
+};
+const LEAGUE_COUNTRY = new Map(LEAGUES.map((league) => [league.id as string, league.country]));
 
 function positionMetrics(family: PositionFamily): Metric[] {
   const labels = statSectionsForFamily(family).flatMap((section) => section.labels);
@@ -272,6 +285,7 @@ export function ScatterClient({
   metrics,
   extraSeasons = [],
   initialSeasons,
+  initialScope,
   initialA,
   initialB,
   initialC,
@@ -370,26 +384,89 @@ export function ScatterClient({
 
   const multiSeason = pickedSeasons.size > 1;
 
+  // — Comparar entre ligas: todas as 1ªs ou todas as 2ªs divisões no mesmo gráfico.
+  // Os eixos são números por 90, então ligas diferentes cabem na mesma régua. —
+  const [scope, setScope] = useState<LeagueScope>(initialScope ?? "league");
+  const multiLeague = scope !== "league";
+  const scopeLeagues = useMemo<LeagueId[]>(
+    () => (scope === "league" ? [leagueId] : LEAGUES.filter((l) => l.tier === SCOPE_TIER[scope]).map((l) => l.id)),
+    [scope, leagueId],
+  );
+  const [leagueRosters, setLeagueRosters] = useState<Record<string, PlayerProfile[]>>({});
+  const [leagueStatus, setLeagueStatus] = useState<Record<string, "loading" | "error" | "ok">>({});
+  const leagueRequestedRef = useRef<Set<string>>(new Set());
+  const [leagueRetry, setLeagueRetry] = useState(0);
+
+  useEffect(() => {
+    if (!multiLeague) return;
+    for (const id of scopeLeagues) {
+      if (id === leagueId || leagueRequestedRef.current.has(id)) continue;
+      leagueRequestedRef.current.add(id);
+      setLeagueStatus((st) => ({ ...st, [id]: "loading" }));
+      const seasonQuery = season !== CURRENT_SEASON ? `&season=${season}` : "";
+      fetch(`/api/families/${family}?league=${id}&slim=1${seasonQuery}`)
+        .then((res) => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
+        .then((payload: { players?: PlayerProfile[] }) => {
+          setLeagueRosters((map) => ({ ...map, [id]: payload.players ?? [] }));
+          setLeagueStatus((st) => ({ ...st, [id]: "ok" }));
+        })
+        .catch(() => {
+          leagueRequestedRef.current.delete(id);
+          setLeagueStatus((st) => ({ ...st, [id]: "error" }));
+        });
+    }
+  }, [multiLeague, scopeLeagues, leagueId, family, season, leagueRetry]);
+
+  const leaguesLoading = multiLeague
+    ? scopeLeagues.filter((id) => id !== leagueId && leagueStatus[id] === "loading").length
+    : 0;
+  const leaguesFailed = multiLeague
+    ? scopeLeagues.filter((id) => id !== leagueId && leagueStatus[id] === "error")
+    : [];
+  const retryLeagues = useCallback(() => {
+    setLeagueStatus((st) => {
+      const next = { ...st };
+      for (const id of Object.keys(next)) if (next[id] === "error") delete next[id];
+      return next;
+    });
+    setLeagueRetry((n) => n + 1);
+  }, []);
+
+  /** Somar temporadas e o pool entre ligas não se misturam (um modelo de cada vez). */
+  const pooled = multiSeason || multiLeague;
+
   const poolPlayers = useMemo<MergedPlayer[]>(() => {
-    const groups = new Map<string, { player: PlayerProfile; season: string }[]>();
-    const push = (roster: PlayerProfile[], year: string) => {
+    const groups = new Map<string, { player: PlayerProfile; season: string; league: LeagueId }[]>();
+    const push = (roster: PlayerProfile[], year: string, league: LeagueId) => {
       for (const player of roster) {
         const key = personKey(player);
         const group = groups.get(key) ?? [];
-        group.push({ player, season: year });
+        group.push({ player, season: year, league });
         groups.set(key, group);
       }
     };
-    if (pickedSeasons.has(season)) push(players, season);
-    for (const year of pickedSeasons) {
-      if (year === season) continue;
-      const roster = extraRosters[year];
-      if (roster) push(roster, year);
+    if (multiLeague) {
+      // atleta que jogou em duas ligas da divisão entra uma vez (média por minutos)
+      for (const id of scopeLeagues) {
+        const roster = id === leagueId ? players : leagueRosters[id];
+        if (roster) push(roster, season, id);
+      }
+    } else {
+      if (pickedSeasons.has(season)) push(players, season, leagueId);
+      for (const year of pickedSeasons) {
+        if (year === season) continue;
+        const roster = extraRosters[year];
+        if (roster) push(roster, year, leagueId);
+      }
     }
     const merged: MergedPlayer[] = [];
     const usedIds = new Set<string>();
     for (const rows of groups.values()) {
-      rows.sort((a, b) => Number(b.season) - Number(a.season));
+      rows.sort((a, b) =>
+        multiLeague
+          ? (b.player.minutes || 0) - (a.player.minutes || 0)
+          : Number(b.season) - Number(a.season),
+      );
       const rep = rows[0]!;
       // ids são por temporada (slug posicional): a mesma string pode ser pessoas
       // diferentes em anos distintos — sufixa colisões para não repetir key/id.
@@ -402,12 +479,13 @@ export function ScatterClient({
         minutes: rows.reduce((sum, row) => sum + (row.player.minutes || 0), 0),
         __rows: rows,
         __repSeason: rep.season,
+        __league: rep.league,
         __repId: rep.player.player_id,
         __merged: rows.length > 1,
       });
     }
     return merged;
-  }, [players, season, pickedSeasons, extraRosters]);
+  }, [players, season, pickedSeasons, extraRosters, multiLeague, scopeLeagues, leagueId, leagueRosters]);
 
   /** Eixo somado: média dos valores por-90 de cada temporada, peso = minutos daquele ano. */
   const axisValueOf = useCallback((merged: MergedPlayer, key: string): number => {
@@ -423,10 +501,13 @@ export function ScatterClient({
   }, []);
 
   const dossierHrefFor = useCallback(
-    (merged: MergedPlayer) =>
-      hasSeasonArchive(leagueId)
+    (merged: MergedPlayer) => {
+      const league = merged.__league ?? leagueId;
+      if (league !== leagueId) return leaguePath(league, `/posicao/${family}?atleta=${merged.__repId}`);
+      return hasSeasonArchive(leagueId)
         ? withSeasonQuery(leaguePath(leagueId, `/posicao/${family}?atleta=${merged.__repId}`), merged.__repSeason)
-        : href(`/posicao/${family}?atleta=${merged.__repId}`),
+        : href(`/posicao/${family}?atleta=${merged.__repId}`);
+    },
     [leagueId, family, href],
   );
   const familyMeta = familyBySlug(family);
@@ -567,24 +648,24 @@ export function ScatterClient({
 
   const projectedCount = useMemo(
     () =>
-      multiSeason || !useProjection
+      pooled || !useProjection
         ? 0
         : poolPlayers.filter((player) => isProjectionEligible(player) && realisticProjection(player, poolPlayers)).length,
-    [poolPlayers, multiSeason, useProjection],
+    [poolPlayers, pooled, useProjection],
   );
   const unprojectedCount = useMemo(
-    () => (multiSeason || !useProjection ? 0 : poolPlayers.filter(isProjectionEligible).length - projectedCount),
-    [poolPlayers, multiSeason, useProjection, projectedCount],
+    () => (pooled || !useProjection ? 0 : poolPlayers.filter(isProjectionEligible).length - projectedCount),
+    [poolPlayers, pooled, useProjection, projectedCount],
   );
 
   const projectionById = useMemo(() => {
     const map = new Map<string, PlayerProfile>();
-    if (!useProjection || multiSeason) return map;
+    if (!useProjection || pooled) return map;
     for (const player of poolPlayers) {
       map.set(player.player_id, realisticProjection(player, poolPlayers)?.profile ?? player);
     }
     return map;
-  }, [poolPlayers, useProjection, multiSeason]);
+  }, [poolPlayers, useProjection, pooled]);
 
   const points = useMemo(
     () =>
@@ -594,14 +675,14 @@ export function ScatterClient({
           player_id: player.player_id,
           label: player.name,
           name: player.name,
-          club: player.club,
+          club: multiLeague ? `${player.club} · ${LEAGUE_COUNTRY.get(player.__league) ?? ""}` : player.club,
           href: dossierHrefFor(player),
           x: source ? scatterAxis(source, xKey).value : axisValueOf(player, xKey),
           y: source ? scatterAxis(source, yKey).value : axisValueOf(player, yKey),
           minutes: player.minutes,
         };
       }),
-    [visiblePlayers, projectionById, xKey, yKey, dossierHrefFor, axisValueOf],
+    [visiblePlayers, projectionById, xKey, yKey, dossierHrefFor, axisValueOf, multiLeague],
   );
 
   const avgX = useMemo(
@@ -730,8 +811,8 @@ export function ScatterClient({
 
   // Projeção EB é um modelo de temporada única — não se aplica ao pool somado.
   useEffect(() => {
-    if (multiSeason) setUseProjection(false);
-  }, [multiSeason]);
+    if (pooled) setUseProjection(false);
+  }, [pooled]);
 
   useEffect(() => {
     const params = new URLSearchParams();
@@ -740,11 +821,13 @@ export function ScatterClient({
     params.set("c", idC);
     params.set("x", xKey);
     params.set("y", yKey);
-    if (multiSeason) params.set("temporadas", [...pickedSeasons].sort((a, b) => Number(b) - Number(a)).join(","));
+    if (multiSeason && !multiLeague)
+      params.set("temporadas", [...pickedSeasons].sort((a, b) => Number(b) - Number(a)).join(","));
+    if (multiLeague) params.set("divisao", String(SCOPE_TIER[scope as Exclude<LeagueScope, "league">]));
     const next = href(`/scatter/${family}?${params.toString()}`);
     const current = `${window.location.pathname}${window.location.search}`;
     if (current !== next) window.history.replaceState(window.history.state, "", next);
-  }, [family, idA, idB, idC, xKey, yKey, href, multiSeason, pickedSeasons]);
+  }, [family, idA, idB, idC, xKey, yKey, href, multiSeason, pickedSeasons, multiLeague, scope]);
 
   useEffect(() => {
     const root = rootRef.current;
@@ -820,14 +903,17 @@ export function ScatterClient({
           <div className="sc-toolbar-top">
             <div className="sc-toolbar-title">
               <h1>
-                {familyMeta.label} <i aria-hidden>·</i> {leagueName} {season}
+                {familyMeta.label} <i aria-hidden>·</i>{" "}
+                {multiLeague ? SCOPE_LABEL[scope as Exclude<LeagueScope, "league">] : leagueName} {season}
               </h1>
               <p className="sc-toolbar-meta">
                 <span>
                   <b>{visiblePlayers.length}</b> de {poolPlayers.length} atletas
                 </span>
                 {minMinutes > 0 ? <span>mín. {minMinutes} min</span> : null}
-                {multiSeason ? <span>temporadas {pickedSeasonsLabel}</span> : null}
+                {multiSeason && !multiLeague ? <span>temporadas {pickedSeasonsLabel}</span> : null}
+                {multiLeague ? <span>{scopeLeagues.length} ligas</span> : null}
+                {leaguesLoading ? <span>carregando {leaguesLoading} liga(s)…</span> : null}
               </p>
             </div>
             <ScatterSavedChartsBar
@@ -1008,7 +1094,43 @@ export function ScatterClient({
                     aria-label="Filtro de minutos mínimos"
                   />
                 </label>
-                {seasonOptions.length > 1 ? (
+                <div className="scatter-seasons">
+                  <span className="scatter-seasons-label">Comparar com</span>
+                  <div className="scatter-season-chips" role="group" aria-label="Ligas no gráfico">
+                    {(
+                      [
+                        ["league", `Só ${leagueName}`],
+                        ["tier1", "1ªs divisões"],
+                        ["tier2", "2ªs divisões"],
+                      ] as const
+                    ).map(([key, label]) => (
+                      <button
+                        key={key}
+                        type="button"
+                        className={`scatter-season-chip${scope === key ? " is-on" : ""}`}
+                        aria-pressed={scope === key}
+                        onClick={() => setScope(key)}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
+                  {multiLeague ? (
+                    <p className="scatter-seasons-note">
+                      {scopeLeagues.map((id) => LEAGUE_COUNTRY.get(id)).join(", ")}. Números por 90 de
+                      cada liga — o nível das ligas é diferente.
+                      {leaguesFailed.length ? (
+                        <>
+                          {" "}
+                          <button type="button" className="zag-v2-retry" onClick={retryLeagues}>
+                            Recarregar {leaguesFailed.length} liga(s)
+                          </button>
+                        </>
+                      ) : null}
+                    </p>
+                  ) : null}
+                </div>
+                {seasonOptions.length > 1 && !multiLeague ? (
                   <div className="scatter-seasons">
                     <span className="scatter-seasons-label">Somar temporadas</span>
                     <div className="scatter-season-chips" role="group" aria-label="Temporadas somadas">
@@ -1047,7 +1169,7 @@ export function ScatterClient({
                     ) : null}
                   </div>
                 ) : null}
-                {!multiSeason ? (
+                {!pooled ? (
                   <>
                     <button
                       type="button"
@@ -1133,9 +1255,11 @@ export function ScatterClient({
               : ""}
           </p>
           <div className="scatter-links">
-            <Link href={href(`/comparar/${family}?${compareQuery.toString()}`)}>Comparar atletas</Link>
+            {!multiLeague ? (
+              <Link href={href(`/comparar/${family}?${compareQuery.toString()}`)}>Comparar atletas</Link>
+            ) : null}
             {selected.map((slot) => (
-              <Link key={slot.id} href={href(`/posicao/${family}?atleta=${slot.id}`)}>
+              <Link key={slot.id} href={dossierHrefFor(slot.player)}>
                 Dossiê de {slot.player.name}
               </Link>
             ))}
@@ -1153,6 +1277,7 @@ export function ScatterWithQuery(
     | "initialB"
     | "initialC"
     | "initialSeasons"
+    | "initialScope"
     | "initialAName"
     | "initialANasc"
     | "initialBName"
@@ -1177,6 +1302,9 @@ export function ScatterWithQuery(
           ?.split(",")
           .map((value) => value.trim())
           .filter((value) => (SITE_SEASONS as readonly string[]).includes(value))
+      }
+      initialScope={
+        search.get("divisao") === "1" ? "tier1" : search.get("divisao") === "2" ? "tier2" : undefined
       }
       initialA={search.get("a") ?? undefined}
       initialB={search.get("b") ?? undefined}
