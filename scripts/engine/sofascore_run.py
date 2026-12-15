@@ -37,7 +37,9 @@ MIN_POOL_MINUTES = 270
 def aggregate_sofascore_run(path: Path | None = None) -> pd.DataFrame:
     csv_path = path or RUN_PATH
     raw = pd.read_csv(csv_path)
-    raw = raw[raw["minutes_played"] > 0].copy()
+    # Jogo sem GPS no SofaScore vem com 0 km e minutos > 0: entraria no
+    # denominador e derrubaria o /90. Só contam jogos com distância medida.
+    raw = raw[(raw["minutes_played"] > 0) & (raw["kilometers_covered"] > 0)].copy()
     raw["team"] = np.where(raw["is_home"], raw["home_team"], raw["away_team"])
 
     agg_dict: dict[str, tuple[str, str]] = {
