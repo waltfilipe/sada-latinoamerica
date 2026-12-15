@@ -13,6 +13,8 @@ export const LATAM_LEAGUE_IDS = [
   "uru-segunda",
   "chi-primera",
   "chi-ascenso",
+  "col-primera",
+  "col-segunda",
 ] as const;
 
 export type LatamLeagueId = (typeof LATAM_LEAGUE_IDS)[number];
@@ -124,6 +126,32 @@ export const LATAM_COUNTRIES: LatamCountry[] = [
       },
     ],
   },
+  {
+    iso: "COL",
+    name: "Colômbia",
+    nationality: "Colombia",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "col-primera",
+        name: "Liga BetPlay",
+        short: "Primera A",
+        logo: "/competitions/col-primera.svg",
+        brand: "COL",
+        tier: 1,
+        season: "2026",
+      },
+      {
+        id: "col-segunda",
+        name: "Primera B",
+        short: "Primera B",
+        logo: "/competitions/col-segunda.svg",
+        brand: "COL2",
+        tier: 2,
+        season: "2026",
+      },
+    ],
+  },
 ];
 
 export const LATAM_LEAGUES: LatamLeague[] = LATAM_COUNTRIES.flatMap((country) => country.members);
@@ -150,13 +178,6 @@ export type LatamUpcomingLeague = {
 export type LatamUpcomingCountry = Omit<LatamCountry, "members"> & { members: LatamUpcomingLeague[] };
 
 export const LATAM_UPCOMING: LatamUpcomingCountry[] = [
-  {
-    iso: "COL",
-    name: "Colômbia",
-    nationality: "Colombia",
-    confederation: "CONMEBOL",
-    members: [{ id: "col-primera", name: "Liga BetPlay", short: "Primera A", logo: "/competitions/col-primera.svg", brand: "COL", tier: 1 }],
-  },
   {
     iso: "VEN",
     name: "Venezuela",

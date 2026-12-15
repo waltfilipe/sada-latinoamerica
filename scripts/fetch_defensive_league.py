@@ -547,11 +547,40 @@ def print_api_urls(tournament_id: int, season_id: int, limit: int | None) -> Non
         log(f"\n(use --limit {limit} no modo online para não listar centenas de jogos)")
 
 
+def _paged_finished_events(client: Any, tournament_id: int, season_id: int) -> list[Any]:
+    """events/last/{page}: todos os jogos já disputados, em qualquer formato de torneio."""
+    from tacoscore.parsers.tournament import parse_match_list  # noqa: WPS433
+
+    out: list[Any] = []
+    page = 0
+    while True:
+        path = f"unique-tournament/{tournament_id}/season/{season_id}/events/last/{page}"
+        try:
+            raw = client._http.get(path)
+        except RuntimeError as exc:
+            if "HTTP 404" in str(exc):
+                break
+            raise
+        out.append(parse_match_list(raw))
+        if not raw.get("hasNextPage"):
+            break
+        page += 1
+        time.sleep(3)  # páginas seguidas sem pausa disparam o challenge do SofaScore
+    return out
+
+
 def list_finished_matches(client: Any, tournament_id: int, season_id: int) -> list[Any]:
-    by_round = client.season_events(tournament_id, season_id)
+    try:
+        match_lists = list(client.season_events(tournament_id, season_id).values())
+    except RuntimeError as exc:
+        # Fases com prefixo (Apertura/Intermedio/Clausura: Uruguai) não têm events/round/N.
+        if "HTTP 404" not in str(exc):
+            raise
+        log("  rodadas sem rota simples (fases com prefixo) — listando por events/last …")
+        match_lists = _paged_finished_events(client, tournament_id, season_id)
     matches: list[Any] = []
     seen: set[int] = set()
-    for match_list in by_round.values():
+    for match_list in match_lists:
         for summary in match_list.events:
             if summary.event_id in seen:
                 continue
