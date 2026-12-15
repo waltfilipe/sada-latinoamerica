@@ -36,6 +36,7 @@ from engine.transfermarkt import (  # noqa: E402
     build_club_directory,
     league_tm_codes,
     load_club_cache,
+    _name_similarity,
     match_player_in_squad,
     resolve_club_squad,
     save_club_cache,
@@ -69,8 +70,15 @@ def _match(row: dict, squad: list[dict]) -> dict | None:
     base = {"birth_year": _birth_year(row), "height": row.get("height")}
     best = None
     for name in dict.fromkeys(n for n in (row.get("name"), row.get("full_name")) if n):
-        hit = match_player_in_squad({**base, "name": name}, squad)
-        if hit and (best is None or hit["match_score"] > best["match_score"]):
+        # 85: inicial diferente só passa se o nome de passaporte confirmar
+        hit = match_player_in_squad({**base, "name": name}, squad, min_score=85.0)
+        if not hit:
+            continue
+        # apelido de uma palavra ("José") só vale contra o nome de uso do TM,
+        # nunca só pelo passaporte (qualquer José do elenco serviria)
+        if len(name.split()) == 1 and _name_similarity(name, hit["name"]) < 85:
+            continue
+        if best is None or hit["match_score"] > best["match_score"]:
             best = hit
     return best
 
@@ -125,7 +133,8 @@ def run_league(league: str, args, club_cache: dict) -> tuple[int, int]:
     for row in missing:
         by_club[row["club"]].append(row)
 
-    resolved: dict[str, dict] = {}
+    # 1) propostas por elenco
+    proposals: list[tuple[dict, dict]] = []
     for club, roster in sorted(by_club.items(), key=lambda kv: -len(kv[1])):
         squad = resolve_club_squad(club, club_cache, season=season, delay=args.delay, league=league)
         save_club_cache(club_cache)
@@ -140,20 +149,45 @@ def run_league(league: str, args, club_cache: dict) -> tuple[int, int]:
                     print(f"      · {row['name']:<26} sem correspondência")
                 continue
             hits += 1
-            if args.verbose or args.dry_run:
-                print(f"      ✓ {row['name']:<26} → {hit['name']}  ({hit['match_score']})")
-            if args.dry_run:
-                continue
-            try:
-                profile = _scrape_profile(hit["path"])
-            except Exception as error:  # noqa: BLE001
-                print(f"      falha no perfil de {row['name']}: {error}")
-                continue
-            profile["matched_name"] = hit["name"]
-            profile["match_score"] = hit["match_score"]
-            profile["match_source"] = "latam-squad"
-            resolved[row["player_id"]] = profile
+            proposals.append((row, hit))
         print(f"  [{club}] {hits}/{len(roster)} casados (elenco TM: {len(squad)})")
+
+    # 2) um tm por atleta: tm já usado por outra linha da liga fica de fora, e
+    #    duas linhas disputando o mesmo tm só passam com 4+ pontos de folga
+    taken = {str(r["transfermarkt"]["id"]) for r in _rows(payload) if _has_tm(r)}
+    by_tm: dict[str, list[tuple[dict, dict]]] = defaultdict(list)
+    for row, hit in proposals:
+        by_tm[str(hit["id"])].append((row, hit))
+    accepted: list[tuple[dict, dict]] = []
+    for tm_id, claims in by_tm.items():
+        claims.sort(key=lambda c: -c[1]["match_score"])
+        names = " / ".join(f"{r['name']} ({h['match_score']})" for r, h in claims)
+        if tm_id in taken:
+            print(f"      ✗ {claims[0][1]['name']}: tm {tm_id} já está em outra linha — {names}")
+            continue
+        if len(claims) > 1 and claims[0][1]["match_score"] - claims[1][1]["match_score"] < 4:
+            print(f"      ✗ {claims[0][1]['name']}: disputado por {names}")
+            continue
+        accepted.append(claims[0])
+
+    # 3) perfis
+    resolved: dict[str, dict] = {}
+    for row, hit in accepted:
+        if args.verbose or args.dry_run:
+            print(f"      ✓ {row['name']:<26} → {hit['name']}  ({hit['match_score']})")
+        if args.dry_run:
+            resolved[row["player_id"]] = {}
+            continue
+        try:
+            profile = _scrape_profile(hit["path"])
+        except Exception as error:  # noqa: BLE001
+            print(f"      falha no perfil de {row['name']}: {error}")
+            continue
+        profile["matched_name"] = hit["name"]
+        profile["match_score"] = hit["match_score"]
+        profile["match_source"] = "latam-squad"
+        resolved[row["player_id"]] = profile
+    print(f"  → {len(resolved)} atletas com TM novo")
 
     if resolved and not args.dry_run:
         write_league(league, resolved)

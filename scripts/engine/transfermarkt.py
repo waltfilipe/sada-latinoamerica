@@ -420,6 +420,17 @@ _CLUB_GENERIC = {
 # Clube do Wyscout cujo nome não lembra o do TM: miolo exigido no nome TM.
 LATAM_CLUB_HINTS: dict[str, str] = {
     "estudiantes caseros": "buenos aires",  # TM: Estudiantes de Buenos Aires
+    "aguilas doradas": "rionegro aguilas",
+    "inter bogota": "internacional de bogota",
+    "ucv": "universidad central",
+    "orense": "orenses",
+    "adt": "tarma",  # Asociación Deportiva Tarma
+    "alianza atletico": "sullana",
+    "atletico fc": "atletico futbol club",
+    "9 de octubre": "nueve de octubre",
+    "estudiantes": "la plata",  # Liga Profesional: "Estudiantes" = La Plata (Río Cuarto vem com o nome)
+    "atletico": "atletico fc",
+    "independiente yumbo": "valle del cauca",  # TM: Independiente Valle del Cauca
 }
 
 
@@ -518,6 +529,9 @@ def fetch_club_squad(club_id: str, season: int = DEFAULT_SEASON) -> list[dict[st
             {
                 "id": player_id,
                 "name": player.get("name") or "",
+                # nome de passaporte: confirma a inicial do Wyscout ("J. Ostachuk" =
+                # Javier Patricio Ostachuk, conhecido como Patricio)
+                "full_name": (player.get("nationalityDetails") or {}).get("passportName") or "",
                 "path": _record_path(player) or f"/profil/spieler/{player_id}",
                 "birth_year": _record_birth_year(player),
                 "height": _record_height_cm(player),
@@ -598,6 +612,8 @@ def match_player_in_squad(
     scored: list[tuple[float, dict[str, Any]]] = []
     for entry in squad:
         score = _name_similarity(player["name"], entry["name"])
+        if entry.get("full_name"):
+            score = max(score, _name_similarity(player["name"], entry["full_name"]))
         if score <= 0:
             continue
 
