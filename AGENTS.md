@@ -7,6 +7,15 @@ arquivos por liga: `wyscout/<ano>/<liga>-ptN.xlsx` e `sofascore/<liga>/<ano>/`.
 Valor SADA desligado (calibrado no Brasil). Todas as ligas são "fora do grafo"
 (`NON_GRAPH_LEAGUES` = catálogo inteiro): identidade via âncora tm/SofaScore.
 
+Transfermarkt LatAm: clubes resolvidos **por liga**, só no diretório das
+competições TM da própria liga (`transfermarkt.codes` no catálogo), sem times
+B/reservas/base, comparando o miolo do nome ("Club Atlético Güemes" = "CA
+Güemes"); cache `data/transfermarkt-clubs.json` com chave `{liga}::{clube}`.
+Completar os atletas sem TM (no PC, com acesso ao TM):
+`python scripts/latam/backfill_tm_latam.py --dry-run` → sem `--dry-run` →
+build_latam_people → build_athlete_registry → apply_athlete_ids. Clube cujo nome
+não lembra o do TM: `LATAM_CLUB_HINTS` em `engine/transfermarkt.py`.
+
 As notas abaixo vêm do SADA Brasil e descrevem o motor compartilhado. Trechos de
 estaduais e Séries A–D são histórico.
 
@@ -484,10 +493,12 @@ Cruzeiro A23 x=34.7 (mediana); detectou linha de 4 no Cruzeiro 2023.
    saída (fim gravado onde parou) — fora dos destaques.
 2.5 `python scripts/apply_action_aspects.py` — stats da ficha tirados do mapa
    (Série A e B 2026): "Conduções para Área" (/90, fora → dentro da área; só
-   meias ofensivos e atacantes — na tela vira a 2ª linha do cartão "Progressão",
-   junto de "Distância da Condução Progressiva" (m, média das conduções
-   progressivas pela régua 30/15/10 m, 8+ na temporada, todas as famílias de linha),
-   `withProgressionGroup` em `lib/aspectStatSections.ts`, usado na ficha, nas
+   meias ofensivos e atacantes — na tela vira linha do cartão "Progressão"),
+   "Conduções Progressivas ao Campo Ofensivo" (/90, régua 30/15/10 m, do próprio
+   campo para o adversário; zagueiros, laterais e meio-campistas) e "Conduções
+   Progressivas ao Terço Final" (/90, de fora para dentro do terço final; laterais e
+   meio-campistas) — as duas no mesmo cartão (a antiga "Distância da Condução
+   Progressiva" saiu dos dados em dez/2026), `withProgressionGroup` em `lib/aspectStatSections.ts`, usado na ficha, nas
    comparações e no PDF) e "1v1 Ofensivo no Terço Final" (/90 + % certos como
    eficiência, abaixo de "1v1 - Ofensivo"; sem zagueiros; certos só de jogos v2,
    exige 70%+ dos jogos do atleta em v2 e 8+ dribles). Percentil na família do

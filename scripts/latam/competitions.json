@@ -29,7 +29,8 @@
     },
     "transfermarkt": {
       "codes": [
-        "AR2N"
+        "AR2N",
+        "ARG2"
       ],
       "season_id": 2025
     }
@@ -79,7 +80,9 @@
       "season_ids": null
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "CLPD"
+      ],
       "season_id": 2025
     },
     "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
@@ -95,7 +98,9 @@
       "season_ids": null
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "CL2B"
+      ],
       "season_id": 2025
     },
     "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"

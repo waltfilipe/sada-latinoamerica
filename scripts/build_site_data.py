@@ -110,7 +110,7 @@ def build_league(
 
     if not skip_transfermarkt:
         print("Enriquecendo com Transfermarkt (foto, valor e contrato)…")
-        all_players = enrich_players_with_transfermarkt(all_players)
+        all_players = enrich_players_with_transfermarkt(all_players, league=league_id)
 
     use_heatmaps = league["heatmaps"] and not skip_heatmaps
     if use_heatmaps and heatmaps_source_dir:
