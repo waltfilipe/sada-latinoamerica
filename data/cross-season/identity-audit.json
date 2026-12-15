@@ -1,69 +1,54 @@
 {
  "generated_for": "identity audit",
  "counts": {
-  "homonym-collision": 33,
-  "improbable-family-pair": 1,
-  "name-divergence": 3,
-  "position-mismatch": 1,
-  "same-season-family": 1,
-  "ss-id-split": 1
+  "homonym-collision": 41,
+  "improbable-family-pair": 5,
+  "name-divergence": 7,
+  "position-mismatch": 5,
+  "same-season-family": 5,
+  "ss-id-split": 2
  },
  "findings": {
-  "name-divergence": [
-   {
-    "athlete_id": "ath-005330",
-    "person_key": "ss:925147",
-    "names": [
-     "J. Medina",
-     "J. Medina Escobar"
-    ],
-    "rows": [
-     "col-primera/2026:J. Medina",
-     "col-primera/2026:J. Medina Escobar"
-    ]
-   },
-   {
-    "athlete_id": "ath-004920",
-    "person_key": "ss:2666154",
-    "names": [
-     "F.  Correa",
-     "Fabián Correa"
-    ],
-    "rows": [
-     "col-primera/2026:Fabián Correa",
-     "col-segunda/2026:F.  Correa",
-     "col-segunda/2026:Fabián Correa"
-    ]
-   },
-   {
-    "athlete_id": "ath-004725",
-    "person_key": "ss:2360879",
-    "names": [
-     "I.  Silva",
-     "I. Silva"
-    ],
-    "rows": [
-     "uru-segunda/2026:I. Silva",
-     "uru-segunda/2026:I.  Silva"
-    ]
-   }
-  ],
-  "ss-id-split": [
-   {
-    "athlete_id": "ath-004920",
-    "name": "Fabián Correa",
-    "ss_ids": [
-     "2666142",
-     "2666154"
-    ],
-    "rows": [
-     "col-primera/2026:Junior(ss 2666142)",
-     "col-segunda/2026:Barranquilla(ss -)",
-     "col-segunda/2026:Barranquilla(ss 2666154)"
-    ]
-   }
-  ],
   "same-season-family": [
+   {
+    "athlete_id": "ath-001612",
+    "name": "N. Henry",
+    "season": "2026",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "clubs": [
+     "Monagas",
+     "Tristán Suárez"
+    ]
+   },
+   {
+    "athlete_id": "ath-000123",
+    "name": "G. Nardelli",
+    "season": "2026",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "clubs": [
+     "Deportivo Cuenca",
+     "Temperley"
+    ]
+   },
+   {
+    "athlete_id": "ath-004327",
+    "name": "F. Chaverra",
+    "season": "2026",
+    "families": [
+     "extremos",
+     "zagueiros"
+    ],
+    "clubs": [
+     "Inter Bogotá",
+     "Trujillanos"
+    ]
+   },
    {
     "athlete_id": "ath-004568",
     "name": "B. Campáz",
@@ -76,9 +61,76 @@
      "Millonarios",
      "Orsomarso"
     ]
+   },
+   {
+    "athlete_id": "ath-006111",
+    "name": "A. Gómez",
+    "season": "2026",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "clubs": [
+     "Independiente Juniors",
+     "Independiente del Valle"
+    ]
    }
   ],
   "improbable-family-pair": [
+   {
+    "athlete_id": "ath-001612",
+    "name": "N. Henry",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-nacional/2026:Tristán Suárez(laterais)",
+     "ven-primera/2026:Monagas(zagueiros)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000123",
+    "name": "G. Nardelli",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-nacional/2026:Temperley(zagueiros)",
+     "ecu-primera/2026:Deportivo Cuenca(laterais)"
+    ]
+   },
+   {
+    "athlete_id": "ath-004327",
+    "name": "F. Chaverra",
+    "families": [
+     "extremos",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "extremos",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "col-primera/2026:Inter Bogotá(extremos)",
+     "ven-primera/2026:Trujillanos(zagueiros)"
+    ]
+   },
    {
     "athlete_id": "ath-004568",
     "name": "B. Campáz",
@@ -96,9 +148,60 @@
      "col-primera/2026:Millonarios(zagueiros)",
      "col-segunda/2026:Orsomarso(extremos)"
     ]
+   },
+   {
+    "athlete_id": "ath-006111",
+    "name": "A. Gómez",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "ecu-primera/2026:Independiente del Valle(zagueiros)",
+     "ecu-segunda/2026:Independiente Juniors(laterais)"
+    ]
    }
   ],
   "position-mismatch": [
+   {
+    "athlete_id": "ath-001612",
+    "name": "N. Henry",
+    "dominant_family": "laterais",
+    "league": "ven-primera",
+    "season": "2026",
+    "club": "Monagas",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "ven-primera-n-henry-monagas-110"
+   },
+   {
+    "athlete_id": "ath-000123",
+    "name": "G. Nardelli",
+    "dominant_family": "zagueiros",
+    "league": "ecu-primera",
+    "season": "2026",
+    "club": "Deportivo Cuenca",
+    "row_family": "laterais",
+    "position": "Lateral Direito",
+    "player_id": "ecu-primera-g-nardelli-deportivo-cuenca-242"
+   },
+   {
+    "athlete_id": "ath-004327",
+    "name": "F. Chaverra",
+    "dominant_family": "extremos",
+    "league": "ven-primera",
+    "season": "2026",
+    "club": "Trujillanos",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "ven-primera-f-chaverra-trujillanos-250"
+   },
    {
     "athlete_id": "ath-004568",
     "name": "B. Campáz",
@@ -109,6 +212,132 @@
     "row_family": "extremos",
     "position": "Extremo Direito",
     "player_id": "col-segunda-b-camp-z-orsomarso-292"
+   },
+   {
+    "athlete_id": "ath-006111",
+    "name": "A. Gómez",
+    "dominant_family": "zagueiros",
+    "league": "ecu-segunda",
+    "season": "2026",
+    "club": "Independiente Juniors",
+    "row_family": "laterais",
+    "position": "Lateral Esquerdo",
+    "player_id": "ecu-segunda-a-g-mez-independiente-juniors-337"
+   }
+  ],
+  "name-divergence": [
+   {
+    "athlete_id": "ath-005330",
+    "person_key": "ss:925147",
+    "names": [
+     "J. Medina",
+     "J. Medina Escobar"
+    ],
+    "rows": [
+     "col-primera/2026:J. Medina",
+     "col-primera/2026:J. Medina Escobar",
+     "ecu-primera/2026:J. Medina"
+    ]
+   },
+   {
+    "athlete_id": "ath-004920",
+    "person_key": "ss:2666154",
+    "names": [
+     "F.  Correa",
+     "Fabián Correa"
+    ],
+    "rows": [
+     "col-primera/2026:Fabián Correa",
+     "col-segunda/2026:F.  Correa",
+     "col-segunda/2026:Fabián Correa"
+    ]
+   },
+   {
+    "athlete_id": "ath-005697",
+    "person_key": "ss:1022095",
+    "names": [
+     "L. Gómez",
+     "Luis Gomez"
+    ],
+    "rows": [
+     "ecu-primera/2026:Luis Gomez",
+     "ecu-primera/2026:L. Gómez"
+    ]
+   },
+   {
+    "athlete_id": "ath-005682",
+    "person_key": "ss:1018571",
+    "names": [
+     "E. Segura",
+     "E. Segura Cortes"
+    ],
+    "rows": [
+     "ecu-primera/2026:E. Segura Cortes",
+     "ecu-primera/2026:E. Segura"
+    ]
+   },
+   {
+    "athlete_id": "ath-006543",
+    "person_key": "ss:2572799",
+    "names": [
+     "J. León",
+     "Joseph León"
+    ],
+    "rows": [
+     "ecu-segunda/2026:Joseph León",
+     "ecu-segunda/2026:J. León"
+    ]
+   },
+   {
+    "athlete_id": "ath-004725",
+    "person_key": "ss:2360879",
+    "names": [
+     "I.  Silva",
+     "I. Silva"
+    ],
+    "rows": [
+     "uru-segunda/2026:I. Silva",
+     "uru-segunda/2026:I.  Silva"
+    ]
+   },
+   {
+    "athlete_id": "ath-006403",
+    "person_key": "ss:2437585",
+    "names": [
+     "A. Rondón",
+     "A. Rondón Maneiro"
+    ],
+    "rows": [
+     "ven-primera/2026:A. Rondón Maneiro",
+     "ven-primera/2026:A. Rondón"
+    ]
+   }
+  ],
+  "ss-id-split": [
+   {
+    "athlete_id": "ath-004920",
+    "name": "Fabián Correa",
+    "ss_ids": [
+     "2666142",
+     "2666154"
+    ],
+    "rows": [
+     "col-primera/2026:Junior(ss 2666142)",
+     "col-segunda/2026:Barranquilla(ss -)",
+     "col-segunda/2026:Barranquilla(ss 2666154)"
+    ]
+   },
+   {
+    "athlete_id": "ath-003673",
+    "name": "J. Castillo",
+    "ss_ids": [
+     "1014497",
+     "913398"
+    ],
+    "rows": [
+     "col-primera/2026:Alianza(ss 1014497)",
+     "per-primera/2026:Alianza Lima(ss 913398)"
+    ]
    }
   ],
   "homonym-collision": [
@@ -408,12 +637,84 @@
     ]
    },
    {
+    "league": "ecu-segunda",
+    "season": "2026",
+    "name": "c. garcia",
+    "athlete_ids": [
+     "ath-005531",
+     "ath-006072"
+    ]
+   },
+   {
+    "league": "per-primera",
+    "season": "2026",
+    "name": "a. huaman",
+    "athlete_ids": [
+     "ath-005545",
+     "ath-006080"
+    ]
+   },
+   {
+    "league": "per-primera",
+    "season": "2026",
+    "name": "a. rodriguez",
+    "athlete_ids": [
+     "ath-005548",
+     "ath-006001"
+    ]
+   },
+   {
+    "league": "per-primera",
+    "season": "2026",
+    "name": "c. zambrano",
+    "athlete_ids": [
+     "ath-005551",
+     "ath-006641"
+    ]
+   },
+   {
+    "league": "per-primera",
+    "season": "2026",
+    "name": "j. soto",
+    "athlete_ids": [
+     "ath-005570",
+     "ath-005784"
+    ]
+   },
+   {
+    "league": "per-primera",
+    "season": "2026",
+    "name": "s. gonzalez",
+    "athlete_ids": [
+     "ath-005580",
+     "ath-007047"
+    ]
+   },
+   {
     "league": "uru-segunda",
     "season": "2026",
     "name": "u. player",
     "athlete_ids": [
      "ath-003599",
      "ath-004910"
+    ]
+   },
+   {
+    "league": "ven-primera",
+    "season": "2026",
+    "name": "a. gonzalez",
+    "athlete_ids": [
+     "ath-005583",
+     "ath-005725"
+    ]
+   },
+   {
+    "league": "ven-primera",
+    "season": "2026",
+    "name": "j. gutierrez",
+    "athlete_ids": [
+     "ath-007019",
+     "ath-007187"
     ]
    }
   ]

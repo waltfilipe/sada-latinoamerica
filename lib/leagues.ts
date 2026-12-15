@@ -32,6 +32,10 @@ const HEATMAP_LEAGUES: ReadonlySet<string> = new Set([
   "uru-segunda",
   "col-primera",
   "col-segunda",
+  "ecu-primera",
+  "ecu-segunda",
+  "per-primera",
+  "ven-primera",
 ]);
 
 /** Ligas publicadas no site, na ordem do catálogo (país → divisão). */

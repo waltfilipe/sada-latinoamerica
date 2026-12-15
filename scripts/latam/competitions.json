@@ -125,13 +125,16 @@
     "sofascore": {
       "tournament_url": "https://www.sofascore.com/football/tournament/venezuela/primera-division/231",
       "unique_tournament_id": 231,
-      "season_ids": null
+      "season_ids": [
+        88538
+      ]
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "VZ1A"
+      ],
       "season_id": 2025
-    },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    }
   },
   "ecu-primera": {
     "label": "LigaPro Serie A",
@@ -141,13 +144,16 @@
     "sofascore": {
       "tournament_url": "https://www.sofascore.com/football/tournament/ecuador/ligapro-serie-a/240",
       "unique_tournament_id": 240,
-      "season_ids": null
+      "season_ids": [
+        89674
+      ]
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "EC1N"
+      ],
       "season_id": 2025
-    },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    }
   },
   "per-primera": {
     "label": "Liga 1",
@@ -157,13 +163,16 @@
     "sofascore": {
       "tournament_url": "https://www.sofascore.com/football/tournament/peru/liga-1/406",
       "unique_tournament_id": 406,
-      "season_ids": null
+      "season_ids": [
+        88529
+      ]
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "TDeA"
+      ],
       "season_id": 2025
-    },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    }
   },
   "par-primera": {
     "label": "Primera División",
@@ -171,15 +180,17 @@
     "season": "2026",
     "wyscout_prefix": "par-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
+      "tournament_url": "https://www.sofascore.com/football/tournament/paraguay/primera-division-apertura/11540",
+      "unique_tournament_id": 11540,
       "season_ids": null
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "PR1A"
+      ],
       "season_id": 2025
     },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    "_pendente": "sem exportação Wyscout; SofaScore coletado em sofascore-download/nacionais/pry-apertura e pry-clausura (Clausura = torneio 11541)"
   },
   "col-segunda": {
     "label": "Primera B",
@@ -206,12 +217,15 @@
     "sofascore": {
       "tournament_url": "https://www.sofascore.com/football/tournament/ecuador/ligapro-serie-b/10240",
       "unique_tournament_id": 10240,
-      "season_ids": null
+      "season_ids": [
+        90244
+      ]
     },
     "transfermarkt": {
-      "codes": [],
+      "codes": [
+        "EC2L"
+      ],
       "season_id": 2025
-    },
-    "_pendente": "liga ainda fora do site (só coleta SofaScore)"
+    }
   }
 }

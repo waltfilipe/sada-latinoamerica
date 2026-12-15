@@ -15,6 +15,10 @@ export const LATAM_LEAGUE_IDS = [
   "chi-ascenso",
   "col-primera",
   "col-segunda",
+  "ecu-primera",
+  "ecu-segunda",
+  "per-primera",
+  "ven-primera",
 ] as const;
 
 export type LatamLeagueId = (typeof LATAM_LEAGUE_IDS)[number];
@@ -152,6 +156,66 @@ export const LATAM_COUNTRIES: LatamCountry[] = [
       },
     ],
   },
+  {
+    iso: "ECU",
+    name: "Equador",
+    nationality: "Ecuador",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "ecu-primera",
+        name: "LigaPro Serie A",
+        short: "Serie A",
+        logo: "/competitions/ecu-primera.svg",
+        brand: "ECU",
+        tier: 1,
+        season: "2026",
+      },
+      {
+        id: "ecu-segunda",
+        name: "LigaPro Serie B",
+        short: "Serie B",
+        logo: "/competitions/ecu-segunda.svg",
+        brand: "ECU2",
+        tier: 2,
+        season: "2026",
+      },
+    ],
+  },
+  {
+    iso: "PER",
+    name: "Peru",
+    nationality: "Peru",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "per-primera",
+        name: "Liga 1",
+        short: "Liga 1",
+        logo: "/competitions/per-primera.svg",
+        brand: "PER",
+        tier: 1,
+        season: "2026",
+      },
+    ],
+  },
+  {
+    iso: "VEN",
+    name: "Venezuela",
+    nationality: "Venezuela",
+    confederation: "CONMEBOL",
+    members: [
+      {
+        id: "ven-primera",
+        name: "Liga FUTVE",
+        short: "Primera División",
+        logo: "/competitions/ven-primera.svg",
+        brand: "VEN",
+        tier: 1,
+        season: "2026",
+      },
+    ],
+  },
 ];
 
 export const LATAM_LEAGUES: LatamLeague[] = LATAM_COUNTRIES.flatMap((country) => country.members);
@@ -178,27 +242,6 @@ export type LatamUpcomingLeague = {
 export type LatamUpcomingCountry = Omit<LatamCountry, "members"> & { members: LatamUpcomingLeague[] };
 
 export const LATAM_UPCOMING: LatamUpcomingCountry[] = [
-  {
-    iso: "VEN",
-    name: "Venezuela",
-    nationality: "Venezuela",
-    confederation: "CONMEBOL",
-    members: [{ id: "ven-primera", name: "Liga FUTVE", short: "Primera División", logo: "/competitions/ven-primera.svg", brand: "VEN", tier: 1 }],
-  },
-  {
-    iso: "ECU",
-    name: "Equador",
-    nationality: "Ecuador",
-    confederation: "CONMEBOL",
-    members: [{ id: "ecu-primera", name: "LigaPro Serie A", short: "Serie A", logo: "/competitions/ecu-primera.svg", brand: "ECU", tier: 1 }],
-  },
-  {
-    iso: "PER",
-    name: "Peru",
-    nationality: "Peru",
-    confederation: "CONMEBOL",
-    members: [{ id: "per-primera", name: "Liga 1", short: "Liga 1", logo: "/competitions/per-primera.svg", brand: "PER", tier: 1 }],
-  },
   {
     iso: "PRY",
     name: "Paraguai",
