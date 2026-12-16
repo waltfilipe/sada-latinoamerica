@@ -1,7 +1,7 @@
 {
  "generated_for": "identity audit",
  "counts": {
-  "homonym-collision": 66,
+  "homonym-collision": 64,
   "improbable-family-pair": 6,
   "name-divergence": 16,
   "position-mismatch": 6,
@@ -270,7 +270,7 @@
   "name-divergence": [
    {
     "athlete_id": "ath-009141",
-    "person_key": "tm:741975",
+    "person_key": "ss:934002",
     "names": [
      "Boris Condori",
      "E. Condori"
@@ -282,7 +282,7 @@
    },
    {
     "athlete_id": "ath-008819",
-    "person_key": "tm:1544124",
+    "person_key": "ss:2648362",
     "names": [
      "W. Fernández Mamani",
      "Williams Wallas Fernandez Von Boeck"
@@ -294,7 +294,7 @@
    },
    {
     "athlete_id": "ath-009204",
-    "person_key": "tm:823507",
+    "person_key": "ss:1017481",
     "names": [
      "J. Herrera",
      "J. Herrera Taborga"
@@ -513,29 +513,11 @@
    {
     "league": "bol-primera",
     "season": "2026",
-    "name": "j. gomez",
-    "athlete_ids": [
-     "ath-008082",
-     "ath-008984"
-    ]
-   },
-   {
-    "league": "bol-primera",
-    "season": "2026",
-    "name": "j. herrera",
-    "athlete_ids": [
-     "ath-009054",
-     "ath-009204"
-    ]
-   },
-   {
-    "league": "bol-primera",
-    "season": "2026",
     "name": "j. rojas",
     "athlete_ids": [
      "ath-008091",
-     "ath-008092",
-     "ath-009083"
+     "ath-009083",
+     "ath-009467"
     ]
    },
    {
