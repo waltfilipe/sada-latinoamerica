@@ -20,8 +20,16 @@ export type ShadowScope = LeagueId | "todas";
 const ELENCOS_API_BASE = "/elencos";
 const pushTimers = new Map<ShadowScope, ReturnType<typeof setTimeout>>();
 
+/**
+ * Na nuvem do SADA-Elencos o "todas" deste site é "latam-todas" — o "todas"
+ * de lá é o do SADA Brasil. As ligas têm ids próprios (arg-primera…).
+ */
+function cloudScope(scope: ShadowScope): string {
+  return scope === "todas" ? "latam-todas" : scope;
+}
+
 function shadowApi(scope: ShadowScope): string {
-  return `${ELENCOS_API_BASE}/api/shadow/${scope}`;
+  return `${ELENCOS_API_BASE}/api/shadow/${cloudScope(scope)}`;
 }
 
 function pushShadowToCloud(scope: ShadowScope, state: ShadowTeamState): void {

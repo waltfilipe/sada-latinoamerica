@@ -8,6 +8,7 @@ import {
   getPlayerProfile,
   getPlayers,
   getSearchRows,
+  getClubIndex,
   getSquadRows,
   getStandings,
 } from "@/lib/data.server";
@@ -90,6 +91,14 @@ export async function GET(request: Request, { params }: Params) {
       // Missing archive slice (ex.: liga sem a temporada) — same contract as `families`.
       return NextResponse.json({ players: [], total: 0 });
     }
+  }
+
+  // Índice clube → liga para o app SADA-Elencos (modo América Latina).
+  if (resource === "club-index" && path.length === 1) {
+    return NextResponse.json(
+      { clubs: getClubIndex() },
+      { headers: { "Cache-Control": "public, max-age=300, s-maxage=21600, stale-while-revalidate=86400" } },
+    );
   }
 
   if (resource === "standings" && path.length === 1) {

@@ -11,12 +11,14 @@ type Props = {
   league?: string | null;
   size?: number;
   className?: string;
+  /** Escudo de outra origem (ex.: o outro site SADA nos similares do PDF). */
+  src?: string;
 };
 
-export function ClubLogo({ club, league, size = 18, className = "" }: Props) {
+export function ClubLogo({ club, league, size = 18, className = "", src: srcOverride }: Props) {
   const [failed, setFailed] = useState(false);
   const pageLeague = useLeagueOptional()?.leagueId;
-  const src = clubLogoSrc(club, league ?? pageLeague);
+  const src = srcOverride ?? clubLogoSrc(club, league ?? pageLeague);
 
   return (
     <span

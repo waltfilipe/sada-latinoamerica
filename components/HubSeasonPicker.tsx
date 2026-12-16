@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { DEFAULT_LEAGUE, FEATURED_LEAGUES, LEAGUES, getLeague, type LeagueId } from "@/lib/leagues";
 import { LATAM_UPCOMING } from "@/lib/latamHub";
-import { ELENCOS_ORIGIN } from "@/lib/elencosApp";
+import { ELENCOS_HOME } from "@/lib/elencosApp";
 import { LATAM_COUNTRIES } from "@/lib/latamHub";
 import { POSITION_FAMILIES } from "@/lib/positions";
 import {
@@ -576,7 +576,7 @@ export function HubSeasonPicker({ data }: { data: HubData }) {
             {FEATURES.map((feature, index) => (
               <Link
                 key={feature.title}
-                href={feature.elencos ? ELENCOS_ORIGIN : leagueHref(DEFAULT_LEAGUE, feature.path)}
+                href={feature.elencos ? ELENCOS_HOME : leagueHref(DEFAULT_LEAGUE, feature.path)}
                 target={feature.elencos ? "_blank" : undefined}
                 rel={feature.elencos ? "noopener noreferrer" : undefined}
                 className="hb-product"
@@ -634,7 +634,7 @@ export function HubSeasonPicker({ data }: { data: HubData }) {
             Escale clubes, revise temporadas anteriores e monte times sombra com alvos por posição — tudo no app
             dedicado de elencos.
           </p>
-          <Link href={ELENCOS_ORIGIN} className="hb-cta" target="_blank" rel="noopener noreferrer">
+          <Link href={ELENCOS_HOME} className="hb-cta" target="_blank" rel="noopener noreferrer">
             Começar
           </Link>
           <Link href={leagueHref(DEFAULT_LEAGUE, "/comparar")} className="hb-more">
