@@ -10188,6 +10188,19 @@
         "id": "165361",
         "profile_url": "https://www.transfermarkt.com.br/yimmi-chara/profil/spieler/165361",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/165361-1678462068.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.56,
+        "fouls_total": 26,
+        "yellow_per90": 0.04,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -17157,6 +17170,19 @@
         "id": "285810",
         "profile_url": "https://www.transfermarkt.com.br/omar-fernandez/profil/spieler/285810",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/285810-1659975038.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.33,
+        "fouls_total": 13,
+        "yellow_per90": 0.13,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -24378,6 +24404,19 @@
         "id": "1026053",
         "profile_url": "https://www.transfermarkt.com.br/jannenson-sarmiento/profil/spieler/1026053",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1026053-1758642214.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.29,
+        "fouls_total": 11,
+        "yellow_per90": 0.05,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -30571,7 +30610,36 @@
         "games": 40
       },
       "athlete_id": "ath-011145",
-      "person_key": "ss:972587"
+      "person_key": "ss:972587",
+      "discipline": {
+        "fouls_per90": 0.62,
+        "fouls_total": 22,
+        "yellow_per90": 0.06,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "663319",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/663319-1709481915.jpg",
+        "market_value": "€ 4 mi",
+        "market_value_eur": 4000000,
+        "contract_until": "2029-12-31",
+        "contract_remaining": "3 anos",
+        "on_loan_from": null,
+        "club": "CR Vasco da Gama",
+        "profile_url": "https://www.transfermarkt.com.br/marino-hinestroza/profil/spieler/663319",
+        "foot": "Destro",
+        "height": 170,
+        "matched_name": "Marino Hinestroza",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-k-londo-o-atl-tico-bucaramanga-262",
@@ -36724,6 +36792,19 @@
         "id": "421007",
         "profile_url": "https://www.transfermarkt.com.br/kevin-londono/profil/spieler/421007",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/421007-1733348008.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.6,
+        "fouls_total": 21,
+        "yellow_per90": 0.17,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -41694,7 +41775,33 @@
       "athlete_id": "ath-000428",
       "person_key": "ss:1219046",
       "transfermarkt": {
-        "photo": "/photos/1219046.webp"
+        "id": "926365",
+        "photo": "/photos/1219046.webp",
+        "market_value": "€ 400 mil",
+        "market_value_eur": 400000,
+        "contract_until": "2028-12-31",
+        "contract_remaining": "2 anos",
+        "on_loan_from": null,
+        "club": "CS Independiente Rivadavia",
+        "profile_url": "https://www.transfermarkt.com.br/luis-diaz/profil/spieler/926365",
+        "foot": "Destro",
+        "height": 177,
+        "matched_name": "Luis Díaz",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 0.88,
+        "fouls_total": 31,
+        "yellow_per90": 0.14,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -48814,6 +48921,19 @@
       "person_key": "ss:830014",
       "transfermarkt": {
         "photo": "/photos/830014.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.33,
+        "fouls_total": 11,
+        "yellow_per90": 0.06,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -56155,6 +56275,19 @@
         "id": "746582",
         "profile_url": "https://www.transfermarkt.com.br/kevin-perez/profil/spieler/746582",
         "photo": "/photos/991859.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.93,
+        "fouls_total": 31,
+        "yellow_per90": 0.3,
+        "yellow_total": 10,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -61940,6 +62073,19 @@
         "id": "587296",
         "profile_url": "https://www.transfermarkt.com.br/cristian-barrios/profil/spieler/587296",
         "photo": "/photos/910158.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.63,
+        "fouls_total": 21,
+        "yellow_per90": 0.06,
+        "yellow_total": 2,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -69297,6 +69443,19 @@
         "id": "358015",
         "profile_url": "https://www.transfermarkt.com.br/fabian-sambueza/profil/spieler/358015",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/358015-1717377153.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.49,
+        "fouls_total": 49,
+        "yellow_per90": 0.34,
+        "yellow_total": 11,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -75406,7 +75565,36 @@
         "games": 47
       },
       "athlete_id": "ath-011153",
-      "person_key": "ss:974558"
+      "person_key": "ss:974558",
+      "discipline": {
+        "fouls_per90": 1.47,
+        "fouls_total": 48,
+        "yellow_per90": 0.31,
+        "yellow_total": 10,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "633428",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/633428-1663127321.JPG",
+        "market_value": "€ 2 mi",
+        "market_value_eur": 2000000,
+        "contract_until": "2028-12-31",
+        "contract_remaining": "2 anos",
+        "on_loan_from": null,
+        "club": "Grêmio FBPA",
+        "profile_url": "https://www.transfermarkt.com.br/jose-enamorado/profil/spieler/633428",
+        "foot": "Destro",
+        "height": 170,
+        "matched_name": "José Enamorado",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-gonz-lez-tolima-333",
@@ -80108,7 +80296,33 @@
       "athlete_id": "ath-003677",
       "person_key": "ss:1014824",
       "transfermarkt": {
-        "photo": "/photos/1014824.webp"
+        "id": "772843",
+        "photo": "/photos/1014824.webp",
+        "market_value": "€ 600 mil",
+        "market_value_eur": 600000,
+        "contract_until": "2027-06-30",
+        "contract_remaining": "6 meses",
+        "on_loan_from": "Independiente Santa Fe",
+        "club": "FK Orenburg",
+        "profile_url": "https://www.transfermarkt.com.br/jersson-gonzalez/profil/spieler/772843",
+        "foot": "Destro",
+        "height": 172,
+        "matched_name": "Jersson González",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 0.99,
+        "fouls_total": 31,
+        "yellow_per90": 0.19,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -84662,6 +84876,19 @@
         "id": "313286",
         "profile_url": "https://www.transfermarkt.com.br/michael-barrios/profil/spieler/313286",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/313286-1714493309.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.87,
+        "fouls_total": 27,
+        "yellow_per90": 0.16,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -92071,6 +92298,19 @@
         "id": "338219",
         "profile_url": "https://www.transfermarkt.com.br/jarlan-barrera/profil/spieler/338219",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/338219-1762556090.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.75,
+        "fouls_total": 23,
+        "yellow_per90": 0.23,
+        "yellow_total": 7,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -97822,12 +98062,25 @@
         "avg": 6.68,
         "games": 38
       },
-      "athlete_id": "ath-005447",
+      "athlete_id": "ath-002258",
       "person_key": "ss:978706",
       "transfermarkt": {
         "id": "662458",
         "profile_url": "https://www.transfermarkt.com.br/andres-arroyo/profil/spieler/662458",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/662458-1674259293.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.33,
+        "fouls_total": 40,
+        "yellow_per90": 0.13,
+        "yellow_total": 4,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -104765,6 +105018,19 @@
         "id": "119342",
         "profile_url": "https://www.transfermarkt.com.br/edwin-cardona/profil/spieler/119342",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/119342-1695666967.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.84,
+        "fouls_total": 25,
+        "yellow_per90": 0.3,
+        "yellow_total": 9,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -110522,6 +110788,19 @@
         "id": "55666",
         "profile_url": "https://www.transfermarkt.com.br/darwin-quintero/profil/spieler/55666",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/55666-1647680041.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.48,
+        "fouls_total": 14,
+        "yellow_per90": 0.14,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -117139,6 +117418,19 @@
         "id": "657050",
         "profile_url": "https://www.transfermarkt.com.br/leider-berrio/profil/spieler/657050",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/657050-1728830570.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.85,
+        "fouls_total": 54,
+        "yellow_per90": 0.44,
+        "yellow_total": 13,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -122408,6 +122700,19 @@
         "id": "745937",
         "profile_url": "https://www.transfermarkt.com.br/sebastian-navarro/profil/spieler/745937",
         "photo": "/photos/1018517.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.03,
+        "fouls_total": 30,
+        "yellow_per90": 0.1,
+        "yellow_total": 3,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -127922,6 +128227,19 @@
         "id": "262474",
         "profile_url": "https://www.transfermarkt.com.br/yony-gonzalez/profil/spieler/262474",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/262474-1720884797.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.9,
+        "fouls_total": 26,
+        "yellow_per90": 0.03,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -132795,6 +133113,19 @@
         "id": "585420",
         "profile_url": "https://www.transfermarkt.com.br/bryan-castrillon/profil/spieler/585420",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/585420-1714873811.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.49,
+        "fouls_total": 14,
+        "yellow_per90": 0.14,
+        "yellow_total": 4,
+        "red_per90": 0.03,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -138377,8 +138708,37 @@
         "point_count": 1291,
         "image_url": null
       },
-      "athlete_id": "ath-009661",
-      "person_key": "row:col-primera/2025/col-primera-s-mayo-inter-bogot-110"
+      "athlete_id": "ath-004127",
+      "person_key": "ss:1476921",
+      "discipline": {
+        "fouls_per90": 1.36,
+        "fouls_total": 39,
+        "yellow_per90": 0.21,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1118346",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1118346-1718909289.JPG",
+        "market_value": "€ 250 mil",
+        "market_value_eur": 250000,
+        "contract_until": "2027-06-30",
+        "contract_remaining": "6 meses",
+        "on_loan_from": "Internacional de Bogotá",
+        "club": "Cúcuta Deportivo",
+        "profile_url": "https://www.transfermarkt.com.br/samir-mayo/profil/spieler/1118346",
+        "foot": null,
+        "height": null,
+        "matched_name": "Samir Mayo",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-caballero-guilas-doradas-120",
@@ -144171,6 +144531,19 @@
         "id": "571896",
         "profile_url": "https://www.transfermarkt.com.br/johan-caballero/profil/spieler/571896",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/571896-1721092913.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.5,
+        "fouls_total": 14,
+        "yellow_per90": 0.07,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -151028,6 +151401,19 @@
         "id": "253846",
         "profile_url": "https://www.transfermarkt.com.br/andres-ricaurte/profil/spieler/253846",
         "photo": "/photos/285527.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.98,
+        "fouls_total": 27,
+        "yellow_per90": 0.14,
+        "yellow_total": 4,
+        "red_per90": 0.04,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -155757,6 +156143,19 @@
         "id": "876889",
         "profile_url": "https://www.transfermarkt.com.br/yuber-quinones/profil/spieler/876889",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/876889-1745772520.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.91,
+        "fouls_total": 25,
+        "yellow_per90": 0.29,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -160630,6 +161029,19 @@
         "id": "314197",
         "profile_url": "https://www.transfermarkt.com.br/facundo-bone/profil/spieler/314197",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/314197-1769213678.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.95,
+        "fouls_total": 26,
+        "yellow_per90": 0.04,
+        "yellow_total": 1,
+        "red_per90": 0.04,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -166407,6 +166819,19 @@
         "id": "751990",
         "profile_url": "https://www.transfermarkt.com.br/delio-ramirez/profil/spieler/751990",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/751990-1674595421.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.85,
+        "fouls_total": 23,
+        "yellow_per90": 0.3,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -172369,7 +172794,33 @@
       "athlete_id": "ath-005121",
       "person_key": "ss:818930",
       "transfermarkt": {
-        "photo": "/photos/818930.jpg"
+        "id": "304870",
+        "photo": "/photos/818930.jpg",
+        "market_value": "€ 250 mil",
+        "market_value_eur": 250000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Hapoel Kfar Shalem",
+        "profile_url": "https://www.transfermarkt.com.br/alex-castro/profil/spieler/304870",
+        "foot": "Canhoto",
+        "height": 170,
+        "matched_name": "Álex Castro",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 1.11,
+        "fouls_total": 30,
+        "yellow_per90": 0.3,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -177251,6 +177702,19 @@
         "id": "1098970",
         "profile_url": "https://www.transfermarkt.com.br/kelvin-florez/profil/spieler/1098970",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1098970-1692992878.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.48,
+        "fouls_total": 13,
+        "yellow_per90": 0.19,
+        "yellow_total": 5,
+        "red_per90": 0.04,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -181321,7 +181785,33 @@
       "athlete_id": "ath-003903",
       "person_key": "ss:1173560",
       "transfermarkt": {
-        "photo": "/photos/1173560.webp"
+        "id": "977089",
+        "photo": "/photos/1173560.webp",
+        "market_value": "€ 900 mil",
+        "market_value_eur": 900000,
+        "contract_until": "2029-06-30",
+        "contract_remaining": "2 anos e 6 meses",
+        "on_loan_from": null,
+        "club": "FC Lugano",
+        "profile_url": "https://www.transfermarkt.com.br/beckham-castro/profil/spieler/977089",
+        "foot": "Canhoto",
+        "height": 176,
+        "matched_name": "Beckham Castro",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 0.83,
+        "fouls_total": 22,
+        "yellow_per90": 0.19,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -187799,6 +188289,19 @@
         "id": "648483",
         "profile_url": "https://www.transfermarkt.com.br/luis-sanchez/profil/spieler/648483",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/648483-1630739877.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.69,
+        "fouls_total": 18,
+        "yellow_per90": 0.11,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -193140,6 +193643,19 @@
         "id": "402082",
         "profile_url": "https://www.transfermarkt.com.br/wiston-fernandez/profil/spieler/402082",
         "photo": "/photos/931581.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.76,
+        "fouls_total": 46,
+        "yellow_per90": 0.27,
+        "yellow_total": 7,
+        "red_per90": 0.04,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -197627,6 +198143,19 @@
         "id": "909360",
         "profile_url": "https://www.transfermarkt.com.br/jan-lucumi/profil/spieler/909360",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/909360-1692729767.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 2.5,
+        "fouls_total": 62,
+        "yellow_per90": 0.28,
+        "yellow_total": 7,
+        "red_per90": 0.04,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -202520,6 +203049,19 @@
         "id": "263027",
         "profile_url": "https://www.transfermarkt.com.br/alexis-zapata/profil/spieler/263027",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/263027-1729534405.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.69,
+        "fouls_total": 17,
+        "yellow_per90": 0.08,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -208398,7 +208940,33 @@
       "athlete_id": "ath-005129",
       "person_key": "ss:819034",
       "transfermarkt": {
-        "photo": "/photos/819034.jpg"
+        "id": "313283",
+        "photo": "/photos/819034.jpg",
+        "market_value": "€ 100 mil",
+        "market_value_eur": 100000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Patriotas FC",
+        "profile_url": "https://www.transfermarkt.com.br/estefano-arango/profil/spieler/313283",
+        "foot": "Destro",
+        "height": 173,
+        "matched_name": "Estefano Arango",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 1.31,
+        "fouls_total": 32,
+        "yellow_per90": 0.45,
+        "yellow_total": 11,
+        "red_per90": 0.08,
+        "red_total": 2,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -212664,6 +213232,19 @@
         "id": "991540",
         "profile_url": "https://www.transfermarkt.com.br/jesus-munoz/profil/spieler/991540",
         "photo": "/photos/1189991.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.26,
+        "fouls_total": 16,
+        "yellow_per90": 0.31,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -216734,6 +217315,19 @@
         "id": "593356",
         "profile_url": "https://www.transfermarkt.com.br/edwin-torres/profil/spieler/593356",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/593356-1780487743.png"
+      },
+      "discipline": {
+        "fouls_per90": 1.45,
+        "fouls_total": 35,
+        "yellow_per90": 0.33,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -221553,6 +222147,19 @@
         "id": "1106875",
         "profile_url": "https://www.transfermarkt.com.br/mateo-zuleta/profil/spieler/1106875",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1106875-1690223065.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.12,
+        "fouls_total": 26,
+        "yellow_per90": 0.3,
+        "yellow_total": 7,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -225198,6 +225805,19 @@
         "id": "474590",
         "profile_url": "https://www.transfermarkt.com.br/andres-sarmiento/profil/spieler/474590",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/474590-1715391985.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.41,
+        "fouls_total": 32,
+        "yellow_per90": 0.13,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -228999,6 +229619,19 @@
         "id": "825135",
         "profile_url": "https://www.transfermarkt.com.br/freddy-espinal/profil/spieler/825135",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/825135-1759370539.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 2.04,
+        "fouls_total": 45,
+        "yellow_per90": 0.45,
+        "yellow_total": 10,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -234078,6 +234711,19 @@
         "id": "650833",
         "profile_url": "https://www.transfermarkt.com.br/daniel-ruiz/profil/spieler/650833",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/650833-1757589388.png"
+      },
+      "discipline": {
+        "fouls_per90": 0.09,
+        "fouls_total": 2,
+        "yellow_per90": 0.19,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -235632,8 +236278,37 @@
         "point_count": 284,
         "image_url": null
       },
-      "athlete_id": "ath-009637",
-      "person_key": "row:col-primera/2025/col-primera-jhon-salazar-junior-196"
+      "athlete_id": "ath-005494",
+      "person_key": "tm:370678",
+      "discipline": {
+        "fouls_per90": 0.76,
+        "fouls_total": 16,
+        "yellow_per90": 0.09,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "370678",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/370678-1768678903.JPG",
+        "market_value": "€ 300 mil",
+        "market_value_eur": 300000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": "Junior FC",
+        "club": "Atletico Bucaramanga",
+        "profile_url": "https://www.transfermarkt.com.br/jhon-fredy-salazar/profil/spieler/370678",
+        "foot": "Destro",
+        "height": 178,
+        "matched_name": "Jhon Fredy Salazar",
+        "match_score": 109.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-mauricio-gonz-lez-tolima-199",
@@ -239429,7 +240104,36 @@
         "games": 26
       },
       "athlete_id": "ath-010443",
-      "person_key": "ss:1905863"
+      "person_key": "ss:1905863",
+      "discipline": {
+        "fouls_per90": 1.24,
+        "fouls_total": 26,
+        "yellow_per90": 0.24,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1073177",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1073177-1778846175.jpg",
+        "market_value": "€ 900 mil",
+        "market_value_eur": 900000,
+        "contract_until": "2030-06-30",
+        "contract_remaining": "3 anos e 6 meses",
+        "on_loan_from": null,
+        "club": "Minnesota United FC",
+        "profile_url": "https://www.transfermarkt.com.br/mauricio-gonzalez/profil/spieler/1073177",
+        "foot": null,
+        "height": 192,
+        "matched_name": "Mauricio González",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-d-arcila-envigado-207",
@@ -243837,7 +244541,20 @@
         "games": 21
       },
       "athlete_id": "ath-009940",
-      "person_key": "ss:1113526"
+      "person_key": "ss:1113526",
+      "discipline": {
+        "fouls_per90": 0.68,
+        "fouls_total": 14,
+        "yellow_per90": 0.29,
+        "yellow_total": 6,
+        "red_per90": 0.05,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-e-l-pez-santa-fe-208",
@@ -247850,6 +248567,19 @@
         "id": "572077",
         "profile_url": "https://www.transfermarkt.com.br/edwar-lopez/profil/spieler/572077",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/572077-1731195883.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.73,
+        "fouls_total": 15,
+        "yellow_per90": 0.29,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -251171,6 +251901,19 @@
         "id": "977367",
         "profile_url": "https://www.transfermarkt.com.br/jhon-largacha/profil/spieler/977367",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/977367-1698685323.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.4,
+        "fouls_total": 28,
+        "yellow_per90": 0.3,
+        "yellow_total": 6,
+        "red_per90": 0.05,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -254428,6 +255171,19 @@
         "id": "422990",
         "profile_url": "https://www.transfermarkt.com.br/faber-gil/profil/spieler/422990",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/422990-1736168425.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.11,
+        "fouls_total": 22,
+        "yellow_per90": 0.25,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -257962,7 +258718,33 @@
       "athlete_id": "ath-006896",
       "person_key": "ss:879886",
       "transfermarkt": {
-        "photo": "/photos/879886.png"
+        "id": "580632",
+        "photo": "/photos/879886.png",
+        "market_value": "€ 325 mil",
+        "market_value_eur": 325000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Universidad Técnica de Cajamarca",
+        "profile_url": "https://www.transfermarkt.com.br/david-camacho/profil/spieler/580632",
+        "foot": "Destro",
+        "height": 188,
+        "matched_name": "David Camacho",
+        "match_score": 95.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 1.32,
+        "fouls_total": 26,
+        "yellow_per90": 0.3,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -262036,6 +262818,19 @@
         "id": "413658",
         "profile_url": "https://www.transfermarkt.com.br/duvan-vergara/profil/spieler/413658",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/413658-1752788468.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.51,
+        "fouls_total": 10,
+        "yellow_per90": 0.15,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -266225,7 +267020,36 @@
         "games": 27
       },
       "athlete_id": "ath-011071",
-      "person_key": "ss:912291"
+      "person_key": "ss:912291",
+      "discipline": {
+        "fouls_per90": 1.21,
+        "fouls_total": 23,
+        "yellow_per90": 0.16,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "632246",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/632246-1795973627.png",
+        "market_value": "€ 700 mil",
+        "market_value_eur": 700000,
+        "contract_until": "2028-12-31",
+        "contract_remaining": "2 anos",
+        "on_loan_from": null,
+        "club": "Athletico Paranaense",
+        "profile_url": "https://www.transfermarkt.com.br/alejandro-garcia/profil/spieler/632246",
+        "foot": "Destro",
+        "height": 185,
+        "matched_name": "Alejandro García",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-pipe-g-mez-once-caldas-84",
@@ -270170,6 +270994,19 @@
         "id": "627097",
         "profile_url": "https://www.transfermarkt.com.br/pipe-gomez/profil/spieler/627097",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/627097-1721616890.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.91,
+        "fouls_total": 17,
+        "yellow_per90": 0.21,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -273271,6 +274108,19 @@
         "id": "637506",
         "profile_url": "https://www.transfermarkt.com.br/luis-miranda/profil/spieler/637506",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/637506-1640098953.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.18,
+        "fouls_total": 21,
+        "yellow_per90": 0.17,
+        "yellow_total": 3,
+        "red_per90": 0.06,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -276228,6 +277078,19 @@
         "id": "571912",
         "profile_url": "https://www.transfermarkt.com.br/daniel-mantilla/profil/spieler/571912",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/571912-1692205881.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.22,
+        "fouls_total": 21,
+        "yellow_per90": 0.46,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -279429,6 +280292,19 @@
         "id": "867466",
         "profile_url": "https://www.transfermarkt.com.br/julian-angulo/profil/spieler/867466",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/867466-1688495075.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.99,
+        "fouls_total": 17,
+        "yellow_per90": 0.12,
+        "yellow_total": 2,
+        "red_per90": 0.06,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -283098,6 +283974,19 @@
         "id": "352566",
         "profile_url": "https://www.transfermarkt.com.br/deinner-quinones/profil/spieler/352566",
         "photo": "/photos/846799.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.55,
+        "fouls_total": 9,
+        "yellow_per90": 0.12,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -287137,6 +288026,19 @@
       "person_key": "ss:989392",
       "transfermarkt": {
         "photo": "/photos/989392.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 2.05,
+        "fouls_total": 33,
+        "yellow_per90": 0.31,
+        "yellow_total": 5,
+        "red_per90": 0.06,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -290863,7 +291765,33 @@
       "athlete_id": "ath-003974",
       "person_key": "ss:1185984",
       "transfermarkt": {
-        "photo": "/photos/1185984.webp"
+        "id": "1031802",
+        "photo": "/photos/1185984.webp",
+        "market_value": "€ 1.5 mi",
+        "market_value_eur": 1500000,
+        "contract_until": "2029-06-30",
+        "contract_remaining": "2 anos e 6 meses",
+        "on_loan_from": null,
+        "club": "Club Necaxa",
+        "profile_url": "https://www.transfermarkt.com.br/juan-pablo-torres/profil/spieler/1031802",
+        "foot": "Destro",
+        "height": 170,
+        "matched_name": "Juan Pablo Torres",
+        "match_score": 109.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 0.95,
+        "fouls_total": 15,
+        "yellow_per90": 0.19,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -294662,6 +295590,19 @@
         "id": "450237",
         "profile_url": "https://www.transfermarkt.com.br/billy-arce/profil/spieler/450237",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/450237-1750354392.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 2.32,
+        "fouls_total": 36,
+        "yellow_per90": 0.39,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -297660,8 +298601,37 @@
         "point_count": 645,
         "image_url": null
       },
-      "athlete_id": "ath-009620",
-      "person_key": "row:col-primera/2025/col-primera-j-micolta-inter-bogot-289"
+      "athlete_id": "ath-003907",
+      "person_key": "ss:1173952",
+      "discipline": {
+        "fouls_per90": 1.81,
+        "fouls_total": 28,
+        "yellow_per90": 0.19,
+        "yellow_total": 3,
+        "red_per90": 0.19,
+        "red_total": 3,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "975151",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/975151-1713882436.jpg",
+        "market_value": "€ 200 mil",
+        "market_value_eur": 200000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": "CD América de Cali",
+        "club": "Deportivo Pasto",
+        "profile_url": "https://www.transfermarkt.com.br/joider-micolta/profil/spieler/975151",
+        "foot": "Destro",
+        "height": 173,
+        "matched_name": "Joider Micolta",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-v-hern-ndez-boyac-chic-295",
@@ -300765,7 +301735,36 @@
         "games": 23
       },
       "athlete_id": "ath-010812",
-      "person_key": "ss:47093"
+      "person_key": "ss:47093",
+      "discipline": {
+        "fouls_per90": 0.4,
+        "fouls_total": 6,
+        "yellow_per90": 0.07,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "77067",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/77067-1625479075.jpg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/vladimir-hernandez/profil/spieler/77067",
+        "foot": "Destro",
+        "height": 160,
+        "matched_name": "Vladimir Hernández",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-mart-nez-deportivo-cali-65",
@@ -304178,6 +305177,19 @@
         "id": "1053759",
         "profile_url": "https://www.transfermarkt.com.br/johan-martinez/profil/spieler/1053759",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1053759-1755136749.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.67,
+        "fouls_total": 10,
+        "yellow_per90": 0.13,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -308131,6 +309143,19 @@
         "id": "384581",
         "profile_url": "https://www.transfermarkt.com.br/ever-valencia/profil/spieler/384581",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/384581-1715392207.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.84,
+        "fouls_total": 12,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -311046,6 +312071,19 @@
         "id": "389010",
         "profile_url": "https://www.transfermarkt.com.br/jhon-vasquez/profil/spieler/389010",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/389010-1711900838.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.53,
+        "fouls_total": 21,
+        "yellow_per90": 0.22,
+        "yellow_total": 3,
+        "red_per90": 0.07,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -314391,6 +315429,19 @@
         "id": "133522",
         "profile_url": "https://www.transfermarkt.com.br/yesus-cabrera/profil/spieler/133522",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/133522-1611585754.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.67,
+        "fouls_total": 9,
+        "yellow_per90": 0.44,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -317644,6 +318695,19 @@
         "id": "73095",
         "profile_url": "https://www.transfermarkt.com.br/javier-reina/profil/spieler/73095",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/73095-1737650356.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.91,
+        "fouls_total": 12,
+        "yellow_per90": 0.23,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -320309,6 +321373,19 @@
         "id": "548301",
         "profile_url": "https://www.transfermarkt.com.br/matias-ramirez/profil/spieler/548301",
         "photo": "/photos/897094.png"
+      },
+      "discipline": {
+        "fouls_per90": 0.99,
+        "fouls_total": 13,
+        "yellow_per90": 0.15,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -323958,6 +325035,19 @@
         "id": "131097",
         "profile_url": "https://www.transfermarkt.com.br/daniel-catano/profil/spieler/131097",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/131097-1757624045.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.07,
+        "fouls_total": 14,
+        "yellow_per90": 0.38,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -325995,6 +327085,19 @@
         "id": "827285",
         "profile_url": "https://www.transfermarkt.com.br/mayer-gil/profil/spieler/827285",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/827285-1682475933.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.15,
+        "fouls_total": 15,
+        "yellow_per90": 0.08,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -328201,7 +329304,33 @@
       "athlete_id": "ath-005200",
       "person_key": "ss:857464",
       "transfermarkt": {
-        "photo": "/photos/857464.jpg"
+        "id": "470324",
+        "photo": "/photos/857464.jpg",
+        "market_value": "€ 400 mil",
+        "market_value_eur": 400000,
+        "contract_until": "2028-06-30",
+        "contract_remaining": "1 ano e 6 meses",
+        "on_loan_from": null,
+        "club": "Levadiakos",
+        "profile_url": "https://www.transfermarkt.com.br/juan-bauza/profil/spieler/470324",
+        "foot": "Destro",
+        "height": 177,
+        "matched_name": "Juan Bauzá",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 0.69,
+        "fouls_total": 9,
+        "yellow_per90": 0.15,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -330807,6 +331936,19 @@
         "id": "345654",
         "profile_url": "https://www.transfermarkt.com.br/marlos-moreno/profil/spieler/345654",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/345654-1788920522.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.72,
+        "fouls_total": 22,
+        "yellow_per90": 0.24,
+        "yellow_total": 3,
+        "red_per90": 0.08,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -331215,8 +332357,37 @@
           "ruptura": 5.8
         }
       },
-      "athlete_id": "ath-009621",
-      "person_key": "row:col-primera/2025/col-primera-j-mu-oz-alianza-343"
+      "athlete_id": "ath-012270",
+      "person_key": "tm:571899",
+      "discipline": {
+        "fouls_per90": 1.26,
+        "fouls_total": 16,
+        "yellow_per90": 0.31,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "571899",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/571899-1773150903.JPG",
+        "market_value": "€ 100 mil",
+        "market_value_eur": 100000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Carlos A. Mannucci",
+        "profile_url": "https://www.transfermarkt.com.br/jose-munoz/profil/spieler/571899",
+        "foot": "Destro",
+        "height": 168,
+        "matched_name": "José Muñoz",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-f-berrio-roqueme-envigado-344",
@@ -333553,6 +334724,19 @@
         "id": "1370143",
         "profile_url": "https://www.transfermarkt.com.br/frey-berrio/profil/spieler/1370143",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1370143-1756051590.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 2.52,
+        "fouls_total": 32,
+        "yellow_per90": 0.16,
+        "yellow_total": 2,
+        "red_per90": 0.16,
+        "red_total": 2,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -333961,8 +335145,37 @@
           "ruptura": 5.8
         }
       },
-      "athlete_id": "ath-009593",
-      "person_key": "row:col-primera/2025/col-primera-e-beltr-n-once-caldas-348"
+      "athlete_id": "ath-005500",
+      "person_key": "tm:686718",
+      "discipline": {
+        "fouls_per90": 1.03,
+        "fouls_total": 13,
+        "yellow_per90": 0.08,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "686718",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/686718-1691518592.jpg",
+        "market_value": "€ 200 mil",
+        "market_value_eur": 200000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Jaguares de Córdoba",
+        "profile_url": "https://www.transfermarkt.com.br/johan-beltran/profil/spieler/686718",
+        "foot": "Canhoto",
+        "height": 176,
+        "matched_name": "Johan Beltrán",
+        "match_score": 104.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-w-hurtado-envigado-355",
@@ -336587,6 +337800,19 @@
         "id": "926366",
         "profile_url": "https://www.transfermarkt.com.br/william-hurtado/profil/spieler/926366",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/926366-1676585043.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.73,
+        "fouls_total": 21,
+        "yellow_per90": 0.41,
+        "yellow_total": 5,
+        "red_per90": 0.08,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -338816,6 +340042,19 @@
         "id": "663055",
         "profile_url": "https://www.transfermarkt.com.br/joel-contreras/profil/spieler/663055",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/663055-1758646696.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.09,
+        "fouls_total": 13,
+        "yellow_per90": 0.5,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -341417,6 +342656,19 @@
         "id": "570165",
         "profile_url": "https://www.transfermarkt.com.br/jader-valencia/profil/spieler/570165",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/570165-1741013139.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.84,
+        "fouls_total": 10,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -344142,6 +345394,19 @@
         "id": "131096",
         "profile_url": "https://www.transfermarkt.com.br/fabian-castillo/profil/spieler/131096",
         "photo": "/photos/151561.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.37,
+        "fouls_total": 16,
+        "yellow_per90": 0.09,
+        "yellow_total": 1,
+        "red_per90": 0.17,
+        "red_total": 2,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -346683,6 +347948,19 @@
         "id": "569221",
         "profile_url": "https://www.transfermarkt.com.br/johan-bocanegra/profil/spieler/569221",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/569221-1776214411.png"
+      },
+      "discipline": {
+        "fouls_per90": 0.52,
+        "fouls_total": 6,
+        "yellow_per90": 0.26,
+        "yellow_total": 3,
+        "red_per90": 0.09,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -347091,8 +348369,37 @@
           "ruptura": 7.0
         }
       },
-      "athlete_id": "ath-009625",
-      "person_key": "row:col-primera/2025/col-primera-j-palacios-am-rica-de-cali-155"
+      "athlete_id": "ath-005485",
+      "person_key": "tm:1371667",
+      "discipline": {
+        "fouls_per90": 1.59,
+        "fouls_total": 18,
+        "yellow_per90": 0.35,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1371667",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1371667-1764686859.JPG",
+        "market_value": "€ 1.2 mi",
+        "market_value_eur": 1200000,
+        "contract_until": "2028-12-31",
+        "contract_remaining": "2 anos",
+        "on_loan_from": null,
+        "club": "CD América de Cali",
+        "profile_url": "https://www.transfermarkt.com.br/tilman-palacios/profil/spieler/1371667",
+        "foot": "Destro",
+        "height": 169,
+        "matched_name": "Tilman Palacios",
+        "match_score": 100.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-f-chaverra-inter-bogot-621",
@@ -347500,8 +348807,37 @@
           "ruptura": 6.5
         }
       },
-      "athlete_id": "ath-009598",
-      "person_key": "row:col-primera/2025/col-primera-f-chaverra-inter-bogot-621"
+      "athlete_id": "ath-004327",
+      "person_key": "ss:1818123",
+      "discipline": {
+        "fouls_per90": 1.24,
+        "fouls_total": 14,
+        "yellow_per90": 0.36,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1243241",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1243241-1745167762.jpg",
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Internacional de Bogotá",
+        "profile_url": "https://www.transfermarkt.com.br/fabian-chaverra/profil/spieler/1243241",
+        "foot": "Destro",
+        "height": 175,
+        "matched_name": "Fabián Chaverra",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-y-perlaza-santa-fe-391",
@@ -349458,6 +350794,19 @@
         "id": "992869",
         "profile_url": "https://www.transfermarkt.com.br/yeicar-perlaza/profil/spieler/992869",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/992869-1735957053.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.94,
+        "fouls_total": 10,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -351938,7 +353287,25 @@
         "games": 17
       },
       "athlete_id": "ath-010160",
-      "person_key": "ss:1390760"
+      "person_key": "ss:1390760",
+      "discipline": {
+        "fouls_per90": 1.13,
+        "fouls_total": 12,
+        "yellow_per90": 0.38,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1039640",
+        "profile_url": "https://www.transfermarkt.com.br/valentin-sanchez/profil/spieler/1039640",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1039640-1732929390.jpg"
+      }
     },
     {
       "player_id": "col-primera-k-palacios-millonarios-403",
@@ -354218,7 +355585,20 @@
         "games": 15
       },
       "athlete_id": "ath-010004",
-      "person_key": "ss:1131653"
+      "person_key": "ss:1131653",
+      "discipline": {
+        "fouls_per90": 0.88,
+        "fouls_total": 9,
+        "yellow_per90": 0.19,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-n-moreno-atl-tico-bucaramanga-404",
@@ -356659,6 +358039,19 @@
         "id": "571908",
         "profile_url": "https://www.transfermarkt.com.br/neyder-moreno/profil/spieler/571908",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/571908-1771516517.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.66,
+        "fouls_total": 17,
+        "yellow_per90": 0.2,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -358556,6 +359949,19 @@
         "id": "932622",
         "profile_url": "https://www.transfermarkt.com.br/juan-camilo-mosquera/profil/spieler/932622",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/932622-1709150975.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.8,
+        "fouls_total": 8,
+        "yellow_per90": 0.3,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -360630,7 +362036,33 @@
       "athlete_id": "ath-005420",
       "person_key": "ss:974306",
       "transfermarkt": {
-        "photo": "/photos/974306.webp"
+        "id": "613201",
+        "photo": "/photos/974306.webp",
+        "market_value": "€ 350 mil",
+        "market_value_eur": 350000,
+        "contract_until": "2027-12-31",
+        "contract_remaining": "1 ano",
+        "on_loan_from": "Independiente Santa Fe",
+        "club": "Universidad Central de Venezuela",
+        "profile_url": "https://www.transfermarkt.com.br/edwin-mosquera/profil/spieler/613201",
+        "foot": "Destro",
+        "height": 172,
+        "matched_name": "Edwin Mosquera",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 0.95,
+        "fouls_total": 9,
+        "yellow_per90": 0.21,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -362668,6 +364100,19 @@
         "id": "892174",
         "profile_url": "https://www.transfermarkt.com.br/didier-dawson/profil/spieler/892174",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/892174-1742420838.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.98,
+        "fouls_total": 9,
+        "yellow_per90": 0.33,
+        "yellow_total": 3,
+        "red_per90": 0.11,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -364513,6 +365958,19 @@
         "id": "628879",
         "profile_url": "https://www.transfermarkt.com.br/jhon-cordoba/profil/spieler/628879",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/628879-1771007680.png"
+      },
+      "discipline": {
+        "fouls_per90": 1.11,
+        "fouls_total": 10,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -366299,8 +367757,37 @@
         "point_count": 342,
         "image_url": null
       },
-      "athlete_id": "ath-009649",
-      "person_key": "row:col-primera/2025/col-primera-m-m-naco-inter-bogot-426"
+      "athlete_id": "ath-000326",
+      "person_key": "ss:1179175",
+      "discipline": {
+        "fouls_per90": 0.9,
+        "fouls_total": 8,
+        "yellow_per90": 0.11,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "906961",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/906961-1742329147.jpg",
+        "market_value": "€ 275 mil",
+        "market_value_eur": 275000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": "CA Sarmiento (Junín)",
+        "club": "CA Acassuso",
+        "profile_url": "https://www.transfermarkt.com.br/manuel-monaco/profil/spieler/906961",
+        "foot": "Canhoto",
+        "height": 178,
+        "matched_name": "Manuel Mónaco",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-barrera-junior-428",
@@ -368206,7 +369693,20 @@
         "games": 14
       },
       "athlete_id": "ath-010427",
-      "person_key": "ss:1899902"
+      "person_key": "ss:1899902",
+      "discipline": {
+        "fouls_per90": 1.58,
+        "fouls_total": 14,
+        "yellow_per90": 0.11,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-joel-romero-am-rica-de-cali-494",
@@ -370412,7 +371912,33 @@
       "athlete_id": "ath-004471",
       "person_key": "ss:2037820",
       "transfermarkt": {
-        "photo": "/photos/2037820.jpg"
+        "id": "1343067",
+        "photo": "/photos/2037820.jpg",
+        "market_value": "€ 500 mil",
+        "market_value_eur": 500000,
+        "contract_until": "2027-06-30",
+        "contract_remaining": "6 meses",
+        "on_loan_from": "CD América de Cali",
+        "club": "SC União Torreense",
+        "profile_url": "https://www.transfermarkt.com.br/joel-romero/profil/spieler/1343067",
+        "foot": "Destro",
+        "height": 174,
+        "matched_name": "Joel Romero",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 1.83,
+        "fouls_total": 16,
+        "yellow_per90": 0.34,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -372555,6 +374081,19 @@
         "id": "662453",
         "profile_url": "https://www.transfermarkt.com.br/dylan-borrero/profil/spieler/662453",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/662453-1710266630.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.46,
+        "fouls_total": 4,
+        "yellow_per90": 0.23,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -374652,6 +376191,19 @@
         "id": "562483",
         "profile_url": "https://www.transfermarkt.com.br/frank-castaneda/profil/spieler/562483",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/562483-1755786651.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.8,
+        "fouls_total": 7,
+        "yellow_per90": 0.11,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -376133,6 +377685,19 @@
         "id": "572079",
         "profile_url": "https://www.transfermarkt.com.br/andres-amaya/profil/spieler/572079",
         "photo": "/photos/876723.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.75,
+        "fouls_total": 6,
+        "yellow_per90": 0.25,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -378094,6 +379659,19 @@
         "id": "1439518",
         "profile_url": "https://www.transfermarkt.com.br/juan-manuel-rengifo/profil/spieler/1439518",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1439518-1773281900.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.76,
+        "fouls_total": 6,
+        "yellow_per90": 0.25,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -379831,6 +381409,19 @@
         "id": "1258105",
         "profile_url": "https://www.transfermarkt.com.br/cristian-iguaran/profil/spieler/1258105",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1258105-1758641236.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.69,
+        "fouls_total": 13,
+        "yellow_per90": 0.13,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -381524,6 +383115,19 @@
         "id": "1128218",
         "profile_url": "https://www.transfermarkt.com.br/sergio-aponza/profil/spieler/1128218",
         "photo": "/photos/1938902.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 2.34,
+        "fouls_total": 18,
+        "yellow_per90": 0.78,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -383429,6 +385033,19 @@
         "id": "1179859",
         "profile_url": "https://www.transfermarkt.com.br/jhon-aponza/profil/spieler/1179859",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1179859-1757894615.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 2.13,
+        "fouls_total": 16,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -383837,8 +385454,37 @@
           "ruptura": 6.7
         }
       },
-      "athlete_id": "ath-009629",
-      "person_key": "row:col-primera/2025/col-primera-j-qui-nes-tolima-462"
+      "athlete_id": "ath-003869",
+      "person_key": "ss:1129437",
+      "discipline": {
+        "fouls_per90": 1.65,
+        "fouls_total": 12,
+        "yellow_per90": 0.82,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "572867",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/572867-1687876787.jpg",
+        "market_value": "€ 700 mil",
+        "market_value_eur": 700000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Once Caldas",
+        "profile_url": "https://www.transfermarkt.com.br/jader-quinones/profil/spieler/572867",
+        "foot": "Destro",
+        "height": 170,
+        "matched_name": "Jader Quiñónes",
+        "match_score": 106.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-d-valencia-envigado-464",
@@ -385443,6 +387089,19 @@
         "id": "816777",
         "profile_url": "https://www.transfermarkt.com.br/dairon-valencia/profil/spieler/816777",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/816777-1688754346.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.14,
+        "fouls_total": 8,
+        "yellow_per90": 0.28,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -387172,6 +388831,19 @@
         "id": "975132",
         "profile_url": "https://www.transfermarkt.com.br/juan-avalo/profil/spieler/975132",
         "photo": "/photos/1173947.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.6,
+        "fouls_total": 4,
+        "yellow_per90": 0.15,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -388637,6 +390309,19 @@
         "id": "1060279",
         "profile_url": "https://www.transfermarkt.com.br/rubio-espana/profil/spieler/1060279",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1060279-1720484611.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.05,
+        "fouls_total": 7,
+        "yellow_per90": 0.15,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -390430,6 +392115,19 @@
         "id": "331757",
         "profile_url": "https://www.transfermarkt.com.br/andres-ibargueen/profil/spieler/331757",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/331757-1721238957.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.75,
+        "fouls_total": 5,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.15,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -391880,7 +393578,33 @@
       "athlete_id": "ath-003828",
       "person_key": "ss:1116061",
       "transfermarkt": {
-        "photo": "/photos/1116061.jpg"
+        "id": "837442",
+        "photo": "/photos/1116061.jpg",
+        "market_value": "€ 25 mil",
+        "market_value_eur": 25000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "La Luz FC",
+        "profile_url": "https://www.transfermarkt.com.br/carlos-torres/profil/spieler/837442",
+        "foot": "Canhoto",
+        "height": null,
+        "matched_name": "Carlos Torres",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 2.26,
+        "fouls_total": 15,
+        "yellow_per90": 0.45,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -393358,6 +395082,19 @@
         "id": "596423",
         "profile_url": "https://www.transfermarkt.com.br/adrian-estacio/profil/spieler/596423",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/596423-1632493776.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.06,
+        "fouls_total": 7,
+        "yellow_per90": 0.3,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -395303,6 +397040,19 @@
         "id": "74071",
         "profile_url": "https://www.transfermarkt.com.br/david-silva/profil/spieler/74071",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/74071-1663858064.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.61,
+        "fouls_total": 4,
+        "yellow_per90": 0.15,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -396782,6 +398532,19 @@
       "person_key": "ss:1388637",
       "transfermarkt": {
         "photo": "/photos/1388637.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.76,
+        "fouls_total": 5,
+        "yellow_per90": 0.3,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -398187,6 +399950,19 @@
         "id": "543467",
         "profile_url": "https://www.transfermarkt.com.br/deiber-caicedo/profil/spieler/543467",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/543467-1678214745.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.79,
+        "fouls_total": 5,
+        "yellow_per90": 0.16,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -400112,6 +401888,19 @@
         "id": "86428",
         "profile_url": "https://www.transfermarkt.com.br/luis-gonzalez/profil/spieler/86428",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/86428-1751400259.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.33,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -402990,7 +404779,20 @@
         "image_url": null
       },
       "athlete_id": "ath-009659",
-      "person_key": "row:col-primera/2025/col-primera-s-lopez-inter-bogot-505"
+      "person_key": "row:col-primera/2025/col-primera-s-lopez-inter-bogot-505",
+      "discipline": {
+        "fouls_per90": 1.2,
+        "fouls_total": 7,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-l-mosquera-deportivo-pereira-432",
@@ -403449,8 +405251,37 @@
         "avg": 6.7,
         "games": 1
       },
-      "athlete_id": "ath-010624",
-      "person_key": "ss:2187958"
+      "athlete_id": "ath-005508",
+      "person_key": "ss:2187958",
+      "discipline": {
+        "fouls_per90": 1.85,
+        "fouls_total": 10,
+        "yellow_per90": 0.18,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "975134",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/975134-1678473384.JPG",
+        "market_value": "€ 100 mil",
+        "market_value_eur": 100000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": "CD América de Cali",
+        "club": "Deportivo Pereira",
+        "profile_url": "https://www.transfermarkt.com.br/felipe-mosquera/profil/spieler/975134",
+        "foot": null,
+        "height": 174,
+        "matched_name": "Felipe Mosquera",
+        "match_score": 104.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-h-dorrego-once-caldas-521",
@@ -404687,6 +406518,19 @@
         "id": "261984",
         "profile_url": "https://www.transfermarkt.com.br/hugo-dorrego/profil/spieler/261984",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/261984-1686753307.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.94,
+        "fouls_total": 5,
+        "yellow_per90": 0.38,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -405948,6 +407792,19 @@
         "id": "308560",
         "profile_url": "https://www.transfermarkt.com.br/jhon-murillo/profil/spieler/308560",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/308560-1736434090.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.15,
+        "fouls_total": 6,
+        "yellow_per90": 0.19,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -407071,6 +408928,19 @@
       "person_key": "ss:1478199",
       "transfermarkt": {
         "photo": "/photos/1478199.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.19,
+        "fouls_total": 6,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -408479,7 +410349,36 @@
         "games": 12
       },
       "athlete_id": "ath-011166",
-      "person_key": "ss:976096"
+      "person_key": "ss:976096",
+      "discipline": {
+        "fouls_per90": 1.81,
+        "fouls_total": 9,
+        "yellow_per90": 0.2,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "644109",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/644109-1659514648.png",
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Real CD España",
+        "profile_url": "https://www.transfermarkt.com.br/gonzalo-ritacco/profil/spieler/644109",
+        "foot": "Canhoto",
+        "height": 175,
+        "matched_name": "Gonzalo Ritacco",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-alem-n-uni-n-magdalena-537",
@@ -409732,6 +411631,19 @@
         "id": "1258269",
         "profile_url": "https://www.transfermarkt.com.br/janeth-aleman/profil/spieler/1258269",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1258269-1758642142.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.01,
+        "fouls_total": 5,
+        "yellow_per90": 0.2,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -410900,7 +412812,20 @@
         "games": 10
       },
       "athlete_id": "ath-010022",
-      "person_key": "ss:1154914"
+      "person_key": "ss:1154914",
+      "discipline": {
+        "fouls_per90": 0.21,
+        "fouls_total": 1,
+        "yellow_per90": 0.21,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-j-arango-boyac-chic-544",
@@ -411309,7 +413234,20 @@
         }
       },
       "athlete_id": "ath-009605",
-      "person_key": "row:col-primera/2025/col-primera-j-arango-boyac-chic-544"
+      "person_key": "row:col-primera/2025/col-primera-j-arango-boyac-chic-544",
+      "discipline": {
+        "fouls_per90": 0.64,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-john-araujo-envigado-547",
@@ -412443,7 +414381,33 @@
       "athlete_id": "ath-009454",
       "person_key": "ss:1157709",
       "transfermarkt": {
-        "photo": "/photos/1157709.png"
+        "id": "954031",
+        "photo": "/photos/1157709.png",
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Once Caldas",
+        "profile_url": "https://www.transfermarkt.com.br/john-deiby-araujo/profil/spieler/954031",
+        "foot": "Destro",
+        "height": 172,
+        "matched_name": "John Deiby Araujo",
+        "match_score": 104.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 1.31,
+        "fouls_total": 6,
+        "yellow_per90": 0.22,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -413758,8 +415722,37 @@
         "point_count": 224,
         "image_url": null
       },
-      "athlete_id": "ath-009599",
-      "person_key": "row:col-primera/2025/col-primera-f-gonz-lez-inter-bogot-549"
+      "athlete_id": "ath-003795",
+      "person_key": "ss:1102602",
+      "discipline": {
+        "fouls_per90": 1.13,
+        "fouls_total": 5,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "928621",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/928621-1738846301.jpg",
+        "market_value": "€ 250 mil",
+        "market_value_eur": 250000,
+        "contract_until": "2027-06-30",
+        "contract_remaining": "6 meses",
+        "on_loan_from": null,
+        "club": "CA Peñarol",
+        "profile_url": "https://www.transfermarkt.com.br/franco-gonzalez/profil/spieler/928621",
+        "foot": "Destro",
+        "height": 165,
+        "matched_name": "Franco González",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-s-nchez-boyac-chic-555",
@@ -414727,7 +416720,20 @@
         "games": 10
       },
       "athlete_id": "ath-010929",
-      "person_key": "ss:829865"
+      "person_key": "ss:829865",
+      "discipline": {
+        "fouls_per90": 0.71,
+        "fouls_total": 3,
+        "yellow_per90": 0.24,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-w-ord-ez-deportivo-pasto-560",
@@ -415723,7 +417729,36 @@
         "games": 11
       },
       "athlete_id": "ath-010030",
-      "person_key": "ss:1158789"
+      "person_key": "ss:1158789",
+      "discipline": {
+        "fouls_per90": 0.73,
+        "fouls_total": 3,
+        "yellow_per90": 0.24,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "963699",
+        "photo": null,
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/willian-ordonez/profil/spieler/963699",
+        "foot": "Canhoto",
+        "height": 168,
+        "matched_name": "Willian Ordóñez",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-n-orozco-envigado-562",
@@ -416285,8 +418320,37 @@
         "point_count": 36,
         "image_url": null
       },
-      "athlete_id": "ath-009652",
-      "person_key": "row:col-primera/2025/col-primera-n-orozco-envigado-562"
+      "athlete_id": "ath-003661",
+      "person_key": "tm:1248019",
+      "discipline": {
+        "fouls_per90": 3.42,
+        "fouls_total": 14,
+        "yellow_per90": 0.73,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1248019",
+        "photo": null,
+        "market_value": "€ 150 mil",
+        "market_value_eur": 150000,
+        "contract_until": "2027-06-30",
+        "contract_remaining": "6 meses",
+        "on_loan_from": "Envigado FC",
+        "club": "Atletico Bucaramanga",
+        "profile_url": "https://www.transfermarkt.com.br/nilzo-ramirez/profil/spieler/1248019",
+        "foot": "Destro",
+        "height": 170,
+        "matched_name": "Nilzo Ramírez",
+        "match_score": 104.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-s-c-rdenas-atl-tico-bucaramanga-563",
@@ -417694,7 +419758,20 @@
         "games": 10
       },
       "athlete_id": "ath-010969",
-      "person_key": "ss:844616"
+      "person_key": "ss:844616",
+      "discipline": {
+        "fouls_per90": 0.49,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-e-ar-zalas-deportivo-pereira-570",
@@ -418927,6 +421004,19 @@
         "id": "1111247",
         "profile_url": "https://www.transfermarkt.com.br/eduar-arizalas/profil/spieler/1111247",
         "photo": "/photos/1478209.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.27,
+        "fouls_total": 1,
+        "yellow_per90": 0.27,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -419851,7 +421941,20 @@
         "games": 8
       },
       "athlete_id": "ath-010528",
-      "person_key": "ss:2050159"
+      "person_key": "ss:2050159",
+      "discipline": {
+        "fouls_per90": 1.49,
+        "fouls_total": 5,
+        "yellow_per90": 0.6,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-joel-canchimbo-junior-289",
@@ -420788,6 +422891,19 @@
         "id": "1166097",
         "profile_url": "https://www.transfermarkt.com.br/joel-canchimbo/profil/spieler/1166097",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1166097-1698869614.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.6,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -421796,7 +423912,20 @@
         "games": 8
       },
       "athlete_id": "ath-010384",
-      "person_key": "ss:1835650"
+      "person_key": "ss:1835650",
+      "discipline": {
+        "fouls_per90": 1.52,
+        "fouls_total": 5,
+        "yellow_per90": 0.3,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-j-montoya-deportivo-pereira-541",
@@ -422620,7 +424749,20 @@
         "games": 4
       },
       "athlete_id": "ath-004720",
-      "person_key": "ss:2329806"
+      "person_key": "ss:2329806",
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-j-montoya-deportivo-cali-547",
@@ -423608,7 +425750,20 @@
         "games": 8
       },
       "athlete_id": "ath-004504",
-      "person_key": "ss:2044344"
+      "person_key": "ss:2044344",
+      "discipline": {
+        "fouls_per90": 1.29,
+        "fouls_total": 4,
+        "yellow_per90": 0.64,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-f-charales-guilas-doradas-268",
@@ -424016,8 +426171,37 @@
           "ruptura": 6.5
         }
       },
-      "athlete_id": "ath-009597",
-      "person_key": "row:col-primera/2025/col-primera-f-charales-guilas-doradas-268"
+      "athlete_id": "ath-003617",
+      "person_key": "tm:1102438",
+      "discipline": {
+        "fouls_per90": 2.27,
+        "fouls_total": 7,
+        "yellow_per90": 0.97,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1102438",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1102438-1677989736.JPG",
+        "market_value": "€ 200 mil",
+        "market_value_eur": 200000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Rionegro Águilas",
+        "profile_url": "https://www.transfermarkt.com.br/fabian-charales/profil/spieler/1102438",
+        "foot": "Destro",
+        "height": 175,
+        "matched_name": "Fabián Charales",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-eric-larrama-camblong-uni-n-magdalena-592",
@@ -425020,7 +427204,20 @@
         "image_url": null
       },
       "athlete_id": "ath-009595",
-      "person_key": "row:col-primera/2025/col-primera-eric-larrama-camblong-uni-n-magdalena-592"
+      "person_key": "row:col-primera/2025/col-primera-eric-larrama-camblong-uni-n-magdalena-592",
+      "discipline": {
+        "fouls_per90": 1.99,
+        "fouls_total": 6,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-y-moreno-tolima-507",
@@ -425903,6 +428100,19 @@
       "person_key": "ss:2274472",
       "transfermarkt": {
         "photo": "/photos/2274472.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.41,
+        "fouls_total": 4,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -426772,6 +428982,19 @@
         "id": "647894",
         "profile_url": "https://www.transfermarkt.com.br/lucas-rios/profil/spieler/647894",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/647894-1731195997.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.54,
+        "fouls_total": 4,
+        "yellow_per90": 0.38,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -427589,6 +429812,19 @@
         "id": "829971",
         "profile_url": "https://www.transfermarkt.com.br/edgar-lastre/profil/spieler/829971",
         "photo": "/photos/1018573.png"
+      },
+      "discipline": {
+        "fouls_per90": 0.78,
+        "fouls_total": 2,
+        "yellow_per90": 0.39,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -428423,8 +430659,37 @@
         "point_count": 104,
         "image_url": null
       },
-      "athlete_id": "ath-009583",
-      "person_key": "row:col-primera/2025/col-primera-c-paternina-inter-bogot-609"
+      "athlete_id": "ath-012286",
+      "person_key": "tm:848577",
+      "discipline": {
+        "fouls_per90": 1.23,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "848577",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/848577-1722808384.jpg",
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/carlos-paternina/profil/spieler/848577",
+        "foot": "Canhoto",
+        "height": 166,
+        "matched_name": "Carlos Paternina",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-a-andrade-atl-tico-bucaramanga-611",
@@ -429273,7 +431538,25 @@
         "games": 5
       },
       "athlete_id": "ath-010713",
-      "person_key": "ss:248065"
+      "person_key": "ss:248065",
+      "discipline": {
+        "fouls_per90": 1.23,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "120093",
+        "profile_url": "https://www.transfermarkt.com.br/andres-andrade/profil/spieler/120093",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/120093-1722351795.jpg"
+      }
     },
     {
       "player_id": "col-primera-j-mayorga-llaneros-624",
@@ -430120,7 +432403,20 @@
         "image_url": null
       },
       "athlete_id": "ath-009619",
-      "person_key": "row:col-primera/2025/col-primera-j-mayorga-llaneros-624"
+      "person_key": "row:col-primera/2025/col-primera-j-mayorga-llaneros-624",
+      "discipline": {
+        "fouls_per90": 2.24,
+        "fouls_total": 5,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-j-mayorga-llaneros-625",
@@ -430972,7 +433268,20 @@
         "image_url": null
       },
       "athlete_id": "ath-010400",
-      "person_key": "ss:1847482"
+      "person_key": "ss:1847482",
+      "discipline": {
+        "fouls_per90": 2.24,
+        "fouls_total": 5,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-c-ca-ozales-millonarios-633",
@@ -431794,7 +434103,33 @@
       "athlete_id": "ath-003882",
       "person_key": "ss:1145123",
       "transfermarkt": {
-        "photo": "/photos/1145123.jpg"
+        "id": "756981",
+        "photo": "/photos/1145123.jpg",
+        "market_value": "€ 200 mil",
+        "market_value_eur": 200000,
+        "contract_until": "2027-06-30",
+        "contract_remaining": "6 meses",
+        "on_loan_from": null,
+        "club": "FC Vizela",
+        "profile_url": "https://www.transfermarkt.com.br/cristian-canozales/profil/spieler/756981",
+        "foot": "Destro",
+        "height": 188,
+        "matched_name": "Cristián Cañozales",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.47,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -432455,7 +434790,20 @@
         "games": 4
       },
       "athlete_id": "ath-004723",
-      "person_key": "ss:2329818"
+      "person_key": "ss:2329818",
+      "discipline": {
+        "fouls_per90": 0.5,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-t-salazar-guilas-doradas-641",
@@ -433219,7 +435567,36 @@
         "games": 9
       },
       "athlete_id": "ath-011174",
-      "person_key": "ss:979933"
+      "person_key": "ss:979933",
+      "discipline": {
+        "fouls_per90": 3.82,
+        "fouls_total": 7,
+        "yellow_per90": 1.09,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "661473",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/661473-1677989621.JPG",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Fim de carreira",
+        "profile_url": "https://www.transfermarkt.com.br/tomas-salazar/profil/spieler/661473",
+        "foot": null,
+        "height": 178,
+        "matched_name": "Tomás Salazar",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-bruno-s-vio-millonarios-643",
@@ -434004,7 +436381,36 @@
         "games": 5
       },
       "athlete_id": "ath-010948",
-      "person_key": "ss:840066"
+      "person_key": "ss:840066",
+      "discipline": {
+        "fouls_per90": 1.7,
+        "fouls_total": 3,
+        "yellow_per90": 1.13,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "352042",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/352042-1743526374.jpg",
+        "market_value": "€ 100 mil",
+        "market_value_eur": 100000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/bruno-savio/profil/spieler/352042",
+        "foot": "Destro",
+        "height": 184,
+        "matched_name": "Bruno Sávio",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-m-palacios-santa-fe-677",
@@ -434699,6 +437105,19 @@
       "person_key": "ss:2194121",
       "transfermarkt": {
         "photo": "/photos/2194121.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.73,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -435370,7 +437789,20 @@
         "image_url": null
       },
       "athlete_id": "ath-009671",
-      "person_key": "row:col-primera/2025/col-primera-y-garc-a-inter-bogot-670"
+      "person_key": "row:col-primera/2025/col-primera-y-garc-a-inter-bogot-670",
+      "discipline": {
+        "fouls_per90": 1.15,
+        "fouls_total": 2,
+        "yellow_per90": 0.58,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-m-arteaga-once-caldas-651",
@@ -436142,7 +438574,20 @@
         "games": 4
       },
       "athlete_id": "ath-011077",
-      "person_key": "ss:922464"
+      "person_key": "ss:922464",
+      "discipline": {
+        "fouls_per90": 0.61,
+        "fouls_total": 1,
+        "yellow_per90": 0.61,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-j-sol-s-fortaleza-454",
@@ -436911,6 +439356,19 @@
         "id": "663187",
         "profile_url": "https://www.transfermarkt.com.br/jhon-solis/profil/spieler/663187",
         "photo": "/photos/973720.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -437535,7 +439993,36 @@
         "games": 5
       },
       "athlete_id": "ath-009910",
-      "person_key": "ss:1106563"
+      "person_key": "ss:1106563",
+      "discipline": {
+        "fouls_per90": 0.67,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "742519",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/742519-1752422742.jpg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/luis-segura/profil/spieler/742519",
+        "foot": "Destro",
+        "height": 178,
+        "matched_name": "Luis Segura",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-d-az-fortaleza-659",
@@ -438271,7 +440758,25 @@
         "games": 4
       },
       "athlete_id": "ath-009854",
-      "person_key": "ss:1019417"
+      "person_key": "ss:1019417",
+      "discipline": {
+        "fouls_per90": 0.69,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "762317",
+        "profile_url": "https://www.transfermarkt.com.br/juan-diaz/profil/spieler/762317",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/762317-1754494130.JPG"
+      }
     },
     {
       "player_id": "col-primera-j-p-rez-alianza-433",
@@ -438918,8 +441423,37 @@
         "avg": 6.6,
         "games": 4
       },
-      "athlete_id": "ath-010055",
-      "person_key": "ss:1174945"
+      "athlete_id": "ath-003627",
+      "person_key": "ss:1174945",
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "653457",
+        "photo": null,
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Alianza FC",
+        "profile_url": "https://www.transfermarkt.com.br/josy-perez/profil/spieler/653457",
+        "foot": null,
+        "height": 182,
+        "matched_name": "Josy Pérez",
+        "match_score": 106.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-n-ospina-llaneros-134",
@@ -439544,6 +442078,19 @@
         "id": "1007783",
         "profile_url": "https://www.transfermarkt.com.br/neider-ospina/profil/spieler/1007783",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1007783-1689005200.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 0.73,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -440140,6 +442687,19 @@
       "transfermarkt": {
         "id": "1128219",
         "profile_url": "https://www.transfermarkt.com.br/johan-parra/profil/spieler/1128219"
+      },
+      "discipline": {
+        "fouls_per90": 4.5,
+        "fouls_total": 6,
+        "yellow_per90": 2.25,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -442099,7 +444659,20 @@
         "image_url": null
       },
       "athlete_id": "ath-009618",
-      "person_key": "row:col-primera/2025/col-primera-j-hurtado-deportivo-pasto-664"
+      "person_key": "row:col-primera/2025/col-primera-j-hurtado-deportivo-pasto-664",
+      "discipline": {
+        "fouls_per90": 2.29,
+        "fouls_total": 3,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-y-valencia-once-caldas-665",
@@ -442865,8 +445438,37 @@
         "point_count": 87,
         "image_url": null
       },
-      "athlete_id": "ath-009673",
-      "person_key": "row:col-primera/2025/col-primera-y-valencia-once-caldas-665"
+      "athlete_id": "ath-003665",
+      "person_key": "tm:1105952",
+      "discipline": {
+        "fouls_per90": 2.31,
+        "fouls_total": 3,
+        "yellow_per90": 0.77,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1105952",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1105952-1686689473.JPG",
+        "market_value": "€ 75 mil",
+        "market_value_eur": 75000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": "Once Caldas",
+        "club": "Real Cundinamarca",
+        "profile_url": "https://www.transfermarkt.com.br/yeiler-valencia/profil/spieler/1105952",
+        "foot": "Destro",
+        "height": null,
+        "matched_name": "Yeiler Valencia",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-h-reina-llaneros-666",
@@ -443463,6 +446065,19 @@
         "id": "89893",
         "profile_url": "https://www.transfermarkt.com.br/harold-reina/profil/spieler/89893",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/89893-1690309617.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.54,
+        "fouls_total": 2,
+        "yellow_per90": 0.77,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -444036,6 +446651,19 @@
         "id": "255977",
         "profile_url": "https://www.transfermarkt.com.br/ray-vanegas/profil/spieler/255977",
         "photo": "/photos/355864.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.55,
+        "fouls_total": 2,
+        "yellow_per90": 0.78,
+        "yellow_total": 1,
+        "red_per90": 0.78,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -444643,6 +447271,19 @@
       "person_key": "ss:2078760",
       "transfermarkt": {
         "photo": "/photos/2078760.webp"
+      },
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -445303,7 +447944,36 @@
         "games": 6
       },
       "athlete_id": "ath-010378",
-      "person_key": "ss:1831290"
+      "person_key": "ss:1831290",
+      "discipline": {
+        "fouls_per90": 0.83,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1248011",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1248011-1758646358.JPG",
+        "market_value": "€ 25 mil",
+        "market_value_eur": 25000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Unión Magdalena",
+        "profile_url": "https://www.transfermarkt.com.br/jhoan-pinto/profil/spieler/1248011",
+        "foot": null,
+        "height": null,
+        "matched_name": "Jhoan Pinto",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-palacio-guilas-doradas-674",
@@ -445916,6 +448586,19 @@
         "id": "1233165",
         "profile_url": "https://www.transfermarkt.com.br/juan-palacio/profil/spieler/1233165",
         "photo": "/photos/1800718.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.85,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -446500,7 +449183,36 @@
         "games": 3
       },
       "athlete_id": "ath-010010",
-      "person_key": "ss:1139736"
+      "person_key": "ss:1139736",
+      "discipline": {
+        "fouls_per90": 0.9,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "926363",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/926363-1672241152.JPG",
+        "market_value": "€ 150 mil",
+        "market_value_eur": 150000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Deportivo Binacional",
+        "profile_url": "https://www.transfermarkt.com.br/juan-marcelin/profil/spieler/926363",
+        "foot": "Canhoto",
+        "height": 164,
+        "matched_name": "Juan Marcelin",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-javier-mena-deportivo-pereira-650",
@@ -447082,7 +449794,22 @@
       "athlete_id": "ath-004166",
       "person_key": "ss:1478896",
       "transfermarkt": {
-        "photo": "/photos/1478896.jpg"
+        "photo": "/photos/1478896.jpg",
+        "id": "1098514",
+        "profile_url": "https://www.transfermarkt.com.br/javier-mena/profil/spieler/1098514"
+      },
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -447722,6 +450449,19 @@
       "person_key": "ss:2036743",
       "transfermarkt": {
         "photo": "/photos/2036743.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.88,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -448254,7 +450994,20 @@
         "games": 2
       },
       "athlete_id": "ath-010021",
-      "person_key": "ss:1150269"
+      "person_key": "ss:1150269",
+      "discipline": {
+        "fouls_per90": 0.97,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-jes-s-d-az-junior-692",
@@ -448875,6 +451628,19 @@
         "id": "742526",
         "profile_url": "https://www.transfermarkt.com.br/jesus-diaz/profil/spieler/742526",
         "photo": "/photos/1174856.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.06,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -449551,7 +452317,20 @@
         "games": 3
       },
       "athlete_id": "ath-010157",
-      "person_key": "ss:1387079"
+      "person_key": "ss:1387079",
+      "discipline": {
+        "fouls_per90": 2.2,
+        "fouls_total": 2,
+        "yellow_per90": 1.1,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-y-arboleda-deportivo-pasto-705",
@@ -450163,7 +452942,20 @@
         "games": 4
       },
       "athlete_id": "ath-010881",
-      "person_key": "ss:818654"
+      "person_key": "ss:818654",
+      "discipline": {
+        "fouls_per90": 2.54,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-m-bacca-junior-706",
@@ -450725,7 +453517,22 @@
       "athlete_id": "ath-004058",
       "person_key": "ss:1461241",
       "transfermarkt": {
-        "photo": "/photos/1461241.jpg"
+        "photo": "/photos/1461241.jpg",
+        "id": "1124476",
+        "profile_url": "https://www.transfermarkt.com.br/miller-bacca/profil/spieler/1124476"
+      },
+      "discipline": {
+        "fouls_per90": 1.29,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -451278,7 +454085,20 @@
         "games": 3
       },
       "athlete_id": "ath-010930",
-      "person_key": "ss:830005"
+      "person_key": "ss:830005",
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-j-lopez-carvajal-am-rica-de-cali-710",
@@ -451782,7 +454602,20 @@
         "games": 1
       },
       "athlete_id": "ath-010665",
-      "person_key": "ss:2217956"
+      "person_key": "ss:2217956",
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      }
     },
     {
       "player_id": "col-primera-l-berdugo-junior-712",
@@ -452411,6 +455244,19 @@
         "id": "871077",
         "profile_url": "https://www.transfermarkt.com.br/leider-berdugo/profil/spieler/871077",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/871077-1769961533.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 3.27,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -452811,8 +455657,37 @@
           "ruptura": 6.5
         }
       },
-      "athlete_id": "ath-009587",
-      "person_key": "row:col-primera/2025/col-primera-d-pena-zabaleta-inter-bogot-713"
+      "athlete_id": "ath-012244",
+      "person_key": "tm:1283976",
+      "discipline": {
+        "fouls_per90": 3.33,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1283976",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1283976-1727451217.jpg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "CA Argentino de Quilmes",
+        "profile_url": "https://www.transfermarkt.com.br/dairo-pena/profil/spieler/1283976",
+        "foot": "Destro",
+        "height": 174,
+        "matched_name": "Dairo Peña",
+        "match_score": 102.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-a-vargas-envigado-714",
@@ -453308,7 +456183,36 @@
         "games": 2
       },
       "athlete_id": "ath-010467",
-      "person_key": "ss:1948603"
+      "person_key": "ss:1948603",
+      "discipline": {
+        "fouls_per90": 0.0,
+        "fouls_total": 0,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1324788",
+        "photo": null,
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Envigado FC",
+        "profile_url": "https://www.transfermarkt.com.br/andres-vargas/profil/spieler/1324788",
+        "foot": "Destro",
+        "height": 175,
+        "matched_name": "Andrés Vargas",
+        "match_score": 102.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-d-az-deportivo-pereira-720",
@@ -453812,7 +456716,36 @@
         "games": 2
       },
       "athlete_id": "ath-010041",
-      "person_key": "ss:1174610"
+      "person_key": "ss:1174610",
+      "discipline": {
+        "fouls_per90": 1.84,
+        "fouls_total": 1,
+        "yellow_per90": 1.84,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "926381",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/926381-1768705403.jpg",
+        "market_value": "€ 75 mil",
+        "market_value_eur": 75000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/jaime-diaz/profil/spieler/926381",
+        "foot": "Destro",
+        "height": 171,
+        "matched_name": "Jaime Diaz",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-k-cuellar-deportivo-cali-721",
@@ -454325,6 +457258,19 @@
         "id": "1383740",
         "profile_url": "https://www.transfermarkt.com.br/kleiton-cuellar/profil/spieler/1383740",
         "photo": "/photos/1385943.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.88,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
       }
     },
     {
@@ -454829,7 +457775,36 @@
         "games": 1
       },
       "athlete_id": "ath-010229",
-      "person_key": "ss:1478200"
+      "person_key": "ss:1478200",
+      "discipline": {
+        "fouls_per90": 1.88,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.16,
+          "yellow_per90": 0.24,
+          "red_per90": 0.02
+        }
+      },
+      "transfermarkt": {
+        "id": "1087025",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1087025-1777914718.jpg",
+        "market_value": "€ 275 mil",
+        "market_value_eur": 275000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "CD Platense Zacatecoluca",
+        "profile_url": "https://www.transfermarkt.com.br/carlos-bogota/profil/spieler/1087025",
+        "foot": null,
+        "height": 175,
+        "matched_name": "Carlos Bogotá",
+        "match_score": 102.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-s-acosta-deportivo-pereira-294",
@@ -456349,7 +459324,23 @@
         "image_url": null
       },
       "athlete_id": "ath-010983",
-      "person_key": "ss:852208"
+      "person_key": "ss:852208",
+      "transfermarkt": {
+        "id": "421012",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/421012-1717529628.jpg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-salazar/profil/spieler/421012",
+        "foot": "Destro",
+        "height": 170,
+        "matched_name": "Kevin Salazar",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "col-primera-j-palacios-sanchez-fortaleza-668",

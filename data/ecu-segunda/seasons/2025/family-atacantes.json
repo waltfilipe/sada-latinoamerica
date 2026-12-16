@@ -6024,6 +6024,19 @@
         "id": "1383546",
         "profile_url": "https://www.transfermarkt.com.br/patricio-vargas/profil/spieler/1383546",
         "photo": "/photos/2315754.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.48,
+        "fouls_total": 43,
+        "yellow_per90": 0.1,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -13561,6 +13574,19 @@
         "id": "103246",
         "profile_url": "https://www.transfermarkt.com.br/miler-bolanos/profil/spieler/103246",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/103246-1773863928.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 0.97,
+        "fouls_total": 28,
+        "yellow_per90": 0.24,
+        "yellow_total": 7,
+        "red_per90": 0.07,
+        "red_total": 2,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -18798,6 +18824,19 @@
         "id": "680510",
         "profile_url": "https://www.transfermarkt.com.br/edinson-mero/profil/spieler/680510",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/680510-1717454237.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.18,
+        "fouls_total": 34,
+        "yellow_per90": 0.14,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -24532,7 +24571,33 @@
       "athlete_id": "ath-006338",
       "person_key": "ss:2110388",
       "transfermarkt": {
-        "photo": "/photos/2110388.webp"
+        "id": "1387027",
+        "photo": "/photos/2110388.webp",
+        "market_value": "€ 150 mil",
+        "market_value_eur": 150000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": "Imbabura SC",
+        "club": "Deportivo Cuenca",
+        "profile_url": "https://www.transfermarkt.com.br/cristhian-benalcazar/profil/spieler/1387027",
+        "foot": "Destro",
+        "height": 184,
+        "matched_name": "Cristhian Benalcazar",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 2.02,
+        "fouls_total": 56,
+        "yellow_per90": 0.29,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -27959,7 +28024,33 @@
       "athlete_id": "ath-006067",
       "person_key": "ss:1485240",
       "transfermarkt": {
-        "photo": "/photos/1485240.webp"
+        "id": "1136448",
+        "photo": "/photos/1485240.webp",
+        "market_value": "€ 250 mil",
+        "market_value_eur": 250000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Al-Kharitiyath SC",
+        "profile_url": "https://www.transfermarkt.com.br/maelo-renteria/profil/spieler/1136448",
+        "foot": "Destro",
+        "height": 189,
+        "matched_name": "Maelo Rentería",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      },
+      "discipline": {
+        "fouls_per90": 1.83,
+        "fouls_total": 45,
+        "yellow_per90": 0.12,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -31309,6 +31400,19 @@
         "id": "630447",
         "profile_url": "https://www.transfermarkt.com.br/kevin-valencia/profil/spieler/630447",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/630447-1784646506.jpeg"
+      },
+      "discipline": {
+        "fouls_per90": 0.91,
+        "fouls_total": 19,
+        "yellow_per90": 0.1,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -34126,6 +34230,19 @@
         "id": "294888",
         "profile_url": "https://www.transfermarkt.com.br/jacson-pita/profil/spieler/294888",
         "photo": "/photos/387730.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.44,
+        "fouls_total": 30,
+        "yellow_per90": 0.19,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -38431,6 +38548,19 @@
         "id": "1277824",
         "profile_url": "https://www.transfermarkt.com.br/jairo-mairongo/profil/spieler/1277824",
         "photo": "/photos/2125712.webp"
+      },
+      "discipline": {
+        "fouls_per90": 2.18,
+        "fouls_total": 45,
+        "yellow_per90": 0.1,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -42528,6 +42658,19 @@
         "id": "963976",
         "profile_url": "https://www.transfermarkt.com.br/brayan-pena/profil/spieler/963976",
         "photo": "/photos/1218010.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.05,
+        "fouls_total": 21,
+        "yellow_per90": 0.05,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -47465,6 +47608,19 @@
         "id": "411222",
         "profile_url": "https://www.transfermarkt.com.br/jeferson-padilla/profil/spieler/411222",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/411222-1715369711.jpeg"
+      },
+      "discipline": {
+        "fouls_per90": 1.73,
+        "fouls_total": 34,
+        "yellow_per90": 0.05,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -50838,6 +50994,19 @@
         "id": "1295762",
         "profile_url": "https://www.transfermarkt.com.br/francesco-fiorelli/profil/spieler/1295762",
         "photo": "/photos/2077590.webp"
+      },
+      "discipline": {
+        "fouls_per90": 1.05,
+        "fouls_total": 2,
+        "yellow_per90": 0.52,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -54195,6 +54364,19 @@
         "id": "1052848",
         "profile_url": "https://www.transfermarkt.com.br/carlos-estupinan/profil/spieler/1052848",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1052848-1776214765.png"
+      },
+      "discipline": {
+        "fouls_per90": 1.12,
+        "fouls_total": 20,
+        "yellow_per90": 0.06,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -57667,7 +57849,20 @@
         "games": 22
       },
       "athlete_id": "ath-010724",
-      "person_key": "ss:250237"
+      "person_key": "ss:250237",
+      "discipline": {
+        "fouls_per90": 1.76,
+        "fouls_total": 31,
+        "yellow_per90": 0.06,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-j-ort-z-cumbay-99",
@@ -60779,7 +60974,36 @@
         "games": 26
       },
       "athlete_id": "ath-011164",
-      "person_key": "ss:976016"
+      "person_key": "ss:976016",
+      "discipline": {
+        "fouls_per90": 1.55,
+        "fouls_total": 27,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "653854",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/653854-1715369051.jpeg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Daquilema FC",
+        "profile_url": "https://www.transfermarkt.com.br/jaime-ortiz/profil/spieler/653854",
+        "foot": null,
+        "height": null,
+        "matched_name": "Jaime Ortíz",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-l-moreira-9-de-octubre-80",
@@ -65136,6 +65360,19 @@
         "id": "314827",
         "profile_url": "https://www.transfermarkt.com.br/luis-moreira/profil/spieler/314827",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/314827-1743175818.png"
+      },
+      "discipline": {
+        "fouls_per90": 1.1,
+        "fouls_total": 19,
+        "yellow_per90": 0.23,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -68517,6 +68754,19 @@
         "id": "1244604",
         "profile_url": "https://www.transfermarkt.com.br/saenddy-yanez/profil/spieler/1244604",
         "photo": "/photos/2179456.png"
+      },
+      "discipline": {
+        "fouls_per90": 1.09,
+        "fouls_total": 18,
+        "yellow_per90": 0.24,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -68929,8 +69179,37 @@
           "movel": 6.0
         }
       },
-      "athlete_id": "ath-009758",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-allyson-vargas-torres-112"
+      "athlete_id": "ath-006104",
+      "person_key": "ss:1564006",
+      "discipline": {
+        "fouls_per90": 2.39,
+        "fouls_total": 36,
+        "yellow_per90": 0.33,
+        "yellow_total": 5,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1116334",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1116334-1718556728.jpg",
+        "market_value": "€ 75 mil",
+        "market_value_eur": 75000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Gualaceo SC",
+        "profile_url": "https://www.transfermarkt.com.br/allyson/profil/spieler/1116334",
+        "foot": "Destro",
+        "height": 186,
+        "matched_name": "Allyson",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-c-arroyo-9-de-octubre-113",
@@ -72143,6 +72422,19 @@
         "id": "739495",
         "profile_url": "https://www.transfermarkt.com.br/carlos-arroyo/profil/spieler/739495",
         "photo": "/photos/1018586.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.54,
+        "fouls_total": 23,
+        "yellow_per90": 0.07,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -75490,7 +75782,20 @@
         "image_url": null
       },
       "athlete_id": "ath-009785",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-j-kouffati-atl-tico-vinotinto-122"
+      "person_key": "row:ecu-segunda/2025/ecu-segunda-j-kouffati-atl-tico-vinotinto-122",
+      "discipline": {
+        "fouls_per90": 1.99,
+        "fouls_total": 29,
+        "yellow_per90": 0.07,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-i-kestler-leones-del-norte-127",
@@ -77530,7 +77835,36 @@
         "games": 25
       },
       "athlete_id": "ath-011228",
-      "person_key": "ss:992085"
+      "person_key": "ss:992085",
+      "discipline": {
+        "fouls_per90": 0.78,
+        "fouls_total": 11,
+        "yellow_per90": 0.14,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "826529",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/826529-1742507444.png",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Arsenal FC",
+        "profile_url": "https://www.transfermarkt.com.br/ivo-kestler/profil/spieler/826529",
+        "foot": "Destro",
+        "height": 181,
+        "matched_name": "Ivo Kestler",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-j-folleco-chacaritas-129",
@@ -80082,7 +80416,20 @@
         "games": 16
       },
       "athlete_id": "ath-010332",
-      "person_key": "ss:1634018"
+      "person_key": "ss:1634018",
+      "discipline": {
+        "fouls_per90": 2.0,
+        "fouls_total": 28,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-erik-yepez-22-de-julio-131",
@@ -83415,6 +83762,19 @@
         "id": "1244444",
         "profile_url": "https://www.transfermarkt.com.br/erik-yepez/profil/spieler/1244444",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1244444-1716478678.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 3.0,
+        "fouls_total": 42,
+        "yellow_per90": 0.36,
+        "yellow_total": 5,
+        "red_per90": 0.07,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -85907,7 +86267,36 @@
         "games": 21
       },
       "athlete_id": "ath-011175",
-      "person_key": "ss:985361"
+      "person_key": "ss:985361",
+      "discipline": {
+        "fouls_per90": 2.49,
+        "fouls_total": 32,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "630426",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/630426-1716477820.jpg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Imbabura SC",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-jimenez/profil/spieler/630426",
+        "foot": "Canhoto",
+        "height": null,
+        "matched_name": "Kevin Jiménez",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-d-porozo-leones-del-norte-145",
@@ -88120,6 +88509,19 @@
         "id": "279508",
         "profile_url": "https://www.transfermarkt.com.br/daniel-porozo/profil/spieler/279508",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/279508-1788537893.png"
+      },
+      "discipline": {
+        "fouls_per90": 2.28,
+        "fouls_total": 29,
+        "yellow_per90": 0.16,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -88532,8 +88934,37 @@
           "movel": 6.2
         }
       },
-      "athlete_id": "ath-009802",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-s-c-rdenas-gonz-lez-vargas-torres-147"
+      "athlete_id": "ath-006483",
+      "person_key": "ss:2511473",
+      "discipline": {
+        "fouls_per90": 3.93,
+        "fouls_total": 49,
+        "yellow_per90": 0.32,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1084522",
+        "photo": "/photos/2511473.webp",
+        "market_value": "€ 100 mil",
+        "market_value_eur": 100000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Cumbayá FC",
+        "profile_url": "https://www.transfermarkt.com.br/sergio-cardenas/profil/spieler/1084522",
+        "foot": null,
+        "height": 183,
+        "matched_name": "Sergio Cárdenas",
+        "match_score": 105.5,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-j-mendoza-22-de-julio-262",
@@ -90837,6 +91268,19 @@
       "transfermarkt": {
         "id": "1371093",
         "profile_url": "https://www.transfermarkt.com.br/jorge-mendoza/profil/spieler/1371093"
+      },
+      "discipline": {
+        "fouls_per90": 1.15,
+        "fouls_total": 14,
+        "yellow_per90": 0.16,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -93341,7 +93785,36 @@
         "games": 18
       },
       "athlete_id": "ath-010693",
-      "person_key": "ss:2349128"
+      "person_key": "ss:2349128",
+      "discipline": {
+        "fouls_per90": 1.83,
+        "fouls_total": 21,
+        "yellow_per90": 0.17,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1371068",
+        "photo": null,
+        "market_value": "€ 50 mil",
+        "market_value_eur": 50000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/ariel-castro/profil/spieler/1371068",
+        "foot": null,
+        "height": null,
+        "matched_name": "Ariel Castro",
+        "match_score": 102.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-d-coronel-cumbay-166",
@@ -95861,6 +96334,19 @@
       "transfermarkt": {
         "id": "983018",
         "profile_url": "https://www.transfermarkt.com.br/dany-coronel/profil/spieler/983018"
+      },
+      "discipline": {
+        "fouls_per90": 1.97,
+        "fouls_total": 22,
+        "yellow_per90": 0.36,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -98471,8 +98957,37 @@
         "point_count": 547,
         "image_url": null
       },
-      "athlete_id": "ath-009796",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-jostin-arana-vargas-torres-173"
+      "athlete_id": "ath-006390",
+      "person_key": "ss:2272007",
+      "discipline": {
+        "fouls_per90": 3.14,
+        "fouls_total": 34,
+        "yellow_per90": 0.74,
+        "yellow_total": 8,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1239145",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1239145-1779921723.JPG",
+        "market_value": "€ 75 mil",
+        "market_value_eur": 75000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "CD Santo Domingo",
+        "profile_url": "https://www.transfermarkt.com.br/jostin-arana/profil/spieler/1239145",
+        "foot": "Destro",
+        "height": 175,
+        "matched_name": "Jostin Arana",
+        "match_score": 102.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-m-grueso-9-de-octubre-174",
@@ -100924,7 +101439,36 @@
         "games": 20
       },
       "athlete_id": "ath-010554",
-      "person_key": "ss:2076130"
+      "person_key": "ss:2076130",
+      "discipline": {
+        "fouls_per90": 0.92,
+        "fouls_total": 10,
+        "yellow_per90": 0.09,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "354632",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/354632-1743174470.png",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Club Atletico Rafaella",
+        "profile_url": "https://www.transfermarkt.com.br/miguel-grueso/profil/spieler/354632",
+        "foot": "Destro",
+        "height": 175,
+        "matched_name": "Miguel Grueso",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-j-y-pez-san-antonio-205",
@@ -103253,6 +103797,19 @@
         "id": "1113972",
         "profile_url": "https://www.transfermarkt.com.br/jordan-yepez/profil/spieler/1113972",
         "photo": "/photos/1185829.webp"
+      },
+      "discipline": {
+        "fouls_per90": 2.55,
+        "fouls_total": 27,
+        "yellow_per90": 0.09,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -105313,7 +105870,36 @@
         "games": 13
       },
       "athlete_id": "ath-009877",
-      "person_key": "ss:1086968"
+      "person_key": "ss:1086968",
+      "discipline": {
+        "fouls_per90": 3.13,
+        "fouls_total": 33,
+        "yellow_per90": 0.19,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "870070",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/870070-1723504161.jpg",
+        "market_value": "€ 100 mil",
+        "market_value_eur": 100000,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/tobias-donsanti/profil/spieler/870070",
+        "foot": "Destro",
+        "height": 179,
+        "matched_name": "Tobias Donsanti",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-j-narv-ez-vargas-torres-188",
@@ -107535,8 +108121,37 @@
         "point_count": 450,
         "image_url": null
       },
-      "athlete_id": "ath-009789",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-j-narv-ez-vargas-torres-188"
+      "athlete_id": "ath-012277",
+      "person_key": "tm:650838",
+      "discipline": {
+        "fouls_per90": 2.57,
+        "fouls_total": 25,
+        "yellow_per90": 0.21,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "650838",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/650838-1677608432.JPG",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Primero de Mayo F.C.",
+        "profile_url": "https://www.transfermarkt.com.br/javier-narvaez/profil/spieler/650838",
+        "foot": "Destro",
+        "height": 177,
+        "matched_name": "Javier Narváez",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-j-angulo-cumbay-319",
@@ -109677,6 +110292,19 @@
         "id": "1241097",
         "profile_url": "https://www.transfermarkt.com.br/david-angulo/profil/spieler/1241097",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1241097-1715381710.jpeg"
+      },
+      "discipline": {
+        "fouls_per90": 2.42,
+        "fouls_total": 22,
+        "yellow_per90": 0.11,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -111389,7 +112017,36 @@
         "games": 15
       },
       "athlete_id": "ath-010282",
-      "person_key": "ss:1507549"
+      "person_key": "ss:1507549",
+      "discipline": {
+        "fouls_per90": 1.96,
+        "fouls_total": 15,
+        "yellow_per90": 0.13,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1131024",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1131024-1742507362.png",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": "2027-12-31",
+        "contract_remaining": "1 ano",
+        "on_loan_from": null,
+        "club": "Club Villa Mitre",
+        "profile_url": "https://www.transfermarkt.com.br/tomas-ibarra/profil/spieler/1131024",
+        "foot": "Destro",
+        "height": 191,
+        "matched_name": "Tomás Ibarra",
+        "match_score": 102.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-d-carabal-chacaritas-217",
@@ -113809,8 +114466,37 @@
           "movel": 7.0
         }
       },
-      "athlete_id": "ath-009805",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-s-jaramillo-ram-rez-cumbay-220"
+      "athlete_id": "ath-012228",
+      "person_key": "tm:1052842",
+      "discipline": {
+        "fouls_per90": 2.27,
+        "fouls_total": 16,
+        "yellow_per90": 0.43,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1052842",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1052842-1718557759.jpg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Club Atletico Rafaella",
+        "profile_url": "https://www.transfermarkt.com.br/steven-jaramillo/profil/spieler/1052842",
+        "foot": null,
+        "height": 170,
+        "matched_name": "Steven Jaramillo",
+        "match_score": 100.5,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-m-solis-independiente-juniors-226",
@@ -115126,7 +115812,36 @@
         "games": 16
       },
       "athlete_id": "ath-006305",
-      "person_key": "ss:2077582"
+      "person_key": "ss:2077582",
+      "discipline": {
+        "fouls_per90": 1.66,
+        "fouls_total": 11,
+        "yellow_per90": 0.6,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1295764",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1295764-1744039447.JPG",
+        "market_value": "€ 75 mil",
+        "market_value_eur": 75000,
+        "contract_until": "2026-12-31",
+        "contract_remaining": "15 dia(s)",
+        "on_loan_from": null,
+        "club": "Gualaceo SC",
+        "profile_url": "https://www.transfermarkt.com.br/mario-solis/profil/spieler/1295764",
+        "foot": null,
+        "height": null,
+        "matched_name": "Mario Solís",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-b-cordara-gualaceo-230",
@@ -116414,7 +117129,20 @@
         "games": 12
       },
       "athlete_id": "ath-010067",
-      "person_key": "ss:1177297"
+      "person_key": "ss:1177297",
+      "discipline": {
+        "fouls_per90": 2.02,
+        "fouls_total": 13,
+        "yellow_per90": 0.31,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-m-palma-guayaquil-city-235",
@@ -118051,6 +118779,19 @@
         "id": "528313",
         "profile_url": "https://www.transfermarkt.com.br/manu-palma/profil/spieler/528313",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/528313-1717538189.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 3.48,
+        "fouls_total": 22,
+        "yellow_per90": 0.95,
+        "yellow_total": 6,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -118464,7 +119205,20 @@
         }
       },
       "athlete_id": "ath-009755",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-a-caicedo-atl-tico-vinotinto-238"
+      "person_key": "row:ecu-segunda/2025/ecu-segunda-a-caicedo-atl-tico-vinotinto-238",
+      "discipline": {
+        "fouls_per90": 2.55,
+        "fouls_total": 16,
+        "yellow_per90": 0.48,
+        "yellow_total": 3,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-l-nazareno-chacaritas-248",
@@ -119752,7 +120506,36 @@
         "games": 9
       },
       "athlete_id": "ath-010659",
-      "person_key": "ss:2209941"
+      "person_key": "ss:2209941",
+      "discipline": {
+        "fouls_per90": 2.57,
+        "fouls_total": 15,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "669774",
+        "photo": null,
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Astillero FC",
+        "profile_url": "https://www.transfermarkt.com.br/leonardo-nazareno/profil/spieler/669774",
+        "foot": "Destro",
+        "height": null,
+        "matched_name": "Leonardo Nazareno",
+        "match_score": 102.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-lugo-qui-nez-independiente-juniors-250",
@@ -121249,6 +122032,19 @@
         "id": "1386446",
         "profile_url": "https://www.transfermarkt.com.br/angel-lugo/profil/spieler/1386446",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1386446-1744038535.JPG"
+      },
+      "discipline": {
+        "fouls_per90": 1.22,
+        "fouls_total": 7,
+        "yellow_per90": 0.17,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -122846,6 +123642,19 @@
         "id": "1087320",
         "profile_url": "https://www.transfermarkt.com.br/byron-carabali/profil/spieler/1087320",
         "photo": "https://img.a.transfermarkt.technology/portrait/big/1087320-1739811256.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.69,
+        "fouls_total": 9,
+        "yellow_per90": 0.19,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -124459,6 +125268,19 @@
         "id": "713786",
         "profile_url": "https://www.transfermarkt.com.br/silvano-estacio/profil/spieler/713786",
         "photo": "/photos/1002475.jpg"
+      },
+      "discipline": {
+        "fouls_per90": 1.31,
+        "fouls_total": 6,
+        "yellow_per90": 0.88,
+        "yellow_total": 4,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
       }
     },
     {
@@ -125611,7 +126433,36 @@
         "games": 15
       },
       "athlete_id": "ath-010209",
-      "person_key": "ss:1470454"
+      "person_key": "ss:1470454",
+      "discipline": {
+        "fouls_per90": 2.32,
+        "fouls_total": 10,
+        "yellow_per90": 0.23,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1240388",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1240388-1744039676.JPG",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": "2027-12-31",
+        "contract_remaining": "1 ano",
+        "on_loan_from": null,
+        "club": "Crown Legacy FC",
+        "profile_url": "https://www.transfermarkt.com.br/michael-ayovi/profil/spieler/1240388",
+        "foot": null,
+        "height": 178,
+        "matched_name": "Michael Ayoví",
+        "match_score": 111.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-c-monges-cumbay-280",
@@ -126611,7 +127462,25 @@
         "games": 9
       },
       "athlete_id": "ath-011106",
-      "person_key": "ss:931227"
+      "person_key": "ss:931227",
+      "discipline": {
+        "fouls_per90": 1.02,
+        "fouls_total": 4,
+        "yellow_per90": 0.25,
+        "yellow_total": 1,
+        "red_per90": 0.25,
+        "red_total": 1,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "814240",
+        "profile_url": "https://www.transfermarkt.com.br/carlos-monges/profil/spieler/814240",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/814240-1683004955.jpg"
+      }
     },
     {
       "player_id": "ecu-segunda-d-wila-qui-nez-gualaceo-297",
@@ -127631,7 +128500,36 @@
         "image_url": null
       },
       "athlete_id": "ath-010725",
-      "person_key": "ss:2511275"
+      "person_key": "ss:2511275",
+      "discipline": {
+        "fouls_per90": 2.52,
+        "fouls_total": 8,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1297913",
+        "photo": null,
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/diogo-wila/profil/spieler/1297913",
+        "foot": null,
+        "height": 191,
+        "matched_name": "Diogo Wila",
+        "match_score": 100.5,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-j-carcelen-9-de-octubre-311",
@@ -128044,7 +128942,20 @@
         }
       },
       "athlete_id": "ath-009779",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-j-carcelen-9-de-octubre-311"
+      "person_key": "row:ecu-segunda/2025/ecu-segunda-j-carcelen-9-de-octubre-311",
+      "discipline": {
+        "fouls_per90": 0.83,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-j-canacuan-imbabura-315",
@@ -128916,7 +129827,20 @@
         "games": 4
       },
       "athlete_id": "ath-010578",
-      "person_key": "ss:2110389"
+      "person_key": "ss:2110389",
+      "discipline": {
+        "fouls_per90": 2.08,
+        "fouls_total": 5,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-j-s-nchez-n-ez-22-de-julio-319",
@@ -129596,7 +130520,20 @@
         "games": 4
       },
       "athlete_id": "ath-010551",
-      "person_key": "ss:2076122"
+      "person_key": "ss:2076122",
+      "discipline": {
+        "fouls_per90": 2.67,
+        "fouls_total": 6,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-j-caicedo-chacaritas-325",
@@ -130332,7 +131269,20 @@
         "games": 8
       },
       "athlete_id": "ath-010636",
-      "person_key": "ss:2196415"
+      "person_key": "ss:2196415",
+      "discipline": {
+        "fouls_per90": 2.32,
+        "fouls_total": 5,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-f-fiorelli-san-antonio-331",
@@ -130745,7 +131695,20 @@
         }
       },
       "athlete_id": "ath-009770",
-      "person_key": "row:ecu-segunda/2025/ecu-segunda-f-fiorelli-san-antonio-331"
+      "person_key": "row:ecu-segunda/2025/ecu-segunda-f-fiorelli-san-antonio-331",
+      "discipline": {
+        "fouls_per90": 1.05,
+        "fouls_total": 2,
+        "yellow_per90": 0.52,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-m-s-nchez-imbabura-332",
@@ -131409,7 +132372,20 @@
         "games": 6
       },
       "athlete_id": "ath-011035",
-      "person_key": "ss:885607"
+      "person_key": "ss:885607",
+      "discipline": {
+        "fouls_per90": 2.71,
+        "fouls_total": 5,
+        "yellow_per90": 0.54,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-a-borjas-leones-del-norte-334",
@@ -132209,7 +133185,20 @@
         "games": 7
       },
       "athlete_id": "ath-010576",
-      "person_key": "ss:2085934"
+      "person_key": "ss:2085934",
+      "discipline": {
+        "fouls_per90": 2.26,
+        "fouls_total": 4,
+        "yellow_per90": 1.13,
+        "yellow_total": 2,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      }
     },
     {
       "player_id": "ecu-segunda-m-chavez-gualaceo-336",
@@ -132841,7 +133830,36 @@
         "games": 4
       },
       "athlete_id": "ath-010647",
-      "person_key": "ss:2202662"
+      "person_key": "ss:2202662",
+      "discipline": {
+        "fouls_per90": 3.58,
+        "fouls_total": 6,
+        "yellow_per90": 0.6,
+        "yellow_total": 1,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "1197741",
+        "photo": null,
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Mineros SC",
+        "profile_url": "https://www.transfermarkt.com.br/mario-chavez/profil/spieler/1197741",
+        "foot": null,
+        "height": null,
+        "matched_name": "Mario Chávez",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-r-arroyo-castillo-9-de-octubre-369",
@@ -133445,7 +134463,36 @@
         "games": 4
       },
       "athlete_id": "ath-010547",
-      "person_key": "ss:2076074"
+      "person_key": "ss:2076074",
+      "discipline": {
+        "fouls_per90": 2.25,
+        "fouls_total": 2,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "682688",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/682688-1743175536.png",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Club Alianza",
+        "profile_url": "https://www.transfermarkt.com.br/reison-arroyo/profil/spieler/682688",
+        "foot": "Destro",
+        "height": 175,
+        "matched_name": "Reison Arroyo",
+        "match_score": 109.5,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-m-bustamante-22-de-julio-371",
@@ -134065,7 +135112,36 @@
         "games": 1
       },
       "athlete_id": "ath-010829",
-      "person_key": "ss:588800"
+      "person_key": "ss:588800",
+      "discipline": {
+        "fouls_per90": 1.18,
+        "fouls_total": 1,
+        "yellow_per90": 0.0,
+        "yellow_total": 0,
+        "red_per90": 0.0,
+        "red_total": 0,
+        "pool": {
+          "fouls_per90": 1.93,
+          "yellow_per90": 0.24,
+          "red_per90": 0.01
+        }
+      },
+      "transfermarkt": {
+        "id": "183331",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/183331-1653573778.jpg",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Club Deportivo FATIC",
+        "profile_url": "https://www.transfermarkt.com.br/mauro-bustamante/profil/spieler/183331",
+        "foot": "Destro",
+        "height": 183,
+        "matched_name": "Mauro Bustamante",
+        "match_score": 106.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-h-castaneda-9-de-octubre-386",
@@ -134548,7 +135624,23 @@
         "games": 2
       },
       "athlete_id": "ath-010402",
-      "person_key": "ss:1847751"
+      "person_key": "ss:1847751",
+      "transfermarkt": {
+        "id": "1259554",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1259554-1743174408.png",
+        "market_value": null,
+        "market_value_eur": null,
+        "contract_until": null,
+        "contract_remaining": null,
+        "on_loan_from": null,
+        "club": "Sem clube",
+        "profile_url": "https://www.transfermarkt.com.br/hernan-castaneda/profil/spieler/1259554",
+        "foot": null,
+        "height": null,
+        "matched_name": "Hernán Castañeda",
+        "match_score": 107.0,
+        "match_source": "latam-squad"
+      }
     },
     {
       "player_id": "ecu-segunda-e-caicedo-ayov-chacaritas-392",

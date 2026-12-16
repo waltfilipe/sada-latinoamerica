@@ -152,7 +152,11 @@ def main() -> int:
             if ss_id in prev_by_ss:
                 candidates.append(prev_by_ss[ss_id])
 
-        athlete_id = next((c for c in candidates if c), None)
+        # pin manual manda; senão o id mais antigo — juntar uma temporada nova
+        # (ex.: arquivo 2025) não troca o id que a ficha corrente já usa
+        pinned = [pin_athlete[k] for k in keys if k in pin_athlete]
+        ordered = pinned or sorted({c for c in candidates if c}, key=lambda c: (len(c), c))
+        athlete_id = next((c for c in ordered if c not in claimed), None) if ordered else None
         if len({c for c in candidates}) > 1:
             warnings.append(f"{canonical}: ids candidatos divergentes {sorted(set(candidates))}")
         if athlete_id in claimed:

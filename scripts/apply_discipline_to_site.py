@@ -86,7 +86,9 @@ def source_for(league: str, season: str) -> list[Path]:
         return [HIST / "estaduais" / f"{slug}-{season}.xlsx"]
     if season == "2026":
         return [WY26 / f"{league}-pt1.xlsx", WY26 / f"{league}-pt2.xlsx"]
-    return [HIST / f"{league}-{season}.xlsx"]
+    # LatAm: wyscout/<ano>/<liga>-pt*.xlsx (mesma convenção da temporada corrente)
+    parts = sorted((ROOT / "wyscout" / season).glob(f"{league}-pt*.xlsx"))
+    return parts or [HIST / f"{league}-{season}.xlsx"]
 
 
 def inject_players(players: list[dict], index: dict[str, dict]) -> int:

@@ -92,8 +92,15 @@ def _merge_block(old: dict | None, profile: dict) -> dict:
     return block
 
 
+ANO: str | None = None  # --ano: temporada passada em data/<liga>/seasons/<ano>
+
+
+def league_dir_of(league: str) -> Path:
+    return DATA_DIR / league / "seasons" / ANO if ANO else DATA_DIR / league
+
+
 def write_league(league: str, resolved: dict[str, dict]) -> None:
-    league_dir = DATA_DIR / league
+    league_dir = league_dir_of(league)
     for path in [league_dir / "players.json", *sorted(league_dir.glob("family-*.json"))]:
         payload = json.loads(path.read_text(encoding="utf-8"))
         touched = False
@@ -119,7 +126,9 @@ def run_league(league: str, args, club_cache: dict) -> tuple[int, int]:
         print(f"\n=== {league}: sem código TM em competitions.json — pulando")
         return 0, 0
     season = (CATALOG.get(league, {}).get("transfermarkt") or {}).get("season_id") or DEFAULT_SEASON
-    payload = json.loads((DATA_DIR / league / "players.json").read_text(encoding="utf-8"))
+    if ANO:  # calendário sul-americano: ano N = temporada TM N-1
+        season = int(ANO) - 1
+    payload = json.loads((league_dir_of(league) / "players.json").read_text(encoding="utf-8"))
     missing = [r for r in _rows(payload) if not _has_tm(r)]
     directory = build_club_directory(club_cache, season=season, delay=args.delay, league=league)
     save_club_cache(club_cache)
@@ -200,9 +209,21 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--verbose", action="store_true")
     ap.add_argument("--delay", type=float, default=0.8)
+    ap.add_argument("--ano", help="temporada passada (data/<liga>/seasons/<ano>), elencos TM daquele ano")
     args = ap.parse_args()
+    global ANO, load_club_cache, save_club_cache
+    if args.ano:
+        ANO = args.ano
+        cache_file = ROOT / "sofascore_cache" / f"tm-clubs-{ANO}.json"
+        cache_file.parent.mkdir(exist_ok=True)
 
-    leagues = args.league or [k for k in CATALOG if not k.startswith("_") and (DATA_DIR / k / "players.json").exists()]
+        def load_club_cache():  # noqa: F811 — cache separado: diretório/elencos do ano
+            return json.loads(cache_file.read_text(encoding="utf-8")) if cache_file.is_file() else {}
+
+        def save_club_cache(cache):  # noqa: F811
+            cache_file.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+
+    leagues = args.league or [k for k in CATALOG if not k.startswith("_") and (league_dir_of(k) / "players.json").exists()]
     club_cache = load_club_cache()
     total = 0
     for league in leagues:
