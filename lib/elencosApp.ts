@@ -6,11 +6,8 @@
  */
 export const ELENCOS_ORIGIN = "https://sada-elencos.vercel.app";
 
-/**
- * Entrada do app de elencos. Com o modo América Latina publicado no
- * SADA-Elencos (rotas /latam/*), troque para `${ELENCOS_ORIGIN}/latam/elenco`.
- */
-export const ELENCOS_HOME = ELENCOS_ORIGIN;
+/** Entrada do app de elencos já no modo América Latina (rotas /latam/* do SADA-Elencos). */
+export const ELENCOS_HOME = `${ELENCOS_ORIGIN}/latam/elenco`;
 
 export function elencosPath(league: string, path = ""): string {
   const normalized = path.startsWith("/") ? path : `/${path}`;
