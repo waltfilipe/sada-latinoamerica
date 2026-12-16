@@ -1,13 +1,22 @@
 import type { LeagueId } from "@/lib/leagues";
 
 /** Temporadas com dados no site (ano-calendário, como as ligas sul-americanas). */
-export const SITE_SEASONS = ["2026"] as const;
+export const SITE_SEASONS = ["2026", "2025"] as const;
 export type SiteSeason = (typeof SITE_SEASONS)[number];
 
 export const CURRENT_SEASON: SiteSeason = "2026";
 
 /** Ligas com snapshots publicados em data/{league}/seasons/{ano}. */
-const ARCHIVE_LEAGUES: ReadonlySet<LeagueId> = new Set<LeagueId>([]);
+const ARCHIVE_LEAGUES: ReadonlySet<LeagueId> = new Set<LeagueId>([
+  "arg-nacional",
+  "col-primera",
+  "col-segunda",
+  "uru-primera",
+  "ecu-primera",
+  "ecu-segunda",
+  "chi-primera",
+  "chi-ascenso",
+]);
 
 export function hasSeasonArchive(league: LeagueId): boolean {
   return ARCHIVE_LEAGUES.has(league);
