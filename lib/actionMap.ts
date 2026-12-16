@@ -41,6 +41,8 @@ export type ActionInsightMetric =
   | "carry_prog_p90"
   | "carry_prog_m"
   | "carry_prog_gain_p90"
+  | "drib_rec100"
+  | "carry_prog_rec100"
   | "drib_ft_p90"
   | "def_p90"
   | "def_height";
@@ -57,6 +59,11 @@ export type ActionInsights = {
   carry_prog_m?: number | null;
   carry_prog_gain_p90?: number;
   carry_prog_n?: number;
+  /** Passes recebidos/90 (Wyscout) e, por 100 deles, dribles e conduções progressivas. */
+  rec_p90?: number | null;
+  drib_n?: number;
+  drib_rec100?: number | null;
+  carry_prog_rec100?: number | null;
   drib_ft_p90: number;
   drib_ft_ok: number | null;
   drib_ft_n: number;
@@ -95,7 +102,12 @@ export const ACTION_LONG = 4;
 export const ACTION_ASSIST = 8;
 
 /** Ligas+temporadas com coordenadas coletadas (allmatch/fetch_action_coords.py). */
-export const ACTION_MAP_SEASONS: Record<string, string[]> = {};
+export const ACTION_MAP_SEASONS: Record<string, string[]> = {
+  "arg-primera": ["2026"],
+  "col-primera": ["2026"],
+  "ecu-primera": ["2026"],
+  "chi-primera": ["2026"],
+};
 
 export function hasActionMap(league: string | null | undefined, season: string | null | undefined): boolean {
   if (!league || !season) return false;
