@@ -1,11 +1,11 @@
 {
  "generated_for": "identity audit",
  "counts": {
-  "homonym-collision": 71,
-  "improbable-family-pair": 5,
+  "homonym-collision": 64,
+  "improbable-family-pair": 6,
   "name-divergence": 16,
-  "position-mismatch": 5,
-  "same-season-family": 5,
+  "position-mismatch": 6,
+  "same-season-family": 6,
   "ss-id-split": 2
  },
  "findings": {
@@ -34,6 +34,19 @@
     "clubs": [
      "Deportivo Cuenca",
      "Temperley"
+    ]
+   },
+   {
+    "athlete_id": "ath-001493",
+    "name": "A. García Basso",
+    "season": "2026",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "clubs": [
+     "Racing Club",
+     "Universidad Católica"
     ]
    },
    {
@@ -111,6 +124,24 @@
     "rows": [
      "arg-nacional/2026:Temperley(zagueiros)",
      "ecu-primera/2026:Deportivo Cuenca(laterais)"
+    ]
+   },
+   {
+    "athlete_id": "ath-001493",
+    "name": "A. García Basso",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Racing Club(laterais)",
+     "chi-primera/2026:Universidad Católica(zagueiros)"
     ]
    },
    {
@@ -192,6 +223,17 @@
     "player_id": "ecu-primera-g-nardelli-deportivo-cuenca-242"
    },
    {
+    "athlete_id": "ath-001493",
+    "name": "A. García Basso",
+    "dominant_family": "laterais",
+    "league": "chi-primera",
+    "season": "2026",
+    "club": "Universidad Católica",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "chi-primera-a-garc-a-basso-universidad-cat-lica-315"
+   },
+   {
     "athlete_id": "ath-004327",
     "name": "F. Chaverra",
     "dominant_family": "extremos",
@@ -228,7 +270,7 @@
   "name-divergence": [
    {
     "athlete_id": "ath-009141",
-    "person_key": "tm:741975",
+    "person_key": "ss:934002",
     "names": [
      "Boris Condori",
      "E. Condori"
@@ -240,7 +282,7 @@
    },
    {
     "athlete_id": "ath-008819",
-    "person_key": "tm:1544124",
+    "person_key": "ss:2648362",
     "names": [
      "W. Fernández Mamani",
      "Williams Wallas Fernandez Von Boeck"
@@ -252,7 +294,7 @@
    },
    {
     "athlete_id": "ath-009204",
-    "person_key": "tm:823507",
+    "person_key": "ss:1017481",
     "names": [
      "J. Herrera",
      "J. Herrera Taborga"
@@ -471,29 +513,11 @@
    {
     "league": "bol-primera",
     "season": "2026",
-    "name": "j. gomez",
-    "athlete_ids": [
-     "ath-008082",
-     "ath-008984"
-    ]
-   },
-   {
-    "league": "bol-primera",
-    "season": "2026",
-    "name": "j. herrera",
-    "athlete_ids": [
-     "ath-009054",
-     "ath-009204"
-    ]
-   },
-   {
-    "league": "bol-primera",
-    "season": "2026",
     "name": "j. rojas",
     "athlete_ids": [
      "ath-008091",
-     "ath-008092",
-     "ath-009083"
+     "ath-009083",
+     "ath-009467"
     ]
    },
    {
@@ -604,51 +628,6 @@
     "athlete_ids": [
      "ath-002206",
      "ath-002207"
-    ]
-   },
-   {
-    "league": "chi-primera",
-    "season": "2026",
-    "name": "a. castillo",
-    "athlete_ids": [
-     "ath-002262",
-     "ath-002263"
-    ]
-   },
-   {
-    "league": "chi-primera",
-    "season": "2026",
-    "name": "c. diaz",
-    "athlete_ids": [
-     "ath-002329",
-     "ath-002330"
-    ]
-   },
-   {
-    "league": "chi-primera",
-    "season": "2026",
-    "name": "c. morales",
-    "athlete_ids": [
-     "ath-002336",
-     "ath-002337"
-    ]
-   },
-   {
-    "league": "chi-primera",
-    "season": "2026",
-    "name": "l. romero",
-    "athlete_ids": [
-     "ath-002548",
-     "ath-002549"
-    ]
-   },
-   {
-    "league": "chi-primera",
-    "season": "2026",
-    "name": "m. sandoval",
-    "athlete_ids": [
-     "ath-002599",
-     "ath-002600"
     ]
    },
    {

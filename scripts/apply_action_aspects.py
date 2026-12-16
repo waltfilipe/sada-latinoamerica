@@ -31,7 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SEASON = "2026"
-LEAGUES = ("serie-a", "serie-b")
+LEAGUES = ("serie-a", "serie-b", "arg-primera", "col-primera", "ecu-primera", "chi-primera")
 FAMILIES = ("zagueiros", "laterais", "meio-campistas", "extremos", "atacantes")
 REF_MINUTES = 450
 MIN_MINUTES = 90

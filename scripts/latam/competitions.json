@@ -76,9 +76,11 @@
     "season": "2026",
     "wyscout_prefix": "chi-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
-      "season_ids": null
+      "tournament_url": "https://www.sofascore.com/football/tournament/chile/liga-de-primera/11653",
+      "unique_tournament_id": 11653,
+      "season_ids": [
+        88493
+      ]
     },
     "transfermarkt": {
       "codes": [
@@ -259,16 +261,17 @@
     "season": "2026",
     "wyscout_prefix": "bol-primera",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
-      "season_ids": null
+      "tournament_url": "https://www.sofascore.com/football/tournament/bolivia/division-profesional/16736",
+      "unique_tournament_id": 16736,
+      "season_ids": [
+        92509
+      ]
     },
     "transfermarkt": {
       "codes": [
         "BO1A"
       ],
       "season_id": 2025
-    },
-    "_pendente": "id SofaScore a confirmar"
+    }
   }
 }
