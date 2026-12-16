@@ -1,12 +1,12 @@
 {
  "generated_for": "identity audit",
  "counts": {
-  "birth-spread": 3,
+  "birth-spread": 4,
   "height-spread": 2,
-  "homonym-collision": 130,
-  "improbable-family-pair": 84,
-  "name-divergence": 26,
-  "position-mismatch": 83,
+  "homonym-collision": 158,
+  "improbable-family-pair": 98,
+  "name-divergence": 28,
+  "position-mismatch": 97,
   "same-season-family": 7,
   "ss-id-split": 2
  },
@@ -34,6 +34,18 @@
     "rows": [
      "arg-nacional/2026:I. Enríquez Martiarena",
      "arg-nacional/2025:Imanol Enríquez"
+    ]
+   },
+   {
+    "athlete_id": "ath-000950",
+    "person_key": "ss:2203096",
+    "names": [
+     "L. Alfonzo",
+     "L. Alfonzo Amarilla"
+    ],
+    "rows": [
+     "arg-nacional/2026:L. Alfonzo",
+     "par-segunda/2025:L. Alfonzo Amarilla"
     ]
    },
    {
@@ -273,6 +285,18 @@
     ]
    },
    {
+    "athlete_id": "ath-011972",
+    "person_key": "ss:2451409",
+    "names": [
+     "R.  Perez",
+     "R. Pérez"
+    ],
+    "rows": [
+     "par-primera/2025:R. Pérez",
+     "par-segunda/2025:R.  Perez"
+    ]
+   },
+   {
     "athlete_id": "ath-008776",
     "person_key": "tm:1533282",
     "names": [
@@ -353,6 +377,48 @@
      "col-primera/2026:Millonarios(179cm)",
      "col-primera/2025:Millonarios(255cm)",
      "col-segunda/2025:Orsomarso(179cm)"
+    ]
+   }
+  ],
+  "birth-spread": [
+   {
+    "athlete_id": "ath-000950",
+    "name": "L. Alfonzo",
+    "min": 2005,
+    "max": 2008,
+    "rows": [
+     "arg-nacional/2026:Chacarita Juniors(2008)",
+     "par-segunda/2025:Guaraní de Fram(2005)"
+    ]
+   },
+   {
+    "athlete_id": "ath-009465",
+    "name": "L. Adrián Cueto Gálvez",
+    "min": 2005,
+    "max": 2008,
+    "rows": [
+     "bol-primera/2026:The Strongest(2008)",
+     "col-segunda/2025:Bogotá(2005)"
+    ]
+   },
+   {
+    "athlete_id": "ath-010289",
+    "name": "S. Lopez",
+    "min": 2002,
+    "max": 2005,
+    "rows": [
+     "col-primera/2025:Deportivo Pereira(2005)",
+     "col-segunda/2025:Orsomarso(2002)"
+    ]
+   },
+   {
+    "athlete_id": "ath-004140",
+    "name": "J. Pablo Ramírez",
+    "min": 1998,
+    "max": 2001,
+    "rows": [
+     "col-segunda/2026:Tigres(2001)",
+     "col-segunda/2025:Tigres(1998)"
     ]
    }
   ],
@@ -574,6 +640,24 @@
     ]
    },
    {
+    "athlete_id": "ath-001755",
+    "name": "A. Baldi",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-nacional/2026:Tristán Suárez(zagueiros)",
+     "arg-primera/2025:Belgrano(laterais)"
+    ]
+   },
+   {
     "athlete_id": "ath-000655",
     "name": "E. Cardozo",
     "families": [
@@ -773,6 +857,42 @@
     ]
    },
    {
+    "athlete_id": "ath-000242",
+    "name": "S. Moya",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Aldosivi(laterais)",
+     "arg-primera/2025:Aldosivi(zagueiros)"
+    ]
+   },
+   {
+    "athlete_id": "ath-001736",
+    "name": "F. Paredes",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Argentinos Juniors(laterais)",
+     "arg-primera/2025:Independiente(zagueiros)"
+    ]
+   },
+   {
     "athlete_id": "ath-001493",
     "name": "A. García Basso",
     "families": [
@@ -787,7 +907,188 @@
     ],
     "rows": [
      "arg-primera/2026:Racing Club(laterais)",
+     "arg-primera/2025:Racing Club(zagueiros)",
      "chi-primera/2026:Universidad Católica(zagueiros)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000036",
+    "name": "R. Gallo",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Deportivo Riestra(laterais)",
+     "arg-primera/2025:Deportivo Riestra(zagueiros)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000490",
+    "name": "S. Quirós",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Platense(laterais)",
+     "arg-primera/2025:Racing Club(zagueiros)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000370",
+    "name": "N. Paz",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Unión Santa Fe(laterais)",
+     "arg-primera/2025:Unión Santa Fe(zagueiros)"
+    ]
+   },
+   {
+    "athlete_id": "ath-001526",
+    "name": "D. Martínez",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Defensa y Justicia(zagueiros)",
+     "par-primera/2025:Olimpia(laterais)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000663",
+    "name": "M. Valenti",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Estudiantes Río Cuarto(zagueiros)",
+     "arg-primera/2025:Independiente Rivadavia(laterais)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000083",
+    "name": "L. Souto",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Defensa y Justicia(zagueiros)",
+     "arg-primera/2025:Defensa y Justicia(laterais)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000366",
+    "name": "A. Osella",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Independiente Rivadavia(zagueiros)",
+     "arg-primera/2025:Independiente Rivadavia(laterais)"
+    ]
+   },
+   {
+    "athlete_id": "ath-000534",
+    "name": "J. Villalba",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2026:Tigre(zagueiros)",
+     "arg-primera/2025:Gimnasia La Plata(laterais)"
+    ]
+   },
+   {
+    "athlete_id": "ath-002564",
+    "name": "M. Brizuela",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2025:Atlético Tucumán(laterais)",
+     "chi-primera/2026:O'Higgins(zagueiros)"
+    ]
+   },
+   {
+    "athlete_id": "ath-002419",
+    "name": "F. Grillo",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "arg-primera/2025:Atlético Tucumán(laterais)",
+     "chi-primera/2026:Concepción(zagueiros)"
     ]
    },
    {
@@ -1736,6 +2037,24 @@
     ]
    },
    {
+    "athlete_id": "ath-006978",
+    "name": "C. Núñez",
+    "families": [
+     "laterais",
+     "zagueiros"
+    ],
+    "pairs": [
+     [
+      "laterais",
+      "zagueiros"
+     ]
+    ],
+    "rows": [
+     "par-primera/2025:Nacional Asunción(zagueiros)",
+     "per-primera/2026:Cienciano(laterais)"
+    ]
+   },
+   {
     "athlete_id": "ath-005069",
     "name": "G. Cotugno",
     "families": [
@@ -2014,6 +2333,17 @@
     "player_id": "ven-primera-n-henry-monagas-110"
    },
    {
+    "athlete_id": "ath-001755",
+    "name": "A. Baldi",
+    "dominant_family": "zagueiros",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Belgrano",
+    "row_family": "laterais",
+    "position": "Lateral Esquerdo",
+    "player_id": "arg-primera-a-baldi-belgrano-943"
+   },
+   {
     "athlete_id": "ath-000655",
     "name": "E. Cardozo",
     "dominant_family": "zagueiros",
@@ -2135,15 +2465,147 @@
     "player_id": "ecu-segunda-r-r-os-atletico-fc-7"
    },
    {
+    "athlete_id": "ath-000242",
+    "name": "S. Moya",
+    "dominant_family": "laterais",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Aldosivi",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "arg-primera-s-moya-aldosivi-361"
+   },
+   {
+    "athlete_id": "ath-001736",
+    "name": "F. Paredes",
+    "dominant_family": "laterais",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Independiente",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "arg-primera-f-paredes-independiente-662"
+   },
+   {
     "athlete_id": "ath-001493",
     "name": "A. García Basso",
+    "dominant_family": "zagueiros",
+    "league": "arg-primera",
+    "season": "2026",
+    "club": "Racing Club",
+    "row_family": "laterais",
+    "position": "Lateral Esquerdo",
+    "player_id": "arg-primera-a-garc-a-basso-racing-club-618"
+   },
+   {
+    "athlete_id": "ath-000036",
+    "name": "R. Gallo",
+    "dominant_family": "laterais",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Deportivo Riestra",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "arg-primera-r-gallo-deportivo-riestra-653"
+   },
+   {
+    "athlete_id": "ath-000490",
+    "name": "S. Quirós",
+    "dominant_family": "laterais",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Racing Club",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "arg-primera-s-quir-s-racing-club-477"
+   },
+   {
+    "athlete_id": "ath-000370",
+    "name": "N. Paz",
+    "dominant_family": "laterais",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Unión Santa Fe",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "arg-primera-n-paz-uni-n-santa-fe-930"
+   },
+   {
+    "athlete_id": "ath-001526",
+    "name": "D. Martínez",
+    "dominant_family": "zagueiros",
+    "league": "par-primera",
+    "season": "2025",
+    "club": "Olimpia",
+    "row_family": "laterais",
+    "position": "Lateral Esquerdo",
+    "player_id": "par-primera-d-mart-nez-olimpia-228"
+   },
+   {
+    "athlete_id": "ath-000663",
+    "name": "M. Valenti",
+    "dominant_family": "zagueiros",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Independiente Rivadavia",
+    "row_family": "laterais",
+    "position": "Lateral Esquerdo",
+    "player_id": "arg-primera-m-valenti-independiente-rivadavia-599"
+   },
+   {
+    "athlete_id": "ath-000083",
+    "name": "L. Souto",
+    "dominant_family": "zagueiros",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Defensa y Justicia",
+    "row_family": "laterais",
+    "position": "Lateral Direito",
+    "player_id": "arg-primera-l-souto-defensa-y-justicia-254"
+   },
+   {
+    "athlete_id": "ath-000366",
+    "name": "A. Osella",
+    "dominant_family": "zagueiros",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Independiente Rivadavia",
+    "row_family": "laterais",
+    "position": "Lateral Direito",
+    "player_id": "arg-primera-a-osella-independiente-rivadavia-268"
+   },
+   {
+    "athlete_id": "ath-000534",
+    "name": "J. Villalba",
+    "dominant_family": "zagueiros",
+    "league": "arg-primera",
+    "season": "2025",
+    "club": "Gimnasia La Plata",
+    "row_family": "laterais",
+    "position": "Lateral Esquerdo",
+    "player_id": "arg-primera-j-villalba-gimnasia-la-plata-776"
+   },
+   {
+    "athlete_id": "ath-002564",
+    "name": "M. Brizuela",
     "dominant_family": "laterais",
     "league": "chi-primera",
     "season": "2026",
-    "club": "Universidad Católica",
+    "club": "O'Higgins",
     "row_family": "zagueiros",
     "position": "Zagueiro",
-    "player_id": "chi-primera-a-garc-a-basso-universidad-cat-lica-315"
+    "player_id": "chi-primera-m-brizuela-o-higgins-147"
+   },
+   {
+    "athlete_id": "ath-002419",
+    "name": "F. Grillo",
+    "dominant_family": "laterais",
+    "league": "chi-primera",
+    "season": "2026",
+    "club": "Concepción",
+    "row_family": "zagueiros",
+    "position": "Zagueiro",
+    "player_id": "chi-primera-f-grillo-concepci-n-77"
    },
    {
     "athlete_id": "ath-009375",
@@ -2707,6 +3169,17 @@
     "player_id": "ecu-segunda-s-estacio-gualaceo-267"
    },
    {
+    "athlete_id": "ath-006978",
+    "name": "C. Núñez",
+    "dominant_family": "zagueiros",
+    "league": "per-primera",
+    "season": "2026",
+    "club": "Cienciano",
+    "row_family": "laterais",
+    "position": "Lateral Direito",
+    "player_id": "per-primera-c-n-ez-cienciano-120"
+   },
+   {
     "athlete_id": "ath-005069",
     "name": "G. Cotugno",
     "dominant_family": "laterais",
@@ -2888,38 +3361,6 @@
     ]
    }
   ],
-  "birth-spread": [
-   {
-    "athlete_id": "ath-009465",
-    "name": "L. Adrián Cueto Gálvez",
-    "min": 2005,
-    "max": 2008,
-    "rows": [
-     "bol-primera/2026:The Strongest(2008)",
-     "col-segunda/2025:Bogotá(2005)"
-    ]
-   },
-   {
-    "athlete_id": "ath-010289",
-    "name": "S. Lopez",
-    "min": 2002,
-    "max": 2005,
-    "rows": [
-     "col-primera/2025:Deportivo Pereira(2005)",
-     "col-segunda/2025:Orsomarso(2002)"
-    ]
-   },
-   {
-    "athlete_id": "ath-004140",
-    "name": "J. Pablo Ramírez",
-    "min": 1998,
-    "max": 2001,
-    "rows": [
-     "col-segunda/2026:Tigres(2001)",
-     "col-segunda/2025:Tigres(1998)"
-    ]
-   }
-  ],
   "ss-id-split": [
    {
     "athlete_id": "ath-004920",
@@ -3049,6 +3490,120 @@
     "athlete_ids": [
      "ath-000008",
      "ath-000274"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "a. angulo",
+    "athlete_ids": [
+     "ath-011235",
+     "ath-012071"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "a. medina",
+    "athlete_ids": [
+     "ath-000748",
+     "ath-011237"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "b. oviedo",
+    "athlete_ids": [
+     "ath-000814",
+     "ath-011240"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "f. alvarez",
+    "athlete_ids": [
+     "ath-001145",
+     "ath-001408",
+     "ath-011246"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "j. galvan",
+    "athlete_ids": [
+     "ath-001242",
+     "ath-011250"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "j. ruiz",
+    "athlete_ids": [
+     "ath-011256",
+     "ath-011592"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "k. gutierrez",
+    "athlete_ids": [
+     "ath-001535",
+     "ath-011257",
+     "ath-011569"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "k. lopez",
+    "athlete_ids": [
+     "ath-000306",
+     "ath-011258"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "m. adolfo garcia",
+    "athlete_ids": [
+     "ath-011262",
+     "ath-011263"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "m. garcia",
+    "athlete_ids": [
+     "ath-000206",
+     "ath-011265",
+     "ath-011266",
+     "ath-011267"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "m. gonzalez",
+    "athlete_ids": [
+     "ath-000351",
+     "ath-003887",
+     "ath-011268"
+    ]
+   },
+   {
+    "league": "arg-primera",
+    "season": "2025",
+    "name": "m. ramirez",
+    "athlete_ids": [
+     "ath-001505",
+     "ath-001512",
+     "ath-011270"
     ]
    },
    {
@@ -3819,6 +4374,69 @@
    },
    {
     "league": "par-primera",
+    "season": "2025",
+    "name": "a. ledesma",
+    "athlete_ids": [
+     "ath-011277",
+     "ath-011708"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2025",
+    "name": "a. maciel",
+    "athlete_ids": [
+     "ath-001474",
+     "ath-011278"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2025",
+    "name": "b. grance",
+    "athlete_ids": [
+     "ath-011279",
+     "ath-011709"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2025",
+    "name": "d. gonzalez",
+    "athlete_ids": [
+     "ath-011282",
+     "ath-011981"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2025",
+    "name": "m. arguello",
+    "athlete_ids": [
+     "ath-011298",
+     "ath-011655"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2025",
+    "name": "m. caceres",
+    "athlete_ids": [
+     "ath-004970",
+     "ath-011299"
+    ]
+   },
+   {
+    "league": "par-primera",
+    "season": "2025",
+    "name": "r. benitez",
+    "athlete_ids": [
+     "ath-011305",
+     "ath-011306"
+    ]
+   },
+   {
+    "league": "par-primera",
     "season": "2026",
     "name": "a. benitez",
     "athlete_ids": [
@@ -3914,6 +4532,89 @@
     "athlete_ids": [
      "ath-005452",
      "ath-009147"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "a. cabrera",
+    "athlete_ids": [
+     "ath-011309",
+     "ath-011450"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "a. martinez",
+    "athlete_ids": [
+     "ath-011313",
+     "ath-011314",
+     "ath-011333",
+     "ath-011334"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "c. montiel",
+    "athlete_ids": [
+     "ath-011317",
+     "ath-012146"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "d. aguada",
+    "athlete_ids": [
+     "ath-011319",
+     "ath-012106"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "e. balbuena",
+    "athlete_ids": [
+     "ath-011322",
+     "ath-012034"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "g. gimenez",
+    "athlete_ids": [
+     "ath-011326",
+     "ath-011973"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "j. quintana",
+    "athlete_ids": [
+     "ath-011329",
+     "ath-011910"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "l. marciante",
+    "athlete_ids": [
+     "ath-011330",
+     "ath-011963"
+    ]
+   },
+   {
+    "league": "par-segunda",
+    "season": "2025",
+    "name": "r. roman",
+    "athlete_ids": [
+     "ath-011336",
+     "ath-011909"
     ]
    },
    {

@@ -8,6 +8,7 @@ export const CURRENT_SEASON: SiteSeason = "2026";
 
 /** Ligas com snapshots publicados em data/{league}/seasons/{ano}. */
 const ARCHIVE_LEAGUES: ReadonlySet<LeagueId> = new Set<LeagueId>([
+  "arg-primera",
   "arg-nacional",
   "col-primera",
   "col-segunda",
@@ -16,6 +17,8 @@ const ARCHIVE_LEAGUES: ReadonlySet<LeagueId> = new Set<LeagueId>([
   "ecu-segunda",
   "chi-primera",
   "chi-ascenso",
+  "par-primera",
+  "par-segunda",
 ]);
 
 export function hasSeasonArchive(league: LeagueId): boolean {
