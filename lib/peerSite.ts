@@ -1,3 +1,5 @@
+import { LEAGUES } from "@/lib/leagues";
+
 /**
  * Ponte de similares entre os sites SADA (Brasil ↔ Latam).
  *
@@ -31,4 +33,9 @@ export function isPeerToken(value: string | undefined | null): value is string {
 
 export function peerLeagueId(token: string): string {
   return token.slice(PEER_PREFIX.length);
+}
+
+/** Ligas deste site para os seletores (Comparar), agrupadas por país. */
+export function localLeagueOptions(): PeerLeague[] {
+  return LEAGUES.map((league) => ({ id: league.id, name: `${league.country} · ${league.name}`, group: league.country }));
 }
