@@ -21,10 +21,10 @@
     "boxtobox": 6.6
   },
   "ranks": {
-    "geral": 58,
-    "contencao": 74,
+    "geral": 60,
+    "contencao": 71,
     "construtor": 90,
-    "boxtobox": 81
+    "boxtobox": 74
   },
   "profile": "Contenção",
   "profile_shares": {
@@ -34,7 +34,7 @@
   },
   "tendencies": {
     "construcao": 36.0,
-    "ofensividade": 69.0,
+    "ofensividade": 70.0,
     "def1v1": 93.0,
     "contencao": 31.0,
     "duelo_aereo": 87.0
@@ -69,12 +69,12 @@
         "sub_metrics": [
           {
             "label": "Rebatidas",
-            "percentile": 7.4,
+            "percentile": 6.7,
             "display_value": "0,7"
           },
           {
             "label": "Interceptações",
-            "percentile": 95.0,
+            "percentile": 95.8,
             "display_value": "2,8"
           },
           {
@@ -94,11 +94,11 @@
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
         "grade": "B-",
-        "percentile": 57.4,
+        "percentile": 58.2,
         "pair_badge": [
           92.3,
-          99.2,
-          57.4
+          100.0,
+          58.2
         ],
         "sub_metrics": [
           {
@@ -108,12 +108,12 @@
           },
           {
             "label": "Ações sem Bola/90",
-            "percentile": 99.2,
+            "percentile": 100.0,
             "display_value": "30,1"
           },
           {
             "label": "Índice de Eficiência",
-            "percentile": 57.4,
+            "percentile": 58.2,
             "display_value": "+0,1"
           }
         ],
@@ -231,7 +231,7 @@
         "label": "Disciplina defensiva",
         "kind": "construction_share",
         "grade": "B-",
-        "percentile": 57.4,
+        "percentile": 58.2,
         "display_value": "100%",
         "share_pct": 100.0,
         "pool_avg_pct": 1.4,
@@ -463,8 +463,8 @@
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "contencao": 79.9,
-      "construtor": 7.4,
+      "contencao": 80.1,
+      "construtor": 7.2,
       "boxtobox": 12.7
     },
     "ratings": {

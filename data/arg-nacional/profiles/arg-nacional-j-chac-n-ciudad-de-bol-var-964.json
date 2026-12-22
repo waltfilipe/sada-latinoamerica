@@ -21,10 +21,10 @@
     "perfil": 6.6
   },
   "ranks": {
-    "geral": 84,
+    "geral": 81,
     "construcao": 163,
     "defesa": 118,
-    "perfil": 102
+    "perfil": 99
   },
   "profile": "Defensor de Área",
   "profile_shares": {
@@ -35,7 +35,7 @@
     "construcao": 5.0,
     "ofensividade": 1.0,
     "def1v1": 3.0,
-    "contencao": 59.0,
+    "contencao": 61.0,
     "duelo_aereo": 70.0
   },
   "aspects": {
@@ -54,16 +54,16 @@
         "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
         "grade": "C",
-        "percentile": 42.8,
+        "percentile": 43.7,
         "sub_metrics": [
           {
             "label": "Rebatidas",
-            "percentile": 93.8,
+            "percentile": 94.5,
             "display_value": "7,2"
           },
           {
             "label": "Interceptações",
-            "percentile": 56.8,
+            "percentile": 60.6,
             "display_value": "2,2"
           },
           {
@@ -73,7 +73,7 @@
           },
           {
             "label": "Recuperações",
-            "percentile": 20.5,
+            "percentile": 19.8,
             "display_value": "10,8"
           }
         ],
@@ -83,11 +83,11 @@
         "label": "Eficiência Defensiva",
         "kind": "def_efficiency_group",
         "grade": "B-",
-        "percentile": 60.9,
+        "percentile": 64.8,
         "pair_badge": [
           86.7,
-          32.8,
-          60.9
+          33.6,
+          64.8
         ],
         "sub_metrics": [
           {
@@ -97,12 +97,12 @@
           },
           {
             "label": "Ações sem Bola/90",
-            "percentile": 32.8,
+            "percentile": 33.6,
             "display_value": "21,9"
           },
           {
             "label": "Índice de Eficiência",
-            "percentile": 60.9,
+            "percentile": 64.8,
             "display_value": "+0,3"
           }
         ],
@@ -220,7 +220,7 @@
         "label": "Disciplina defensiva",
         "kind": "construction_share",
         "grade": "B-",
-        "percentile": 60.9,
+        "percentile": 64.8,
         "display_value": "0%",
         "share_pct": 0.0,
         "pool_avg_pct": 0.9,
@@ -304,7 +304,7 @@
     "intervencoes": 2.16,
     "construcao": 4.6875,
     "duelo_ar": 70.49180327868852,
-    "contencao": 58.67768595041323,
+    "contencao": 61.29032258064516,
     "ofensividade": 0.7874015748031495,
     "passes_prog": 3.58
   },
@@ -323,7 +323,7 @@
     "ratings": {
       "defensor_area": 6.6,
       "construtor": 6.4,
-      "combativo": 6.2
+      "combativo": 6.3
     }
   },
   "transfermarkt": {

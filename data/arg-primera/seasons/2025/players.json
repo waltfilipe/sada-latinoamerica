@@ -31914,9 +31914,13 @@
           "boxtobox": 6.3
         }
       },
-      "transfermarkt": null,
-      "athlete_id": "ath-011260",
-      "person_key": "row:arg-primera/2025/arg-primera-l-mora-hurac-n-736",
+      "transfermarkt": {
+        "id": "1299759",
+        "profile_url": "https://www.transfermarkt.com.br/lautaro-mora/profil/spieler/1299759",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1299759-1755535590.png"
+      },
+      "athlete_id": "ath-000907",
+      "person_key": "ss:2110718",
       "discipline": {
         "fouls_per90": 0.0,
         "fouls_total": 0,
@@ -32694,9 +32698,11 @@
           "boxtobox": 6.3
         }
       },
-      "transfermarkt": null,
-      "athlete_id": "ath-011259",
-      "person_key": "row:arg-primera/2025/arg-primera-l-cornejo-estudiantes-978",
+      "transfermarkt": {
+        "photo": "/photos/1836761.png"
+      },
+      "athlete_id": "ath-006191",
+      "person_key": "ss:1836761",
       "sofascore_id": "1836761",
       "sofascore_rating": {
         "avg": 7.0,
@@ -44365,13 +44371,17 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "814967",
+        "profile_url": "https://www.transfermarkt.com.br/valentin-larralde/profil/spieler/814967",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/814967-1621170556.jpg"
+      },
       "sofascore_id": "1065614",
       "sofascore_rating": {
         "avg": 6.58,
         "games": 4
       },
-      "athlete_id": "ath-011380",
+      "athlete_id": "ath-009194",
       "person_key": "ss:1065614",
       "discipline": {
         "fouls_per90": 2.07,
@@ -45960,8 +45970,8 @@
         }
       },
       "transfermarkt": null,
-      "athlete_id": "ath-011256",
-      "person_key": "row:arg-primera/2025/arg-primera-j-ruiz-boca-juniors-966",
+      "athlete_id": "ath-012316",
+      "person_key": "ss:1948556",
       "sofascore_id": "1948556",
       "sofascore_rating": {
         "avg": 7.1,

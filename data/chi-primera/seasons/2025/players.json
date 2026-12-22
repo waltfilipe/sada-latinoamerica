@@ -4330,13 +4330,17 @@
           "combativo": 6.6
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "950599",
+        "profile_url": "https://www.transfermarkt.com.br/nicolas-suarez/profil/spieler/950599",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/950599-1758806709.jpg"
+      },
       "sofascore_id": "1155911",
       "sofascore_rating": {
         "avg": 6.05,
         "games": 2
       },
-      "athlete_id": "ath-010026",
+      "athlete_id": "ath-002171",
       "person_key": "ss:1155911",
       "discipline": {
         "fouls_per90": 1.22,
@@ -8482,13 +8486,16 @@
           "ofensivo": 6.8
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1419236",
+        "profile_url": "https://www.transfermarkt.com.br/rodrigo-alarcon/profil/spieler/1419236"
+      },
       "sofascore_id": "2171606",
       "sofascore_rating": {
         "avg": 6.8,
         "games": 4
       },
-      "athlete_id": "ath-010614",
+      "athlete_id": "ath-002185",
       "person_key": "ss:2171606",
       "discipline": {
         "fouls_per90": 0.74,
@@ -14409,7 +14416,7 @@
         "match_source": "latam-squad"
       },
       "athlete_id": "ath-001925",
-      "person_key": "tm:380188",
+      "person_key": "ss:818953",
       "discipline": {
         "fouls_per90": 1.17,
         "fouls_total": 4,
@@ -21081,13 +21088,16 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1369245",
+        "profile_url": "https://www.transfermarkt.com.br/bayron-barrera/profil/spieler/1369245"
+      },
       "sofascore_id": "2038050",
       "sofascore_rating": {
         "avg": 6.47,
         "games": 3
       },
-      "athlete_id": "ath-010492",
+      "athlete_id": "ath-001872",
       "person_key": "ss:2038050",
       "discipline": {
         "fouls_per90": 1.53,
@@ -21352,13 +21362,16 @@
           "ruptura": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1207171",
+        "profile_url": "https://www.transfermarkt.com.br/leonardo-troncoso/profil/spieler/1207171"
+      },
       "sofascore_id": "1620104",
       "sofascore_rating": {
         "avg": 6.2,
         "games": 1
       },
-      "athlete_id": "ath-010317",
+      "athlete_id": "ath-002105",
       "person_key": "ss:1620104",
       "discipline": {
         "fouls_per90": 0.0,
@@ -26675,13 +26688,16 @@
           "movel": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1387934",
+        "profile_url": "https://www.transfermarkt.com.br/manley-clerveaux/profil/spieler/1387934"
+      },
       "sofascore_id": "2079787",
       "sofascore_rating": {
         "avg": 6.4,
         "games": 1
       },
-      "athlete_id": "ath-010568",
+      "athlete_id": "ath-002114",
       "person_key": "ss:2079787"
     }
   ],

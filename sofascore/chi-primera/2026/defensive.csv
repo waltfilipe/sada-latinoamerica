@@ -9263,3 +9263,361 @@ event_id,match_date,home_team,away_team,player_id,player_name,position,shirt_num
 15353178,2026-12-06T21:00:00+00:00,Universidad de Chile,Unión La Calera,822444,Yerko Leiva,M,8,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 15353178,2026-12-06T21:00:00+00:00,Universidad de Chile,Unión La Calera,861299,Carlo Villanueva,M,14,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 15353178,2026-12-06T21:00:00+00:00,Universidad de Chile,Unión La Calera,2759188,Pablo Valero,M,13,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,386218,Diego Sánchez,G,13,True,home,90,0,0,0,0,0,16,0,0,0,0,0,1,0,1,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,986548,Francisco Salinas,D,17,True,home,90,0,0,0,4,0,5,0,0,0,0,2,12,5,8,2
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,986451,Benjamín Gazzolo,D,2,True,home,90,2,1,1,11,1,2,0,1,0,0,0,10,4,7,2
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,2443004,Joshua Arancibia,D,19,True,home,90,1,0,1,6,0,3,0,0,0,0,0,7,5,6,5
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,974008,Sebastián Cabrera,D,28,True,home,90,1,1,1,1,0,3,0,0,0,0,1,6,3,2,1
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,2589849,Gino Alfaro,M,35,True,home,56,1,1,1,0,0,0,0,0,0,0,2,1,6,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,974009,Sebastián Galani,M,7,True,home,90,1,1,0,1,0,8,0,0,0,0,4,5,6,1,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1879360,Matías Zepeda,M,23,True,home,71,2,1,2,3,1,3,0,0,0,0,0,5,3,2,2
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1125880,Benjamín Chandía,M,30,True,home,79,0,0,0,0,0,4,0,0,0,0,0,2,2,1,1
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,852143,Luis Riveros,F,27,True,home,71,0,0,0,0,0,4,0,0,0,0,0,1,4,0,2
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,376740,Guido Vadalá,F,10,True,home,79,0,0,0,0,0,4,0,0,0,0,0,0,5,0,1
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,973986,Cristián Zavala,F,15,True,home,34,1,1,0,0,0,1,0,0,0,0,0,4,0,1,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,829288,Salvador Cordero,M,14,True,home,19,1,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,39244,Lucas Pratto,F,12,True,home,19,0,0,0,2,0,1,0,0,0,0,0,1,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1836149,Dixon Pereira,F,31,True,home,11,0,0,0,0,0,0,0,0,0,0,0,1,3,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,947212,Facundo Pons,F,29,True,home,11,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1119737,Gonzalo Flores,G,1,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,986647,Lukas Soza,D,26,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1834686,Martín Mundaca,F,20,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,805408,Alejandro Camargo,M,8,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,158269,César Dutra,G,23,False,away,90,0,0,0,0,0,5,0,0,0,0,0,1,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,875564,Augusto Aguirre,D,2,False,away,90,0,0,2,1,0,2,0,0,0,0,2,1,3,1,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1199394,Axel Alfonzo,D,5,False,away,45,0,0,0,1,1,0,0,0,0,0,0,4,0,3,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,33829,Alfonso Parot,D,24,False,away,90,2,1,0,4,0,2,0,0,0,0,0,6,0,3,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,986513,Dylan Escobar,M,33,False,away,90,1,0,0,2,0,8,0,0,0,0,1,4,4,2,3
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,863124,Misael Llantén,M,25,False,away,45,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,247073,César Fuentes,M,6,False,away,74,0,0,2,1,0,3,0,0,0,0,2,1,5,0,3
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1980392,Javier Rojas,M,11,False,away,74,3,2,3,3,0,3,0,0,0,0,0,6,4,1,3
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,925992,Daniel Castro,F,19,False,away,90,1,1,0,0,0,2,0,0,0,0,0,4,7,1,3
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,818816,Jean Meneses,F,16,False,away,90,0,0,1,1,0,3,0,0,0,0,0,0,2,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,988084,Gonzalo Sosa,F,9,False,away,90,0,0,2,0,0,1,0,0,0,0,0,6,19,4,15
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1197239,Marcelo Flores,D,4,False,away,45,0,0,0,1,1,3,0,0,0,0,0,1,4,0,1
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,962186,Hugo Martínez,M,14,False,away,45,3,2,2,1,0,4,0,1,0,0,2,5,4,1,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1018546,Tiago Galletto,M,27,False,away,16,2,1,1,1,0,0,0,0,0,0,1,2,2,0,1
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1982597,Vicente Cárcamo,M,32,False,away,16,0,0,0,0,0,4,0,0,0,0,1,6,2,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,924180,Claudio González,G,17,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1801194,Vicente Álvarez,F,15,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,1125514,Carlos Morales,D,7,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353173,2026-11-28T21:00:00+00:00,Coquimbo Unido,Deportes Limache,871813,Marcos Arturia,F,26,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,818874,Fernando de Paul,G,1,True,home,90,0,0,0,0,0,13,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1022259,Jeyson Rojas,D,28,True,home,63,0,0,0,0,0,1,0,0,1,0,0,0,5,0,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,924858,Javier Méndez,D,20,True,home,90,3,1,0,1,0,4,0,0,0,1,0,5,2,2,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1464929,Iván Román,D,17,True,home,90,2,2,2,1,2,4,0,0,0,0,1,8,8,4,5
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1015274,Joaquín Sosa,D,4,True,home,63,0,0,0,1,0,0,0,0,0,0,1,5,3,3,2
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1482420,Francisco Marchant,M,7,True,home,70,0,0,0,0,0,3,0,0,0,0,0,0,4,0,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,2331069,Cristian Diaz,M,42,True,home,90,0,0,2,1,0,3,0,0,0,0,1,2,6,2,3
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,844224,Tomás Alarcón,M,6,True,home,70,4,1,3,0,0,12,0,0,0,0,0,6,6,0,2
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,2776717,Gedeón Díaz,M,54,True,home,90,0,0,0,0,0,1,0,0,0,0,0,3,2,1,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,819081,Marcos Bolados,F,11,True,home,75,2,1,0,0,0,4,0,0,0,0,0,4,4,2,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1199243,Lautaro Pastrán,F,10,True,home,90,5,2,0,0,0,2,0,0,0,0,1,7,6,0,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,973993,Erick Wiemberg,D,21,True,home,27,2,1,0,1,0,4,0,0,0,0,0,3,0,1,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1601711,Leandro Hernández,M,24,True,home,27,0,0,0,0,0,0,0,0,0,0,1,0,3,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,18342,Arturo Vidal,M,23,True,home,20,1,0,0,0,0,2,0,0,0,0,0,1,1,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1997136,Yastin Cuevas,F,30,True,home,20,1,0,0,1,0,0,0,0,0,0,0,2,1,1,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,889502,Álvaro Madrid,M,8,True,home,15,0,0,0,1,0,0,0,0,0,0,1,2,1,1,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,307436,Vozinha,G,29,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,805170,Matías Fernández,D,13,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1014795,Jonathan Villagra,M,2,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,792585,Maximiliano Romero,F,19,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1186931,José Tapia,G,31,False,away,90,0,0,0,3,0,6,0,0,0,0,0,1,0,1,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1101716,Ian Rasso,D,34,False,away,90,2,1,0,5,0,2,0,0,0,0,0,4,4,2,4
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,906100,Lucas Alarcón,D,5,False,away,90,0,0,1,11,1,6,0,0,0,0,1,1,3,1,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,799653,Rafael Delgado,D,33,False,away,90,3,2,1,9,1,6,0,0,0,0,0,6,2,2,2
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1384819,Yahir Salazar,D,17,False,away,83,2,1,2,3,0,4,0,0,1,0,0,4,2,1,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1089454,Francis Mac Allister,M,4,False,away,76,4,2,1,5,0,4,0,0,0,0,0,5,6,1,3
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,874589,Matías Marín,M,23,False,away,76,1,0,1,1,0,8,0,0,0,0,0,2,4,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1063335,Felipe Chamorro,M,14,False,away,87,0,0,1,1,1,2,0,0,0,0,1,5,6,3,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,844271,Sebastián Díaz,M,6,False,away,90,4,3,1,2,0,8,0,0,0,0,2,8,5,3,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,805095,Jeisson Vargas,M,10,False,away,90,0,0,0,1,0,5,0,0,0,0,0,7,5,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,147570,Diego Rubio,F,11,False,away,45,1,0,0,0,0,3,0,0,0,0,1,2,2,1,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,2153631,Gonzalo Gabriel Figueroa,F,2,False,away,45,0,0,0,1,0,1,0,0,0,0,0,3,3,3,2
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1002931,Bruno Gutiérrez,D,21,False,away,14,0,0,0,0,0,1,0,0,0,0,1,2,2,0,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1000503,Alexander Oroz,F,7,False,away,15,0,0,0,0,0,1,0,0,0,0,0,2,3,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1502658,Fernando Dinamarca,D,26,False,away,15,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,316170,Gonzalo Escalante,M,8,False,away,11,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1201960,Ignacio Sáez,G,38,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1801193,Matías Pérez,D,3,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,1807803,Joan Orellana,M,28,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353172,2026-11-28T23:30:00+00:00,Colo-Colo,Deportes La Serena,165511,Ángelo Henríquez,F,9,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,333403,Darío Melo,G,27,True,home,90,0,0,0,0,0,16,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,986496,Daniel González,D,2,True,home,90,1,1,0,1,0,3,0,0,0,0,1,3,4,1,2
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,581774,Agustín Farías,D,5,True,home,90,2,1,0,6,0,3,0,0,0,0,0,6,7,2,4
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,819088,Branco Ampuero,D,19,True,home,90,0,0,0,5,2,2,0,0,0,0,1,3,3,3,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1981780,Nicolás L'Huiller,D,39,True,home,90,1,0,2,1,0,3,0,0,0,0,1,3,5,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,284729,Fernando Zuqui,M,8,True,home,90,2,2,1,0,0,3,0,0,0,0,2,4,5,0,2
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,995388,Clemente Montes,M,11,True,home,51,0,0,0,0,0,2,0,0,0,0,0,1,4,0,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,588796,Jimmy Martínez,M,14,True,home,90,0,0,0,1,0,5,0,0,0,0,0,1,2,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,324937,Cristián Cuevas,M,15,True,home,65,0,0,0,0,0,6,0,0,0,0,0,0,5,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,2121648,Martín Gómez,M,22,True,home,89,2,1,0,0,0,2,0,0,0,0,0,7,1,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,828952,Fernando Zampedri,F,9,True,home,89,0,0,0,0,0,2,0,0,0,0,0,2,4,1,2
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1473023,Diego Corral,F,25,True,home,39,0,0,0,0,0,4,0,0,0,0,0,0,1,0,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,973560,Matías Palavecino,M,10,True,home,25,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1016766,Alfred Canales,M,13,True,home,8,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,906110,Diego Valencia,F,30,True,home,8,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1016653,Vicente Bernedo,G,1,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,2059489,Nickolas Pino,F,42,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1482415,Ignacio Pérez,D,4,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,2643109,Mathias Contreras,M,47,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1409361,Juan Francisco Rossel,F,18,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1482395,Christian Bravo,G,12,False,away,90,0,0,0,1,0,12,0,0,1,0,0,1,0,1,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,988146,Cristian Toro,D,20,False,away,90,1,0,0,4,1,2,0,0,0,0,2,3,5,2,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,247055,Nicolás Vargas,D,8,False,away,90,0,0,1,5,1,7,0,0,0,0,0,1,2,1,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,36995,Rafael Caroca,D,5,False,away,90,2,0,0,4,4,5,0,0,0,0,1,5,3,2,2
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,845174,Mario Briceño,M,7,False,away,72,3,3,0,0,0,4,0,0,0,0,0,4,1,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1108721,Maicol León,M,24,False,away,78,1,1,0,1,0,1,0,0,0,0,2,2,2,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,249373,Claudio Sepúlveda,M,6,False,away,90,2,2,0,0,0,3,0,0,1,0,0,4,3,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,2620371,Martín Torrejón,M,51,False,away,57,0,0,0,0,0,0,0,0,0,0,0,2,2,0,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1117091,Nelson Guillermo Guaiquil,M,2,False,away,90,0,0,1,3,1,6,0,0,0,0,1,2,1,1,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1048959,Sergio Núñez,F,19,False,away,57,2,1,0,0,0,1,0,0,0,0,0,7,1,2,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,940483,Maximiliano Rodríguez,F,15,False,away,72,0,0,0,0,1,0,0,0,0,0,0,2,3,1,1
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1108549,Claudio Torres,M,29,False,away,33,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,323439,Lionel Altamirano,F,9,False,away,33,1,0,0,1,0,0,0,0,0,0,0,3,5,1,2
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1177673,Kevin Altez,M,30,False,away,18,0,0,0,0,0,1,0,0,0,0,0,2,2,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,851968,Cris Martínez,F,23,False,away,18,0,0,0,0,0,0,0,0,0,0,0,2,1,2,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1014798,Luciano Arriagada,F,16,False,away,12,1,1,0,0,0,1,0,0,0,0,0,2,1,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1657110,Sebastián Mella,G,1,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,942703,Carlos Herrera,M,21,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1017455,Ezequiel Cañete,M,10,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353174,2026-11-29T21:00:00+00:00,Universidad Católica,Huachipato,1484208,Juan Figueroa,F,11,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,830940,Nicolás Araya,G,25,True,home,90,0,0,0,1,0,10,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,2511194,Mateo González Cortés,D,28,True,home,90,1,1,0,1,1,1,0,0,0,0,1,2,6,0,1
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,988763,Norman Rodríguez,D,21,True,home,90,3,2,3,1,0,5,0,0,0,0,2,4,3,1,1
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,973523,Diego Carrasco,D,3,True,home,79,2,2,4,2,2,2,0,0,0,0,0,2,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,1836788,Dilan Varas,D,29,True,home,45,0,0,0,0,0,3,0,0,1,1,2,2,5,0,2
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,991004,Mario Sandoval,M,16,True,home,90,1,1,2,1,0,4,0,0,0,0,0,4,3,0,1
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,177813,Misael Dávila,M,22,True,home,35,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,939938,Ariel Cáceres,M,4,True,home,35,1,1,0,0,0,2,0,0,0,0,0,1,7,0,3
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,986529,Ethan Espinoza,M,30,True,home,90,4,2,1,0,0,8,0,0,0,0,2,8,10,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,986422,Aldrix Jara,M,19,True,home,45,0,0,0,0,0,1,0,0,0,0,1,0,3,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,28242,Joaquín Larrivey,F,32,True,home,90,0,0,0,2,0,2,0,0,1,0,1,3,4,3,1
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,819072,Jorge Henríquez,M,20,True,home,55,1,0,1,0,0,5,0,0,0,0,0,2,2,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,1197454,Yonathan Rodríguez,M,18,True,home,55,0,0,1,0,0,5,0,0,0,0,0,1,1,0,1
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,986599,Joaquín Montecinos,F,15,True,home,45,1,1,0,0,0,1,0,0,0,0,1,1,2,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,974318,Fernando Martinez,M,8,True,home,45,3,2,1,1,0,1,0,0,0,0,0,4,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,221564,Sebastián Martínez,M,14,True,home,11,0,0,0,0,0,1,0,0,0,0,0,0,2,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,76268,Nery Veloso,G,12,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,924468,Matías Cavalleri,F,24,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,905339,Fernando Romero,F,7,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,247079,Carlos Escobar,F,9,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,805183,Gabriel Castellón,G,25,False,away,90,0,0,0,3,0,5,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,818897,Fabián Hormazábal,D,17,False,away,90,3,2,4,5,3,9,0,0,0,0,1,7,6,1,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,789979,Matías Zaldivia,D,22,False,away,90,2,2,1,4,1,4,0,0,0,0,0,2,4,0,3
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,831012,Nicolás Ramírez,D,5,False,away,90,1,1,1,7,0,3,0,0,0,0,0,4,1,3,1
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,906105,Maximiliano Guerrero,M,7,False,away,74,0,0,1,0,0,4,0,0,0,0,0,0,4,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,946304,Tobías Reinhart,M,15,False,away,90,1,0,0,0,0,3,0,0,0,0,1,3,2,1,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,2184978,Lucas Barrera,M,29,False,away,45,1,0,1,0,0,3,0,0,0,0,1,4,3,1,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,18304,Charles Aránguiz,M,20,False,away,64,3,2,0,0,0,9,0,0,0,0,0,5,2,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,889500,Nicolás Fernández,M,6,False,away,90,1,1,0,2,0,5,0,0,0,0,0,5,2,2,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,359024,Juan Martín Lucero,F,18,False,away,64,3,1,0,0,0,2,0,0,0,0,0,4,0,1,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,1388813,Agustín Arce,F,28,False,away,45,6,4,1,0,0,4,0,0,0,0,1,7,4,1,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,1482412,Ignacio Vásquez,F,23,False,away,45,0,0,0,0,0,0,0,0,0,0,0,2,4,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,26480,Marcelo Díaz,M,21,False,away,45,1,1,0,0,0,4,0,0,0,0,0,1,1,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,925337,Javier Altamirano,M,19,False,away,26,0,0,1,0,0,0,0,0,0,0,0,3,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,790149,Octavio Rivero,F,9,False,away,26,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,2227493,Diego Cofre,F,38,False,away,16,1,1,0,1,0,2,0,0,0,0,0,1,1,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,26457,Cristopher Toselli,G,1,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,1475072,Bianneider Tamayo,D,31,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353181,2026-11-29T21:00:00+00:00,Deportes Concepción,Universidad de Chile,2266387,Gonzalo Reyna,M,32,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,333465,Nicolás Avellaneda,G,1,True,home,90,0,0,0,1,0,8,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,889511,Christopher Díaz,D,25,True,home,90,0,0,1,5,0,1,0,0,0,0,0,1,3,1,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,2672694,Juan Pablo Salomoni,D,15,True,home,90,2,2,5,8,1,2,0,0,0,0,0,5,3,3,3
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1111544,Daniel Gutiérrez,D,27,True,home,90,2,1,1,11,0,4,0,0,0,0,0,4,4,1,2
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,819005,Cristián Gutiérrez,D,4,True,home,90,4,2,0,7,0,10,0,0,0,0,1,7,3,1,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1650043,Martín Hiriart,M,17,True,home,45,0,0,0,1,0,0,0,0,0,0,0,2,3,1,2
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1177546,Rodrigo Pérez,M,23,True,home,90,1,1,0,1,1,1,0,0,0,0,2,6,6,3,2
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,822444,Yerko Leiva,M,8,True,home,71,4,3,1,2,0,4,0,0,0,0,0,5,2,1,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,787710,Kevin Méndez,M,10,True,home,81,2,1,0,2,0,5,0,0,0,0,3,4,7,0,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,936901,Sebastián Sáez,F,11,True,home,90,2,0,1,2,0,5,0,0,0,0,2,7,5,4,2
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1092312,Brian Nicolas Ferreyra,F,32,True,home,90,1,1,0,3,0,3,0,0,0,0,2,11,11,8,6
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,951277,Bayron Oyarzo,F,7,True,home,45,0,0,0,0,0,5,0,0,0,0,0,5,4,0,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,924528,Matías Campos López,F,19,True,home,19,1,0,0,1,0,0,0,0,0,0,0,1,1,0,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1184268,Vicente Lavín,D,6,True,home,9,0,0,0,1,1,2,0,0,0,0,1,2,2,0,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1484217,Benjamín Astudillo,G,22,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1125257,Nicolás Palma,D,3,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,2759188,Pablo Valero,M,13,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1190022,Joaquín Soto,M,29,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,2456453,Maximiliano Fernandez,F,30,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1523685,Francisco Jose Pozzo,F,9,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,789406,Jorge Broun,G,1,False,away,90,0,0,0,3,0,16,0,0,0,0,0,2,0,2,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,896753,Facundo Mater,D,8,False,away,90,2,1,2,6,2,6,0,0,0,0,1,7,7,2,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,883483,Moisés González,D,17,False,away,90,1,1,2,12,0,2,0,0,0,0,0,4,2,2,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1106822,Bastián Ubal,D,6,False,away,90,1,1,0,7,0,1,0,0,0,0,0,4,8,3,6
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,906108,Antonio Díaz,D,11,False,away,80,1,0,2,6,0,2,0,0,0,0,1,5,6,4,2
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,986462,Bryan Ogaz,M,16,False,away,90,0,0,0,3,0,2,0,0,0,0,0,4,8,2,5
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,973567,Pablo Parra,M,14,False,away,70,0,0,0,2,0,5,0,0,0,0,0,3,3,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1106828,Jeison Fuentealba,M,10,False,away,83,0,0,1,1,0,3,0,0,0,1,1,3,9,1,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,939997,Cristhofer Mesías,M,19,False,away,80,2,2,0,1,0,3,0,0,0,0,0,4,3,0,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1125882,Harol Salgado,M,25,False,away,80,2,2,0,0,0,2,0,0,0,0,0,6,3,1,2
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,159931,Cecilio Waterman,F,18,False,away,90,0,0,0,0,0,0,0,0,0,0,0,4,4,3,3
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1184249,Iam González,F,7,False,away,20,1,1,0,0,0,1,0,0,0,0,0,1,3,0,1
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,906102,Yerco Oyanedel,D,15,False,away,10,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,995284,Luis Rojas,M,20,False,away,10,1,0,0,1,0,2,0,0,0,0,0,3,1,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,105961,Rogelio Funes Mori,F,22,False,away,10,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,1183778,Daniel Barrea,F,9,False,away,7,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,978979,José Sanhueza,G,13,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,47037,Osvaldo González,D,4,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,2199269,Benjamín Sáez,D,32,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353175,2026-11-29T23:30:00+00:00,Unión La Calera,Universidad de Concepción,2455393,Francisco Herrera,M,34,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,47441,Nicola Pérez,G,1,True,home,90,0,0,0,2,0,14,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1125913,Diego Sanhueza,D,16,True,home,90,1,0,0,4,0,3,0,0,0,0,0,2,3,1,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1015675,Pablo Calderón,D,6,True,home,71,3,2,0,3,0,3,0,0,0,0,1,5,4,0,2
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,863129,Sebastián Valencia,D,15,True,home,90,4,2,2,5,1,2,0,0,0,0,0,5,3,1,3
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,986626,Jovany Campusano,D,14,True,home,90,2,2,2,4,0,2,0,0,0,0,0,3,3,1,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,312376,Lorenzo Reyes,M,21,True,home,90,2,1,1,7,1,7,0,0,1,0,0,3,1,1,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,584418,Gabriel Graciani,M,8,True,home,68,2,2,1,2,0,2,0,0,0,0,0,7,4,4,3
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,986676,Matías Plaza,M,10,True,home,80,3,2,0,4,0,3,0,0,0,0,1,7,8,2,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,951278,Manuel Rivera,M,28,True,home,80,0,0,1,0,1,4,0,0,0,0,2,1,4,1,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1396682,Lucas Molina,M,11,True,home,37,0,0,0,0,0,0,0,0,0,0,0,0,3,0,1
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1518443,Franco Rami,F,9,True,home,68,1,1,0,2,0,6,0,0,0,0,2,7,7,4,2
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1475422,Christian Mansilla,M,35,True,home,22,1,0,0,1,0,0,0,0,0,0,0,3,0,1,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1409341,Esteban Calderón,F,26,True,home,22,0,0,0,2,0,2,0,0,0,0,0,1,1,0,1
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,819075,Osvaldo Bosso,M,4,True,home,19,0,0,0,4,0,1,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,973992,Diego Céspedes,M,18,True,home,10,0,0,0,3,1,1,0,0,0,0,0,0,1,0,1
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1118269,Ignacio Tapia,M,19,True,home,10,0,0,0,0,0,2,0,0,0,0,0,3,0,1,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,986569,Hernán Muñoz,G,25,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1981750,Daniel Saavedra,M,13,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,962130,Fernando Ovelar,F,7,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,761426,Ignacio Jeraldino,F,20,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,988001,Matías Olguín,G,36,False,away,90,0,0,0,0,0,13,0,0,0,0,0,1,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,2433954,Victor Manuel Campos Mella,D,43,False,away,45,0,0,0,1,0,0,0,0,0,0,0,2,2,1,2
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,986622,José Tiznado,D,20,False,away,90,1,0,2,10,1,1,0,0,0,0,0,5,5,3,5
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,832663,Christian Moreno,D,18,False,away,90,1,1,0,9,1,9,0,0,0,0,0,7,1,5,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1014802,Rodrigo Sandoval,D,4,False,away,45,0,0,0,4,0,2,0,0,0,1,0,1,3,0,2
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1021117,César Yanis,M,7,False,away,90,0,0,0,0,0,0,0,0,0,0,0,3,5,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1016643,Aaron Astudillo,M,22,False,away,82,2,2,2,1,0,2,0,0,0,0,0,3,2,0,1
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,846140,Felipe Villagrán,M,38,False,away,90,1,0,0,0,0,5,0,0,0,0,4,1,5,0,1
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,905554,Janpol Morales,M,39,False,away,90,1,0,0,1,0,3,0,0,0,0,0,3,6,0,1
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,937101,Steffan Pino,F,8,False,away,90,1,0,0,1,0,1,0,0,0,0,0,9,7,4,2
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,790000,Bryan Carvallo,F,10,False,away,45,0,0,0,0,0,2,0,0,0,0,0,2,2,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,987924,Antonio Castillo,D,15,False,away,45,0,0,2,0,0,0,0,0,0,0,1,1,5,0,2
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,818865,Guillermo Pacheco,D,23,False,away,45,2,1,1,0,0,2,0,0,0,0,1,3,1,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1411683,Renato Huerta,F,14,False,away,45,1,0,0,0,0,1,0,0,0,0,0,1,2,0,1
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,2477760,Martín Espinoza,F,37,False,away,8,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,2411245,Camilo Sepúlveda,G,44,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,889519,Franco Bechtholdt,D,16,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1973053,Benjamín Valenzuela,M,13,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,1802312,Milan Roki,M,27,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353177,2026-11-29T23:30:00+00:00,Ñublense,Cobresal,962847,Esteban Valencia,M,6,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,790001,Ignacio González,G,1,True,home,90,0,0,0,1,0,8,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,805175,Óscar Opazo,D,2,True,home,45,0,0,0,2,0,2,0,0,0,0,0,1,3,1,1
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,976168,Hugo Magallanes,D,4,True,home,90,4,3,2,13,1,4,0,0,0,0,0,10,6,4,5
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,339891,Diego Oyarzún,D,24,True,home,90,1,0,0,3,0,4,0,0,0,0,1,8,7,5,2
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,947963,Vicente Fernández,D,15,True,home,74,3,2,1,2,0,4,0,0,1,0,1,4,6,1,2
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,956838,Julián Alfaro,M,9,True,home,90,1,1,1,1,0,1,0,0,0,0,0,4,9,1,4
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,886912,Benjamín Berríos,M,21,True,home,90,1,1,0,3,0,5,0,0,0,0,0,1,4,0,2
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,951270,Joaquín Moya,M,7,True,home,90,1,1,4,1,2,7,0,0,0,0,0,5,4,2,3
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1199239,Emiliano Ramos,M,11,True,home,90,1,0,0,3,0,2,0,0,0,0,0,5,9,1,6
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1119679,Lucas Soto,F,8,True,home,68,1,1,1,0,0,0,0,0,0,0,0,4,5,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,975053,Alan Medina,F,10,True,home,90,1,0,0,1,1,7,0,0,0,0,0,7,7,2,2
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1126003,Josué Ovalle,M,20,True,home,45,0,0,0,0,0,4,0,0,0,0,0,1,1,0,1
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1020255,Braian Martínez,F,29,True,home,22,0,0,0,0,0,1,0,0,0,0,0,3,3,1,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,129209,Cristian Palacios,F,30,True,home,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1182260,Esteban Kirkman,G,25,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,862702,Nicolás Baeza,D,14,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,886915,Ramiro González,D,5,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1216169,Vicente Vega,D,19,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1385673,Valentín Vidal,D,37,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1514218,Gustavo Charrupi,F,6,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,831242,Omar Carabalí,G,31,False,away,90,0,0,0,2,0,3,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1482408,Felipe Faúndez,D,3,False,away,90,3,2,0,2,1,5,0,0,0,0,0,5,6,2,1
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,892450,Alan Robledo,D,22,False,away,90,0,0,1,14,0,1,0,0,0,0,0,6,6,6,3
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1002945,Nicolás Garrido,D,21,False,away,90,1,0,2,3,0,1,0,0,0,0,0,5,1,3,1
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,339699,Luis Pavez Muñoz,D,6,False,away,61,2,1,0,0,0,1,0,0,0,0,1,5,3,2,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1411695,Tomás Avilés,M,17,False,away,79,6,5,0,5,0,2,0,0,0,0,1,7,4,1,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1798260,Joaquín Tapia,M,30,False,away,78,1,1,1,0,1,1,0,0,0,0,0,5,7,1,4
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1177211,Felipe Ogaz,M,8,False,away,90,1,1,0,2,0,3,0,0,0,0,1,5,4,1,2
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,844183,Juan Leiva,M,11,False,away,88,0,0,3,1,0,3,0,0,0,0,0,2,3,1,1
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,942415,Bastián Yáñez,M,29,False,away,88,3,2,1,1,0,3,0,0,0,0,1,5,4,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,849177,Arnaldo Castillo,F,9,False,away,90,1,1,0,0,0,2,0,0,0,0,0,16,11,11,5
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,975291,Leandro Díaz,D,20,False,away,29,2,1,1,0,0,0,0,0,0,0,1,2,1,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1092305,‪Ignacio Schor,F,25,False,away,12,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,2469212,Benjamin Pérez,M,34,False,away,11,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1411686,Martín Maturana,M,14,False,away,9,0,0,0,0,0,2,0,0,0,0,0,1,1,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,1018410,Santiago Toloza,M,7,False,away,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,975502,Jorge Peña,G,1,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,2038201,José Movillo,D,27,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,126376,Bryan Rabello,M,10,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353176,2026-11-29T23:30:00+00:00,Everton de Viña del Mar,O'Higgins,923802,Thiago Vecino,F,32,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,975882,Tomás Ahumada,G,1,True,home,90,0,0,0,4,0,9,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,804983,Raimundo Rebolledo,D,35,True,home,81,2,2,0,4,0,0,0,0,0,0,0,5,5,1,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,895340,Marcelo Ortíz,D,29,True,home,90,0,0,0,14,0,0,0,0,0,0,0,5,4,5,2
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1473443,Diego Monreal,D,14,True,home,90,1,1,1,7,2,0,0,0,0,0,0,3,4,2,3
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1138070,Felipe Salomoni,D,3,True,home,90,4,2,5,2,1,2,0,0,0,0,0,5,2,0,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,818974,César Pinares,M,19,True,home,45,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,942156,Marco Collao,M,8,True,home,90,3,2,1,1,1,6,0,0,0,0,2,4,4,0,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1114520,Paolo Guajardo,M,7,True,home,66,1,1,0,0,0,2,0,0,1,0,2,5,5,1,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,986532,Federico Mateos,M,28,True,home,66,1,0,0,5,0,6,0,0,0,0,1,2,2,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,912067,Michael Vadulli,M,27,True,home,74,0,0,0,3,1,3,0,0,0,0,1,7,6,4,2
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,875274,Diego Coelho,F,9,True,home,46,0,0,0,0,0,1,0,0,0,0,0,2,3,2,2
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1485094,Giovani Chiaverano,F,21,True,home,45,0,0,0,0,0,1,0,0,0,0,0,2,2,1,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1997135,Martín Jiménez,D,20,True,home,24,0,0,0,1,0,3,0,0,0,1,0,0,1,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,906112,Oliver Rojas,M,16,True,home,24,0,0,0,2,1,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,2456839,Vicente Zenteno,M,2,True,home,16,1,0,0,2,0,1,0,0,0,0,0,2,2,0,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,790015,Nicolás Orellana,F,24,True,home,9,0,0,1,1,0,3,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1106832,Pedro Garrido,G,25,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1440662,Favian Loyola,M,17,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1083863,Nicolás Aedo,M,18,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1177565,Damián Pizarro,F,22,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,842274,Sebastián Pérez,G,25,False,away,90,0,0,0,1,0,12,0,0,0,1,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1797934,Ian Garguez,D,29,False,away,90,2,2,0,2,0,5,0,0,0,0,2,8,9,3,4
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1464931,Vicente Espinoza,D,2,False,away,90,2,2,1,3,0,7,0,1,0,0,0,4,1,0,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,105971,Enzo Roco,D,3,False,away,90,1,1,1,3,0,3,0,0,0,0,0,4,2,3,2
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,339711,Dilan Zúñiga,D,28,False,away,90,0,0,0,0,0,0,0,0,0,0,1,3,3,1,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1064150,Nicolás Meza,M,8,False,away,29,0,0,1,1,1,1,0,0,0,0,0,1,3,0,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1797930,Francisco Montes,M,15,False,away,68,2,1,0,0,0,4,0,0,1,0,1,4,6,0,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1985127,Ian Alegría,M,30,False,away,36,0,0,0,1,0,0,0,0,0,0,0,1,3,1,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,868786,Joe Abrigo,M,14,False,away,87,1,1,0,0,0,0,0,0,0,0,0,6,4,3,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,931341,César Munder,M,27,False,away,87,1,1,0,0,1,1,0,0,0,0,0,7,6,3,2
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1125923,Gonzalo Tapia,F,20,False,away,68,0,0,0,0,0,0,0,0,0,0,0,1,3,0,3
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,116096,Sebastián Gallegos,M,18,False,away,54,0,0,0,1,1,2,0,0,0,0,0,0,2,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1191418,Marcelo Eggel,M,17,False,away,22,1,1,0,1,0,0,0,0,0,0,0,2,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,805150,Ronnie Fernández,F,9,False,away,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,805305,José Bizama,D,16,False,away,11,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,230054,Bryan Carrasco,F,7,False,away,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1197497,Sebastián Salas,G,1,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,868785,Ariel Martínez,M,10,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,1386875,Dilan Salgado,F,24,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15353179,2026-11-29T23:30:00+00:00,Audax Italiano,Palestino,2059585,Leonardo Diaz,F,33,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,333403,Darío Melo,G,27,True,home,90,0,0,0,3,0,6,0,0,0,0,0,1,0,1,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,386220,Tomás Asta-Buruaga,D,23,True,home,67,1,1,0,1,0,2,0,0,0,0,0,4,2,3,2
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,581774,Agustín Farías,D,5,True,home,40,2,2,0,0,0,0,0,0,0,0,0,2,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,896624,Juan Ignacio Díaz,D,26,True,home,90,4,3,0,4,0,1,0,0,0,0,0,5,1,1,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,324937,Cristián Cuevas,D,15,True,home,90,4,3,3,1,0,4,0,0,0,0,1,10,2,1,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,819115,Jhojan Valencia,M,20,True,home,90,3,3,1,0,0,10,0,0,0,0,0,4,2,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,995388,Clemente Montes,M,11,True,home,45,0,0,0,1,0,2,0,0,0,0,1,3,2,3,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,284729,Fernando Zuqui,M,8,True,home,45,0,0,0,0,0,4,0,0,0,0,0,0,1,0,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,588796,Jimmy Martínez,M,14,True,home,90,3,3,0,0,0,1,0,0,0,0,2,3,8,0,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,2121648,Martín Gómez,M,22,True,home,75,1,1,0,0,0,3,0,0,0,0,0,3,3,1,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,828952,Fernando Zampedri,F,9,True,home,90,1,0,0,0,0,0,0,0,0,0,0,2,3,0,2
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,986496,Daniel González,D,2,True,home,50,0,0,1,1,0,4,0,0,0,0,0,2,2,2,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,932866,Justo Giani,M,7,True,home,45,0,0,0,1,0,0,0,0,0,0,0,4,4,3,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,973560,Matías Palavecino,M,10,True,home,45,1,0,0,0,0,4,0,0,0,0,0,1,3,0,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,906110,Diego Valencia,F,30,True,home,23,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1473023,Diego Corral,F,25,True,home,15,0,0,1,1,0,2,0,0,0,0,2,1,4,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1016653,Vicente Bernedo,G,1,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1482415,Ignacio Pérez,D,4,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1016766,Alfred Canales,M,13,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1409361,Juan Francisco Rossel,F,18,True,home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,790001,Ignacio González,G,1,False,away,90,0,0,0,4,0,8,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,886912,Benjamín Berríos,D,21,False,away,90,0,0,1,2,1,1,0,0,0,0,0,1,4,1,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,976168,Hugo Magallanes,D,4,False,away,90,3,3,0,10,1,4,0,0,0,0,0,5,4,1,2
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,339891,Diego Oyarzún,D,24,False,away,90,0,0,3,8,1,3,0,0,0,0,0,2,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,947963,Vicente Fernández,D,15,False,away,90,0,0,1,2,0,1,0,0,0,0,0,2,4,1,4
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,956838,Julián Alfaro,M,9,False,away,62,0,0,0,0,0,1,0,0,0,0,0,2,5,1,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1514218,Gustavo Charrupi,M,6,False,away,79,2,2,2,0,0,11,0,0,0,0,0,3,2,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,975053,Alan Medina,M,10,False,away,90,4,3,2,5,0,4,0,0,0,0,1,8,6,3,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1199239,Emiliano Ramos,M,11,False,away,89,0,0,0,1,0,3,0,0,0,0,0,3,5,2,4
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1864232,Nicolás Montiel,F,40,False,away,79,0,0,0,1,0,0,0,0,0,0,0,2,7,0,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1126003,Josué Ovalle,F,20,False,away,68,1,1,0,0,0,4,0,0,0,0,0,3,1,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1119679,Lucas Soto,M,8,False,away,22,2,0,0,3,0,0,0,0,0,0,1,2,3,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,886915,Ramiro González,D,5,False,away,11,0,0,0,3,1,0,0,0,0,0,0,1,1,1,1
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1020255,Braian Martínez,F,29,False,away,11,2,1,0,1,1,0,0,0,0,0,0,2,1,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,862702,Nicolás Baeza,D,14,False,away,1,0,0,0,0,0,1,0,0,0,0,0,2,2,0,2
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1182260,Esteban Kirkman,G,25,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,805175,Óscar Opazo,D,2,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1216169,Vicente Vega,D,19,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,1385673,Valentín Vidal,D,37,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17763224,2026-12-14T23:00:00+00:00,Universidad Católica,Everton de Viña del Mar,2059827,Amaro Leon,M,28,False,away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

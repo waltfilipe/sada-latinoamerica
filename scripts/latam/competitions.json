@@ -96,17 +96,18 @@
     "season": "2026",
     "wyscout_prefix": "chi-ascenso",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
-      "season_ids": null
+      "tournament_url": "https://www.sofascore.com/football/tournament/chile/primera-b/1240",
+      "unique_tournament_id": 1240,
+      "season_ids": [
+        89007
+      ]
     },
     "transfermarkt": {
       "codes": [
         "CL2B"
       ],
       "season_id": 2025
-    },
-    "_pendente": "ids SofaScore/Transfermarkt a confirmar quando os dados chegarem (Apertura/Clausura podem ser torneios separados no SofaScore)"
+    }
   },
   "col-primera": {
     "label": "Liga BetPlay",
@@ -243,17 +244,18 @@
     "season": "2026",
     "wyscout_prefix": "par-segunda",
     "sofascore": {
-      "tournament_url": null,
-      "unique_tournament_id": null,
-      "season_ids": null
+      "tournament_url": "https://www.sofascore.com/football/tournament/paraguay/division-intermedia/1254",
+      "unique_tournament_id": 1254,
+      "season_ids": [
+        91916
+      ]
     },
     "transfermarkt": {
       "codes": [
         "PAR2"
       ],
       "season_id": 2025
-    },
-    "_pendente": "id SofaScore a confirmar"
+    }
   },
   "bol-primera": {
     "label": "División Profesional",

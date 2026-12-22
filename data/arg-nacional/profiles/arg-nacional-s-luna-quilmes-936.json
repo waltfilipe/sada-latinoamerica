@@ -21,10 +21,10 @@
     "ofensivo": 6.9
   },
   "ranks": {
-    "geral": 43,
-    "defensivo": 62,
+    "geral": 42,
+    "defensivo": 60,
     "construtor": 52,
-    "ofensivo": 39
+    "ofensivo": 38
   },
   "profile": "Híbrido",
   "profile_shares": {
@@ -35,7 +35,7 @@
   "tendencies": {
     "construcao": 96.0,
     "ofensividade": 100.0,
-    "def1v1": 25.0,
+    "def1v1": 24.0,
     "contencao": 3.0,
     "duelo_aereo": 13.0
   },
@@ -65,7 +65,7 @@
         "label": "Ações Defensivas e Recuperações",
         "kind": "metric_group",
         "grade": "C",
-        "percentile": 38.5,
+        "percentile": 38.7,
         "sub_metrics": [
           {
             "label": "Rebatidas",
@@ -84,7 +84,7 @@
           },
           {
             "label": "Recuperações",
-            "percentile": 57.3,
+            "percentile": 58.0,
             "display_value": "10,1"
           }
         ],
@@ -97,7 +97,7 @@
         "percentile": 63.4,
         "pair_badge": [
           100.0,
-          71.8,
+          70.2,
           63.4
         ],
         "sub_metrics": [
@@ -108,7 +108,7 @@
           },
           {
             "label": "Ações sem Bola/90",
-            "percentile": 71.8,
+            "percentile": 70.2,
             "display_value": "20,2"
           },
           {
@@ -494,7 +494,6 @@
       "ofensivo": 6.9
     }
   },
-  "transfermarkt": null,
   "heatmap": {
     "tournament_id": 703,
     "season_id": 87940,

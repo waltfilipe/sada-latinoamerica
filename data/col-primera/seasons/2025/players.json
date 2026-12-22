@@ -5247,13 +5247,16 @@
           "combativo": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "401722",
+        "profile_url": "https://www.transfermarkt.com.br/juan-ojeda/profil/spieler/401722"
+      },
       "sofascore_id": "822796",
       "sofascore_rating": {
         "avg": 6.76,
         "games": 9
       },
-      "athlete_id": "ath-010914",
+      "athlete_id": "ath-008942",
       "person_key": "ss:822796",
       "discipline": {
         "fouls_per90": 0.57,

@@ -221979,7 +221979,7 @@
         "avg": 6.57,
         "games": 23
       },
-      "athlete_id": "ath-010959",
+      "athlete_id": "ath-002074",
       "person_key": "ss:844223",
       "discipline": {
         "fouls_per90": 1.75,
@@ -221993,6 +221993,10 @@
           "yellow_per90": 0.31,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "497659",
+        "profile_url": "https://www.transfermarkt.com.br/joaquin-romo/profil/spieler/497659"
       }
     },
     {
@@ -232266,7 +232270,7 @@
         "avg": 6.73,
         "games": 20
       },
-      "athlete_id": "ath-009914",
+      "athlete_id": "ath-002190",
       "person_key": "ss:1106833",
       "discipline": {
         "fouls_per90": 0.73,
@@ -232280,6 +232284,11 @@
           "yellow_per90": 0.31,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "874341",
+        "profile_url": "https://www.transfermarkt.com.br/renato-cordero/profil/spieler/874341",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/874341-1674577802.jpg"
       }
     },
     {
@@ -319959,7 +319968,7 @@
         "avg": 6.38,
         "games": 4
       },
-      "athlete_id": "ath-010152",
+      "athlete_id": "ath-002108",
       "person_key": "ss:1384653",
       "discipline": {
         "fouls_per90": 5.13,
@@ -319973,6 +319982,11 @@
           "yellow_per90": 0.31,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "976038",
+        "profile_url": "https://www.transfermarkt.com.br/lucas-molina/profil/spieler/976038",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/976038-1772661659.JPG"
       }
     },
     {
@@ -321224,8 +321238,8 @@
           "boxtobox": 6.7
         }
       },
-      "athlete_id": "ath-012247",
-      "person_key": "tm:1377907",
+      "athlete_id": "ath-009388",
+      "person_key": "ss:1957936",
       "discipline": {
         "fouls_per90": 1.75,
         "fouls_total": 3,
@@ -321241,7 +321255,7 @@
       },
       "transfermarkt": {
         "id": "1377907",
-        "photo": null,
+        "photo": "/photos/1957936.webp",
         "market_value": "€ 25 mil",
         "market_value_eur": 25000,
         "contract_until": null,
@@ -327246,8 +327260,12 @@
         "avg": 6.4,
         "games": 2
       },
-      "athlete_id": "ath-010445",
-      "person_key": "ss:1906010"
+      "athlete_id": "ath-001988",
+      "person_key": "ss:1906010",
+      "transfermarkt": {
+        "id": "1129275",
+        "profile_url": "https://www.transfermarkt.com.br/fabian-pastenes/profil/spieler/1129275"
+      }
     },
     {
       "player_id": "chi-ascenso-m-ithal-deportes-temuco-452",

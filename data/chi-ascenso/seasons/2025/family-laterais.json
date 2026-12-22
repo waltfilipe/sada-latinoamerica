@@ -99037,7 +99037,7 @@
         "avg": 6.81,
         "games": 29
       },
-      "athlete_id": "ath-009839",
+      "athlete_id": "ath-001890",
       "person_key": "ss:1016769",
       "discipline": {
         "fouls_per90": 0.7,
@@ -99051,6 +99051,11 @@
           "yellow_per90": 0.28,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "747832",
+        "profile_url": "https://www.transfermarkt.com.br/cristopher-medina/profil/spieler/747832",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/747832-1651650079.jpg"
       }
     },
     {
@@ -281632,8 +281637,12 @@
         "avg": 7.0,
         "games": 1
       },
-      "athlete_id": "ath-010669",
-      "person_key": "ss:2232347"
+      "athlete_id": "ath-001948",
+      "person_key": "ss:2232347",
+      "transfermarkt": {
+        "id": "1450950",
+        "profile_url": "https://www.transfermarkt.com.br/diego-zamorano/profil/spieler/1450950"
+      }
     },
     {
       "player_id": "chi-ascenso-i-ayala-san-marcos-458",
