@@ -246486,7 +246486,7 @@
       "person_key": "ss:895805",
       "transfermarkt": {
         "id": "536653",
-        "photo": "/photos/895805.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/536653-1630738187.JPG",
         "market_value": "€ 10 mil",
         "market_value_eur": 10000,
         "contract_until": null,
@@ -420768,8 +420768,8 @@
         "point_count": 345,
         "image_url": null
       },
-      "athlete_id": "ath-012294",
-      "person_key": "tm:977342",
+      "athlete_id": "ath-006228",
+      "person_key": "ss:1901819",
       "discipline": {
         "fouls_per90": 2.74,
         "fouls_total": 20,
@@ -420785,7 +420785,7 @@
       },
       "transfermarkt": {
         "id": "977342",
-        "photo": "https://img.a.transfermarkt.technology/portrait/big/977342-1718908094.JPG",
+        "photo": "/photos/1901819.webp",
         "market_value": "€ 175 mil",
         "market_value_eur": 175000,
         "contract_until": "2026-12-31",
@@ -425047,6 +425047,11 @@
           "yellow_per90": 0.3,
           "red_per90": 0.03
         }
+      },
+      "transfermarkt": {
+        "id": "326200",
+        "profile_url": "https://www.transfermarkt.com.br/oscar-barreto/profil/spieler/326200",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/326200-1675706947.png"
       }
     },
     {
@@ -426807,6 +426812,11 @@
           "yellow_per90": 0.3,
           "red_per90": 0.03
         }
+      },
+      "transfermarkt": {
+        "id": "873528",
+        "profile_url": "https://www.transfermarkt.com.br/gian-cabezas/profil/spieler/873528",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/873528-1690513055.jpg"
       }
     },
     {
@@ -445654,7 +445664,7 @@
       "person_key": "ss:1197055",
       "transfermarkt": {
         "id": "331756",
-        "photo": "/photos/1197055.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/331756-1714416733.JPG",
         "market_value": "€ 250 mil",
         "market_value_eur": 250000,
         "contract_until": "2027-06-30",

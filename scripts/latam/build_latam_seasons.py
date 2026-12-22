@@ -49,11 +49,17 @@ FONTES: dict[str, list[str]] = {
     "par-segunda": ["pry-intermedia"],
     "ven-primera": ["ven-primera"],
     "bol-primera": ["bol-primera"],
+    "per-primera": ["per-primera"],
+}
+# anos em que o torneio do SofaScore era outro ou não tem estatística por jogador
+FONTES_ANO: dict[tuple[str, str], list[str]] = {
+    ("arg-primera", "2024"): ["arg-copa-liga", "arg-primera"],  # Copa de la Liga + Liga Profesional
+    ("par-primera", "2024"): ["pry-clausura"],  # Apertura 2024 sem defensivos no SofaScore
 }
 
 
 def stage(liga: str, ano: str) -> bool:
-    fontes = [COLETA / chave / ano for chave in FONTES[liga]]
+    fontes = [COLETA / chave / ano for chave in FONTES_ANO.get((liga, ano), FONTES[liga])]
     faltando = [f for f in fontes if not (f / "defensive.done.json").is_file()]
     if faltando:
         print(f"  {liga}: coleta incompleta em {', '.join(str(f) for f in faltando)}")

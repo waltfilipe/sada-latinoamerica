@@ -79621,7 +79621,7 @@
       "transfermarkt": {
         "id": "380141",
         "profile_url": "https://www.transfermarkt.com.br/kevin-ushina/profil/spieler/380141",
-        "photo": "/photos/975826.webp"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/380141-1739393631.png"
       },
       "discipline": {
         "fouls_per90": 0.68,
@@ -319457,6 +319457,11 @@
           "yellow_per90": 0.21,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "653434",
+        "profile_url": "https://www.transfermarkt.com.br/marcos-olmedo/profil/spieler/653434",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/653434-1756069586.jpg"
       }
     },
     {
@@ -340824,7 +340829,7 @@
       "person_key": "ss:1478297",
       "transfermarkt": {
         "id": "1036908",
-        "photo": "/photos/1478297.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1036908-1733171688.jpg",
         "market_value": "€ 100 mil",
         "market_value_eur": 100000,
         "contract_until": null,
@@ -344818,7 +344823,7 @@
       "transfermarkt": {
         "id": "1074487",
         "profile_url": "https://www.transfermarkt.com.br/rooney-troya/profil/spieler/1074487",
-        "photo": "/photos/1482436.jpg"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1074487-1721939536.jpg"
       },
       "discipline": {
         "fouls_per90": 0.87,
@@ -367415,7 +367420,11 @@
       },
       "sofascore_id": "1901680",
       "athlete_id": "ath-010432",
-      "person_key": "ss:1901680"
+      "person_key": "ss:1901680",
+      "transfermarkt": {
+        "id": "1291546",
+        "profile_url": "https://www.transfermarkt.com.br/johan-guerrero/profil/spieler/1291546"
+      }
     }
   ]
 }

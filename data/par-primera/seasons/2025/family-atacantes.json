@@ -130377,6 +130377,11 @@
           "yellow_per90": 0.18,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "99180",
+        "profile_url": "https://www.transfermarkt.com.br/federico-santander/profil/spieler/99180",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/99180-1719947803.png"
       }
     },
     {
@@ -170210,7 +170215,9 @@
       "athlete_id": "ath-009464",
       "person_key": "ss:1526705",
       "transfermarkt": {
-        "photo": "/photos/1526705.webp"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1131750-1728050770.png",
+        "id": "1131750",
+        "profile_url": "https://www.transfermarkt.com.br/felipe-pasadore/profil/spieler/1131750"
       },
       "discipline": {
         "fouls_per90": 3.86,
@@ -171066,7 +171073,7 @@
       "athlete_id": "ath-005642",
       "person_key": "ss:1007940",
       "transfermarkt": {
-        "photo": "/photos/1007940.png",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/803863-1733173473.jpg",
         "id": "803863",
         "profile_url": "https://www.transfermarkt.com.br/francisco-bareiro/profil/spieler/803863"
       },
@@ -176479,7 +176486,7 @@
         "avg": 6.7,
         "games": 3
       },
-      "athlete_id": "ath-011648",
+      "athlete_id": "ath-008534",
       "person_key": "ss:1835715",
       "discipline": {
         "fouls_per90": 1.03,
@@ -176493,6 +176500,10 @@
           "yellow_per90": 0.18,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "1255503",
+        "profile_url": "https://www.transfermarkt.com.br/alfredo-martinez/profil/spieler/1255503"
       }
     },
     {
@@ -178202,7 +178213,9 @@
       "athlete_id": "ath-003717",
       "person_key": "ss:1048341",
       "transfermarkt": {
-        "photo": "/photos/1048341.webp"
+        "photo": "/photos/1048341.webp",
+        "id": "799952",
+        "profile_url": "https://www.transfermarkt.com.br/bruno-barja/profil/spieler/799952"
       },
       "discipline": {
         "fouls_per90": 1.57,
@@ -178849,6 +178862,10 @@
           "yellow_per90": 0.18,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "1150233",
+        "profile_url": "https://www.transfermarkt.com.br/ariel-avalos/profil/spieler/1150233"
       }
     },
     {
@@ -186291,8 +186308,12 @@
         "avg": 6.7,
         "games": 2
       },
-      "athlete_id": "ath-012176",
-      "person_key": "ss:966861"
+      "athlete_id": "ath-009360",
+      "person_key": "ss:966861",
+      "transfermarkt": {
+        "id": "992045",
+        "profile_url": "https://www.transfermarkt.com.br/jose-recalde/profil/spieler/992045"
+      }
     }
   ]
 }

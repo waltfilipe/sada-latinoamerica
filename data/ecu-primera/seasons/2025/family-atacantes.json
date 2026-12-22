@@ -19160,7 +19160,7 @@
       "person_key": "ss:2024892",
       "transfermarkt": {
         "id": "732443",
-        "photo": "/photos/2024892.webp",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/732443-1739394247.png",
         "market_value": "€ 600 mil",
         "market_value_eur": 600000,
         "contract_until": null,
@@ -112642,7 +112642,7 @@
       "person_key": "ss:929699",
       "transfermarkt": {
         "id": "96204",
-        "photo": "/photos/929699.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/96204-1781803050.jpg",
         "market_value": "€ 125 mil",
         "market_value_eur": 125000,
         "contract_until": "2026-12-31",
@@ -123906,7 +123906,7 @@
       "transfermarkt": {
         "id": "212300",
         "profile_url": "https://www.transfermarkt.com.br/jose-lugo/profil/spieler/212300",
-        "photo": "/photos/1011440.webp"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/212300-1739393494.png"
       },
       "discipline": {
         "fouls_per90": 0.86,
@@ -156513,6 +156513,11 @@
           "yellow_per90": 0.17,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "412899",
+        "profile_url": "https://www.transfermarkt.com.br/renny-boboy/profil/spieler/412899",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/412899-1733757664.jpg"
       }
     },
     {
@@ -188573,7 +188578,7 @@
       "transfermarkt": {
         "id": "319911",
         "profile_url": "https://www.transfermarkt.com.br/bryan-angulo/profil/spieler/319911",
-        "photo": "/photos/588584.png"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/319911-1772199314.jpg"
       },
       "discipline": {
         "fouls_per90": 1.8,
@@ -193031,7 +193036,9 @@
       "athlete_id": "ath-003810",
       "person_key": "ss:1108718",
       "transfermarkt": {
-        "photo": "/photos/1108718.webp"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/634023-1712733778.png",
+        "id": "634023",
+        "profile_url": "https://www.transfermarkt.com.br/luifer-hernandez/profil/spieler/634023"
       },
       "discipline": {
         "fouls_per90": 1.78,
@@ -194900,7 +194907,7 @@
       "transfermarkt": {
         "id": "1244604",
         "profile_url": "https://www.transfermarkt.com.br/saenddy-yanez/profil/spieler/1244604",
-        "photo": "/photos/2179456.png"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1244604-1721938336.jpg"
       },
       "discipline": {
         "fouls_per90": 2.09,

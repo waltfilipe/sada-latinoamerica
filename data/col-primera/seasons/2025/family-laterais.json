@@ -135713,7 +135713,7 @@
       "transfermarkt": {
         "id": "1186148",
         "profile_url": "https://www.transfermarkt.com.br/javier-mena/profil/spieler/1186148",
-        "photo": "/photos/1804956.webp"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1186148-1788728539.JPG"
       },
       "discipline": {
         "fouls_per90": 1.26,
@@ -327011,7 +327011,9 @@
       "athlete_id": "ath-005414",
       "person_key": "ss:974032",
       "transfermarkt": {
-        "photo": "/photos/974032.jpg"
+        "photo": "/photos/974032.jpg",
+        "id": "638279",
+        "profile_url": "https://www.transfermarkt.com.br/diego-ruiz/profil/spieler/638279"
       },
       "discipline": {
         "fouls_per90": 0.82,
@@ -366757,6 +366759,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "569351",
+        "profile_url": "https://www.transfermarkt.com.br/jonathan-herrera/profil/spieler/569351",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/569351-1758993911.jpg"
       }
     },
     {
@@ -380800,7 +380807,7 @@
         "games": 7
       },
       "athlete_id": "ath-004230",
-      "person_key": "ss:1133380",
+      "person_key": "ss:1562436",
       "discipline": {
         "fouls_per90": 1.37,
         "fouls_total": 9,
@@ -408259,7 +408266,7 @@
         "games": 4
       },
       "athlete_id": "ath-004220",
-      "person_key": "ss:1542092",
+      "person_key": "ss:1901822",
       "transfermarkt": {
         "id": "1182704",
         "profile_url": "https://www.transfermarkt.com.br/brayan-correa/profil/spieler/1182704",

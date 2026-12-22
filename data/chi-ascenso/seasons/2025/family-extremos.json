@@ -219827,7 +219827,9 @@
       "athlete_id": "ath-009369",
       "person_key": "ss:1125882",
       "transfermarkt": {
-        "photo": "/photos/1125882.webp"
+        "photo": "/photos/1125882.webp",
+        "id": "843307",
+        "profile_url": "https://www.transfermarkt.com.br/harol-salgado/profil/spieler/843307"
       },
       "discipline": {
         "fouls_per90": 1.45,
@@ -236300,6 +236302,11 @@
           "yellow_per90": 0.26,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "195740",
+        "profile_url": "https://www.transfermarkt.com.br/gaston-lezcano/profil/spieler/195740",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/195740-1712166770.jpg"
       }
     },
     {
@@ -271446,7 +271453,9 @@
       "athlete_id": "ath-009495",
       "person_key": "ss:875140",
       "transfermarkt": {
-        "photo": "/photos/875140.webp"
+        "photo": "/photos/875140.webp",
+        "id": "528270",
+        "profile_url": "https://www.transfermarkt.com.br/agustin-verdugo/profil/spieler/528270"
       },
       "discipline": {
         "fouls_per90": 1.43,
@@ -294121,6 +294130,10 @@
           "yellow_per90": 0.26,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "1173785",
+        "profile_url": "https://www.transfermarkt.com.br/vicente-aros/profil/spieler/1173785"
       }
     },
     {
@@ -301946,7 +301959,11 @@
         "games": 1
       },
       "athlete_id": "ath-010175",
-      "person_key": "ss:1416967"
+      "person_key": "ss:1416967",
+      "transfermarkt": {
+        "id": "1115736",
+        "profile_url": "https://www.transfermarkt.com.br/lucas-massaccesi/profil/spieler/1115736"
+      }
     },
     {
       "player_id": "chi-ascenso-b-benavides-rosales-san-marcos-468",

@@ -135349,7 +135349,7 @@
       "person_key": "ss:832001",
       "transfermarkt": {
         "id": "208714",
-        "photo": "/photos/832001.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/208714-1652212747.jpg",
         "market_value": "€ 50 mil",
         "market_value_eur": 50000,
         "contract_until": null,
@@ -144283,7 +144283,9 @@
       "athlete_id": "ath-004769",
       "person_key": "ss:2453296",
       "transfermarkt": {
-        "photo": "/photos/2453296.jpg"
+        "photo": "/photos/2453296.jpg",
+        "id": "1116430",
+        "profile_url": "https://www.transfermarkt.com.br/brayan-castro/profil/spieler/1116430"
       },
       "discipline": {
         "fouls_per90": 0.9,
@@ -279111,7 +279113,7 @@
         "image_url": null
       },
       "athlete_id": "ath-010612",
-      "person_key": "ss:2170372",
+      "person_key": "ss:1839556",
       "discipline": {
         "fouls_per90": 1.01,
         "fouls_total": 10,
@@ -332831,6 +332833,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "650831",
+        "profile_url": "https://www.transfermarkt.com.br/robert-lara/profil/spieler/650831",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/650831-1692125868.JPG"
       }
     },
     {

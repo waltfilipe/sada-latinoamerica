@@ -91737,7 +91737,7 @@
           "red_per90": 0.01
         }
       },
-      "athlete_id": "ath-009496",
+      "athlete_id": "ath-009093",
       "person_key": "ss:885564",
       "sofascore_id": "885564",
       "sofascore_rating": {
@@ -95726,7 +95726,10 @@
           "boxtobox": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1318011",
+        "profile_url": "https://www.transfermarkt.com.br/matias-riveros/profil/spieler/1318011"
+      },
       "athlete_id": "ath-012315",
       "person_key": "ss:1937660",
       "sofascore_id": "1937660",
@@ -123357,7 +123360,11 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1226663",
+        "profile_url": "https://www.transfermarkt.com.br/anderson-leguizamon/profil/spieler/1226663",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1226663-1715523851.jpg"
+      },
       "discipline": {
         "fouls_per90": 1.37,
         "fouls_total": 9,
@@ -123371,7 +123378,7 @@
           "red_per90": 0.01
         }
       },
-      "athlete_id": "ath-011627",
+      "athlete_id": "ath-008513",
       "person_key": "ss:1645906",
       "sofascore_id": "1645906",
       "sofascore_rating": {
@@ -130080,7 +130087,11 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1105905",
+        "profile_url": "https://www.transfermarkt.com.br/sebastian-ruiz-diaz/profil/spieler/1105905",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1105905-1715963749.jpg"
+      },
       "discipline": {
         "fouls_per90": 1.57,
         "fouls_total": 4,
@@ -130094,7 +130105,7 @@
           "red_per90": 0.01
         }
       },
-      "athlete_id": "ath-012301",
+      "athlete_id": "ath-008424",
       "person_key": "ss:1468300",
       "sofascore_id": "1468300",
       "sofascore_rating": {
@@ -130456,7 +130467,10 @@
           "ruptura": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "585163",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-fernandez/profil/spieler/585163"
+      },
       "discipline": {
         "fouls_per90": 1.26,
         "fouls_total": 3,
@@ -165048,7 +165062,10 @@
           "movel": 6.2
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1150233",
+        "profile_url": "https://www.transfermarkt.com.br/ariel-avalos/profil/spieler/1150233"
+      },
       "discipline": {
         "fouls_per90": 2.83,
         "fouls_total": 5,

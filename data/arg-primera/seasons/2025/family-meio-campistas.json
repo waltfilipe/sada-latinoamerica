@@ -138837,20 +138837,19 @@
       "athlete_id": "ath-001285",
       "person_key": "ss:796958",
       "transfermarkt": {
-        "id": "395216",
+        "id": "376710",
         "photo": "/photos/796958.webp",
-        "market_value": "€ 200 mil",
-        "market_value_eur": 200000,
-        "contract_until": "2026-12-31",
-        "contract_remaining": "17 dia(s)",
+        "market_value": "€ 400 mil",
+        "market_value_eur": 400000,
+        "contract_until": "2028-06-30",
+        "contract_remaining": "1 ano e 6 meses",
         "on_loan_from": null,
-        "club": "CA Unión (Santa Fé)",
-        "profile_url": "https://www.transfermarkt.com.br/bruno-pitton/profil/spieler/395216",
-        "foot": "Canhoto",
-        "height": 179,
-        "matched_name": "Bruno Pittón",
-        "match_score": 77.5,
-        "match_source": "athlete-id"
+        "club": "CD Tenerife",
+        "profile_url": "https://www.transfermarkt.com.br/mauro-pitton/profil/spieler/376710",
+        "foot": "Destro",
+        "height": 181,
+        "matched_name": "Mauro Pittón",
+        "match_source": "latam-squad"
       },
       "discipline": {
         "fouls_per90": 0.95,
@@ -649208,7 +649207,9 @@
       "athlete_id": "ath-000402",
       "person_key": "ss:1201515",
       "transfermarkt": {
-        "photo": "/photos/1201515.webp"
+        "photo": "/photos/1201515.webp",
+        "id": "1015246",
+        "profile_url": "https://www.transfermarkt.com.br/baltasar-rodriguez/profil/spieler/1015246"
       },
       "discipline": {
         "fouls_per90": 5.05,
@@ -653373,8 +653374,8 @@
         "avg": 7.1,
         "games": 2
       },
-      "athlete_id": "ath-011439",
-      "person_key": "ss:1134165",
+      "athlete_id": "ath-000192",
+      "person_key": "ss:1096727",
       "discipline": {
         "fouls_per90": 1.11,
         "fouls_total": 1,
@@ -653387,6 +653388,11 @@
           "yellow_per90": 0.28,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "849631",
+        "profile_url": "https://www.transfermarkt.com.br/gaston-moreyra/profil/spieler/849631",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/849631-1739448637.JPG"
       }
     },
     {

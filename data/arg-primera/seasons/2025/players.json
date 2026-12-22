@@ -3078,7 +3078,11 @@
           "combativo": 7.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "663491",
+        "profile_url": "https://www.transfermarkt.com.br/facundo-rodriguez/profil/spieler/663491",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/663491-1739826579.jpg"
+      },
       "sofascore_id": "980485",
       "sofascore_rating": {
         "avg": 6.76,
@@ -9736,7 +9740,11 @@
           "combativo": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "439088",
+        "profile_url": "https://www.transfermarkt.com.br/yeison-murillo/profil/spieler/439088",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/439088-1771010498.JPG"
+      },
       "sofascore_id": "896740",
       "sofascore_rating": {
         "avg": 6.2,
@@ -12938,7 +12946,11 @@
           "ofensivo": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1241022",
+        "profile_url": "https://www.transfermarkt.com.br/roman-gomez/profil/spieler/1241022",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1241022-1739826938.jpg"
+      },
       "sofascore_id": "1807816",
       "birth_date": "2004-07-14",
       "full_name": "Román Gómez",
@@ -18310,7 +18322,11 @@
           "ofensivo": 6.7
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "756494",
+        "profile_url": "https://www.transfermarkt.com.br/juan-caceres/profil/spieler/756494",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/756494-1740027162.png"
+      },
       "sofascore_id": "989801",
       "sofascore_rating": {
         "avg": 7.33,
@@ -21122,20 +21138,19 @@
         }
       },
       "transfermarkt": {
-        "id": "395216",
+        "id": "376710",
         "photo": "/photos/796958.webp",
-        "market_value": "€ 200 mil",
-        "market_value_eur": 200000,
-        "contract_until": "2026-12-31",
-        "contract_remaining": "17 dia(s)",
+        "market_value": "€ 400 mil",
+        "market_value_eur": 400000,
+        "contract_until": "2028-06-30",
+        "contract_remaining": "1 ano e 6 meses",
         "on_loan_from": null,
-        "club": "CA Unión (Santa Fé)",
-        "profile_url": "https://www.transfermarkt.com.br/bruno-pitton/profil/spieler/395216",
-        "foot": "Canhoto",
-        "height": 179,
-        "matched_name": "Bruno Pittón",
-        "match_score": 77.5,
-        "match_source": "athlete-id"
+        "club": "CD Tenerife",
+        "profile_url": "https://www.transfermarkt.com.br/mauro-pitton/profil/spieler/376710",
+        "foot": "Destro",
+        "height": 181,
+        "matched_name": "Mauro Pittón",
+        "match_source": "latam-squad"
       },
       "sofascore_id": "796958",
       "sofascore_rating": {
@@ -31124,7 +31139,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/1201515.webp"
+        "photo": "/photos/1201515.webp",
+        "id": "1015246",
+        "profile_url": "https://www.transfermarkt.com.br/baltasar-rodriguez/profil/spieler/1015246"
       },
       "sofascore_id": "1201515",
       "sofascore_rating": {
@@ -31507,14 +31524,18 @@
           "boxtobox": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "849631",
+        "profile_url": "https://www.transfermarkt.com.br/gaston-moreyra/profil/spieler/849631",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/849631-1739448637.JPG"
+      },
       "sofascore_id": "1134165",
       "sofascore_rating": {
         "avg": 7.1,
         "games": 2
       },
-      "athlete_id": "ath-011439",
-      "person_key": "ss:1134165",
+      "athlete_id": "ath-000192",
+      "person_key": "ss:1096727",
       "discipline": {
         "fouls_per90": 1.11,
         "fouls_total": 1,
@@ -32984,7 +33005,11 @@
           "ruptura": 7.6
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "755457",
+        "profile_url": "https://www.transfermarkt.com.br/tiago-palacios/profil/spieler/755457",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/755457-1739827666.jpg"
+      },
       "sofascore_id": "1018468",
       "sofascore_rating": {
         "avg": 6.91,
@@ -33290,7 +33315,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/1003010.webp"
+        "photo": "/photos/1003010.webp",
+        "id": "661133",
+        "profile_url": "https://www.transfermarkt.com.br/cristian-medina/profil/spieler/661133"
       },
       "sofascore_id": "1003010",
       "birth_date": "2002-05-30",
@@ -40032,7 +40059,11 @@
           "ruptura": 6.1
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1228194",
+        "profile_url": "https://www.transfermarkt.com.br/alvaro-montoro/profil/spieler/1228194",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1228194-1720648057.jpg"
+      },
       "sofascore_id": "1650770",
       "birth_date": "2007-04-16",
       "full_name": "Álvaro Montoro",
@@ -45969,7 +46000,11 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1291701",
+        "profile_url": "https://www.transfermarkt.com.br/joaquin-ruiz/profil/spieler/1291701",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1291701-1739900210.jpg"
+      },
       "athlete_id": "ath-012316",
       "person_key": "ss:1948556",
       "sofascore_id": "1948556",
@@ -46401,7 +46436,11 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "756991",
+        "profile_url": "https://www.transfermarkt.com.br/pablo-solari/profil/spieler/756991",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/756991-1789563775.png"
+      },
       "sofascore_id": "1018450",
       "sofascore_rating": {
         "avg": 6.6,
@@ -51483,7 +51522,7 @@
       "transfermarkt": {
         "id": "518354",
         "profile_url": "https://www.transfermarkt.com.br/alfio-oviedo/profil/spieler/518354",
-        "photo": "/photos/887430.png"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/518354-1576676638.jpg"
       },
       "sofascore_id": "887430",
       "sofascore_rating": {
@@ -54120,7 +54159,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/42454.webp"
+        "photo": "/photos/42454.webp",
+        "id": "55167",
+        "profile_url": "https://www.transfermarkt.com.br/damian-diaz/profil/spieler/55167"
       },
       "sofascore_id": "42454",
       "sofascore_rating": {
@@ -54307,7 +54348,11 @@
           "movel": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "464349",
+        "profile_url": "https://www.transfermarkt.com.br/gonzalo-bravo/profil/spieler/464349",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/464349-1720211501.JPG"
+      },
       "sofascore_id": "850924",
       "sofascore_rating": {
         "avg": 6.62,
@@ -55979,7 +56024,11 @@
           "movel": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "856530",
+        "profile_url": "https://www.transfermarkt.com.br/mateo-pellegrino/profil/spieler/856530",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/856530-1751532694.jpg"
+      },
       "sofascore_id": "1099296",
       "sofascore_rating": {
         "avg": 6.3,

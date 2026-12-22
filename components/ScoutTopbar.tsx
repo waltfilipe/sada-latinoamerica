@@ -62,7 +62,8 @@ export function ScoutTopbar({ active, subnav, hubMode = false }: Props) {
   function switchHref(target: LeagueInfo) {
     const rest = pathname.replace(/^\/[^/]+/, "") || "/";
     const base = leaguePath(target.id, rest);
-    return hasSeasonArchive(target.id) ? withSeasonQuery(base, league?.season ?? "2026") : base;
+    const season = league?.season ?? "2026";
+    return hasSeasonArchive(target.id, season) ? withSeasonQuery(base, season) : base;
   }
 
   function navHref(item: { key: string; path: string; global: boolean; anywhere?: boolean }) {
@@ -113,7 +114,7 @@ export function ScoutTopbar({ active, subnav, hubMode = false }: Props) {
     ? LEAGUES.filter(
         (item) =>
           item.id !== league.leagueId &&
-          (league.isCurrentSeason || hasSeasonArchive(item.id)),
+          (league.isCurrentSeason || hasSeasonArchive(item.id, league.season)),
       )
     : [];
 

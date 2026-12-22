@@ -41223,7 +41223,7 @@
         "image_url": null
       },
       "athlete_id": "ath-012269",
-      "person_key": "tm:570420",
+      "person_key": "ss:1880081",
       "discipline": {
         "fouls_per90": 0.67,
         "fouls_total": 20,
@@ -124823,7 +124823,9 @@
       "athlete_id": "ath-009367",
       "person_key": "ss:1106822",
       "transfermarkt": {
-        "photo": "/photos/1106822.webp"
+        "photo": "/photos/1106822.webp",
+        "id": "662750",
+        "profile_url": "https://www.transfermarkt.com.br/bastian-ubal/profil/spieler/662750"
       },
       "discipline": {
         "fouls_per90": 1.19,
@@ -248236,6 +248238,10 @@
           "yellow_per90": 0.27,
           "red_per90": 0.05
         }
+      },
+      "transfermarkt": {
+        "id": "189743",
+        "profile_url": "https://www.transfermarkt.com.br/gonzalo-lauler/profil/spieler/189743"
       }
     },
     {

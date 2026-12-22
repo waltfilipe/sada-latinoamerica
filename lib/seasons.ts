@@ -1,28 +1,34 @@
 import type { LeagueId } from "@/lib/leagues";
 
 /** Temporadas com dados no site (ano-calendário, como as ligas sul-americanas). */
-export const SITE_SEASONS = ["2026", "2025"] as const;
+export const SITE_SEASONS = ["2026", "2025", "2024"] as const;
 export type SiteSeason = (typeof SITE_SEASONS)[number];
 
 export const CURRENT_SEASON: SiteSeason = "2026";
 
-/** Ligas com snapshots publicados em data/{league}/seasons/{ano}. */
-const ARCHIVE_LEAGUES: ReadonlySet<LeagueId> = new Set<LeagueId>([
-  "arg-primera",
-  "arg-nacional",
-  "col-primera",
-  "col-segunda",
-  "uru-primera",
-  "ecu-primera",
-  "ecu-segunda",
-  "chi-primera",
-  "chi-ascenso",
-  "par-primera",
-  "par-segunda",
-]);
+/** Temporadas arquivadas de cada liga (snapshots em data/{league}/seasons/{ano}). */
+const ARCHIVE_SEASONS: Partial<Record<LeagueId, readonly SiteSeason[]>> = {
+  "arg-primera": ["2025", "2024"],
+  "arg-nacional": ["2025", "2024"],
+  "col-primera": ["2025", "2024"],
+  "col-segunda": ["2025", "2024"],
+  "uru-primera": ["2025", "2024"],
+  "ecu-primera": ["2025", "2024"],
+  "ecu-segunda": ["2025", "2024"],
+  "chi-primera": ["2025", "2024"],
+  "chi-ascenso": ["2025", "2024"],
+  "par-primera": ["2025", "2024"],
+  "par-segunda": ["2025", "2024"],
+  "per-primera": ["2024"],
+  "ven-primera": ["2024"],
+  "bol-primera": ["2024"],
+};
 
-export function hasSeasonArchive(league: LeagueId): boolean {
-  return ARCHIVE_LEAGUES.has(league);
+/** Com `season`: a liga tem aquele ano (a corrente sempre vale). Sem: tem algum arquivo. */
+export function hasSeasonArchive(league: LeagueId, season?: string): boolean {
+  const years = ARCHIVE_SEASONS[league];
+  if (season === undefined) return Boolean(years?.length);
+  return season === CURRENT_SEASON || Boolean((years as readonly string[] | undefined)?.includes(season));
 }
 
 export function parseSeasonParam(value: string | null | undefined): SiteSeason {

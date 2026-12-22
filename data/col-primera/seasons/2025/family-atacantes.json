@@ -123307,7 +123307,7 @@
       "transfermarkt": {
         "id": "76924",
         "profile_url": "https://www.transfermarkt.com.br/felipe-pardo/profil/spieler/76924",
-        "photo": "/photos/107603.jpg"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/76924-1580382409.jpg"
       },
       "discipline": {
         "fouls_per90": 1.17,
@@ -125324,6 +125324,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "580461",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-viveros/profil/spieler/580461",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/580461-1730059272.jpg"
       }
     },
     {
@@ -158606,7 +158611,9 @@
       "athlete_id": "ath-005418",
       "person_key": "ss:974049",
       "transfermarkt": {
-        "photo": "/photos/974049.jpg"
+        "photo": "/photos/974049.jpg",
+        "id": "638275",
+        "profile_url": "https://www.transfermarkt.com.br/ruyery-blanco/profil/spieler/638275"
       },
       "discipline": {
         "fouls_per90": 2.52,
@@ -164777,7 +164784,9 @@
       "athlete_id": "ath-004889",
       "person_key": "ss:25682",
       "transfermarkt": {
-        "photo": "/photos/25682.jpg"
+        "photo": "/photos/25682.jpg",
+        "id": "39152",
+        "profile_url": "https://www.transfermarkt.com.br/radamel-falcao/profil/spieler/39152"
       },
       "discipline": {
         "fouls_per90": 1.11,
@@ -178275,6 +178284,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "934680",
+        "profile_url": "https://www.transfermarkt.com.br/marcus-vinicius/profil/spieler/934680",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/934680-1698682832.jpg"
       }
     },
     {
@@ -179953,8 +179967,8 @@
           "movel": 6.4
         }
       },
-      "athlete_id": "ath-012233",
-      "person_key": "tm:1106878",
+      "athlete_id": "ath-004157",
+      "person_key": "ss:1478323",
       "discipline": {
         "fouls_per90": 0.61,
         "fouls_total": 4,
@@ -179970,7 +179984,7 @@
       },
       "transfermarkt": {
         "id": "1106878",
-        "photo": "https://img.a.transfermarkt.technology/portrait/big/1106878-1704392289.jpg",
+        "photo": "/photos/1478323.webp",
         "market_value": "€ 1 mi",
         "market_value_eur": 1000000,
         "contract_until": null,
@@ -181320,6 +181334,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "907786",
+        "profile_url": "https://www.transfermarkt.com.br/gianfranco-pena/profil/spieler/907786",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/907786-1661134683.JPG"
       }
     },
     {
@@ -190775,6 +190794,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "154698",
+        "profile_url": "https://www.transfermarkt.com.br/cristian-martinez/profil/spieler/154698",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/154698-1725384546.jpg"
       }
     },
     {
@@ -196354,6 +196378,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "907567",
+        "profile_url": "https://www.transfermarkt.com.br/juan-cantillo/profil/spieler/907567",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/907567-1759503915.jpeg"
       }
     },
     {
@@ -200944,6 +200973,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "203544",
+        "profile_url": "https://www.transfermarkt.com.br/gustavo-ramirez/profil/spieler/203544",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/203544-1722699114.jpg"
       }
     },
     {
@@ -202958,6 +202992,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "968286",
+        "profile_url": "https://www.transfermarkt.com.br/sebastian-colon/profil/spieler/968286",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/968286-1684869237.JPG"
       }
     },
     {
@@ -213340,6 +213379,11 @@
           "yellow_per90": 0.22,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "74667",
+        "profile_url": "https://www.transfermarkt.com.br/dorlan-pabon/profil/spieler/74667",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/74667-1717729153.JPG"
       }
     },
     {
@@ -214914,7 +214958,7 @@
         "games": 7
       },
       "athlete_id": "ath-010171",
-      "person_key": "ss:1411619",
+      "person_key": "ss:1902415",
       "discipline": {
         "fouls_per90": 1.23,
         "fouls_total": 3,
@@ -225982,7 +226026,11 @@
         "games": 1
       },
       "athlete_id": "ath-010370",
-      "person_key": "ss:1806245"
+      "person_key": "ss:1806245",
+      "transfermarkt": {
+        "id": "1241104",
+        "profile_url": "https://www.transfermarkt.com.br/alejandro-chalarca/profil/spieler/1241104"
+      }
     },
     {
       "player_id": "col-primera-l-naravaez-hernandez-uni-n-magdalena-768",

@@ -60317,7 +60317,7 @@
       "person_key": "ss:922739",
       "transfermarkt": {
         "id": "242998",
-        "photo": "/photos/922739.webp",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/242998-1741206813.png",
         "market_value": "€ 200 mil",
         "market_value_eur": 200000,
         "contract_until": "2026-12-31",
@@ -171395,7 +171395,9 @@
       "athlete_id": "ath-005910",
       "person_key": "ss:1190245",
       "transfermarkt": {
-        "photo": "/photos/1190245.png"
+        "photo": "/photos/1190245.png",
+        "id": "981484",
+        "profile_url": "https://www.transfermarkt.com.br/daniel-de-la-cruz/profil/spieler/981484"
       },
       "discipline": {
         "fouls_per90": 0.98,
@@ -215682,7 +215684,7 @@
       "transfermarkt": {
         "id": "1247694",
         "profile_url": "https://www.transfermarkt.com.br/eric-valencia/profil/spieler/1247694",
-        "photo": "/photos/2040156.webp"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1247694-1741624782.png"
       },
       "discipline": {
         "fouls_per90": 0.0,
@@ -236226,6 +236228,11 @@
           "yellow_per90": 0.13,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "193937",
+        "profile_url": "https://www.transfermarkt.com.br/mario-pineida/profil/spieler/193937",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/193937-1766014529.jpg"
       }
     },
     {
@@ -262563,6 +262570,10 @@
           "yellow_per90": 0.13,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "1292314",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-mina/profil/spieler/1292314"
       }
     },
     {
@@ -264629,8 +264640,8 @@
           "ofensivo": 6.5
         }
       },
-      "athlete_id": "ath-012296",
-      "person_key": "tm:981484",
+      "athlete_id": "ath-005910",
+      "person_key": "ss:1190245",
       "discipline": {
         "fouls_per90": 0.0,
         "fouls_total": 0,
@@ -264646,7 +264657,7 @@
       },
       "transfermarkt": {
         "id": "981484",
-        "photo": "https://img.a.transfermarkt.technology/portrait/big/981484-1755013292.png",
+        "photo": "/photos/1190245.png",
         "market_value": "€ 500 mil",
         "market_value_eur": 500000,
         "contract_until": "2027-06-30",
@@ -268219,6 +268230,11 @@
           "yellow_per90": 0.13,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "542085",
+        "profile_url": "https://www.transfermarkt.com.br/pedro-perlaza/profil/spieler/542085",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/542085-1717334472.jpg"
       }
     },
     {

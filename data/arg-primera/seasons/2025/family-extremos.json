@@ -37754,6 +37754,11 @@
           "yellow_per90": 0.19,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "755457",
+        "profile_url": "https://www.transfermarkt.com.br/tiago-palacios/profil/spieler/755457",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/755457-1739827666.jpg"
       }
     },
     {
@@ -68892,7 +68897,9 @@
       "athlete_id": "ath-000026",
       "person_key": "ss:1003010",
       "transfermarkt": {
-        "photo": "/photos/1003010.webp"
+        "photo": "/photos/1003010.webp",
+        "id": "661133",
+        "profile_url": "https://www.transfermarkt.com.br/cristian-medina/profil/spieler/661133"
       },
       "discipline": {
         "fouls_per90": 1.36,
@@ -454254,6 +454261,11 @@
           "yellow_per90": 0.19,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "1228194",
+        "profile_url": "https://www.transfermarkt.com.br/alvaro-montoro/profil/spieler/1228194",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1228194-1720648057.jpg"
       }
     },
     {
@@ -572582,6 +572594,11 @@
       "sofascore_rating": {
         "avg": 7.1,
         "games": 1
+      },
+      "transfermarkt": {
+        "id": "1291701",
+        "profile_url": "https://www.transfermarkt.com.br/joaquin-ruiz/profil/spieler/1291701",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1291701-1739900210.jpg"
       }
     },
     {
@@ -576841,7 +576858,12 @@
         "games": 1
       },
       "athlete_id": "ath-011361",
-      "person_key": "ss:1018450"
+      "person_key": "ss:1018450",
+      "transfermarkt": {
+        "id": "756991",
+        "profile_url": "https://www.transfermarkt.com.br/pablo-solari/profil/spieler/756991",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/756991-1789563775.png"
+      }
     }
   ]
 }

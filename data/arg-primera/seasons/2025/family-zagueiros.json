@@ -320973,6 +320973,11 @@
           "yellow_per90": 0.23,
           "red_per90": 0.02
         }
+      },
+      "transfermarkt": {
+        "id": "663491",
+        "profile_url": "https://www.transfermarkt.com.br/facundo-rodriguez/profil/spieler/663491",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/663491-1739826579.jpg"
       }
     },
     {
@@ -577333,7 +577338,12 @@
         "games": 1
       },
       "athlete_id": "ath-012125",
-      "person_key": "ss:896740"
+      "person_key": "ss:896740",
+      "transfermarkt": {
+        "id": "439088",
+        "profile_url": "https://www.transfermarkt.com.br/yeison-murillo/profil/spieler/439088",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/439088-1771010498.JPG"
+      }
     }
   ]
 }

@@ -277331,7 +277331,7 @@
       "transfermarkt": {
         "id": "518354",
         "profile_url": "https://www.transfermarkt.com.br/alfio-oviedo/profil/spieler/518354",
-        "photo": "/photos/887430.png"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/518354-1576676638.jpg"
       },
       "discipline": {
         "fouls_per90": 1.94,
@@ -330445,7 +330445,9 @@
       "athlete_id": "ath-006694",
       "person_key": "ss:42454",
       "transfermarkt": {
-        "photo": "/photos/42454.webp"
+        "photo": "/photos/42454.webp",
+        "id": "55167",
+        "profile_url": "https://www.transfermarkt.com.br/damian-diaz/profil/spieler/55167"
       },
       "discipline": {
         "fouls_per90": 0.44,
@@ -332729,6 +332731,11 @@
           "yellow_per90": 0.23,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "464349",
+        "profile_url": "https://www.transfermarkt.com.br/gonzalo-bravo/profil/spieler/464349",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/464349-1720211501.JPG"
       }
     },
     {
@@ -348830,7 +348837,12 @@
         "games": 1
       },
       "athlete_id": "ath-011408",
-      "person_key": "ss:1099296"
+      "person_key": "ss:1099296",
+      "transfermarkt": {
+        "id": "856530",
+        "profile_url": "https://www.transfermarkt.com.br/mateo-pellegrino/profil/spieler/856530",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/856530-1751532694.jpg"
+      }
     },
     {
       "player_id": "arg-primera-m-juambeltz-independiente-rivadavia-971",

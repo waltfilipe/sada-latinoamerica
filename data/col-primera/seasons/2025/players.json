@@ -1713,7 +1713,11 @@
           "combativo": 6.2
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1102540",
+        "profile_url": "https://www.transfermarkt.com.br/andres-alarcon/profil/spieler/1102540",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1102540-1774189902.png"
+      },
       "sofascore_id": "1179168",
       "sofascore_rating": {
         "avg": 7.01,
@@ -3040,7 +3044,7 @@
       },
       "transfermarkt": {
         "id": "814755",
-        "photo": "/photos/1066910.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/814755-1756051678.JPG",
         "market_value": "€ 200 mil",
         "market_value_eur": 200000,
         "contract_until": null,
@@ -3232,7 +3236,11 @@
           "combativo": 7.7
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "989929",
+        "profile_url": "https://www.transfermarkt.com.br/brayan-medina/profil/spieler/989929",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/989929-1785256505.jpg"
+      },
       "sofascore_id": "1187281",
       "sofascore_rating": {
         "avg": 7.09,
@@ -3554,7 +3562,7 @@
       "transfermarkt": {
         "id": "77306",
         "profile_url": "https://www.transfermarkt.com.br/carlos-ramirez/profil/spieler/77306",
-        "photo": "/photos/1130277.jpg"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/77306-1721172205.jpg"
       },
       "sofascore_id": "1130277",
       "sofascore_rating": {
@@ -4375,7 +4383,11 @@
           "combativo": 5.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "742326",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-riascos/profil/spieler/742326",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/742326-1637939654.JPG"
+      },
       "sofascore_id": "986979",
       "sofascore_rating": {
         "avg": 6.69,
@@ -4901,7 +4913,10 @@
           "combativo": 6.1
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "447702",
+        "profile_url": "https://www.transfermarkt.com.br/cristian-valencia/profil/spieler/447702"
+      },
       "sofascore_id": "842690",
       "sofascore_rating": {
         "avg": 6.58,
@@ -5192,7 +5207,11 @@
           "combativo": 5.8
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "652362",
+        "profile_url": "https://www.transfermarkt.com.br/brayan-carabali/profil/spieler/652362",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/652362-1675357204.JPG"
+      },
       "sofascore_id": "974303",
       "sofascore_rating": {
         "avg": 6.87,
@@ -5364,7 +5383,11 @@
           "combativo": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "906702",
+        "profile_url": "https://www.transfermarkt.com.br/jhostin-medranda/profil/spieler/906702",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/906702-1691772053.jpg"
+      },
       "sofascore_id": "1130645",
       "sofascore_rating": {
         "avg": 6.97,
@@ -5441,7 +5464,7 @@
         "games": 12
       },
       "athlete_id": "ath-004323",
-      "person_key": "ss:1388142",
+      "person_key": "ss:1809576",
       "discipline": {
         "fouls_per90": 1.61,
         "fouls_total": 13,
@@ -5492,7 +5515,7 @@
       "transfermarkt": {
         "id": "655424",
         "profile_url": "https://www.transfermarkt.com.br/jaison-mina/profil/spieler/655424",
-        "photo": "/photos/1174007.jpg"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/655424-1707665195.jpg"
       },
       "sofascore_id": "1174007",
       "sofascore_rating": {
@@ -5854,7 +5877,11 @@
           "combativo": 6.2
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "570521",
+        "profile_url": "https://www.transfermarkt.com.br/juan-felipe-aguirre/profil/spieler/570521",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/570521-1668101256.jpg"
+      },
       "sofascore_id": "925173",
       "birth_date": "1996-08-29",
       "sofascore_rating": {
@@ -6260,7 +6287,11 @@
           "combativo": 6.1
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "34344",
+        "profile_url": "https://www.transfermarkt.com.br/cristian-zapata/profil/spieler/34344",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/34344-1636128495.JPG"
+      },
       "sofascore_id": "12673",
       "birth_date": "1986-09-30",
       "sofascore_rating": {
@@ -8612,7 +8643,7 @@
       "transfermarkt": {
         "id": "1186148",
         "profile_url": "https://www.transfermarkt.com.br/javier-mena/profil/spieler/1186148",
-        "photo": "/photos/1804956.webp"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1186148-1788728539.JPG"
       },
       "sofascore_id": "1804956",
       "sofascore_rating": {
@@ -11577,7 +11608,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/974032.jpg"
+        "photo": "/photos/974032.jpg",
+        "id": "638279",
+        "profile_url": "https://www.transfermarkt.com.br/diego-ruiz/profil/spieler/638279"
       },
       "sofascore_id": "974032",
       "sofascore_rating": {
@@ -12517,7 +12550,11 @@
           "ofensivo": 5.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "569351",
+        "profile_url": "https://www.transfermarkt.com.br/jonathan-herrera/profil/spieler/569351",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/569351-1758993911.jpg"
+      },
       "sofascore_id": "819185",
       "sofascore_rating": {
         "avg": 6.62,
@@ -12969,7 +13006,7 @@
         "games": 7
       },
       "athlete_id": "ath-004230",
-      "person_key": "ss:1133380",
+      "person_key": "ss:1562436",
       "discipline": {
         "fouls_per90": 1.37,
         "fouls_total": 9,
@@ -14257,7 +14294,7 @@
         "games": 4
       },
       "athlete_id": "ath-004220",
-      "person_key": "ss:1542092",
+      "person_key": "ss:1901822",
       "discipline": {
         "fouls_per90": 0.46,
         "fouls_total": 1,
@@ -17681,7 +17718,7 @@
       },
       "transfermarkt": {
         "id": "536653",
-        "photo": "/photos/895805.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/536653-1630738187.JPG",
         "market_value": "€ 10 mil",
         "market_value_eur": 10000,
         "contract_until": null,
@@ -20762,7 +20799,7 @@
       },
       "transfermarkt": {
         "id": "977342",
-        "photo": "https://img.a.transfermarkt.technology/portrait/big/977342-1718908094.JPG",
+        "photo": "/photos/1901819.webp",
         "market_value": "€ 175 mil",
         "market_value_eur": 175000,
         "contract_until": "2026-12-31",
@@ -20776,8 +20813,8 @@
         "match_score": 111.0,
         "match_source": "latam-squad"
       },
-      "athlete_id": "ath-012294",
-      "person_key": "tm:977342",
+      "athlete_id": "ath-006228",
+      "person_key": "ss:1901819",
       "discipline": {
         "fouls_per90": 2.74,
         "fouls_total": 20,
@@ -20884,7 +20921,11 @@
           "boxtobox": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "326200",
+        "profile_url": "https://www.transfermarkt.com.br/oscar-barreto/profil/spieler/326200",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/326200-1675706947.png"
+      },
       "sofascore_id": "840530",
       "sofascore_rating": {
         "avg": 6.86,
@@ -20939,7 +20980,11 @@
           "boxtobox": 6.8
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "873528",
+        "profile_url": "https://www.transfermarkt.com.br/gian-cabezas/profil/spieler/873528",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/873528-1690513055.jpg"
+      },
       "sofascore_id": "1099301",
       "birth_date": "2003-01-01",
       "full_name": "Gian Cabezas",
@@ -21648,7 +21693,7 @@
       },
       "transfermarkt": {
         "id": "331756",
-        "photo": "/photos/1197055.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/331756-1714416733.JPG",
         "market_value": "€ 250 mil",
         "market_value_eur": 250000,
         "contract_until": "2027-06-30",
@@ -24479,7 +24524,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/830014.webp"
+        "photo": "/photos/830014.webp",
+        "id": "214269",
+        "profile_url": "https://www.transfermarkt.com.br/bryan-uruena/profil/spieler/214269"
       },
       "sofascore_id": "830014",
       "sofascore_rating": {
@@ -25876,7 +25923,7 @@
       },
       "transfermarkt": {
         "id": "977089",
-        "photo": "/photos/1173560.webp",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/977089-1794561512.jpg",
         "market_value": "€ 900 mil",
         "market_value_eur": 900000,
         "contract_until": "2029-06-30",
@@ -26746,7 +26793,11 @@
           "ruptura": 6.1
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1006054",
+        "profile_url": "https://www.transfermarkt.com.br/daniel-arcila/profil/spieler/1006054",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1006054-1753455325.JPG"
+      },
       "sofascore_id": "1113526",
       "sofascore_rating": {
         "avg": 7.28,
@@ -26980,7 +27031,7 @@
       },
       "transfermarkt": {
         "id": "580632",
-        "photo": "/photos/879886.png",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/580632-1777823658.jpg",
         "market_value": "€ 325 mil",
         "market_value_eur": 325000,
         "contract_until": "2026-12-31",
@@ -28415,7 +28466,7 @@
         "match_source": "latam-squad"
       },
       "athlete_id": "ath-012270",
-      "person_key": "tm:571899",
+      "person_key": "ss:925321",
       "discipline": {
         "fouls_per90": 1.26,
         "fouls_total": 16,
@@ -29130,7 +29181,11 @@
           "ruptura": 7.1
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "906775",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-palacios/profil/spieler/906775",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/906775-1743377008.jpg"
+      },
       "sofascore_id": "1131653",
       "sofascore_rating": {
         "avg": 7.03,
@@ -29556,7 +29611,11 @@
           "ruptura": 7.0
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1087334",
+        "profile_url": "https://www.transfermarkt.com.br/jordan-barrera/profil/spieler/1087334",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1087334-1748210461.jpg"
+      },
       "sofascore_id": "1899902",
       "birth_date": "2006-04-11",
       "full_name": "Jordan Andres Barrera Herrera",
@@ -30762,7 +30821,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/1616364.jpg"
+        "photo": "/photos/1616364.jpg",
+        "id": "1209169",
+        "profile_url": "https://www.transfermarkt.com.br/juan-manuel-arango/profil/spieler/1209169"
       },
       "sofascore_id": "1616364",
       "sofascore_rating": {
@@ -31044,7 +31105,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/1478199.webp"
+        "photo": "/photos/1478199.webp",
+        "id": "977633",
+        "profile_url": "https://www.transfermarkt.com.br/brandon-chury/profil/spieler/977633"
       },
       "sofascore_id": "1478199",
       "sofascore_rating": {
@@ -31469,7 +31532,11 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "345657",
+        "profile_url": "https://www.transfermarkt.com.br/john-henry-sanchez/profil/spieler/345657",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/345657-1721098718.JPG"
+      },
       "sofascore_id": "829865",
       "sofascore_rating": {
         "avg": 6.47,
@@ -31659,7 +31726,11 @@
           "ruptura": 6.2
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "38823",
+        "profile_url": "https://www.transfermarkt.com.br/sherman-cardenas/profil/spieler/38823",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/38823-1737313141.JPG"
+      },
       "sofascore_id": "844616",
       "sofascore_rating": {
         "avg": 6.72,
@@ -32286,7 +32357,7 @@
       "transfermarkt": {
         "id": "829971",
         "profile_url": "https://www.transfermarkt.com.br/edgar-lastre/profil/spieler/829971",
-        "photo": "/photos/1018573.png"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/829971-1772199802.jpg"
       },
       "sofascore_id": "1018573",
       "sofascore_rating": {
@@ -32359,7 +32430,7 @@
         "match_source": "latam-squad"
       },
       "athlete_id": "ath-012286",
-      "person_key": "tm:848577",
+      "person_key": "ss:1175236",
       "discipline": {
         "fouls_per90": 1.23,
         "fouls_total": 3,
@@ -32574,7 +32645,7 @@
       },
       "transfermarkt": {
         "id": "756981",
-        "photo": "/photos/1145123.jpg",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/756981-1739220283.jpg",
         "market_value": "€ 200 mil",
         "market_value_eur": 200000,
         "contract_until": "2027-06-30",
@@ -32945,7 +33016,11 @@
           "ruptura": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "850381",
+        "profile_url": "https://www.transfermarkt.com.br/manuel-arteaga/profil/spieler/850381",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/850381-1731707837.JPG"
+      },
       "sofascore_id": "922464",
       "sofascore_rating": {
         "avg": 6.83,
@@ -34263,7 +34338,11 @@
           "ruptura": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "424039",
+        "profile_url": "https://www.transfermarkt.com.br/david-lemos/profil/spieler/424039",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/424039-1627078149.jpg"
+      },
       "sofascore_id": "830005",
       "sofascore_rating": {
         "avg": 6.83,
@@ -34449,7 +34528,7 @@
         "match_source": "latam-squad"
       },
       "athlete_id": "ath-012244",
-      "person_key": "tm:1283976",
+      "person_key": "ss:1893231",
       "discipline": {
         "fouls_per90": 3.33,
         "fouls_total": 2,
@@ -34990,7 +35069,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/1482350.jpg"
+        "photo": "/photos/1482350.jpg",
+        "id": "1112488",
+        "profile_url": "https://www.transfermarkt.com.br/juan-david-obando/profil/spieler/1112488"
       },
       "sofascore_id": "1482350",
       "sofascore_rating": {
@@ -37373,7 +37454,7 @@
       "transfermarkt": {
         "id": "76924",
         "profile_url": "https://www.transfermarkt.com.br/felipe-pardo/profil/spieler/76924",
-        "photo": "/photos/107603.jpg"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/76924-1580382409.jpg"
       },
       "sofascore_id": "107603",
       "sofascore_rating": {
@@ -37429,7 +37510,11 @@
           "movel": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "580461",
+        "profile_url": "https://www.transfermarkt.com.br/kevin-viveros/profil/spieler/580461",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/580461-1730059272.jpg"
+      },
       "sofascore_id": "925124",
       "birth_date": "2000-04-25",
       "full_name": "Kevin Viveros",
@@ -38342,7 +38427,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/974049.jpg"
+        "photo": "/photos/974049.jpg",
+        "id": "638275",
+        "profile_url": "https://www.transfermarkt.com.br/ruyery-blanco/profil/spieler/638275"
       },
       "sofascore_id": "974049",
       "sofascore_rating": {
@@ -38578,7 +38665,9 @@
         }
       },
       "transfermarkt": {
-        "photo": "/photos/25682.jpg"
+        "photo": "/photos/25682.jpg",
+        "id": "39152",
+        "profile_url": "https://www.transfermarkt.com.br/radamel-falcao/profil/spieler/39152"
       },
       "sofascore_id": "25682",
       "sofascore_rating": {
@@ -39188,7 +39277,11 @@
           "movel": 7.1
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "934680",
+        "profile_url": "https://www.transfermarkt.com.br/marcus-vinicius/profil/spieler/934680",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/934680-1698682832.jpg"
+      },
       "sofascore_id": "1143795",
       "sofascore_rating": {
         "avg": 6.79,
@@ -39304,7 +39397,7 @@
       },
       "transfermarkt": {
         "id": "1106878",
-        "photo": "https://img.a.transfermarkt.technology/portrait/big/1106878-1704392289.jpg",
+        "photo": "/photos/1478323.webp",
         "market_value": "€ 1 mi",
         "market_value_eur": 1000000,
         "contract_until": null,
@@ -39318,8 +39411,8 @@
         "match_score": 107.0,
         "match_source": "latam-squad"
       },
-      "athlete_id": "ath-012233",
-      "person_key": "tm:1106878",
+      "athlete_id": "ath-004157",
+      "person_key": "ss:1478323",
       "discipline": {
         "fouls_per90": 0.61,
         "fouls_total": 4,
@@ -39367,7 +39460,11 @@
           "movel": 6.1
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "907786",
+        "profile_url": "https://www.transfermarkt.com.br/gianfranco-pena/profil/spieler/907786",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/907786-1661134683.JPG"
+      },
       "sofascore_id": "1174786",
       "sofascore_rating": {
         "avg": 6.76,
@@ -39835,7 +39932,11 @@
           "movel": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "154698",
+        "profile_url": "https://www.transfermarkt.com.br/cristian-martinez/profil/spieler/154698",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/154698-1725384546.jpg"
+      },
       "sofascore_id": "312194",
       "sofascore_rating": {
         "avg": 6.84,
@@ -40150,7 +40251,11 @@
           "movel": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "907567",
+        "profile_url": "https://www.transfermarkt.com.br/juan-cantillo/profil/spieler/907567",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/907567-1759503915.jpeg"
+      },
       "sofascore_id": "1174880",
       "birth_date": "2003-01-06",
       "full_name": "Juan Cantillo",
@@ -40395,7 +40500,11 @@
           "movel": 6.4
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "203544",
+        "profile_url": "https://www.transfermarkt.com.br/gustavo-ramirez/profil/spieler/203544",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/203544-1722699114.jpg"
+      },
       "sofascore_id": "827792",
       "sofascore_rating": {
         "avg": 6.79,
@@ -40505,7 +40614,11 @@
           "movel": 6.3
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "968286",
+        "profile_url": "https://www.transfermarkt.com.br/sebastian-colon/profil/spieler/968286",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/968286-1684869237.JPG"
+      },
       "sofascore_id": "1465840",
       "sofascore_rating": {
         "avg": 6.63,
@@ -41091,7 +41204,11 @@
           "movel": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "74667",
+        "profile_url": "https://www.transfermarkt.com.br/dorlan-pabon/profil/spieler/74667",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/74667-1717729153.JPG"
+      },
       "sofascore_id": "186847",
       "sofascore_rating": {
         "avg": 6.92,
@@ -41227,7 +41344,7 @@
         "games": 7
       },
       "athlete_id": "ath-010171",
-      "person_key": "ss:1411619",
+      "person_key": "ss:1902415",
       "discipline": {
         "fouls_per90": 1.23,
         "fouls_total": 3,
@@ -42312,7 +42429,10 @@
           "movel": 6.5
         }
       },
-      "transfermarkt": null,
+      "transfermarkt": {
+        "id": "1241104",
+        "profile_url": "https://www.transfermarkt.com.br/alejandro-chalarca/profil/spieler/1241104"
+      },
       "sofascore_id": "1806245",
       "sofascore_rating": {
         "avg": 6.7,

@@ -38934,7 +38934,7 @@
       "transfermarkt": {
         "id": "1227292",
         "profile_url": "https://www.transfermarkt.com.br/martin-mora/profil/spieler/1227292",
-        "photo": "/photos/2077581.jpg"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1227292-1721937998.jpg"
       },
       "discipline": {
         "fouls_per90": 1.44,
@@ -109341,6 +109341,11 @@
           "yellow_per90": 0.2,
           "red_per90": 0.01
         }
+      },
+      "transfermarkt": {
+        "id": "460362",
+        "profile_url": "https://www.transfermarkt.com.br/felipe-avila/profil/spieler/460362",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/460362-1723503366.jpg"
       }
     },
     {
@@ -209197,7 +209202,7 @@
         "image_url": null
       },
       "athlete_id": "ath-012281",
-      "person_key": "tm:727876",
+      "person_key": "ss:981344",
       "discipline": {
         "fouls_per90": 2.39,
         "fouls_total": 10,
@@ -228386,7 +228391,7 @@
         "games": 8
       },
       "athlete_id": "ath-010674",
-      "person_key": "ss:2264788",
+      "person_key": "ss:1214975",
       "discipline": {
         "fouls_per90": 1.31,
         "fouls_total": 3,
@@ -239171,7 +239176,7 @@
       "transfermarkt": {
         "id": "1074487",
         "profile_url": "https://www.transfermarkt.com.br/rooney-troya/profil/spieler/1074487",
-        "photo": "/photos/1482436.jpg"
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1074487-1721939536.jpg"
       },
       "discipline": {
         "fouls_per90": 2.87,
@@ -244692,7 +244697,12 @@
       },
       "sofascore_id": "1459664",
       "athlete_id": "ath-010183",
-      "person_key": "ss:1459664"
+      "person_key": "ss:1459664",
+      "transfermarkt": {
+        "id": "1192863",
+        "profile_url": "https://www.transfermarkt.com.br/mayer-mendez/profil/spieler/1192863",
+        "photo": "https://img.a.transfermarkt.technology/portrait/big/1192863-1776118265.jpg"
+      }
     }
   ]
 }
