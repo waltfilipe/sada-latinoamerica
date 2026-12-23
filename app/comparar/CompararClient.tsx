@@ -321,6 +321,7 @@ export function CompararClient({
                 family={family}
                 title={openSection}
                 heading={playerA.name}
+                pool={playerA.ext_league ? undefined : players}
                 peers={triple && playerC ? [playerB, playerC] : [playerB]}
               />
               <StatSectionPanel
@@ -328,6 +329,7 @@ export function CompararClient({
                 family={family}
                 title={openSection}
                 heading={playerB.name}
+                pool={playerB.ext_league ? undefined : players}
                 peers={triple && playerC ? [playerA, playerC] : [playerA]}
               />
               {triple && playerC ? (
@@ -336,6 +338,7 @@ export function CompararClient({
                   family={family}
                   title={openSection}
                   heading={playerC.name}
+                  pool={playerC.ext_league ? undefined : players}
                   peers={[playerA, playerB]}
                 />
               ) : null}
