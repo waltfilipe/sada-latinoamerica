@@ -8,7 +8,6 @@ import { Tooltip } from "@/components/ui/Tooltip";
 import { flattenAspects } from "@/lib/aspectLookup";
 import { formatFoot } from "@/lib/feet";
 import type { LeagueId } from "@/lib/leagues";
-import { LEAGUE_TM_COMPS } from "@/lib/matchGrades";
 import { playerInitials } from "@/lib/scoutTheme";
 import type { PlayerProfile, PositionFamily } from "@/lib/types";
 import { AddToShadowMenu } from "@/components/shadow/AddToShadowMenu";
@@ -147,8 +146,8 @@ export function PlayerHero({
   const tm = player.transfermarkt;
   const tmId = tm?.id ?? scout.transfermarkt?.id ?? null;
   const ssId = player.sofascore_id ?? scout.sofascore_id ?? null;
-  // competição sem Transfermarkt (Paulista A2/A3/A4, Copa Paulista) ou atleta sem tm → SofaScore
-  const logFromSofascore = Boolean(ssId) && (!tmId || LEAGUE_TM_COMPS[leagueId]?.length === 0);
+  // SofaScore primeiro; o Transfermarkt cobre o ano sem dados do SofaScore (MatchLogModal)
+  const logFromSofascore = Boolean(ssId);
   const canOpenLog = Boolean(tmId || ssId);
   const logSeasonYear = seasonSlicer?.active ?? fichaSeason ?? CURRENT_SEASON;
 

@@ -32,6 +32,11 @@ SS_CLUB_ALIASES: dict[str, list[str]] = {
     "ae aracatuba": ["aea"],
     "sao carlense": ["saocarlense"],
     "uniao suzano": ["ecus", "usac"],  # ECUS (A4) e USAC (A3)
+    # LatAm: nome novo ou sigla no Wyscout, nome por extenso no SofaScore
+    "inter bogota": ["equidad"],
+    "adt": ["tarma"],
+    "ucv": ["universidad central"],
+    "gualberto villarroel": ["gv san jose"],
 }
 
 

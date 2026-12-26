@@ -1,9 +1,18 @@
 {
   "_meta": {
-    "next": 15364,
-    "active": 11402,
-    "retired": 3961,
+    "next": 15385,
+    "active": 11370,
+    "retired": 4014,
     "warnings": [
+      "ss:1086281: ids candidatos divergentes ['ath-005733', 'ath-015351']",
+      "ss:1108678: ids candidatos divergentes ['ath-005795', 'ath-015343']",
+      "ss:1173284: ids candidatos divergentes ['ath-000313', 'ath-014707']",
+      "ss:1182204: ids candidatos divergentes ['ath-005871', 'ath-015330']",
+      "ss:220935: ids candidatos divergentes ['ath-006381', 'ath-015296']",
+      "ss:386022: ids candidatos divergentes ['ath-012018', 'ath-014643']",
+      "ss:822095: ids candidatos divergentes ['ath-014631', 'ath-015150']",
+      "ss:934640: ids candidatos divergentes ['ath-011119', 'ath-015339']",
+      "ss:973739: ids candidatos divergentes ['ath-012414', 'ath-014667']",
       "tm:1127243: ids candidatos divergentes ['ath-001202', 'ath-005476']"
     ]
   },
@@ -12365,16 +12374,24 @@
       ],
       "name": "Leandro Espejo",
       "birth_year": 2002,
-      "tm_id": null,
-      "photo": null,
-      "profile_url": null,
+      "tm_id": "847876",
+      "photo": "https://img.a.transfermarkt.technology/portrait/big/847876-1662916967.png",
+      "profile_url": "https://www.transfermarkt.com.br/leandro-espejo/profil/spieler/847876",
       "clubs": [
+        "Sol de América",
         "Chaco For Ever"
       ],
       "sofascore": {
+        "par-primera/2024": "1173284",
         "arg-nacional/2026": "1173284"
       },
       "rows": [
+        {
+          "league": "par-primera",
+          "season": "2024",
+          "player_id": "par-primera-leandro-espejo-sol-de-am-rica-390",
+          "club": "Sol de América"
+        },
         {
           "league": "arg-nacional",
           "season": "2026",
@@ -12888,6 +12905,7 @@
       ],
       "sofascore": {
         "arg-primera/2024": "1179175",
+        "col-primera/2025": "1179175",
         "arg-nacional/2026": "1179175",
         "arg-primera/2026": "1179175"
       },
@@ -25353,12 +25371,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/1166508-1738249571.jpeg",
       "profile_url": "https://www.transfermarkt.com.br/gonzalo-villarreal/profil/spieler/1166508",
       "clubs": [
+        "UCV",
         "Gimnasia Jujuy"
       ],
       "sofascore": {
+        "ven-primera/2024": "1615360",
         "arg-nacional/2026": "1615360"
       },
       "rows": [
+        {
+          "league": "ven-primera",
+          "season": "2024",
+          "player_id": "ven-primera-g-villarreal-ucv-123",
+          "club": "UCV"
+        },
         {
           "league": "arg-nacional",
           "season": "2026",
@@ -40607,6 +40633,7 @@
         "Estudiantes Río Cuarto"
       ],
       "sofascore": {
+        "par-primera/2024": "313250",
         "arg-nacional/2025": "313250",
         "arg-primera/2026": "313250"
       },
@@ -42743,6 +42770,7 @@
         "San Martín Tucumán"
       ],
       "sofascore": {
+        "par-primera/2024": "384150",
         "par-primera/2025": "384150",
         "arg-nacional/2026": "384150"
       },
@@ -46962,6 +46990,7 @@
       ],
       "sofascore": {
         "arg-primera/2024": "805134",
+        "par-primera/2024": "805134",
         "arg-primera/2025": "805134",
         "arg-primera/2026": "805134"
       },
@@ -51936,6 +51965,7 @@
       ],
       "sofascore": {
         "arg-primera/2024": "875088",
+        "par-primera/2024": "875088",
         "arg-primera/2025": "875088",
         "arg-primera/2026": "875088"
       },
@@ -53469,6 +53499,7 @@
         "Estudiantes"
       ],
       "sofascore": {
+        "par-primera/2024": "887429",
         "arg-primera/2024": "887429",
         "arg-primera/2025": "887429",
         "arg-primera/2026": "887429"
@@ -53518,6 +53549,7 @@
       ],
       "sofascore": {
         "bol-primera/2024": "887430",
+        "par-primera/2024": "887430",
         "arg-primera/2025": "887430",
         "arg-primera/2026": "887430"
       },
@@ -54132,6 +54164,7 @@
         "Deportivo Madryn"
       ],
       "sofascore": {
+        "per-primera/2024": "895338",
         "arg-nacional/2026": "895338"
       },
       "rows": [
@@ -56486,6 +56519,7 @@
         "Mushuc Runa"
       ],
       "sofascore": {
+        "par-primera/2024": "914617",
         "chi-primera/2024": "914617",
         "arg-nacional/2025": "914617",
         "ecu-primera/2026": "914617",
@@ -56542,6 +56576,7 @@
       ],
       "sofascore": {
         "arg-nacional/2024": "915163",
+        "par-primera/2024": "915163",
         "arg-nacional/2026": "915163"
       },
       "rows": [
@@ -57346,6 +57381,7 @@
         "Rosario Central"
       ],
       "sofascore": {
+        "par-primera/2024": "926882",
         "par-primera/2025": "926882",
         "par-primera/2026": "926882",
         "arg-primera/2026": "926882"
@@ -58182,6 +58218,7 @@
       ],
       "sofascore": {
         "arg-primera/2024": "933164",
+        "par-primera/2024": "933164",
         "arg-primera/2025": "933164",
         "arg-primera/2026": "933164"
       },
@@ -61324,6 +61361,7 @@
         "Los Andes"
       ],
       "sofascore": {
+        "ven-primera/2024": "971174",
         "arg-nacional/2026": "971174"
       },
       "rows": [
@@ -68848,6 +68886,7 @@
         "Miramar Misiones"
       ],
       "sofascore": {
+        "ven-primera/2024": "923603",
         "chi-ascenso/2025": "923603",
         "uru-primera/2025": "923603",
         "chi-ascenso/2026": "923603"
@@ -74061,6 +74100,7 @@
         "Cobreloa"
       ],
       "sofascore": {
+        "par-primera/2024": "1086979",
         "chi-ascenso/2025": "1086979",
         "chi-ascenso/2026": "1086979"
       },
@@ -89550,6 +89590,7 @@
         "Concepción"
       ],
       "sofascore": {
+        "par-primera/2024": "905339",
         "arg-primera/2024": "905339",
         "par-primera/2025": "905339",
         "par-primera/2026": "905339",
@@ -122596,6 +122637,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "1003376",
+        "col-primera/2025": "1003376",
         "col-primera/2026": "1003376"
       },
       "rows": [
@@ -123092,11 +123134,13 @@
       "clubs": [
         "Alianza",
         "Cúcuta Deportivo",
+        "Inter Bogotá",
         "Deportes Quindío"
       ],
       "sofascore": {
         "col-primera/2024": "1016205",
         "col-segunda/2025": "1016205",
+        "col-primera/2025": "1016205",
         "col-segunda/2026": "1016205",
         "col-primera/2026": "1016205"
       },
@@ -123106,6 +123150,12 @@
           "season": "2024",
           "player_id": "col-primera-s-orozco-alianza-412",
           "club": "Alianza"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-s-orozco-inter-bogot-384",
+          "club": "Inter Bogotá"
         },
         {
           "league": "col-segunda",
@@ -123347,6 +123397,7 @@
       ],
       "sofascore": {
         "ven-primera/2024": "1017921",
+        "col-primera/2025": "1017921",
         "col-primera/2026": "1017921"
       },
       "rows": [
@@ -124225,6 +124276,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "1025325",
+        "col-primera/2025": "1025325",
         "col-primera/2026": "1025325"
       },
       "rows": [
@@ -125509,6 +125561,7 @@
         "Llaneros"
       ],
       "sofascore": {
+        "col-primera/2024": "1084156",
         "col-primera/2025": "1084156",
         "col-primera/2026": "1084156"
       },
@@ -127324,6 +127377,7 @@
       ],
       "sofascore": {
         "uru-primera/2024": "1102602",
+        "col-primera/2025": "1102602",
         "uru-primera/2026": "1102602"
       },
       "rows": [
@@ -130031,6 +130085,7 @@
         "Jaguares de Córdoba"
       ],
       "sofascore": {
+        "par-primera/2024": "1130157",
         "uru-primera/2025": "1130157",
         "col-primera/2026": "1130157"
       },
@@ -131093,6 +131148,8 @@
         "Boyacá Chicó"
       ],
       "sofascore": {
+        "col-primera/2024": "1170892",
+        "col-primera/2025": "1170892",
         "col-primera/2026": "1170892"
       },
       "rows": [
@@ -131275,6 +131332,7 @@
         "Millonarios"
       ],
       "sofascore": {
+        "col-primera/2024": "1173560",
         "col-primera/2025": "1173560",
         "col-primera/2026": "1173560"
       },
@@ -131447,6 +131505,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "1173952",
+        "col-primera/2025": "1173952",
         "col-primera/2026": "1173952"
       },
       "rows": [
@@ -131487,6 +131546,7 @@
         "Internacional Palmira"
       ],
       "sofascore": {
+        "col-primera/2024": "1174007",
         "col-primera/2025": "1174007",
         "col-segunda/2026": "1174007"
       },
@@ -132485,6 +132545,7 @@
         "Cúcuta Deportivo"
       ],
       "sofascore": {
+        "col-primera/2024": "1174973",
         "col-segunda/2025": "1174973",
         "col-primera/2026": "1174973"
       },
@@ -132976,6 +133037,7 @@
         "Real Cartagena"
       ],
       "sofascore": {
+        "col-primera/2024": "1175044",
         "col-primera/2025": "1175044",
         "col-segunda/2026": "1175044"
       },
@@ -133092,6 +133154,7 @@
       ],
       "sofascore": {
         "col-segunda/2024": "1175080",
+        "col-primera/2025": "1175080",
         "col-primera/2026": "1175080"
       },
       "rows": [
@@ -134012,6 +134075,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "1185972",
+        "col-primera/2025": "1185972",
         "col-primera/2026": "1185972"
       },
       "rows": [
@@ -139693,6 +139757,7 @@
       ],
       "sofascore": {
         "col-segunda/2024": "1476921",
+        "col-primera/2025": "1476921",
         "col-primera/2026": "1476921"
       },
       "rows": [
@@ -140887,6 +140952,7 @@
       "sofascore": {
         "col-segunda/2024": "1478323",
         "col-segunda/2025": "1478323",
+        "col-primera/2025": "1478323",
         "col-primera/2026": "1478323"
       },
       "rows": [
@@ -147071,6 +147137,8 @@
         "Trujillanos"
       ],
       "sofascore": {
+        "col-primera/2024": "1818123",
+        "col-primera/2025": "1818123",
         "ven-primera/2026": "1818123",
         "col-primera/2026": "1818123"
       },
@@ -153686,9 +153754,16 @@
         "Inter Bogotá"
       ],
       "sofascore": {
+        "col-primera/2025": "2058344",
         "col-primera/2026": "2058344"
       },
       "rows": [
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-m-amaya-pe-a-inter-bogot-489",
+          "club": "Inter Bogotá"
+        },
         {
           "league": "col-primera",
           "season": "2026",
@@ -154936,9 +155011,16 @@
         "Inter Bogotá"
       ],
       "sofascore": {
+        "col-primera/2025": "2123056",
         "col-primera/2026": "2123056"
       },
       "rows": [
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-r-julio-inter-bogot-286",
+          "club": "Inter Bogotá"
+        },
         {
           "league": "col-primera",
           "season": "2026",
@@ -155753,9 +155835,16 @@
         "Inter Bogotá"
       ],
       "sofascore": {
+        "col-primera/2025": "2166707",
         "col-primera/2026": "2166707"
       },
       "rows": [
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-y-garc-a-inter-bogot-670",
+          "club": "Inter Bogotá"
+        },
         {
           "league": "col-primera",
           "season": "2026",
@@ -157505,7 +157594,9 @@
         "Orsomarso"
       ],
       "sofascore": {
+        "col-primera/2024": "2205966",
         "col-segunda/2025": "2205966",
+        "col-primera/2025": "2205966",
         "col-segunda/2026": "2205966",
         "col-primera/2026": "2205966"
       },
@@ -157513,6 +157604,12 @@
         {
           "league": "col-primera",
           "season": "2024",
+          "player_id": "col-primera-b-caicedo-inter-bogot-610",
+          "club": "Inter Bogotá"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
           "player_id": "col-primera-b-caicedo-inter-bogot-610",
           "club": "Inter Bogotá"
         },
@@ -167378,6 +167475,7 @@
         "Once Caldas"
       ],
       "sofascore": {
+        "col-primera/2024": "329607",
         "col-primera/2025": "329607",
         "col-primera/2026": "329607"
       },
@@ -169338,6 +169436,7 @@
         "Deportes Quindío"
       ],
       "sofascore": {
+        "col-primera/2024": "543976",
         "col-segunda/2025": "543976",
         "col-segunda/2026": "543976"
       },
@@ -172003,6 +172102,7 @@
         "Deportes Quindío"
       ],
       "sofascore": {
+        "col-primera/2024": "818989",
         "col-primera/2025": "818989",
         "col-segunda/2026": "818989"
       },
@@ -173031,11 +173131,13 @@
       "profile_url": "https://www.transfermarkt.com.br/sebastian-tamara/profil/spieler/420180",
       "clubs": [
         "Boyacá Chicó",
-        "Cúcuta Deportivo"
+        "Cúcuta Deportivo",
+        "Inter Bogotá"
       ],
       "sofascore": {
         "col-primera/2024": "825757",
         "col-segunda/2025": "825757",
+        "col-primera/2025": "825757",
         "col-primera/2026": "825757"
       },
       "rows": [
@@ -173044,6 +173146,12 @@
           "season": "2024",
           "player_id": "col-primera-s-t-mara-boyac-chic-97",
           "club": "Boyacá Chicó"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-s-t-mara-inter-bogot-553",
+          "club": "Inter Bogotá"
         },
         {
           "league": "col-segunda",
@@ -175437,6 +175545,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "869998",
+        "col-primera/2025": "869998",
         "col-primera/2026": "869998"
       },
       "rows": [
@@ -177531,6 +177640,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "891452",
+        "col-primera/2025": "891452",
         "col-primera/2026": "891452"
       },
       "rows": [
@@ -177572,6 +177682,7 @@
       ],
       "sofascore": {
         "chi-primera/2024": "891851",
+        "par-primera/2024": "891851",
         "col-primera/2025": "891851",
         "col-primera/2026": "891851"
       },
@@ -177736,6 +177847,7 @@
         "América de Cali"
       ],
       "sofascore": {
+        "ven-primera/2024": "895805",
         "col-primera/2024": "895805",
         "col-primera/2025": "895805",
         "col-primera/2026": "895805"
@@ -177999,10 +178111,12 @@
       "profile_url": "https://www.transfermarkt.com.br/guillermo-teguee/profil/spieler/543464",
       "clubs": [
         "Unión Magdalena",
+        "Inter Bogotá",
         "Real Cartagena"
       ],
       "sofascore": {
         "col-segunda/2024": "906007",
+        "col-primera/2025": "906007",
         "col-segunda/2026": "906007"
       },
       "rows": [
@@ -178011,6 +178125,12 @@
           "season": "2024",
           "player_id": "col-segunda-g-teg-uni-n-magdalena-20",
           "club": "Unión Magdalena"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-g-teg-inter-bogot-345",
+          "club": "Inter Bogotá"
         },
         {
           "league": "col-segunda",
@@ -178330,6 +178450,7 @@
         "Patriotas Boyacá"
       ],
       "sofascore": {
+        "col-primera/2024": "922030",
         "col-segunda/2025": "922030",
         "col-segunda/2026": "922030"
       },
@@ -182627,6 +182748,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "963284",
+        "col-primera/2025": "963284",
         "col-primera/2026": "963284"
       },
       "rows": [
@@ -187525,9 +187647,9 @@
       "active": true
     },
     "ath-005544": {
-      "person_key": "tm:1227155",
+      "person_key": "ss:1650229",
       "person_keys": [
-        "tm:1227155"
+        "ss:1650229"
       ],
       "name": "A. Hidalgo",
       "birth_year": 2003,
@@ -187537,7 +187659,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "1650229"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -187846,9 +187970,9 @@
       "active": true
     },
     "ath-005556": {
-      "person_key": "tm:51225",
+      "person_key": "ss:35621",
       "person_keys": [
-        "tm:51225"
+        "ss:35621"
       ],
       "name": "H. Rengifo",
       "birth_year": 1983,
@@ -187858,7 +187982,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "35621"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -188054,9 +188180,9 @@
       "active": true
     },
     "ath-005563": {
-      "person_key": "tm:140931",
+      "person_key": "ss:107596",
       "person_keys": [
-        "tm:140931"
+        "ss:107596"
       ],
       "name": "J. Narváez",
       "birth_year": 1991,
@@ -188066,7 +188192,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "107596"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -188156,9 +188284,9 @@
       "active": true
     },
     "ath-005567": {
-      "person_key": "tm:92729",
+      "person_key": "ss:52068",
       "person_keys": [
-        "tm:92729"
+        "ss:52068"
       ],
       "name": "J. Rojas",
       "birth_year": 1989,
@@ -188168,7 +188296,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "52068"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -188234,9 +188364,9 @@
       "active": true
     },
     "ath-005570": {
-      "person_key": "tm:1059722",
+      "person_key": "ss:1512395",
       "person_keys": [
-        "tm:1059722"
+        "ss:1512395"
       ],
       "name": "J. Soto",
       "birth_year": 2003,
@@ -188246,7 +188376,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "1512395"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -188335,6 +188467,7 @@
         "Alianza"
       ],
       "sofascore": {
+        "per-primera/2024": "1098312",
         "col-primera/2025": "1098312"
       },
       "rows": [
@@ -188561,9 +188694,9 @@
       "active": true
     },
     "ath-005582": {
-      "person_key": "tm:178893",
+      "person_key": "ss:590310",
       "person_keys": [
-        "tm:178893"
+        "ss:590310"
       ],
       "name": "V. Cedrón",
       "birth_year": 1993,
@@ -188573,7 +188706,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "590310"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -188591,9 +188726,9 @@
       "active": true
     },
     "ath-005583": {
-      "person_key": "tm:189527",
+      "person_key": "ss:155857",
       "person_keys": [
-        "tm:189527"
+        "ss:155857"
       ],
       "name": "A. Gonzalez",
       "birth_year": 1995,
@@ -188603,7 +188738,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "155857"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -188621,9 +188758,9 @@
       "active": true
     },
     "ath-005584": {
-      "person_key": "tm:1325430",
+      "person_key": "ss:1946513",
       "person_keys": [
-        "tm:1325430"
+        "ss:1946513"
       ],
       "name": "A. Granko",
       "birth_year": 2008,
@@ -188633,7 +188770,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "1946513"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -188819,9 +188958,9 @@
       "active": true
     },
     "ath-005592": {
-      "person_key": "tm:309508",
+      "person_key": "ss:929698",
       "person_keys": [
-        "tm:309508"
+        "ss:929698"
       ],
       "name": "D. Carrillo",
       "birth_year": 1995,
@@ -188831,7 +188970,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "929698"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -188849,9 +188990,9 @@
       "active": true
     },
     "ath-005593": {
-      "person_key": "tm:923941",
+      "person_key": "ss:1188916",
       "person_keys": [
-        "tm:923941"
+        "ss:1188916"
       ],
       "name": "D. De Sousa",
       "birth_year": 2004,
@@ -188861,7 +189002,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "1188916"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -188960,9 +189103,9 @@
       "active": true
     },
     "ath-005597": {
-      "person_key": "tm:542137",
+      "person_key": "ss:1097725",
       "person_keys": [
-        "tm:542137"
+        "ss:1097725"
       ],
       "name": "F. Solé",
       "birth_year": 1997,
@@ -188972,7 +189115,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "1097725"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -189254,9 +189399,9 @@
       "active": true
     },
     "ath-005609": {
-      "person_key": "tm:313081",
+      "person_key": "ss:819146",
       "person_keys": [
-        "tm:313081"
+        "ss:819146"
       ],
       "name": "J. Zapata",
       "birth_year": 1994,
@@ -189266,7 +189411,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "819146"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -189689,9 +189836,9 @@
       "active": true
     },
     "ath-005625": {
-      "person_key": "tm:331230",
+      "person_key": "ss:588670",
       "person_keys": [
-        "tm:331230"
+        "ss:588670"
       ],
       "name": "Y. Cumaná",
       "birth_year": 1996,
@@ -189701,7 +189848,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "588670"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -189719,9 +189868,9 @@
       "active": true
     },
     "ath-005626": {
-      "person_key": "tm:645983",
+      "person_key": "ss:1018156",
       "person_keys": [
-        "tm:645983"
+        "ss:1018156"
       ],
       "name": "Y. Murillo",
       "birth_year": 1998,
@@ -189731,7 +189880,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "1018156"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -193612,16 +193763,24 @@
       ],
       "name": "Y. Gamero",
       "birth_year": 2002,
-      "tm_id": null,
-      "photo": null,
-      "profile_url": null,
+      "tm_id": "832217",
+      "photo": "https://img.a.transfermarkt.technology/portrait/big/832217-1741547919.jpg",
+      "profile_url": "https://www.transfermarkt.com.br/yimy-gamero/profil/spieler/832217",
       "clubs": [
+        "ADT",
         "Comerciantes Unidos"
       ],
       "sofascore": {
+        "per-primera/2024": "1086281",
         "per-primera/2026": "1086281"
       },
       "rows": [
+        {
+          "league": "per-primera",
+          "season": "2024",
+          "player_id": "per-primera-y-gamero-adt-104",
+          "club": "ADT"
+        },
         {
           "league": "per-primera",
           "season": "2026",
@@ -193766,6 +193925,7 @@
       ],
       "sofascore": {
         "arg-nacional/2024": "1086926",
+        "par-primera/2024": "1086926",
         "arg-nacional/2025": "1086926",
         "ecu-primera/2026": "1086926"
       },
@@ -195824,16 +195984,24 @@
       ],
       "name": "B. Alcócer",
       "birth_year": 2003,
-      "tm_id": null,
-      "photo": null,
-      "profile_url": null,
+      "tm_id": "697743",
+      "photo": "https://img.a.transfermarkt.technology/portrait/big/697743-1739573227.jpg",
+      "profile_url": "https://www.transfermarkt.com.br/brayan-alcocer/profil/spieler/697743",
       "clubs": [
+        "UCV",
         "Metropolitanos"
       ],
       "sofascore": {
+        "ven-primera/2024": "1108678",
         "ven-primera/2026": "1108678"
       },
       "rows": [
+        {
+          "league": "ven-primera",
+          "season": "2024",
+          "player_id": "ven-primera-b-alc-cer-ucv-171",
+          "club": "UCV"
+        },
         {
           "league": "ven-primera",
           "season": "2026",
@@ -198089,6 +198257,7 @@
         "Universitario"
       ],
       "sofascore": {
+        "per-primera/2024": "1170640",
         "per-primera/2026": "1170640"
       },
       "rows": [
@@ -198122,6 +198291,7 @@
         "Los Chankas"
       ],
       "sofascore": {
+        "per-primera/2024": "1170641",
         "per-primera/2026": "1170641"
       },
       "rows": [
@@ -198453,16 +198623,24 @@
       ],
       "name": "J. Ortiz",
       "birth_year": 1993,
-      "tm_id": null,
-      "photo": null,
-      "profile_url": null,
+      "tm_id": "381939",
+      "photo": "https://img.a.transfermarkt.technology/portrait/big/381939-1745938979.jpg",
+      "profile_url": "https://www.transfermarkt.com.br/juan-carlos-ortiz/profil/spieler/381939",
       "clubs": [
+        "UCV",
         "Trujillanos"
       ],
       "sofascore": {
+        "ven-primera/2024": "1182204",
         "ven-primera/2026": "1182204"
       },
       "rows": [
+        {
+          "league": "ven-primera",
+          "season": "2024",
+          "player_id": "ven-primera-j-ortiz-ucv-245",
+          "club": "UCV"
+        },
         {
           "league": "ven-primera",
           "season": "2026",
@@ -199256,6 +199434,7 @@
         "Portuguesa"
       ],
       "sofascore": {
+        "ven-primera/2024": "1188866",
         "ven-primera/2026": "1188866"
       },
       "rows": [
@@ -200159,6 +200338,7 @@
         "Sport Boys"
       ],
       "sofascore": {
+        "per-primera/2024": "1199271",
         "per-primera/2026": "1199271"
       },
       "rows": [
@@ -204075,6 +204255,7 @@
         "Trujillanos"
       ],
       "sofascore": {
+        "ven-primera/2024": "1477501",
         "ven-primera/2026": "1477501"
       },
       "rows": [
@@ -210756,6 +210937,7 @@
       ],
       "sofascore": {
         "col-segunda/2024": "1901819",
+        "col-primera/2025": "1901819",
         "ven-primera/2026": "1901819"
       },
       "rows": [
@@ -215642,16 +215824,24 @@
       ],
       "name": "E. Aubert",
       "birth_year": 1988,
-      "tm_id": null,
+      "tm_id": "106283",
       "photo": null,
-      "profile_url": null,
+      "profile_url": "https://www.transfermarkt.com.br/edson-aubert/profil/spieler/106283",
       "clubs": [
+        "ADT",
         "FC Cajamarca"
       ],
       "sofascore": {
+        "per-primera/2024": "220935",
         "per-primera/2026": "220935"
       },
       "rows": [
+        {
+          "league": "per-primera",
+          "season": "2024",
+          "player_id": "per-primera-e-aubert-adt-185",
+          "club": "ADT"
+        },
         {
           "league": "per-primera",
           "season": "2026",
@@ -216968,6 +217158,7 @@
         "Anzoátegui FC"
       ],
       "sofascore": {
+        "ven-primera/2024": "246935",
         "ven-primera/2026": "246935"
       },
       "rows": [
@@ -224233,12 +224424,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/313437-1770565871.png",
       "profile_url": "https://www.transfermarkt.com.br/javier-sanguinetti/profil/spieler/313437",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "Sport Huancayo"
       ],
       "sofascore": {
+        "bol-primera/2024": "351398",
         "per-primera/2026": "351398"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-j-sanguinetti-gualberto-villarroel-sj-94",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "per-primera",
           "season": "2026",
@@ -230550,6 +230749,7 @@
         "Trujillanos"
       ],
       "sofascore": {
+        "ven-primera/2024": "873415",
         "ven-primera/2026": "873415"
       },
       "rows": [
@@ -232125,6 +232325,7 @@
         "UTC Cajamarca"
       ],
       "sofascore": {
+        "col-primera/2024": "879886",
         "col-primera/2025": "879886",
         "per-primera/2026": "879886"
       },
@@ -232518,6 +232719,7 @@
         "Juan Pablo II College"
       ],
       "sofascore": {
+        "per-primera/2024": "883299",
         "per-primera/2026": "883299"
       },
       "rows": [
@@ -232822,6 +233024,7 @@
         "FC Cajamarca"
       ],
       "sofascore": {
+        "per-primera/2024": "883406",
         "per-primera/2026": "883406"
       },
       "rows": [
@@ -233301,6 +233504,7 @@
       ],
       "sofascore": {
         "bol-primera/2024": "888377",
+        "par-primera/2024": "888377",
         "par-primera/2025": "888377",
         "per-primera/2026": "888377"
       },
@@ -234457,6 +234661,7 @@
         "Deportivo Garcilaso"
       ],
       "sofascore": {
+        "par-primera/2024": "914211",
         "ven-primera/2026": "914211",
         "per-primera/2026": "914211"
       },
@@ -235895,6 +236100,7 @@
         "Sport Huancayo"
       ],
       "sofascore": {
+        "per-primera/2024": "925420",
         "per-primera/2026": "925420"
       },
       "rows": [
@@ -237019,6 +237225,7 @@
         "Cusco"
       ],
       "sofascore": {
+        "per-primera/2024": "931788",
         "per-primera/2026": "931788"
       },
       "rows": [
@@ -237184,6 +237391,7 @@
         "Metropolitanos"
       ],
       "sofascore": {
+        "ven-primera/2024": "932444",
         "ven-primera/2026": "932444"
       },
       "rows": [
@@ -237596,6 +237804,7 @@
         "Academia Puerto Cabello"
       ],
       "sofascore": {
+        "ven-primera/2024": "938583",
         "ven-primera/2026": "938583"
       },
       "rows": [
@@ -239055,6 +239264,7 @@
         "Deportivo Garcilaso"
       ],
       "sofascore": {
+        "per-primera/2024": "974136",
         "per-primera/2026": "974136"
       },
       "rows": [
@@ -239190,6 +239400,7 @@
       ],
       "sofascore": {
         "uru-primera/2024": "975222",
+        "par-primera/2024": "975222",
         "uru-primera/2025": "975222",
         "par-primera/2025": "975222",
         "par-primera/2026": "975222",
@@ -240906,6 +241117,7 @@
       ],
       "sofascore": {
         "col-primera/2024": "985106",
+        "col-primera/2025": "985106",
         "ven-primera/2026": "985106"
       },
       "rows": [
@@ -241124,6 +241336,7 @@
         "Anzoátegui FC"
       ],
       "sofascore": {
+        "ven-primera/2024": "985855",
         "ven-primera/2026": "985855"
       },
       "rows": [
@@ -270423,6 +270636,7 @@
         "Rubio Ñú"
       ],
       "sofascore": {
+        "par-primera/2024": "1215107",
         "par-primera/2025": "1215107",
         "par-primera/2026": "1215107"
       },
@@ -271328,6 +271542,7 @@
         "Encarnación FC"
       ],
       "sofascore": {
+        "par-primera/2024": "1390836",
         "par-segunda/2025": "1390836",
         "par-segunda/2026": "1390836"
       },
@@ -271725,6 +271940,7 @@
         "Sportivo Trinidense"
       ],
       "sofascore": {
+        "par-primera/2024": "1466851",
         "par-primera/2025": "1466851",
         "par-primera/2026": "1466851"
       },
@@ -271840,6 +272056,7 @@
         "Nacional Asunción"
       ],
       "sofascore": {
+        "par-primera/2024": "1199437",
         "par-primera/2025": "1199437",
         "par-primera/2026": "1199437"
       },
@@ -272765,6 +272982,7 @@
         "Deportivo Recoleta"
       ],
       "sofascore": {
+        "par-primera/2024": "33146",
         "par-primera/2025": "33146",
         "par-primera/2026": "33146"
       },
@@ -272869,12 +273087,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/1083415-1793893432.JPG",
       "profile_url": "https://www.transfermarkt.com.br/lider-yanarico/profil/spieler/1083415",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "San Antonio Bulo Bulo"
       ],
       "sofascore": {
+        "bol-primera/2024": "1526626",
         "bol-primera/2026": "1526626"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-l-yanarico-gualberto-villarroel-sj-120",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "bol-primera",
           "season": "2026",
@@ -273857,6 +274083,7 @@
         "Paraguari AC"
       ],
       "sofascore": {
+        "par-primera/2024": "1466384",
         "par-primera/2025": "1466384",
         "par-segunda/2026": "1466384",
         "par-primera/2026": "1466384"
@@ -274199,9 +274426,16 @@
         "Sol de América"
       ],
       "sofascore": {
+        "par-primera/2024": "1484116",
         "par-segunda/2026": "1484116"
       },
       "rows": [
+        {
+          "league": "par-primera",
+          "season": "2024",
+          "player_id": "par-primera-j-mora-sol-de-am-rica-352",
+          "club": "Sol de América"
+        },
         {
           "league": "par-primera",
           "season": "2024",
@@ -274694,12 +274928,20 @@
       "photo": "/photos/1526625.jpg",
       "profile_url": "https://www.transfermarkt.com.br/percy-loza/profil/spieler/1133223",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "Blooming"
       ],
       "sofascore": {
+        "bol-primera/2024": "1526625",
         "bol-primera/2026": "1526625"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-p-loza-gualberto-villarroel-sj-229",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "bol-primera",
           "season": "2026",
@@ -274798,6 +275040,7 @@
         "Fernando de la Mora"
       ],
       "sofascore": {
+        "par-primera/2024": "1065587",
         "par-segunda/2025": "1065587",
         "par-segunda/2026": "1065587"
       },
@@ -275751,6 +275994,7 @@
         "Encarnación FC"
       ],
       "sofascore": {
+        "par-primera/2024": "1546749",
         "arg-nacional/2025": "1546749",
         "par-segunda/2026": "1546749"
       },
@@ -276565,6 +276809,7 @@
         "Deportivo Santaní"
       ],
       "sofascore": {
+        "par-primera/2024": "1643425",
         "par-segunda/2025": "1837459",
         "par-segunda/2026": "1837459"
       },
@@ -277095,6 +277340,7 @@
         "3 de Noviembre"
       ],
       "sofascore": {
+        "par-primera/2024": "1634826",
         "par-segunda/2026": "1634826"
       },
       "rows": [
@@ -277138,9 +277384,9 @@
       "active": false
     },
     "ath-008528": {
-      "person_key": "ss:2553896",
+      "person_key": "ss:1807932",
       "person_keys": [
-        "ss:2553896"
+        "ss:1807932"
       ],
       "name": "J. Mereles",
       "birth_year": 2004,
@@ -277152,6 +277398,7 @@
         "Deportivo Santaní"
       ],
       "sofascore": {
+        "par-primera/2024": "1807932",
         "par-segunda/2026": "2553896"
       },
       "rows": [
@@ -277546,6 +277793,7 @@
         "Club Libertad"
       ],
       "sofascore": {
+        "par-primera/2024": "1511200",
         "par-primera/2025": "1511200",
         "par-primera/2026": "1511200"
       },
@@ -286675,12 +286923,20 @@
       "photo": "/photos/147470.png",
       "profile_url": "https://www.transfermarkt.com.br/victor-melgar/profil/spieler/178427",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "Real Tomayapo"
       ],
       "sofascore": {
+        "bol-primera/2024": "147470",
         "bol-primera/2026": "147470"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-v-melgar-gualberto-villarroel-sj-33",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "bol-primera",
           "season": "2026",
@@ -286931,6 +287187,7 @@
         "2 de Mayo"
       ],
       "sofascore": {
+        "par-primera/2024": "147283",
         "par-segunda/2025": "147283",
         "par-segunda/2026": "147283",
         "par-primera/2026": "147283"
@@ -287314,12 +287571,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/234572-1687959235.JPG",
       "profile_url": "https://www.transfermarkt.com.br/saul-torres/profil/spieler/234572",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "Independiente Petrolero"
       ],
       "sofascore": {
+        "bol-primera/2024": "878666",
         "bol-primera/2026": "878666"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-sa-l-torres-gualberto-villarroel-sj-16",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "bol-primera",
           "season": "2026",
@@ -287432,12 +287697,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/234820-1743262921.jpg",
       "profile_url": "https://www.transfermarkt.com.br/rodrigo-vargas/profil/spieler/234820",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "San Antonio Bulo Bulo"
       ],
       "sofascore": {
+        "bol-primera/2024": "247121",
         "bol-primera/2026": "247121"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-r-vargas-gualberto-villarroel-sj-307",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "bol-primera",
           "season": "2026",
@@ -287533,12 +287806,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/248939-1641547461.jpg",
       "profile_url": "https://www.transfermarkt.com.br/luis-ali/profil/spieler/248939",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "Real Potosí"
       ],
       "sofascore": {
+        "bol-primera/2024": "887156",
         "bol-primera/2026": "887156"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-l-al-gualberto-villarroel-sj-374",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "bol-primera",
           "season": "2026",
@@ -289183,6 +289464,7 @@
         "Sportivo Trinidense"
       ],
       "sofascore": {
+        "par-primera/2024": "587110",
         "par-primera/2025": "587110",
         "par-primera/2026": "587110"
       },
@@ -289257,6 +289539,7 @@
         "Sportivo Luqueño"
       ],
       "sofascore": {
+        "par-primera/2024": "589988",
         "par-primera/2026": "589988"
       },
       "rows": [
@@ -290668,6 +290951,7 @@
         "Rubio Ñú"
       ],
       "sofascore": {
+        "par-primera/2024": "824516",
         "arg-nacional/2025": "824516",
         "par-primera/2026": "824516"
       },
@@ -290979,6 +291263,7 @@
         "Deportivo Santaní"
       ],
       "sofascore": {
+        "par-primera/2024": "944163",
         "par-segunda/2025": "944163",
         "par-segunda/2026": "944163"
       },
@@ -291658,6 +291943,7 @@
         "Atlético Tembetary"
       ],
       "sofascore": {
+        "par-primera/2024": "897108",
         "arg-primera/2024": "897108",
         "par-primera/2025": "897108",
         "par-primera/2026": "897108",
@@ -292572,6 +292858,7 @@
         "Newell's Old Boys"
       ],
       "sofascore": {
+        "par-primera/2024": "883216",
         "arg-primera/2024": "883216",
         "par-primera/2025": "883216",
         "arg-primera/2025": "883216",
@@ -292867,6 +293154,7 @@
         "Guaireña"
       ],
       "sofascore": {
+        "par-primera/2024": "1172497",
         "par-segunda/2025": "1172497",
         "par-segunda/2026": "1172497"
       },
@@ -292978,16 +293266,24 @@
       ],
       "name": "Diego Martínez",
       "birth_year": 1995,
-      "tm_id": "50936",
-      "photo": "https://img.a.transfermarkt.technology/portrait/big/s_50936_4961_2013_03_03_1.jpg",
-      "profile_url": "https://www.transfermarkt.com.br/diego-martinez/profil/spieler/50936",
+      "tm_id": "661464",
+      "photo": "https://img.a.transfermarkt.technology/portrait/big/661464-1753881990.png",
+      "profile_url": "https://www.transfermarkt.com.br/diego-martinez/profil/spieler/661464",
       "clubs": [
+        "General Caballero JLM",
         "3 de Noviembre"
       ],
       "sofascore": {
+        "par-primera/2024": "1172481",
         "par-segunda/2026": "1172481"
       },
       "rows": [
+        {
+          "league": "par-primera",
+          "season": "2024",
+          "player_id": "par-primera-diego-mart-nez-general-caballero-jlm-167",
+          "club": "General Caballero JLM"
+        },
         {
           "league": "par-segunda",
           "season": "2026",
@@ -293062,6 +293358,7 @@
         "2 de Mayo"
       ],
       "sofascore": {
+        "par-primera/2024": "875126",
         "arg-primera/2024": "875126",
         "par-primera/2025": "875126",
         "par-primera/2026": "875126"
@@ -293110,6 +293407,7 @@
         "Real Oruro"
       ],
       "sofascore": {
+        "per-primera/2024": "886545",
         "ecu-primera/2025": "886545",
         "bol-primera/2026": "886545"
       },
@@ -293146,12 +293444,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/521023-1743263573.jpg",
       "profile_url": "https://www.transfermarkt.com.br/hernan-rodriguez/profil/spieler/521023",
       "clubs": [
+        "Gualberto Villarroel SJ",
         "Universitario de Vinto"
       ],
       "sofascore": {
+        "bol-primera/2024": "805224",
         "bol-primera/2026": "805224"
       },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-hern-n-rodr-guez-gualberto-villarroel-sj-71",
+          "club": "Gualberto Villarroel SJ"
+        },
         {
           "league": "bol-primera",
           "season": "2026",
@@ -293252,6 +293558,7 @@
         "Sportivo San Lorenzo"
       ],
       "sofascore": {
+        "par-primera/2024": "1084952",
         "par-segunda/2025": "1084952",
         "par-segunda/2026": "1084952",
         "par-primera/2026": "1084952"
@@ -293570,6 +293877,7 @@
         "Tacuary"
       ],
       "sofascore": {
+        "par-primera/2024": "885753",
         "par-segunda/2025": "885753",
         "par-segunda/2026": "885753"
       },
@@ -293757,6 +294065,7 @@
       ],
       "sofascore": {
         "arg-primera/2024": "991476",
+        "par-primera/2024": "991476",
         "par-primera/2026": "991476"
       },
       "rows": [
@@ -295064,6 +295373,7 @@
         "Always Ready"
       ],
       "sofascore": {
+        "per-primera/2024": "830085",
         "bol-primera/2026": "830085"
       },
       "rows": [
@@ -298254,6 +298564,7 @@
         "Paraguari AC"
       ],
       "sofascore": {
+        "par-primera/2024": "989716",
         "par-primera/2025": "989716",
         "par-segunda/2026": "989716"
       },
@@ -298489,6 +298800,7 @@
         "Deportivo Santaní"
       ],
       "sofascore": {
+        "par-primera/2024": "1018289",
         "par-segunda/2025": "1018289",
         "par-segunda/2026": "1018289"
       },
@@ -298568,6 +298880,7 @@
         "Nacional Asunción"
       ],
       "sofascore": {
+        "par-primera/2024": "989579",
         "par-primera/2025": "989579",
         "par-primera/2026": "989579"
       },
@@ -298905,6 +299218,7 @@
         "Sportivo Ameliano"
       ],
       "sofascore": {
+        "par-primera/2024": "874976",
         "par-primera/2025": "874976",
         "par-primera/2026": "874976"
       },
@@ -301598,6 +301912,7 @@
         "Resistencia"
       ],
       "sofascore": {
+        "par-primera/2024": "1117994",
         "par-segunda/2025": "2179860",
         "par-segunda/2026": "2179860"
       },
@@ -301868,6 +302183,7 @@
         "Deportivo Capiatá"
       ],
       "sofascore": {
+        "par-primera/2024": "1066600",
         "par-segunda/2025": "1066600",
         "par-segunda/2026": "1066600"
       },
@@ -303720,6 +304036,7 @@
         "Resistencia"
       ],
       "sofascore": {
+        "par-primera/2024": "1167311",
         "par-primera/2025": "1167311",
         "par-segunda/2026": "1167311"
       },
@@ -303809,6 +304126,7 @@
         "Nacional Asunción"
       ],
       "sofascore": {
+        "par-primera/2024": "1182277",
         "par-primera/2025": "1182277",
         "par-primera/2026": "1182277"
       },
@@ -304014,6 +304332,7 @@
         "2 de Mayo"
       ],
       "sofascore": {
+        "par-primera/2024": "1185706",
         "par-primera/2025": "1185706",
         "par-primera/2026": "1185706"
       },
@@ -304411,6 +304730,7 @@
         "Deportivo Recoleta"
       ],
       "sofascore": {
+        "par-primera/2024": "988625",
         "ecu-primera/2025": "988625",
         "par-primera/2026": "988625"
       },
@@ -304623,6 +304943,7 @@
         "Tacuary"
       ],
       "sofascore": {
+        "par-primera/2024": "2167541",
         "par-segunda/2025": "2167541",
         "par-segunda/2026": "2167541"
       },
@@ -304669,6 +304990,7 @@
         "Deportivo Recoleta"
       ],
       "sofascore": {
+        "par-primera/2024": "1156857",
         "par-primera/2025": "1156857",
         "par-primera/2026": "1156857"
       },
@@ -308293,6 +308615,7 @@
         "Real Potosí"
       ],
       "sofascore": {
+        "col-primera/2024": "1066910",
         "col-primera/2025": "1066910",
         "bol-primera/2026": "1066910"
       },
@@ -311759,7 +312082,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009581": {
       "person_key": "row:col-primera/2025/col-primera-b-caicedo-inter-bogot-610",
@@ -311783,7 +312106,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009582": {
       "person_key": "row:col-primera/2025/col-primera-b-monta-o-inter-bogot-253",
@@ -312095,7 +312418,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009595": {
       "person_key": "row:col-primera/2025/col-primera-eric-larrama-camblong-uni-n-magdalena-592",
@@ -312143,7 +312466,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009597": {
       "person_key": "row:col-primera/2025/col-primera-f-charales-guilas-doradas-268",
@@ -312311,7 +312634,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009604": {
       "person_key": "row:col-primera/2025/col-primera-j-angulo-rodr-guez-deportivo-cali-699",
@@ -312407,7 +312730,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009608": {
       "person_key": "row:col-primera/2025/col-primera-j-bol-var-inter-bogot-435",
@@ -312623,7 +312946,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009617": {
       "person_key": "row:col-primera/2025/col-primera-j-hurtado-deportivo-cali-691",
@@ -313391,7 +313714,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009649": {
       "person_key": "row:col-primera/2025/col-primera-m-m-naco-inter-bogot-426",
@@ -313511,7 +313834,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009654": {
       "person_key": "row:col-primera/2025/col-primera-renan-oliveira-inter-bogot-417",
@@ -313535,7 +313858,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009655": {
       "person_key": "row:col-primera/2025/col-primera-s-buelvas-deportivo-pasto-616",
@@ -313727,7 +314050,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009663": {
       "person_key": "row:col-primera/2025/col-primera-s-t-mara-inter-bogot-553",
@@ -313751,7 +314074,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009664": {
       "person_key": "row:col-primera/2025/col-primera-s-urrea-deportivo-pereira-128",
@@ -313847,7 +314170,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009668": {
       "person_key": "row:col-primera/2025/col-primera-w-segrera-cuisman-uni-n-magdalena-751",
@@ -313943,7 +314266,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-009672": {
       "person_key": "row:col-primera/2025/col-primera-y-lmar-vel-squez-santa-fe-406",
@@ -321905,6 +322228,7 @@
         "Tigres"
       ],
       "sofascore": {
+        "col-primera/2024": "1123209",
         "col-segunda/2025": "1123209"
       },
       "rows": [
@@ -322824,6 +323148,7 @@
         "Medellín"
       ],
       "sofascore": {
+        "col-primera/2024": "1130027",
         "col-primera/2025": "1130027"
       },
       "rows": [
@@ -346760,6 +347085,7 @@
         "Alianza"
       ],
       "sofascore": {
+        "col-primera/2024": "47735",
         "bol-primera/2024": "47735",
         "col-primera/2025": "47735"
       },
@@ -346976,6 +347302,7 @@
         "Talleres Remedios"
       ],
       "sofascore": {
+        "par-primera/2024": "583666",
         "arg-nacional/2025": "583666"
       },
       "rows": [
@@ -354806,6 +355133,8 @@
         "Real Cartagena"
       ],
       "sofascore": {
+        "col-primera/2024": "924302",
+        "col-primera/2025": "924302",
         "col-segunda/2025": "924302"
       },
       "rows": [
@@ -354813,6 +355142,12 @@
           "league": "col-primera",
           "season": "2024",
           "player_id": "col-primera-f-acosta-inter-bogot-68",
+          "club": "Inter Bogotá"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-f-acosta-inter-bogot-256",
           "club": "Inter Bogotá"
         },
         {
@@ -355170,10 +355505,12 @@
       "profile_url": "https://www.transfermarkt.com.br/wilmar-cruz/profil/spieler/570529",
       "clubs": [
         "Boyacá Chicó",
+        "Inter Bogotá",
         "Cúcuta Deportivo"
       ],
       "sofascore": {
         "col-primera/2024": "925131",
+        "col-primera/2025": "925131",
         "col-segunda/2025": "925131"
       },
       "rows": [
@@ -355182,6 +355519,12 @@
           "season": "2024",
           "player_id": "col-primera-w-cruz-boyac-chic-66",
           "club": "Boyacá Chicó"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-w-cruz-inter-bogot-407",
+          "club": "Inter Bogotá"
         },
         {
           "league": "col-segunda",
@@ -355869,16 +356212,24 @@
       ],
       "name": "E. Rivas",
       "birth_year": 2002,
-      "tm_id": null,
-      "photo": null,
-      "profile_url": null,
+      "tm_id": "576784",
+      "photo": "https://img.a.transfermarkt.technology/portrait/big/576784-1733852974.JPG",
+      "profile_url": "https://www.transfermarkt.com.br/edson-rivas/profil/spieler/576784",
       "clubs": [
+        "UCV",
         "Boca Juniors de Cali"
       ],
       "sofascore": {
+        "ven-primera/2024": "934640",
         "col-segunda/2025": "934640"
       },
       "rows": [
+        {
+          "league": "ven-primera",
+          "season": "2024",
+          "player_id": "ven-primera-e-rivas-ucv-347",
+          "club": "UCV"
+        },
         {
           "league": "col-segunda",
           "season": "2025",
@@ -356161,6 +356512,7 @@
         "Almirante Brown"
       ],
       "sofascore": {
+        "ven-primera/2024": "941543",
         "arg-primera/2024": "941543",
         "arg-nacional/2025": "941543"
       },
@@ -362062,6 +362414,7 @@
         "Independiente FBC"
       ],
       "sofascore": {
+        "par-primera/2024": "100881",
         "par-segunda/2025": "100881",
         "par-primera/2025": "100881"
       },
@@ -362710,6 +363063,7 @@
         "Tacuary"
       ],
       "sofascore": {
+        "par-primera/2024": "1046948",
         "par-primera/2025": "1046948",
         "par-segunda/2025": "1046948"
       },
@@ -362781,6 +363135,7 @@
         "Sol de América"
       ],
       "sofascore": {
+        "par-primera/2024": "1049718",
         "par-segunda/2025": "1049718"
       },
       "rows": [
@@ -363942,6 +364297,7 @@
         "Nacional Asunción"
       ],
       "sofascore": {
+        "par-primera/2024": "1102038",
         "par-primera/2025": "1102038"
       },
       "rows": [
@@ -366958,6 +367314,7 @@
         "Cerro Porteño"
       ],
       "sofascore": {
+        "par-primera/2024": "1386893",
         "par-primera/2025": "1386893",
         "par-primera/2026": "1386893"
       },
@@ -367148,9 +367505,9 @@
       "active": true
     },
     "ath-011522": {
-      "person_key": "ss:1392139",
+      "person_key": "ss:1392173",
       "person_keys": [
-        "ss:1392139"
+        "ss:1392173"
       ],
       "name": "M. Castro Paez",
       "birth_year": 2003,
@@ -367162,6 +367519,7 @@
         "Fernando de la Mora"
       ],
       "sofascore": {
+        "par-primera/2024": "1392173",
         "par-segunda/2025": "1392139"
       },
       "rows": [
@@ -367695,6 +368053,7 @@
         "2 de Mayo"
       ],
       "sofascore": {
+        "par-primera/2024": "1464242",
         "par-primera/2025": "1464242",
         "par-primera/2026": "1464242"
       },
@@ -369142,6 +369501,7 @@
         "Resistencia"
       ],
       "sofascore": {
+        "par-primera/2024": "1516320",
         "par-segunda/2025": "1516320"
       },
       "rows": [
@@ -369676,6 +370036,7 @@
         "Fernando de la Mora"
       ],
       "sofascore": {
+        "par-primera/2024": "1601828",
         "par-segunda/2025": "1601828"
       },
       "rows": [
@@ -369853,6 +370214,7 @@
         "Pastoreo"
       ],
       "sofascore": {
+        "par-primera/2024": "1625652",
         "par-segunda/2025": "1625652"
       },
       "rows": [
@@ -369997,6 +370359,7 @@
         "General Caballero JLM"
       ],
       "sofascore": {
+        "par-primera/2024": "1641186",
         "par-primera/2025": "1641186"
       },
       "rows": [
@@ -370042,9 +370405,9 @@
       "active": false
     },
     "ath-011625": {
-      "person_key": "ss:1644851",
+      "person_key": "ss:1625614",
       "person_keys": [
-        "ss:1644851"
+        "ss:1625614"
       ],
       "name": "A. Franco",
       "birth_year": 2005,
@@ -370056,6 +370419,7 @@
         "Guaraní de Fram"
       ],
       "sofascore": {
+        "par-primera/2024": "1625614",
         "par-segunda/2025": "1644851"
       },
       "rows": [
@@ -380924,16 +381288,24 @@
       ],
       "name": "E. Borja",
       "birth_year": 1995,
-      "tm_id": null,
+      "tm_id": "417326",
       "photo": null,
-      "profile_url": null,
+      "profile_url": "https://www.transfermarkt.com.br/enrique-borja/profil/spieler/417326",
       "clubs": [
+        "Sportivo Trinidense",
         "Independiente FBC"
       ],
       "sofascore": {
+        "par-primera/2024": "386022",
         "par-segunda/2025": "386022"
       },
       "rows": [
+        {
+          "league": "par-primera",
+          "season": "2024",
+          "player_id": "par-primera-e-borja-sportivo-trinidense-386",
+          "club": "Sportivo Trinidense"
+        },
         {
           "league": "par-segunda",
           "season": "2025",
@@ -382277,6 +382649,7 @@
         "Deportivo Santaní"
       ],
       "sofascore": {
+        "par-primera/2024": "805401",
         "par-segunda/2025": "805401"
       },
       "rows": [
@@ -384800,6 +385173,7 @@
       ],
       "sofascore": {
         "ven-primera/2024": "926626",
+        "par-primera/2024": "926626",
         "par-segunda/2025": "926626"
       },
       "rows": [
@@ -387479,7 +387853,8 @@
         "Inter Bogotá"
       ],
       "sofascore": {
-        "arg-primera/2024": "1893231"
+        "arg-primera/2024": "1893231",
+        "col-primera/2025": "1893231"
       },
       "rows": [
         {
@@ -387618,9 +387993,9 @@
       "active": true
     },
     "ath-012250": {
-      "person_key": "tm:1398416",
+      "person_key": "ss:2123055",
       "person_keys": [
-        "tm:1398416"
+        "ss:2123055"
       ],
       "name": "D. Castro Schmalbach",
       "birth_year": 2006,
@@ -387630,7 +388005,9 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2025": "2123055"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -388190,9 +388567,9 @@
       "active": true
     },
     "ath-012271": {
-      "person_key": "tm:587135",
+      "person_key": "ss:929690",
       "person_keys": [
-        "tm:587135"
+        "ss:929690"
       ],
       "name": "S. Gómez",
       "birth_year": 1998,
@@ -388202,7 +388579,10 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2024": "929690",
+        "col-primera/2025": "929690"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -388307,9 +388687,9 @@
       "active": true
     },
     "ath-012275": {
-      "person_key": "tm:648076",
+      "person_key": "ss:974109",
       "person_keys": [
-        "tm:648076"
+        "ss:974109"
       ],
       "name": "J. Bolívar",
       "birth_year": 2002,
@@ -388319,7 +388699,9 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2025": "974109"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -388634,7 +389016,8 @@
         "Inter Bogotá"
       ],
       "sofascore": {
-        "col-primera/2024": "1175236"
+        "col-primera/2024": "1175236",
+        "col-primera/2025": "1175236"
       },
       "rows": [
         {
@@ -388677,9 +389060,9 @@
       "active": true
     },
     "ath-012288": {
-      "person_key": "tm:855875",
+      "person_key": "ss:1962422",
       "person_keys": [
-        "tm:855875"
+        "ss:1962422"
       ],
       "name": "José Masllorens",
       "birth_year": 2001,
@@ -388689,7 +389072,9 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2025": "1962422"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -388815,9 +389200,9 @@
       "active": true
     },
     "ath-012293": {
-      "person_key": "tm:977090",
+      "person_key": "ss:1173562",
       "person_keys": [
-        "tm:977090"
+        "ss:1173562"
       ],
       "name": "J. Carvajal",
       "birth_year": 2003,
@@ -388828,7 +389213,9 @@
         "Inter Bogotá",
         "Millonarios"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2024": "1173562"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -388974,6 +389361,7 @@
       ],
       "sofascore": {
         "arg-nacional/2024": "1103492",
+        "par-primera/2024": "1103492",
         "par-segunda/2026": "1103492"
       },
       "rows": [
@@ -392038,16 +392426,24 @@
       ],
       "name": "D. Fleitas",
       "birth_year": 1997,
-      "tm_id": null,
+      "tm_id": "647359",
       "photo": null,
-      "profile_url": null,
+      "profile_url": "https://www.transfermarkt.com.br/david-fleitas/profil/spieler/647359",
       "clubs": [
+        "2 de Mayo",
         "Resistencia"
       ],
       "sofascore": {
+        "par-primera/2024": "973739",
         "par-segunda/2026": "973739"
       },
       "rows": [
+        {
+          "league": "par-primera",
+          "season": "2024",
+          "player_id": "par-primera-d-fleitas-2-de-mayo-348",
+          "club": "2 de Mayo"
+        },
         {
           "league": "par-segunda",
           "season": "2026",
@@ -395525,7 +395921,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-012559": {
       "person_key": "row:col-primera/2024/col-primera-j-caicedo-inter-bogot-656",
@@ -396461,7 +396857,7 @@
           "club": "Inter Bogotá"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-012598": {
       "person_key": "row:col-primera/2024/col-primera-r-mej-a-boyac-chic-645",
@@ -408221,7 +408617,7 @@
           "club": "Sol de América"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-013088": {
       "person_key": "row:par-primera/2024/par-primera-j-nu-ez-nacional-asunci-n-273",
@@ -436134,7 +436530,8 @@
         "Sol de América"
       ],
       "sofascore": {
-        "col-primera/2024": "340299"
+        "col-primera/2024": "340299",
+        "par-primera/2024": "340299"
       },
       "rows": [
         {
@@ -444309,9 +444706,9 @@
       "active": true
     },
     "ath-014509": {
-      "person_key": "tm:102648",
+      "person_key": "ss:47742",
       "person_keys": [
-        "tm:102648"
+        "ss:47742"
       ],
       "name": "J. Ortigoza",
       "birth_year": 1987,
@@ -444321,7 +444718,9 @@
       "clubs": [
         "Sol de América"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "47742"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -444357,9 +444756,9 @@
       "active": true
     },
     "ath-014511": {
-      "person_key": "tm:1034800",
+      "person_key": "ss:1141760",
       "person_keys": [
-        "tm:1034800"
+        "ss:1141760"
       ],
       "name": "A. Vargas",
       "birth_year": 2000,
@@ -444369,7 +444768,9 @@
       "clubs": [
         "General Caballero JLM"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1141760"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -445221,9 +445622,9 @@
       "active": true
     },
     "ath-014547": {
-      "person_key": "tm:1218917",
+      "person_key": "ss:1087510",
       "person_keys": [
-        "tm:1218917"
+        "ss:1087510"
       ],
       "name": "K. Denis",
       "birth_year": 2000,
@@ -445233,7 +445634,9 @@
       "clubs": [
         "General Caballero JLM"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1087510"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -445269,9 +445672,9 @@
       "active": true
     },
     "ath-014549": {
-      "person_key": "tm:1226624",
+      "person_key": "ss:1645830",
       "person_keys": [
-        "tm:1226624"
+        "ss:1645830"
       ],
       "name": "E. Cabrera",
       "birth_year": 2005,
@@ -445281,7 +445684,9 @@
       "clubs": [
         "Cerro Porteño"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1645830"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -445293,9 +445698,9 @@
       "active": true
     },
     "ath-014550": {
-      "person_key": "tm:1228655",
+      "person_key": "ss:1651696",
       "person_keys": [
-        "tm:1228655"
+        "ss:1651696"
       ],
       "name": "H. Cano",
       "birth_year": 2005,
@@ -445305,7 +445710,9 @@
       "clubs": [
         "Tacuary"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1651696"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -445317,9 +445724,9 @@
       "active": true
     },
     "ath-014551": {
-      "person_key": "tm:1229007",
+      "person_key": "ss:1651857",
       "person_keys": [
-        "tm:1229007"
+        "ss:1651857"
       ],
       "name": "N. Valenzuela",
       "birth_year": null,
@@ -445329,7 +445736,9 @@
       "clubs": [
         "2 de Mayo"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1651857"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -445461,9 +445870,9 @@
       "active": true
     },
     "ath-014557": {
-      "person_key": "tm:1232935",
+      "person_key": "ss:1656375",
       "person_keys": [
-        "tm:1232935"
+        "ss:1656375"
       ],
       "name": "L. Corrales",
       "birth_year": 2006,
@@ -445473,7 +445882,9 @@
       "clubs": [
         "2 de Mayo"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1656375"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -446061,9 +446472,9 @@
       "active": true
     },
     "ath-014582": {
-      "person_key": "tm:1250587",
+      "person_key": "ss:1835904",
       "person_keys": [
-        "tm:1250587"
+        "ss:1835904"
       ],
       "name": "M. Melgarejo",
       "birth_year": 2005,
@@ -446073,7 +446484,9 @@
       "clubs": [
         "2 de Mayo"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1835904"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -446109,9 +446522,9 @@
       "active": true
     },
     "ath-014584": {
-      "person_key": "tm:1252879",
+      "person_key": "ss:1838969",
       "person_keys": [
-        "tm:1252879"
+        "ss:1838969"
       ],
       "name": "A. Vargas",
       "birth_year": 2005,
@@ -446121,7 +446534,9 @@
       "clubs": [
         "Tacuary"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1838969"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -446181,9 +446596,9 @@
       "active": true
     },
     "ath-014587": {
-      "person_key": "tm:1260547",
+      "person_key": "ss:1855835",
       "person_keys": [
-        "tm:1260547"
+        "ss:1855835"
       ],
       "name": "C. Escobar",
       "birth_year": null,
@@ -446193,7 +446608,9 @@
       "clubs": [
         "2 de Mayo"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1855835"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -446229,9 +446646,9 @@
       "active": true
     },
     "ath-014589": {
-      "person_key": "tm:1270277",
+      "person_key": "ss:1868370",
       "person_keys": [
-        "tm:1270277"
+        "ss:1868370"
       ],
       "name": "B. Quiñonez",
       "birth_year": 2005,
@@ -446241,7 +446658,9 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2024": "1868370"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -446613,9 +447032,9 @@
       "active": true
     },
     "ath-014605": {
-      "person_key": "tm:171151",
+      "person_key": "ss:805289",
       "person_keys": [
-        "tm:171151"
+        "ss:805289"
       ],
       "name": "L. Escalante",
       "birth_year": 1992,
@@ -446625,7 +447044,9 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2024": "805289"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -446844,7 +447265,8 @@
         "Tacuary"
       ],
       "sofascore": {
-        "bol-primera/2024": "246247"
+        "bol-primera/2024": "246247",
+        "par-primera/2024": "246247"
       },
       "rows": [
         {
@@ -447181,9 +447603,9 @@
       "active": true
     },
     "ath-014628": {
-      "person_key": "tm:318530",
+      "person_key": "ss:821915",
       "person_keys": [
-        "tm:318530"
+        "ss:821915"
       ],
       "name": "A. Torralvo",
       "birth_year": 1994,
@@ -447193,12 +447615,21 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2024": "821915",
+        "col-primera/2025": "821915"
+      },
       "rows": [
         {
           "league": "col-primera",
           "season": "2024",
           "player_id": "col-primera-a-torralvo-inter-bogot-273",
+          "club": "Inter Bogotá"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-a-torralvo-inter-bogot-572",
           "club": "Inter Bogotá"
         }
       ],
@@ -447253,9 +447684,9 @@
       "active": true
     },
     "ath-014631": {
-      "person_key": "tm:334571",
+      "person_key": "ss:822095",
       "person_keys": [
-        "tm:334571"
+        "ss:822095"
       ],
       "name": "J. Caicedo",
       "birth_year": 1996,
@@ -447263,10 +447694,20 @@
       "photo": "https://img.a.transfermarkt.technology/portrait/big/334571-1686684861.jpg",
       "profile_url": "https://www.transfermarkt.com.br/jhonathan-caicedo/profil/spieler/334571",
       "clubs": [
+        "Santa Cruz",
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "bol-primera/2024": "822095",
+        "col-primera/2024": "822095"
+      },
       "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-j-caicedo-santa-cruz-206",
+          "club": "Santa Cruz"
+        },
         {
           "league": "col-primera",
           "season": "2024",
@@ -447562,7 +448003,7 @@
           "club": "Sportivo Trinidense"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014644": {
       "person_key": "tm:418532",
@@ -447757,9 +448198,9 @@
       "active": true
     },
     "ath-014652": {
-      "person_key": "tm:548591",
+      "person_key": "ss:868864",
       "person_keys": [
-        "tm:548591"
+        "ss:868864"
       ],
       "name": "Edu",
       "birth_year": 1993,
@@ -447769,7 +448210,9 @@
       "clubs": [
         "Cerro Porteño"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "868864"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -448145,7 +448588,7 @@
           "club": "2 de Mayo"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014668": {
       "person_key": "tm:654292",
@@ -448268,9 +448711,9 @@
       "active": true
     },
     "ath-014673": {
-      "person_key": "tm:661451",
+      "person_key": "ss:1177218",
       "person_keys": [
-        "tm:661451"
+        "ss:1177218"
       ],
       "name": "E. Duarte",
       "birth_year": 1994,
@@ -448281,7 +448724,9 @@
         "Nacional Asunción",
         "Resistencia"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1177218"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -448320,7 +448765,7 @@
           "club": "General Caballero JLM"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014675": {
       "person_key": "tm:669352",
@@ -448491,9 +448936,9 @@
       "active": true
     },
     "ath-014682": {
-      "person_key": "tm:697407",
+      "person_key": "ss:898977",
       "person_keys": [
-        "tm:697407"
+        "ss:898977"
       ],
       "name": "J. Bonetto",
       "birth_year": 1994,
@@ -448503,7 +448948,9 @@
       "clubs": [
         "Sportivo Trinidense"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "898977"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -448731,9 +449178,9 @@
       "active": true
     },
     "ath-014692": {
-      "person_key": "tm:749085",
+      "person_key": "ss:1009952",
       "person_keys": [
-        "tm:749085"
+        "ss:1009952"
       ],
       "name": "D. Aquino",
       "birth_year": 2000,
@@ -448744,7 +449191,9 @@
         "Sol de América",
         "Atlético Tembetary"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1009952"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -448906,9 +449355,9 @@
       "active": true
     },
     "ath-014699": {
-      "person_key": "tm:76636",
+      "person_key": "ss:33506",
       "person_keys": [
-        "tm:76636"
+        "ss:33506"
       ],
       "name": "J. Mahecha",
       "birth_year": 1987,
@@ -448918,7 +449367,9 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2024": "33506"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -449119,7 +449570,7 @@
           "club": "Sol de América"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014708": {
       "person_key": "tm:850078",
@@ -449578,11 +450029,11 @@
       "active": true
     },
     "ath-014727": {
-      "person_key": "tm:974652",
+      "person_key": "ss:1173373",
       "person_keys": [
-        "tm:974652"
+        "ss:1173373"
       ],
-      "name": "J. Rojas",
+      "name": "Johan Rojas",
       "birth_year": 2002,
       "tm_id": "974652",
       "photo": "https://img.a.transfermarkt.technology/portrait/big/974652-1714498568.JPG",
@@ -449590,7 +450041,9 @@
       "clubs": [
         "Inter Bogotá"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "col-primera/2024": "1173373"
+      },
       "rows": [
         {
           "league": "col-primera",
@@ -449626,9 +450079,9 @@
       "active": true
     },
     "ath-014729": {
-      "person_key": "tm:981316",
+      "person_key": "ss:1215968",
       "person_keys": [
-        "tm:981316"
+        "ss:1215968"
       ],
       "name": "G. Areco",
       "birth_year": 1995,
@@ -449638,7 +450091,9 @@
       "clubs": [
         "Sportivo Ameliano"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "1215968"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -449746,9 +450201,9 @@
       "active": true
     },
     "ath-014734": {
-      "person_key": "tm:99178",
+      "person_key": "ss:47206",
       "person_keys": [
-        "tm:99178"
+        "ss:47206"
       ],
       "name": "M. Paniagua",
       "birth_year": 1987,
@@ -449758,7 +450213,9 @@
       "clubs": [
         "Sol de América"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "par-primera/2024": "47206"
+      },
       "rows": [
         {
           "league": "par-primera",
@@ -449863,7 +450320,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014739": {
       "person_key": "row:bol-primera/2024/bol-primera-a-landa-gualberto-villarroel-sj-78",
@@ -449887,7 +450344,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014740": {
       "person_key": "row:bol-primera/2024/bol-primera-a-mamani-gualberto-villarroel-sj-323",
@@ -449911,7 +450368,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014741": {
       "person_key": "row:bol-primera/2024/bol-primera-a-paredes-gualberto-villarroel-sj-480",
@@ -449935,7 +450392,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014742": {
       "person_key": "row:bol-primera/2024/bol-primera-a-seimandi-gualberto-villarroel-sj-267",
@@ -449959,7 +450416,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014743": {
       "person_key": "row:bol-primera/2024/bol-primera-b-hinojosa-pinto-santa-cruz-453",
@@ -450007,7 +450464,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014745": {
       "person_key": "row:bol-primera/2024/bol-primera-c-abastoflor-santa-cruz-126",
@@ -450199,7 +450656,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014753": {
       "person_key": "row:bol-primera/2024/bol-primera-g-vaca-gualberto-villarroel-sj-111",
@@ -450223,7 +450680,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014754": {
       "person_key": "row:bol-primera/2024/bol-primera-h-s-nchez-gualberto-villarroel-sj-92",
@@ -450271,7 +450728,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014756": {
       "person_key": "row:bol-primera/2024/bol-primera-j-alaca-maconde-san-antonio-bulo-bulo-132",
@@ -450343,7 +450800,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014759": {
       "person_key": "row:bol-primera/2024/bol-primera-j-ribera-royal-pari-173",
@@ -450391,7 +450848,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014761": {
       "person_key": "row:bol-primera/2024/bol-primera-j-veizaga-santa-cruz-491",
@@ -450439,7 +450896,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014763": {
       "person_key": "row:bol-primera/2024/bol-primera-k-garc-a-gualberto-villarroel-sj-220",
@@ -450463,7 +450920,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014764": {
       "person_key": "row:bol-primera/2024/bol-primera-l-al-gualberto-villarroel-sj-374",
@@ -450487,7 +450944,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014765": {
       "person_key": "row:bol-primera/2024/bol-primera-l-c-spedes-royal-pari-308",
@@ -450535,7 +450992,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014767": {
       "person_key": "row:bol-primera/2024/bol-primera-m-calero-gualberto-villarroel-sj-254",
@@ -450559,7 +451016,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014768": {
       "person_key": "row:bol-primera/2024/bol-primera-m-cuellar-gualberto-villarroel-sj-322",
@@ -450583,7 +451040,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014769": {
       "person_key": "row:bol-primera/2024/bol-primera-n-huasna-gualberto-villarroel-sj-348",
@@ -450607,7 +451064,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014770": {
       "person_key": "row:bol-primera/2024/bol-primera-p-loza-gualberto-villarroel-sj-229",
@@ -450631,7 +451088,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014771": {
       "person_key": "row:bol-primera/2024/bol-primera-r-ferrufino-gualberto-villarroel-sj-224",
@@ -450655,7 +451112,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014772": {
       "person_key": "row:bol-primera/2024/bol-primera-r-tarasco-gualberto-villarroel-sj-377",
@@ -450679,7 +451136,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014773": {
       "person_key": "row:bol-primera/2024/bol-primera-r-v-squez-guabir-147",
@@ -450727,7 +451184,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014775": {
       "person_key": "row:bol-primera/2024/bol-primera-s-coplot-santa-cruz-411",
@@ -450775,7 +451232,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014777": {
       "person_key": "row:bol-primera/2024/bol-primera-v-melgar-gualberto-villarroel-sj-33",
@@ -450799,7 +451256,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014778": {
       "person_key": "row:bol-primera/2024/bol-primera-wallace-gomes-gualberto-villarroel-sj-178",
@@ -450823,7 +451280,7 @@
           "club": "Gualberto Villarroel SJ"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014779": {
       "person_key": "row:per-primera/2024/per-primera-b-serrano-utc-cajamarca-275",
@@ -450943,7 +451400,7 @@
           "club": "UCV"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-014784": {
       "person_key": "row:ven-primera/2024/ven-primera-g-villarreal-umpierrez-monagas-65",
@@ -460473,7 +460930,7 @@
           "club": "Santa Cruz"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-015151": {
       "person_key": "ss:825700",
@@ -464267,7 +464724,7 @@
           "club": "ADT"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-015297": {
       "person_key": "tm:1063910",
@@ -464390,9 +464847,9 @@
       "active": true
     },
     "ath-015302": {
-      "person_key": "tm:1113367",
+      "person_key": "ss:1477534",
       "person_keys": [
-        "tm:1113367"
+        "ss:1477534"
       ],
       "name": "J. Polo",
       "birth_year": 2005,
@@ -464402,7 +464859,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "1477534"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -464774,9 +465233,9 @@
       "active": true
     },
     "ath-015318": {
-      "person_key": "tm:146253",
+      "person_key": "ss:805043",
       "person_keys": [
-        "tm:146253"
+        "ss:805043"
       ],
       "name": "A. Ocanto",
       "birth_year": 1989,
@@ -464786,7 +465245,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "805043"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -464894,9 +465355,9 @@
       "active": true
     },
     "ath-015323": {
-      "person_key": "tm:295564",
+      "person_key": "ss:358698",
       "person_keys": [
-        "tm:295564"
+        "ss:358698"
       ],
       "name": "K. Galván",
       "birth_year": 1996,
@@ -464906,7 +465367,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "358698"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -464918,9 +465381,9 @@
       "active": true
     },
     "ath-015324": {
-      "person_key": "tm:311059",
+      "person_key": "ss:873413",
       "person_keys": [
-        "tm:311059"
+        "ss:873413"
       ],
       "name": "J. Infante",
       "birth_year": 1993,
@@ -464930,7 +465393,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "873413"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -464942,9 +465407,9 @@
       "active": true
     },
     "ath-015325": {
-      "person_key": "tm:312082",
+      "person_key": "ss:757930",
       "person_keys": [
-        "tm:312082"
+        "ss:757930"
       ],
       "name": "A. Martínez",
       "birth_year": 1993,
@@ -464954,7 +465419,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "757930"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -464966,9 +465433,9 @@
       "active": true
     },
     "ath-015326": {
-      "person_key": "tm:323221",
+      "person_key": "ss:944748",
       "person_keys": [
-        "tm:323221"
+        "ss:944748"
       ],
       "name": "L. Martell",
       "birth_year": 1995,
@@ -464978,7 +465445,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "944748"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -465014,9 +465483,9 @@
       "active": true
     },
     "ath-015328": {
-      "person_key": "tm:366030",
+      "person_key": "ss:975920",
       "person_keys": [
-        "tm:366030"
+        "ss:975920"
       ],
       "name": "C. Vargas",
       "birth_year": 1995,
@@ -465026,7 +465495,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "975920"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -465083,7 +465554,7 @@
           "club": "UCV"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-015331": {
       "person_key": "tm:389553",
@@ -465158,9 +465629,9 @@
       "active": true
     },
     "ath-015334": {
-      "person_key": "tm:485570",
+      "person_key": "ss:872324",
       "person_keys": [
-        "tm:485570"
+        "ss:872324"
       ],
       "name": "I. Anzola",
       "birth_year": 1999,
@@ -465170,7 +465641,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "872324"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -465299,7 +465772,7 @@
           "club": "UCV"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-015340": {
       "person_key": "tm:643928",
@@ -465395,12 +465868,12 @@
           "club": "UCV"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-015344": {
-      "person_key": "tm:741593",
+      "person_key": "ss:1018164",
       "person_keys": [
-        "tm:741593"
+        "ss:1018164"
       ],
       "name": "J. Dominguez",
       "birth_year": 2000,
@@ -465410,7 +465883,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "1018164"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -465422,9 +465897,9 @@
       "active": true
     },
     "ath-015345": {
-      "person_key": "tm:743322",
+      "person_key": "ss:1017769",
       "person_keys": [
-        "tm:743322"
+        "ss:1017769"
       ],
       "name": "R. Vega",
       "birth_year": 2000,
@@ -465434,7 +465909,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "1017769"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -465587,7 +466064,7 @@
           "club": "ADT"
         }
       ],
-      "active": true
+      "active": false
     },
     "ath-015352": {
       "person_key": "tm:836275",
@@ -465638,9 +466115,9 @@
       "active": true
     },
     "ath-015354": {
-      "person_key": "tm:885407",
+      "person_key": "ss:1383012",
       "person_keys": [
-        "tm:885407"
+        "ss:1383012"
       ],
       "name": "J. Alvarado",
       "birth_year": 2001,
@@ -465650,7 +466127,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "1383012"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -465710,9 +466189,9 @@
       "active": true
     },
     "ath-015357": {
-      "person_key": "tm:898652",
+      "person_key": "ss:1188970",
       "person_keys": [
-        "tm:898652"
+        "ss:1188970"
       ],
       "name": "K. Mendoza",
       "birth_year": 2003,
@@ -465722,7 +466201,9 @@
       "clubs": [
         "UCV"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "ven-primera/2024": "1188970"
+      },
       "rows": [
         {
           "league": "ven-primera",
@@ -465782,9 +466263,9 @@
       "active": true
     },
     "ath-015360": {
-      "person_key": "tm:95852",
+      "person_key": "ss:123238",
       "person_keys": [
-        "tm:95852"
+        "ss:123238"
       ],
       "name": "L. Álvarez",
       "birth_year": 1990,
@@ -465794,7 +466275,9 @@
       "clubs": [
         "ADT"
       ],
-      "sofascore": {},
+      "sofascore": {
+        "per-primera/2024": "123238"
+      },
       "rows": [
         {
           "league": "per-primera",
@@ -465873,6 +466356,559 @@
           "season": "2024",
           "player_id": "par-segunda-e-riveros-3-de-febrero-415",
           "club": "3 de Febrero"
+        }
+      ],
+      "active": true
+    },
+    "ath-015364": {
+      "person_key": "ss:1017419",
+      "person_keys": [
+        "ss:1017419"
+      ],
+      "name": "B. Sobrero",
+      "birth_year": 1999,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1017419"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-b-sobrero-gualberto-villarroel-sj-73",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015365": {
+      "person_key": "ss:1085445",
+      "person_keys": [
+        "ss:1085445"
+      ],
+      "name": "R. Tarasco",
+      "birth_year": 1995,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1085445"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-r-tarasco-gualberto-villarroel-sj-377",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015366": {
+      "person_key": "ss:1184162",
+      "person_keys": [
+        "ss:1184162"
+      ],
+      "name": "A. Landa",
+      "birth_year": 1996,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1184162"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-a-landa-gualberto-villarroel-sj-78",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015367": {
+      "person_key": "ss:1485495",
+      "person_keys": [
+        "ss:1485495"
+      ],
+      "name": "N. Huasna",
+      "birth_year": 2004,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1485495"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-n-huasna-gualberto-villarroel-sj-348",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015368": {
+      "person_key": "ss:1526634",
+      "person_keys": [
+        "ss:1526634"
+      ],
+      "name": "Jhoni",
+      "birth_year": 2003,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1526634"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-jhoni-gualberto-villarroel-sj-2",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015369": {
+      "person_key": "ss:1526638",
+      "person_keys": [
+        "ss:1526638"
+      ],
+      "name": "G. Morales",
+      "birth_year": 2004,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1526638"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-g-morales-gualberto-villarroel-sj-397",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015370": {
+      "person_key": "ss:1526773",
+      "person_keys": [
+        "ss:1526773"
+      ],
+      "name": "A. Mamani",
+      "birth_year": 2005,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1526773"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-a-mamani-gualberto-villarroel-sj-323",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015371": {
+      "person_key": "ss:1595871",
+      "person_keys": [
+        "ss:1595871"
+      ],
+      "name": "G. Vaca",
+      "birth_year": 2002,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1595871"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-g-vaca-gualberto-villarroel-sj-111",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015372": {
+      "person_key": "ss:1654144",
+      "person_keys": [
+        "ss:1654144"
+      ],
+      "name": "K. García",
+      "birth_year": 2007,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1654144"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-k-garc-a-gualberto-villarroel-sj-220",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015373": {
+      "person_key": "ss:1654147",
+      "person_keys": [
+        "ss:1654147"
+      ],
+      "name": "Wallace Gomes",
+      "birth_year": 2004,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1654147"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-wallace-gomes-gualberto-villarroel-sj-178",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015374": {
+      "person_key": "ss:1798168",
+      "person_keys": [
+        "ss:1798168"
+      ],
+      "name": "A. Paredes",
+      "birth_year": 2004,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1798168"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-a-paredes-gualberto-villarroel-sj-480",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015375": {
+      "person_key": "ss:1855838",
+      "person_keys": [
+        "ss:1855838"
+      ],
+      "name": "J. Asprilla",
+      "birth_year": 2003,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Inter Bogotá"
+      ],
+      "sofascore": {
+        "col-primera/2024": "1855838",
+        "col-primera/2025": "1855838"
+      },
+      "rows": [
+        {
+          "league": "col-primera",
+          "season": "2024",
+          "player_id": "col-primera-j-asprilla-inter-bogot-714",
+          "club": "Inter Bogotá"
+        },
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-j-asprilla-inter-bogot-671",
+          "club": "Inter Bogotá"
+        }
+      ],
+      "active": true
+    },
+    "ath-015376": {
+      "person_key": "ss:1855839",
+      "person_keys": [
+        "ss:1855839"
+      ],
+      "name": "P. Rosso Rodríguez",
+      "birth_year": 1999,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Inter Bogotá"
+      ],
+      "sofascore": {
+        "col-primera/2024": "1855839"
+      },
+      "rows": [
+        {
+          "league": "col-primera",
+          "season": "2024",
+          "player_id": "col-primera-p-rosso-rodr-guez-inter-bogot-726",
+          "club": "Inter Bogotá"
+        }
+      ],
+      "active": true
+    },
+    "ath-015377": {
+      "person_key": "ss:1926444",
+      "person_keys": [
+        "ss:1926444"
+      ],
+      "name": "J. Díaz Borda",
+      "birth_year": 2005,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1926444"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-j-d-az-borda-gualberto-villarroel-sj-359",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015378": {
+      "person_key": "ss:1945220",
+      "person_keys": [
+        "ss:1945220"
+      ],
+      "name": "A. Aramayo",
+      "birth_year": 2005,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "1945220"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-a-aramayo-gualberto-villarroel-sj-486",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015379": {
+      "person_key": "ss:2155361",
+      "person_keys": [
+        "ss:2155361"
+      ],
+      "name": "J. Hernández",
+      "birth_year": null,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Inter Bogotá"
+      ],
+      "sofascore": {
+        "col-primera/2025": "2155361"
+      },
+      "rows": [
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-j-hern-ndez-inter-bogot-717",
+          "club": "Inter Bogotá"
+        }
+      ],
+      "active": true
+    },
+    "ath-015380": {
+      "person_key": "ss:846775",
+      "person_keys": [
+        "ss:846775"
+      ],
+      "name": "M. Cuellar",
+      "birth_year": 1989,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "846775"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-m-cuellar-gualberto-villarroel-sj-322",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015381": {
+      "person_key": "ss:873807",
+      "person_keys": [
+        "ss:873807"
+      ],
+      "name": "A. Seimandi",
+      "birth_year": 1995,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "873807"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-a-seimandi-gualberto-villarroel-sj-267",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015382": {
+      "person_key": "ss:888598",
+      "person_keys": [
+        "ss:888598"
+      ],
+      "name": "Renan Oliveira",
+      "birth_year": 1997,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Inter Bogotá"
+      ],
+      "sofascore": {
+        "col-primera/2025": "888598"
+      },
+      "rows": [
+        {
+          "league": "col-primera",
+          "season": "2025",
+          "player_id": "col-primera-renan-oliveira-inter-bogot-417",
+          "club": "Inter Bogotá"
+        }
+      ],
+      "active": true
+    },
+    "ath-015383": {
+      "person_key": "ss:929291",
+      "person_keys": [
+        "ss:929291"
+      ],
+      "name": "M. Calero",
+      "birth_year": 1998,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "929291"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-m-calero-gualberto-villarroel-sj-254",
+          "club": "Gualberto Villarroel SJ"
+        }
+      ],
+      "active": true
+    },
+    "ath-015384": {
+      "person_key": "ss:989584",
+      "person_keys": [
+        "ss:989584"
+      ],
+      "name": "R. Ferrufino",
+      "birth_year": 2000,
+      "tm_id": null,
+      "photo": null,
+      "profile_url": null,
+      "clubs": [
+        "Gualberto Villarroel SJ"
+      ],
+      "sofascore": {
+        "bol-primera/2024": "989584"
+      },
+      "rows": [
+        {
+          "league": "bol-primera",
+          "season": "2024",
+          "player_id": "bol-primera-r-ferrufino-gualberto-villarroel-sj-224",
+          "club": "Gualberto Villarroel SJ"
         }
       ],
       "active": true

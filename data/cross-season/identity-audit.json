@@ -3,14 +3,14 @@
   "counts": {
     "birth-spread": 6,
     "height-spread": 4,
-    "homonym-collision": 253,
-    "improbable-family-pair": 256,
-    "name-divergence": 51,
+    "homonym-collision": 244,
+    "improbable-family-pair": 257,
+    "name-divergence": 53,
     "photo-coverage": 1,
     "position-mismatch": 251,
     "same-season-family": 16,
     "ss-anchor-collision": 18,
-    "ss-id-split": 49
+    "ss-id-split": 54
   },
   "findings": {
     "ss-anchor-collision": [
@@ -190,6 +190,18 @@
         "rows": [
           "arg-nacional/2026:Roque",
           "arg-nacional/2024:R. Ramírez"
+        ]
+      },
+      {
+        "athlete_id": "ath-000654",
+        "person_key": "ss:1615360",
+        "names": [
+          "G. Villarreal",
+          "G. Villarreal Umpierrez"
+        ],
+        "rows": [
+          "arg-nacional/2026:G. Villarreal Umpierrez",
+          "ven-primera/2024:G. Villarreal"
         ]
       },
       {
@@ -403,7 +415,8 @@
         ],
         "rows": [
           "col-primera/2026:E. Ricardo",
-          "col-primera/2024:É. Ricardo Ochoa"
+          "col-primera/2024:É. Ricardo Ochoa",
+          "col-primera/2025:E. Ricardo"
         ]
       },
       {
@@ -650,6 +663,19 @@
         "rows": [
           "par-primera/2024:O. Coronel",
           "par-segunda/2025:Óscar Coronel"
+        ]
+      },
+      {
+        "athlete_id": "ath-008442",
+        "person_key": "ss:1484116",
+        "names": [
+          "J. Mora",
+          "J. Mora Garcia"
+        ],
+        "rows": [
+          "par-primera/2024:J. Mora",
+          "par-primera/2024:J. Mora Garcia",
+          "par-segunda/2026:J. Mora Garcia"
         ]
       },
       {
@@ -3500,6 +3526,27 @@
           "col-primera/2026:Boyacá Chicó(laterais)",
           "col-primera/2025:Boyacá Chicó(zagueiros)",
           "col-segunda/2025:Leones(zagueiros)"
+        ]
+      },
+      {
+        "athlete_id": "ath-005151",
+        "name": "S. Támara",
+        "families": [
+          "atacantes",
+          "laterais",
+          "meio-campistas"
+        ],
+        "pairs": [
+          [
+            "atacantes",
+            "laterais"
+          ]
+        ],
+        "rows": [
+          "col-primera/2026:Cúcuta Deportivo(laterais)",
+          "col-primera/2024:Boyacá Chicó(meio-campistas)",
+          "col-primera/2025:Inter Bogotá(atacantes)",
+          "col-segunda/2025:Cúcuta Deportivo(meio-campistas)"
         ]
       },
       {
@@ -8649,7 +8696,8 @@
         "max": 2007,
         "rows": [
           "col-primera/2026:Tolima(2004)",
-          "col-primera/2024:La Equidad(2007)"
+          "col-primera/2024:La Equidad(2007)",
+          "col-primera/2025:Inter Bogotá(2004)"
         ]
       },
       {
@@ -9186,6 +9234,18 @@
         ]
       },
       {
+        "athlete_id": "ath-008528",
+        "name": "J. Mereles",
+        "ss_ids": [
+          "1807932",
+          "2553896"
+        ],
+        "rows": [
+          "par-primera/2024:Sportivo Ameliano(ss 1807932)",
+          "par-segunda/2026:Deportivo Santaní(ss 2553896)"
+        ]
+      },
+      {
         "athlete_id": "ath-008403",
         "name": "M. Machuca",
         "ss_ids": [
@@ -9199,6 +9259,30 @@
         ]
       },
       {
+        "athlete_id": "ath-011625",
+        "name": "A. Franco",
+        "ss_ids": [
+          "1625614",
+          "1644851"
+        ],
+        "rows": [
+          "par-primera/2024:2 de Mayo(ss 1625614)",
+          "par-segunda/2025:Guaraní de Fram(ss 1644851)"
+        ]
+      },
+      {
+        "athlete_id": "ath-011522",
+        "name": "M. Castro Paez",
+        "ss_ids": [
+          "1392139",
+          "1392173"
+        ],
+        "rows": [
+          "par-primera/2024:Sol de América(ss 1392173)",
+          "par-segunda/2025:Fernando de la Mora(ss 1392139)"
+        ]
+      },
+      {
         "athlete_id": "ath-011876",
         "name": "W. Franco Rivarola",
         "ss_ids": [
@@ -9208,6 +9292,20 @@
         "rows": [
           "par-primera/2024:Sol de América(ss 1925469)",
           "par-segunda/2025:Sol de América(ss 2174999)"
+        ]
+      },
+      {
+        "athlete_id": "ath-009255",
+        "name": "G. Medina",
+        "ss_ids": [
+          "1117994",
+          "2179860"
+        ],
+        "rows": [
+          "par-primera/2024:Guaraní(ss 1117994)",
+          "par-segunda/2026:Resistencia(ss 2179860)",
+          "par-segunda/2024:Rubio Ñú(ss -)",
+          "par-segunda/2025:Rubio Ñú(ss 2179860)"
         ]
       },
       {
@@ -9285,6 +9383,19 @@
           "par-primera/2024:Nacional Asunción(ss 1189833)",
           "par-segunda/2026:Benjamín Aceval(ss 2167504)",
           "par-segunda/2025:Tacuary(ss 2167504)"
+        ]
+      },
+      {
+        "athlete_id": "ath-008511",
+        "name": "M. Giménez",
+        "ss_ids": [
+          "1643425",
+          "1837459"
+        ],
+        "rows": [
+          "par-primera/2024:Nacional Asunción(ss 1643425)",
+          "par-segunda/2026:Deportivo Santaní(ss 1837459)",
+          "par-segunda/2025:Deportivo Santaní(ss 1837459)"
         ]
       },
       {
@@ -9965,24 +10076,6 @@
       {
         "league": "col-primera",
         "season": "2024",
-        "name": "j. asprilla",
-        "athlete_ids": [
-          "ath-010085",
-          "ath-012558"
-        ]
-      },
-      {
-        "league": "col-primera",
-        "season": "2024",
-        "name": "j. caicedo",
-        "athlete_ids": [
-          "ath-014382",
-          "ath-014631"
-        ]
-      },
-      {
-        "league": "col-primera",
-        "season": "2024",
         "name": "j. castillo",
         "athlete_ids": [
           "ath-003673",
@@ -10113,15 +10206,6 @@
       },
       {
         "league": "col-primera",
-        "season": "2024",
-        "name": "s. gomez",
-        "athlete_ids": [
-          "ath-009985",
-          "ath-012271"
-        ]
-      },
-      {
-        "league": "col-primera",
         "season": "2025",
         "name": "d. quinones",
         "athlete_ids": [
@@ -10146,16 +10230,6 @@
         "athlete_ids": [
           "ath-003896",
           "ath-009610"
-        ]
-      },
-      {
-        "league": "col-primera",
-        "season": "2025",
-        "name": "j. hernandez",
-        "athlete_ids": [
-          "ath-005411",
-          "ath-009616",
-          "ath-010247"
         ]
       },
       {
@@ -11022,15 +11096,6 @@
       {
         "league": "par-primera",
         "season": "2024",
-        "name": "a. vargas",
-        "athlete_ids": [
-          "ath-014511",
-          "ath-014584"
-        ]
-      },
-      {
-        "league": "par-primera",
-        "season": "2024",
         "name": "j. gonzalez",
         "athlete_ids": [
           "ath-008956",
@@ -11488,15 +11553,6 @@
       {
         "league": "per-primera",
         "season": "2026",
-        "name": "j. soto",
-        "athlete_ids": [
-          "ath-005570",
-          "ath-005784"
-        ]
-      },
-      {
-        "league": "per-primera",
-        "season": "2026",
         "name": "s. gonzalez",
         "athlete_ids": [
           "ath-005580",
@@ -11582,24 +11638,6 @@
       {
         "league": "ven-primera",
         "season": "2024",
-        "name": "g. villarreal",
-        "athlete_ids": [
-          "ath-014783",
-          "ath-015044"
-        ]
-      },
-      {
-        "league": "ven-primera",
-        "season": "2024",
-        "name": "j. alvarado",
-        "athlete_ids": [
-          "ath-014899",
-          "ath-015354"
-        ]
-      },
-      {
-        "league": "ven-primera",
-        "season": "2024",
         "name": "j. da silva",
         "athlete_ids": [
           "ath-005720",
@@ -11632,15 +11670,6 @@
         "athlete_ids": [
           "ath-006131",
           "ath-015336"
-        ]
-      },
-      {
-        "league": "ven-primera",
-        "season": "2026",
-        "name": "a. gonzalez",
-        "athlete_ids": [
-          "ath-005583",
-          "ath-005725"
         ]
       },
       {

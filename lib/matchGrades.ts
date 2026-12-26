@@ -54,19 +54,21 @@ export function gradeClass(grade: Grade): string {
  * AR1N = Liga Profesional (Apertura/Clausura). Confira o código no TM ao adicionar ligas.
  */
 export const LEAGUE_TM_COMPS: Record<string, readonly string[]> = {
-  "arg-primera": ["AR1N"],
-  "arg-nacional": ["AR2N"],
-  "uru-primera": ["URU1"],
+  "arg-primera": ["AR1N", "CDLP", "ARG1", "ARGC", "A1P1", "A1P2"],
+  "arg-nacional": ["AR2N", "ARG2", "A2TP"],
+  "uru-primera": ["URU1", "URUC", "URUI", "URUP"],
   "uru-segunda": ["URU2"],
-  "col-primera": ["COL1"],
-  "col-segunda": ["COL2"],
-  "ecu-primera": ["EC1N"],
+  "col-primera": ["COL1", "COLP", "COLF", "COLO"],
+  "col-segunda": ["COL2", "CO2T", "CO22", "CO2P", "C2P2"],
+  "ecu-primera": ["EC1N", "EL1A", "EL1S", "ECP1", "ECP2"],
   "ecu-segunda": ["EC2L"],
-  "per-primera": ["TDeA"],
-  "ven-primera": ["VZ1A"],
-  "par-primera": ["PR1A"],
+  "per-primera": ["TDeA", "TDeC"],
+  "ven-primera": ["VZ1A", "VZ1C", "VZ1P", "VZOA", "VZOC"],
+  "par-primera": ["PR1A", "PR1C"],
+  "chi-primera": ["CLPD"],
+  "chi-ascenso": ["CL2B", "CL2P"],
   "par-segunda": ["PAR2"],
-  "bol-primera": ["BO1A"],
+  "bol-primera": ["BO1A", "BO1C", "B1AP", "B1P1"],
 };
 
 export const CONSISTENCY_MIN_MINUTES = 45;

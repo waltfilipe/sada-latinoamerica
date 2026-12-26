@@ -11,7 +11,7 @@ import {
   gradeClass,
   gradeOf,
 } from "@/lib/matchGrades";
-import { DEFAULT_LEAGUE } from "@/lib/leagues";
+import { DEFAULT_LEAGUE, LEAGUES } from "@/lib/leagues";
 import type { MatchLogFile, MatchLogGame, MatchLogInjury } from "@/lib/data.server";
 import { StatWindow } from "./ScoutStatsSections";
 import { BallIcon, BootIcon } from "./matchLogIcons";
@@ -329,11 +329,10 @@ export function MatchLogModal({ tmId, ssId, playerName, seasonYear, seasonStats,
   const wrapRef = useRef<HTMLDivElement>(null);
   const [tipPos, setTipPos] = useState<{ x: number; flip: boolean } | null>(null);
   const { league, family } = routeContext(usePathname());
-  // competição sem Transfermarkt (ou atleta sem tm): histórico pelo SofaScore
-  // Sem match log do Transfermarkt para o tm (404), cai no SofaScore quando há id SS.
-  const [tmMissing, setTmMissing] = useState(false);
-  const fromSofascore =
-    Boolean(ssId) && (!tmId || tmMissing || (league != null && LEAGUE_TM_COMPS[league]?.length === 0));
+  // SofaScore primeiro (tem nota e posição). Sem jogos do atleta neste ano na competição da ficha
+  // (ex.: Serie B do Equador 2024, sem estatística por atleta), cai no Transfermarkt.
+  const [ssMissing, setSsMissing] = useState(false);
+  const fromSofascore = Boolean(ssId) && !(ssMissing && tmId);
   // histórico só da competição da ficha aberta (Série C → só jogos da Série C)
   const leagueComps = fromSofascore ? (league ? [league] : undefined) : league ? LEAGUE_TM_COMPS[league] : undefined;
   const logUrl = fromSofascore
@@ -345,17 +344,20 @@ export function MatchLogModal({ tmId, ssId, playerName, seasonYear, seasonStats,
     fetch(logUrl)
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
       .then((log: MatchLogFile) => {
-        if (!cancelled) setState({ status: "ok", log });
+        if (cancelled) return;
+        if (fromSofascore && tmId && !log.games.some((game) => game.d.startsWith(seasonYear))) setSsMissing(true);
+        else setState({ status: "ok", log });
       })
       .catch((err: Error) => {
         if (cancelled) return;
-        if (!fromSofascore && ssId && err.message === "404") setTmMissing(true);
-        else setState({ status: "error" });
+        if (err.message !== "404") setState({ status: "error" });
+        else if (fromSofascore && tmId) setSsMissing(true);
+        else setState({ status: "ok", log: { tm_id: tmId ?? "", fetched_at: 0, games: [] } });
       });
     return () => {
       cancelled = true;
     };
-  }, [logUrl, fromSofascore, ssId]);
+  }, [logUrl, fromSofascore, tmId, seasonYear]);
 
   const yearGames = useMemo(() => {
     if (state.status !== "ok") return [];
@@ -416,7 +418,7 @@ export function MatchLogModal({ tmId, ssId, playerName, seasonYear, seasonStats,
   }, [games, wyscout]);
 
   const consistency = useMemo(() => consistencyOf(totals.fullRatings, family), [totals.fullRatings, family]);
-  const compName = games.find((game) => game.comp)?.comp ?? null;
+  const compName = LEAGUES.find((item) => item.id === league)?.name ?? games.find((game) => game.comp)?.comp ?? null;
 
   const injuries = useMemo(
     () => (state.status === "ok" ? seasonInjuries(state.log, seasonYear) : []),
