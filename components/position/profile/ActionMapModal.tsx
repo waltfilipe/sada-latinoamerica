@@ -15,6 +15,7 @@ import {
   ACTION_MAP_DATA_VERSION,
   isKickoff,
   isProgressive,
+  isProgressiveCarry,
   passCluster,
   passXkp,
   passXp,
@@ -497,7 +498,7 @@ export function ActionMapModal({ league, season, ssId, athleteId, playerName, on
     () => carries.filter((it) => inBox(it.a[3] as number, it.a[4] as number) && !inBox(it.a[1], it.a[2])),
     [carries],
   );
-  const progCarries = useMemo(() => carries.filter((it) => isProgressive(it.a[1], it.a[3])), [carries]);
+  const progCarries = useMemo(() => carries.filter((it) => isProgressiveCarry(it.a[1], it.a[3])), [carries]);
   const progMeters = useMemo(
     () => (progCarries.length ? progCarries.reduce((sum, it) => sum + meters(it.a), 0) / progCarries.length : null),
     [progCarries],
@@ -899,7 +900,7 @@ export function ActionMapModal({ league, season, ssId, athleteId, playerName, on
             <SideStat
               label="Conduções progressivas"
               value={`${fmt(ins?.carry_prog_p90 ?? 0, 1)}/90`}
-              sub={`${progCarries.length} no recorte · régua 30/15/10 m`}
+              sub={`${progCarries.length} no recorte · régua 15/10/5 m`}
               ins={ins}
               metric="carry_prog_p90"
             />
@@ -971,7 +972,7 @@ export function ActionMapModal({ league, season, ssId, athleteId, playerName, on
               {carryMode === "shot"
                 ? "Conduções que acabam no ponto do chute do próprio atleta, no mesmo jogo. Círculo = finalização (amarelo = gol); losango laranja = drible certo no caminho. Sem pênalti e falta direta."
                 : carryMode === "prog"
-                ? "Conduções que avançam 30 m no próprio campo, 15 m cruzando o meio ou 10 m no campo de ataque (régua do Wyscout)."
+                ? "Conduções que avançam 15 m no próprio campo, 10 m cruzando o meio ou 5 m no campo de ataque."
                 : carryMode === "box"
                 ? "Conduções que começam fora e terminam dentro da área adversária."
                 : "Dribles no terço final em destaque (maior = zona mais perigosa); preenchido = certo."}
