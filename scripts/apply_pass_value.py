@@ -1,4 +1,4 @@
-"""Risco e valor do passe (xPass + xPV) por atleta — Série A e Série B 2026.
+"""Risco e valor do passe (xPass + xPV) por atleta — ligas do LatAm com mapa de ações.
 
 - **xPass** (chance de o passe chegar): um modelo por posição do passador
   (goleiros, zagueiros, laterais, meio-campistas, atacantes), treinado em ~2,9 mi
@@ -23,15 +23,16 @@
   Wilson 80% + média da posição. O rótulo
   "acima/abaixo" compara a faixa com a média da posição.
 
-Fonte dos passes por liga (``LEAGUES``):
-  - Série A e Série B: ``nacionais/<liga>/2026/acoes.jsonl`` (coleta de coordenadas v2,
-    ``fetch_action_coords.py``; só jogos v2, que separam certo/errado). Bola
-    parada sai pela origem do passe (mesma regra do xpv-xp_site nas duas fontes).
+Fonte dos passes (``LEAGUES``): ``data/action-maps/{liga}-2026`` (tipo "mapa"), que guarda
+todo passe com origem, destino e resultado — rode ``build_action_maps.py`` antes. A posição do
+passador é a do mapa (``ins.fam``, a mais comum na temporada) e o xPass é o já gravado em cada passe. Conferido refazendo a Série A do
+SADA Brasil por este caminho contra o cálculo pela coleta. Liga nova = coletar o mapa e
+acrescentar o id em ``LEAGUES``. Bola parada sai pela origem do passe.
 
 Uso:
-  python scripts/apply_pass_value.py --engine <xpv-xp_site>/backend [--league serie-b]
+  python scripts/apply_pass_value.py --engine <xpv-xp_site>/backend [--league arg-primera]
       → recalcula, grava data/pass-value/{liga}-2026.json e aplica nas linhas.
-  python scripts/apply_pass_value.py [--league serie-b]
+  python scripts/apply_pass_value.py [--league arg-primera]
       → só reaplica o json (encolhimento recalculado contra as famílias do site).
   Sem --league: todas as ligas de ``LEAGUES``.
 
@@ -55,9 +56,11 @@ sys.path.insert(0, str(ROOT / "scripts"))
 SS_DIR = Path(os.environ.get("SOFASCORE_DIR", ROOT.parent / "sofascore-download"))
 SEASON = "2026"
 # liga → fonte dos passes ("csv" = arquivo de passes do xpv-xp_site, "acoes" = coleta de coordenadas v2)
+# "mapa" = passes já guardados em data/action-maps/{liga}-{ano} (não precisa do sofascore-download)
+MAPS = ROOT / "data" / "action-maps"
 LEAGUES = {
-    "serie-a": ("acoes", SS_DIR / "nacionais" / "serie-a" / SEASON / "acoes.jsonl"),
-    "serie-b": ("acoes", SS_DIR / "nacionais" / "serie-b" / SEASON / "acoes.jsonl"),
+    league: ("mapa", MAPS / f"{league}-{SEASON}")
+    for league in ("arg-primera", "col-primera", "ecu-primera", "chi-primera")
 }
 MODELS = ROOT / "data" / "pass-value" / "models"
 FAMILIES = ("zagueiros", "laterais", "meio-campistas", "extremos", "atacantes")
@@ -69,6 +72,10 @@ HARD_PROG_M = 20.0       # progressão difícil: avança 20 m+ …
 HARD_PROG_XPASS = 0.85   # … com chance abaixo de 85% de chegar
 MIN_DANGER_TRIES = 5
 Z80 = 1.2816
+PASS_COLUMNS = [
+    "category", "eventActionType", "isHome", "outcome", "keypass", "start_x", "start_y", "end_x", "end_y",
+    "player_id", "player_name", "position_raw", "position", "event_id", "home_team", "away_team", "match_date",
+]
 
 
 def matches_path(league: str) -> Path:
@@ -122,10 +129,37 @@ def acoes_frame(league: str, src: Path):
                 ))
     if skipped:
         print(f"  {skipped} jogos v1 (sem certo/errado) fora", flush=True)
-    return pd.DataFrame(rows, columns=[
-        "category", "eventActionType", "isHome", "outcome", "keypass", "start_x", "start_y", "end_x", "end_y",
-        "player_id", "player_name", "position_raw", "position", "event_id", "home_team", "away_team", "match_date",
-    ])
+    return pd.DataFrame(rows, columns=PASS_COLUMNS)
+
+
+FAM_RAW = {"gk": "G", "cb": "D", "fb": "D", "mf": "M", "fw": "F"}
+
+
+def map_frame(src: Path):
+    """Passes e cruzamentos do mapa de ações no formato do arquivo de passes + minutos por atleta."""
+    import pandas as pd
+
+    rows, minutes = [], {}
+    for path in sorted(src.glob("[0-9]*.json")):
+        blob = json.loads(path.read_text(encoding="utf-8"))
+        pos = FAM_RAW.get((blob.get("ins") or {}).get("fam"), "M")
+        for g in blob["games"]:
+            if g.get("no_outcome"):  # v1 não separa certo/errado
+                continue
+            minutes[path.stem] = minutes.get(path.stem, 0) + (g.get("min") or 0)
+            home = g["v"] == "h"
+            for a in g["a"]:
+                if a[0] not in ("p", "c") or a[3] is None:
+                    continue
+                f = a[5] or 0
+                rows.append((
+                    "passes", "cross" if a[0] == "c" else "pass", home, str(bool(f & 1)), str(bool(f & 2)),
+                    a[1], a[2], a[3], a[4], int(path.stem),
+                    # xPass do passe já calculado no mapa, com a posição do atleta naquele jogo
+                    "" if a[6] is None else str(a[6]), pos, pos, g["e"],
+                    "" if home else g.get("opp") or "", g.get("opp") or "" if home else "", g.get("d") or "",
+                ))
+    return pd.DataFrame(rows, columns=PASS_COLUMNS), minutes
 
 
 def minutes_by_player(league: str, event_ids: set[int]) -> dict[str, int]:
@@ -165,7 +199,11 @@ def build(engine: Path, league: str) -> dict:
     import xp_engine as xe  # noqa: E402
 
     kind, src = LEAGUES[league]
-    frame = pd.read_csv(src, low_memory=False) if kind == "csv" else acoes_frame(league, src)
+    map_minutes = None
+    if kind == "mapa":
+        frame, map_minutes = map_frame(src)
+    else:
+        frame = pd.read_csv(src, low_memory=False) if kind == "csv" else acoes_frame(league, src)
     frame["league_source"] = "brasileirao"
     print(f"{league} {SEASON}: {len(frame)} passes, {frame.event_id.nunique()} jogos ({kind})", flush=True)
     season = xe._build_season_passes_from_frame(frame, blend_league_reference=False, refit_artifacts=False)
@@ -174,7 +212,9 @@ def build(engine: Path, league: str) -> dict:
     season["family"] = infer_family(season)
     season["cross"] = is_cross(season)
     season["xpass"] = np.nan
-    for fam in XP_FAMILIES:
+    if kind == "mapa":
+        season["xpass"] = pd.to_numeric(season["player_name"], errors="coerce")
+    for fam in XP_FAMILIES if kind != "mapa" else ():
         mask = (season["family"] == fam) & ~season["cross"]
         if mask.any():
             model = joblib.load(MODELS / f"xpass-{fam}.joblib")
@@ -186,7 +226,7 @@ def build(engine: Path, league: str) -> dict:
     danger_cut = float(xkp_meta["danger_cut"])
     season["xkp"] = joblib.load(MODELS / "xkp.joblib").predict_proba(xkp_matrix(season))[:, 1]
     season["live"] = ~season["is_restart"].astype(bool) if "is_restart" in season else True
-    mins = minutes_by_player(league, set(frame.event_id.astype(int)))
+    mins = map_minutes if map_minutes is not None else minutes_by_player(league, set(frame.event_id.astype(int)))
 
     players: dict[str, dict] = {}
     for pid, grp in season.groupby("player_id", sort=False):

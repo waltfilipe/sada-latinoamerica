@@ -152,6 +152,13 @@ laranja/vermelho nos picos. Meio-termo calibrado no olho: a versão antiga
 gama 0,75 pintava o campo inteiro. Conferir em meia que circula (Gustavo
 Neves, RBB 2026) e em zagueiro (João Victor, Mirassol 2026) ao mexer.
 
+## GPS — velocidade máxima média
+
+`avg_top_speed` em `physical_run` = média da máxima de cada jogo com 45+ min (3+ jogos), ao lado da máxima no popup GPS,
+no PDF e no Comparar; é só informação (sem percentil). Sai do CSV por partida:
+`python scripts/apply_run_to_site.py --league <liga> --run-csv <arquivo>_run.csv`. No LatAm os CSVs não ficam no
+repositório: rode no PC para arg-primera, col-primera, ecu-primera, chi-primera e uru-primera e depois publique.
+
 ## Cartão canônico (nome + foto por atleta)
 
 Identidade resolvida não basta: nome e foto também são propriedades do
@@ -282,6 +289,14 @@ Exibido no popup "Raio-X do passe" (`PassTendencies.tsx`, antes "Tendências e x
    com gráfico em dispersão (leituras Risco × valor, Perigo × precisão,
    Tentativas × acerto; quadrantes pela mediana, extremos rotulados, nome no
    hover) ou enxame na liga (8 métricas, ranking na posição).
+
+**LatAm (dez/2026)**: `apply_pass_value.py` lê os passes do próprio mapa de ações (Argentina, Colômbia, Equador e Chile
+Primera 2026), sem o `sofascore-download`: `python scripts/apply_pass_value.py --engine <xpv-xp_site>/backend` recalcula
+`data/pass-value/{liga}-2026.json`; sem `--engine` só reaplica. Refazendo a Série A por este caminho: xPV por passe
+idêntico e acerto acima do esperado com r 0,99997. Outras ligas: coletar as coordenadas
+(`fetch_action_coords.py`), `build_action_maps.py` e acrescentar em `LEAGUES`. Depois de rebuild de dados rode, nesta
+ordem, `apply_pass_value.py`, `apply_action_aspects.py`, `apply_shot_aspects.py` e `build_action_links.py` (o builder
+não gera essas linhas — sumiram uma vez num rebuild). xPV por passe premia bola longa: compare com o risco.
 
 ## Heatmaps por temporada (SofaScore)
 
@@ -544,6 +559,14 @@ Cruzeiro A23 x=34.7 (mediana); detectou linha de 4 no Cruzeiro 2023.
    Colômbia 2026 — aí ficam só "Gols decisivos" e "Gols que valeram pontos", e a aba lista
    os gols no lugar das maiores chances. Nas segundas divisões com xG, 5–10% dos jogos têm
    gol fora do shotmap (os gols decisivos podem ficar um pouco abaixo do real).
+
+5. Ligações entre ações (dez/2026): `python scripts/build_action_links.py` → `data/action-maps/{liga}-{ano}/links.json`
+   e duas linhas na ficha (`extra_metrics`). A coleta não traz ordem nem minuto, mas as coordenadas encaixam no mesmo
+   jogo: fim da condução = ponto do chute (1,5 m), ponto da bola ganha = início da condução ou do passe seguinte.
+   Precisão contra o acaso (jogo seguinte do atleta): conduções → finalização 96–98%, recuperações → progressão 97–98%,
+   dribles → finalização 81–93% (só na linha da condução que virou chute; raro, vira contagem, sem percentil).
+   Índices apontam para `games[].a` e `shots.s`: rode depois dos passos 2 e 4 e após rebuilds de dados. No mapa:
+   "Conduções e dribles › Viraram finalização" e "Defesa › Viraram progressão".
 
 ## Match logs por partida (Transfermarkt performance-game)
 
