@@ -530,6 +530,20 @@ Cruzeiro A23 x=34.7 (mediana); detectou linha de 4 no Cruzeiro 2023.
    marcador próprio + altura média) e Todas as ações (camadas).
    Jogo com `no_outcome` esconde acerto e filtros certo/errado. Progressivo =
    régua Wyscout (30/15/10 m); escanteios ficam fora de progressivo/terço final.
+4. Finalizações (dez/2026): coleta no `sofascore-download` —
+   `python -u allmatch/fetch_shotmap.py --liga <chave> --anos 2024-2026` e
+   `python -u allmatch/build_shot_context.py ...` (chaves do SofaScore: pry-apertura,
+   col-finalizacao...). `python scripts/build_shot_maps.py` junta os torneios do ano pelo
+   mesmo `FONTES` de `scripts/latam/build_latam_seasons.py` → `data/action-maps/{liga}-{ano}/shots.json`
+   (aba "Finalizações" do mapa, só ligas de `ACTION_MAP_SEASONS`; desenho em `ShotMap.tsx`).
+   `python scripts/apply_shot_aspects.py` grava as linhas de contexto (`extra_metrics`) no
+   card "Finalizações" de extremos e atacantes em **todas** as ligas e temporadas
+   (raiz + `seasons/<ano>`), casando pelo `sofascore_id`. xG só vale com 95%+ dos chutes
+   com xG na liga+temporada: o SofaScore não tem xG nas primeiras divisões de Chile,
+   Equador, Peru, Venezuela, Bolívia e Paraguai, tem só parte na Liga Profesional ARG e na
+   Colômbia 2026 — aí ficam só "Gols decisivos" e "Gols que valeram pontos", e a aba lista
+   os gols no lugar das maiores chances. Nas segundas divisões com xG, 5–10% dos jogos têm
+   gol fora do shotmap (os gols decisivos podem ficar um pouco abaixo do real).
 
 ## Match logs por partida (Transfermarkt performance-game)
 

@@ -263,7 +263,33 @@
         ],
         "stats": [],
         "efficiency_pct": 80.8,
-        "efficiency_value": "50%"
+        "efficiency_value": "50%",
+        "extra_metrics": [
+          {
+            "label": "Gols − xG (sem pênaltis)",
+            "percentile": 83.7,
+            "display_value": "+0,8",
+            "note": "1 gols · xG 0,2"
+          },
+          {
+            "label": "xG/90 com o jogo 0 a 0",
+            "percentile": 1.6,
+            "display_value": "0,02",
+            "note": "0,0 xG em 112 min de 0 a 0 · 2 chutes"
+          },
+          {
+            "label": "Gols decisivos",
+            "percentile": 8.1,
+            "display_value": "0 de 1",
+            "note": "0 empataram · 0 puseram o time à frente"
+          },
+          {
+            "label": "Gols que valeram pontos",
+            "percentile": 13.8,
+            "display_value": "0",
+            "note": "0 da vitória · 0 do empate · +0 pontos"
+          }
+        ]
       },
       {
         "label": "Efetividade",

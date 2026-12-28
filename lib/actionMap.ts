@@ -94,12 +94,63 @@ export type ActionMapFile = {
   season: string;
   ins?: ActionInsights | null;
   games: ActionMapGame[];
+  /** Finalizações da temporada (data/action-maps/{liga}-{ano}/shots.json), anexadas pela API. */
+  shots?: ShotData | null;
 };
+/**
+ * Finalização (scripts/build_shot_maps.py): [jogo, minuto, acréscimo, x, y, xG, xGOT, resultado,
+ * situação, corpo, gol_y, gol_z]. x/y na orientação do mapa; gol_y/gol_z = boca do gol do SofaScore
+ * (traves ≈45 e ≈55, travessão ≈38; y > 50 = canto esquerdo de quem chuta).
+ */
+export type ShotTuple = [
+  number, number, number | null, number, number, number | null, number | null,
+  ShotResult, string, string, number | null, number | null,
+];
+export type ShotResult = "g" | "s" | "m" | "b" | "p" | "l";
+
+export type ShotMetric = "shots_p90" | "xg_p90" | "xg_shot" | "ot_pct" | "gxg" | "xg00_p90" | "dec_p90" | "pts";
+
+/** Números da temporada (contexto do placar refeito chute a chute — build_shot_context.py). */
+export type ShotContext = {
+  min: number;
+  n: number;
+  ot: number;
+  g: number;
+  gp: number;
+  xg?: number;
+  npxg?: number;
+  xgot_ot?: number;
+  xg_ot?: number;
+  /** Minutos em campo com o jogo 0 a 0, chutes e xG nesse trecho. */
+  min00: number;
+  n00: number;
+  xg00?: number;
+  /** Gols decisivos: empataram (deq) ou puseram à frente (dfr). */
+  dec: number;
+  deq: number;
+  dfr: number;
+  /** Pelo resultado final: gol da vitória (gw), gol do empate (gd) e pontos somados (+2 / +1). */
+  gw: number;
+  gd: number;
+  pts: number;
+  fam: string | null;
+  pct: Partial<Record<ShotMetric, number>>;
+  ref: number;
+};
+
+export type ShotData = { s: ShotTuple[]; c: ShotContext; has_xg: boolean };
+
 
 export const ACTION_OK = 1;
 export const ACTION_KEYPASS = 2;
 export const ACTION_LONG = 4;
 export const ACTION_ASSIST = 8;
+/**
+ * Versão dos dados do mapa na URL de /api/action-map: o navegador guarda a resposta em cache,
+ * então mude este valor quando o formato ou o conteúdo servido mudar (ex.: entrada de `shots`).
+ */
+export const ACTION_MAP_DATA_VERSION = "2";
+
 
 /** Ligas+temporadas com coordenadas coletadas (allmatch/fetch_action_coords.py). */
 export const ACTION_MAP_SEASONS: Record<string, string[]> = {
