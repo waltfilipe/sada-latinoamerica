@@ -13,24 +13,24 @@
   "minutes_pct": 5.5,
   "goals": 0,
   "assists": 0,
-  "rating": 6.1,
+  "rating": 6.2,
   "ratings": {
-    "geral": 6.1,
-    "driblador": 6.0,
+    "geral": 6.2,
+    "driblador": 6.1,
     "meia_ponta": 6.2,
     "ruptura": 6.1
   },
   "ranks": {
-    "geral": 220,
-    "driblador": 177,
-    "meia_ponta": 146,
-    "ruptura": 166
+    "geral": 213,
+    "driblador": 195,
+    "meia_ponta": 150,
+    "ruptura": 194
   },
-  "profile": "Driblador",
+  "profile": "Meia Ponta",
   "profile_shares": {
-    "driblador": 59.0,
-    "meia_ponta": 24.0,
-    "ruptura": 18.0
+    "driblador": 34.0,
+    "meia_ponta": 37.0,
+    "ruptura": 28.0
   },
   "tendencies": {
     "construcao": 6.0,
@@ -415,17 +415,17 @@
   },
   "cluster": {
     "family": "extremos",
-    "archetype": "Driblador",
-    "archetype_label": "Driblador",
+    "archetype": "Meia Ponta",
+    "archetype_label": "Meia Ponta | Equilibrado",
     "hybrid_badge": null,
     "hybrid_badge_short": null,
     "shares": {
-      "driblador": 58.6,
-      "meia_ponta": 23.5,
-      "ruptura": 17.8
+      "driblador": 34.3,
+      "meia_ponta": 37.4,
+      "ruptura": 28.3
     },
     "ratings": {
-      "driblador": 6.0,
+      "driblador": 6.1,
       "meia_ponta": 6.2,
       "ruptura": 6.1
     }
