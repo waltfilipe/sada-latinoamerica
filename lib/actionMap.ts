@@ -96,11 +96,14 @@ export type ActionMapFile = {
   season: string;
   ins?: ActionInsights | null;
   games: ActionMapGame[];
+  /** Média da posição por zona (data/action-maps/{liga}-{ano}/zones.json), anexada pela API. */
+  zref?: import("./passZones").ZoneRef | null;
   /** Finalizações da temporada (data/action-maps/{liga}-{ano}/shots.json), anexadas pela API. */
   shots?: ShotData | null;
   /** Ligações entre ações (data/action-maps/{liga}-{ano}/links.json), anexadas pela API. */
   links?: ActionLinks | null;
 };
+
 /**
  * Ligações pelo encaixe das coordenadas (scripts/build_action_links.py). Índices em `games[].a`;
  * o do chute é a posição em `shots.s`. -1 = não há.
@@ -160,17 +163,16 @@ export type ShotContext = {
 
 export type ShotData = { s: ShotTuple[]; c: ShotContext; has_xg: boolean };
 
-
 export const ACTION_OK = 1;
 export const ACTION_KEYPASS = 2;
 export const ACTION_LONG = 4;
 export const ACTION_ASSIST = 8;
+
 /**
  * Versão dos dados do mapa na URL de /api/action-map: o navegador guarda a resposta em cache,
  * então mude este valor quando o formato ou o conteúdo servido mudar (ex.: entrada de `shots`).
  */
 export const ACTION_MAP_DATA_VERSION = "3";
-
 
 /** Ligas+temporadas com coordenadas coletadas (allmatch/fetch_action_coords.py). */
 export const ACTION_MAP_SEASONS: Record<string, string[]> = {

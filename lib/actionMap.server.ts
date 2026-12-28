@@ -3,11 +3,13 @@ import "server-only";
 import fs from "fs";
 import path from "path";
 import { hasActionMap, type ActionLinks, type ActionMapFile, type ShotContext, type ShotTuple } from "./actionMap";
+import type { ZoneRef } from "./passZones";
 
 const ROOT = path.join(process.cwd(), "data", "action-maps");
 
 type ActionMapIndex = { ss: Record<string, number>; ath: Record<string, string> };
 const indexCache = new Map<string, ActionMapIndex | null>();
+const zonesCache = new Map<string, Record<string, ZoneRef> | null>();
 type ShotsFile = { meta: { has_xg: boolean }; p: Record<string, { s: ShotTuple[]; c: ShotContext }> };
 const shotsCache = new Map<string, ShotsFile | null>();
 
@@ -21,6 +23,18 @@ function loadShots(dir: string): ShotsFile | null {
     }
   }
   return shotsCache.get(dir) ?? null;
+}
+
+/** Média da posição por zona (scripts/build_pass_zones.py), por família do xPass. */
+function loadZones(dir: string): Record<string, ZoneRef> | null {
+  if (!zonesCache.has(dir)) {
+    try {
+      zonesCache.set(dir, JSON.parse(fs.readFileSync(path.join(ROOT, dir, "zones.json"), "utf-8")));
+    } catch {
+      zonesCache.set(dir, null);
+    }
+  }
+  return zonesCache.get(dir) ?? null;
 }
 
 type LinksFile = { p: Record<string, ActionLinks> };
@@ -68,6 +82,8 @@ export function getActionMap(
   if (!id) return null;
   try {
     const map = JSON.parse(fs.readFileSync(path.join(ROOT, dir, `${id}.json`), "utf-8")) as ActionMapFile;
+    const fam = map.ins?.fam;
+    map.zref = fam ? loadZones(dir)?.[fam] ?? null : null;
     const shots = loadShots(dir);
     const mine = shots?.p[id];
     map.shots = mine ? { ...mine, has_xg: shots.meta.has_xg } : null;
