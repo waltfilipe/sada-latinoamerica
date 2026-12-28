@@ -156,8 +156,8 @@ Neves, RBB 2026) e em zagueiro (João Victor, Mirassol 2026) ao mexer.
 
 `avg_top_speed` em `physical_run` = média da máxima de cada jogo com 45+ min (3+ jogos), ao lado da máxima no popup GPS,
 no PDF e no Comparar; é só informação (sem percentil). Sai do CSV por partida:
-`python scripts/apply_run_to_site.py --league <liga> --run-csv <arquivo>_run.csv`. No LatAm os CSVs não ficam no
-repositório: rode no PC para arg-primera, col-primera, ecu-primera, chi-primera e uru-primera e depois publique.
+`python scripts/apply_run_to_site.py --league <liga> --run-csv <arquivo>_run.csv`. No LatAm os CSVs ficam só no PC
+(`sofascore-download/nacionais/<liga>/2026/run.csv`); médias aplicadas em 28/12/2026 em arg, col, ecu, chi e uru-primera.
 
 ## Cartão canônico (nome + foto por atleta)
 
@@ -293,7 +293,9 @@ Exibido no popup "Raio-X do passe" (`PassTendencies.tsx`, antes "Tendências e x
 **LatAm (dez/2026)**: `apply_pass_value.py` lê os passes do próprio mapa de ações (Argentina, Colômbia, Equador e Chile
 Primera 2026), sem o `sofascore-download`: `python scripts/apply_pass_value.py --engine <xpv-xp_site>/backend` recalcula
 `data/pass-value/{liga}-2026.json`; sem `--engine` só reaplica. Refazendo a Série A por este caminho: xPV por passe
-idêntico e acerto acima do esperado com r 0,99997. Outras ligas: coletar as coordenadas
+idêntico e acerto acima do esperado com r 0,99997. Coordenadas testadas em
+28/12/2026 (3 jogos por liga): existem em per-primera, bol-primera, pry-apertura, pry-clausura e ven-primera (as duas
+últimas com falhas em alguns jogos); não existem (404) em uru-primera e nas segundas divisões. Outras ligas: coletar as coordenadas
 (`fetch_action_coords.py`), `build_action_maps.py` e acrescentar em `LEAGUES`. Depois de rebuild de dados rode, nesta
 ordem, `apply_pass_value.py`, `apply_action_aspects.py`, `apply_shot_aspects.py` e `build_action_links.py` (o builder
 não gera essas linhas — sumiram uma vez num rebuild). xPV por passe premia bola longa: compare com o risco.
