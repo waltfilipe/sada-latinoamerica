@@ -311,6 +311,7 @@ export function CompararClient({
         <CompareScoreboard
           players={triple && playerC ? [playerA, playerB, playerC] : [playerA, playerB]}
           family={family}
+          preferPercentile={isExternalId(idA) || isExternalId(idB) || Boolean(triple && isExternalId(idC))}
         />
 
         {openSection ? (
