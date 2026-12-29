@@ -60,7 +60,10 @@ SEASON = "2026"
 MAPS = ROOT / "data" / "action-maps"
 LEAGUES = {
     league: ("mapa", MAPS / f"{league}-{SEASON}")
-    for league in ("arg-primera", "col-primera", "ecu-primera", "chi-primera")
+    for league in (
+        "arg-primera", "col-primera", "ecu-primera", "chi-primera",
+        "per-primera", "bol-primera", "par-primera",
+    )
 }
 MODELS = ROOT / "data" / "pass-value" / "models"
 FAMILIES = ("zagueiros", "laterais", "meio-campistas", "extremos", "atacantes")

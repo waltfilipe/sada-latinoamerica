@@ -260,6 +260,7 @@ def apply_rows(folder: Path, links: dict[str, dict]) -> None:
     league = folder.name.rsplit("-", 1)[0]
     ath = json.loads((folder / "index.json").read_text(encoding="utf-8"))["ath"]
     league_dir = ROOT / "data" / league
+    has_shots = (folder / "shots.json").is_file()  # sem o mapa de chutes a linha seria um zero falso
     total = 0
     for family in FAMILIES:
         path = league_dir / f"family-{family}.json"
@@ -282,7 +283,7 @@ def apply_rows(folder: Path, links: dict[str, dict]) -> None:
             for label, (anchor, fams) in ROWS.items():
                 if family not in fams:
                     continue
-                new = row_for(label, v, refs) if v else None
+                new = row_for(label, v, refs) if v and (has_shots or label != CS_LABEL) else None
                 for target in (row, p):
                     if isinstance(target.get("aspects"), dict):
                         set_row(target["aspects"], label, anchor, dict(new) if new else None)

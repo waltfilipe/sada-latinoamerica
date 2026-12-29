@@ -293,12 +293,15 @@ Exibido no popup "Raio-X do passe" (`PassTendencies.tsx`, antes "Tendências e x
    Tentativas × acerto; quadrantes pela mediana, extremos rotulados, nome no
    hover) ou enxame na liga (8 métricas, ranking na posição).
 
-**LatAm (dez/2026)**: `apply_pass_value.py` lê os passes do próprio mapa de ações (Argentina, Colômbia, Equador e Chile
-Primera 2026), sem o `sofascore-download`: `python scripts/apply_pass_value.py --engine <xpv-xp_site>/backend` recalcula
+**LatAm (dez/2026)**: `apply_pass_value.py` lê os passes do próprio mapa de ações (Argentina, Colômbia, Equador, Chile,
+Peru, Bolívia e Paraguai Primera 2026), sem o `sofascore-download`: `python scripts/apply_pass_value.py --engine <xpv-xp_site>/backend` recalcula
 `data/pass-value/{liga}-2026.json`; sem `--engine` só reaplica. Refazendo a Série A por este caminho: xPV por passe
 idêntico e acerto acima do esperado com r 0,99997. Coordenadas testadas em
 28/12/2026 (3 jogos por liga): existem em per-primera, bol-primera, pry-apertura, pry-clausura e ven-primera (as duas
-últimas com falhas em alguns jogos); não existem (404) em uru-primera e nas segundas divisões. Outras ligas: coletar as coordenadas
+últimas com falhas em alguns jogos); não existem (404) em uru-primera e nas segundas divisões. Coleta de 29/12/2026
+(`allmatch/fila_acoes_latam.sh` no PC) no branch `dados/acoes-latam-2026-12`; Paraguai = Apertura + Clausura concatenados em
+`nacionais/par-primera/2026/`. **Pendente**: ven-primera e as finalizações (`build_shot_maps.py`, depois
+`apply_shot_aspects.py` e `build_action_links.py`) de Peru, Bolívia, Paraguai e Venezuela. Use scikit-learn 1.9.0 (versão dos modelos). Outras ligas: coletar as coordenadas
 (`fetch_action_coords.py`), `build_action_maps.py` e acrescentar em `LEAGUES`. Depois de rebuild de dados rode, nesta
 ordem, `apply_pass_value.py`, `apply_action_aspects.py`, `apply_shot_aspects.py` e `build_action_links.py` (o builder
 não gera essas linhas — sumiram uma vez num rebuild). xPV por passe premia bola longa: compare com o risco.

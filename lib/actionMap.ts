@@ -180,6 +180,9 @@ export const ACTION_MAP_SEASONS: Record<string, string[]> = {
   "col-primera": ["2026"],
   "ecu-primera": ["2026"],
   "chi-primera": ["2026"],
+  "per-primera": ["2026"],
+  "bol-primera": ["2026"],
+  "par-primera": ["2026"],
 };
 
 export function hasActionMap(league: string | null | undefined, season: string | null | undefined): boolean {

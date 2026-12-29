@@ -35,6 +35,7 @@ SS_CLUB_ALIASES: dict[str, list[str]] = {
     # LatAm: nome novo ou sigla no Wyscout, nome por extenso no SofaScore
     "inter bogota": ["equidad"],
     "adt": ["tarma"],
+    "abb": ["balompie boliviano"],
     "ucv": ["universidad central"],
     "gualberto villarroel": ["gv san jose"],
 }
