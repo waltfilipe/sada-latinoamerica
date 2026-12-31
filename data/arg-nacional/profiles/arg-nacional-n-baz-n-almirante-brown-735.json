@@ -2099,5 +2099,36 @@
       "yellow_per90": 0.18,
       "red_per90": 0.01
     }
+  },
+  "role_fit": {
+    "fam": "atacantes",
+    "roles": [
+      {
+        "r": "Falso 9",
+        "st": 4,
+        "pct": 79.5
+      },
+      {
+        "r": "Segundo atacante",
+        "st": 3,
+        "pct": 55.2
+      },
+      {
+        "r": "Atacante de sustentação",
+        "st": 3,
+        "pct": 60.3
+      },
+      {
+        "r": "Atacante de ruptura",
+        "st": 4,
+        "pct": 79.2
+      },
+      {
+        "r": "Camisa 9",
+        "st": 3,
+        "pct": 49.2
+      }
+    ],
+    "best": "Falso 9"
   }
 }
