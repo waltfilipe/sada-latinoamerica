@@ -470,7 +470,12 @@
   "transfermarkt": {
     "photo": "https://img.a.transfermarkt.technology/portrait/big/606753-1747752885.JPG",
     "id": "606753",
-    "profile_url": "https://www.transfermarkt.com.br/joaquin-trasante/profil/spieler/606753"
+    "profile_url": "https://www.transfermarkt.com.br/joaquin-trasante/profil/spieler/606753",
+    "market_value": "€ 150 mil",
+    "market_value_eur": 150000,
+    "contract_until": "2026-12-31",
+    "contract_remaining": "Contrato vencido",
+    "club": "FC Danubio Montevideo"
   },
   "heatmap": {
     "tournament_id": 703,

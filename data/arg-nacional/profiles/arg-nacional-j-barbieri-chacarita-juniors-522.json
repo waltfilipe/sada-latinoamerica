@@ -437,7 +437,13 @@
   "transfermarkt": {
     "photo": "https://img.a.transfermarkt.technology/portrait/big/984675-1743799649.jpeg",
     "id": "984675",
-    "profile_url": "https://www.transfermarkt.com.br/juan-barbieri/profil/spieler/984675"
+    "profile_url": "https://www.transfermarkt.com.br/juan-barbieri/profil/spieler/984675",
+    "market_value": "€ 100 mil",
+    "market_value_eur": 100000,
+    "contract_until": "2027-06-30",
+    "contract_remaining": "5 meses",
+    "club": "CA Barracas Central",
+    "on_loan_from": "Club Deportivo Armenio"
   },
   "heatmap": {
     "tournament_id": 703,

@@ -431,7 +431,12 @@
   "transfermarkt": {
     "photo": "https://img.a.transfermarkt.technology/portrait/big/193768-1747859973.png",
     "id": "193768",
-    "profile_url": "https://www.transfermarkt.com.br/andres-chavez/profil/spieler/193768"
+    "profile_url": "https://www.transfermarkt.com.br/andres-chavez/profil/spieler/193768",
+    "market_value": "€ 25 mil",
+    "market_value_eur": 25000,
+    "contract_until": "2027-12-31",
+    "contract_remaining": "1 ano",
+    "club": "CA Aldosivi"
   },
   "heatmap": {
     "tournament_id": 703,
